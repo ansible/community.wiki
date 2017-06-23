@@ -64,3 +64,5 @@ For various progress trackers on module cleanup look at [Windows | progress trac
 DSC Module to Execute a Hole configuration, so you could jinja2 a dsc config out and execute it on the client
   - Focus on DSC i think it will be a good call because looks like microsoft is forcing it,  with current Powershell Integration in Ansible, is like writing a DSC Resource on its own for Ansible, maybe make a strong Support for DSC
 What i found out, also most DSC Modules are also buggy as hell, and need constant fixing. And the NDA Stuff on Github for this Microsoft DSC Modules, also don't help them, but the Ecosystem is surly a GOTO.(@daBONDi]
+- Ansible threaded implementation
+  - Makes it possible to run Ansible on Windows natively, and helps conserve memory
