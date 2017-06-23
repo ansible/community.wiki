@@ -8,6 +8,6 @@ More information at: https://github.com/ansible/community/tree/master/sig-window
 This wiki consists of:
 - [[a list of ideas|Windows: community plan]]
 - [[an action plan|Windows: action list]]
-- [[progress trackers|Windows progress tracker]]
+- [[a progress trackers|Windows: progress tracker]]
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible on Windows !
