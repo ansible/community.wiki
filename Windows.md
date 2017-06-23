@@ -1,0 +1,1 @@
+More information regarding the Windows Working Group is available from: https://github.com/ansible/community/tree/master/sig-windows
