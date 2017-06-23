@@ -1,1 +1,13 @@
-More information regarding the Windows Working Group is available from: https://github.com/ansible/community/tree/master/sig-windows
+## Welcome to the Windows Working Group
+
+We have weekly meetings on Tuesdays and an IRC channel to collaborate.
+The team consists of people from various timezones.
+
+More information at: https://github.com/ansible/community/tree/master/sig-windows
+
+This wiki consists of:
+- a list of ideas
+- [[an action plan|Windows | action list]]
+- progress trackers
+
+Feel free to discuss anything you like and dive into the wonderful world of Ansible on Windows !
