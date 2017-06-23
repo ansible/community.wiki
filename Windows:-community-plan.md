@@ -30,7 +30,7 @@ More information regarding the Windows Working Group is available from: https://
 
 
 ## Clean up actions
-For various progress trackers on module cleanup look at [Windows | progress tracker](https://github.com/ansible/community/wiki/Windows-%7C-action-list)
+For various progress trackers on module cleanup look at [[our progress tracker|Windows: progress tracker]](https://github.com/ansible/community/wiki/Windows-%7C-action-list)
 
 - Bug/PR triage (lots of bugs are waiting for feedback or PRs for review)
   - ~All open issues in ansible-modules-core and ansible-modules-extras have been reviewed, closed or migrated to ansible/ansible~
