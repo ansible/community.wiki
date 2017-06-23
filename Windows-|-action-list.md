@@ -1,5 +1,6 @@
+*This page lists actionable items discussed in meetings or on IRC.*
+
 ## Ongoing actions
-This page lists the various actions discussed in meetings or on IRC.
 
 - Upstream win_oneget -- *trondhindenes*
 - Mutually reference Windows and non-Windows modules in documentation -- *dagwieers*
