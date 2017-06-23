@@ -1,16 +1,21 @@
 *This page lists actionable items discussed in meetings or on IRC.*
 
-## Ongoing actions
+## Community effort
+
+- Add integration tests to all Windows modules
+  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-integration-tests)
+- Add idempotency and check-mode to all Windows modules
+  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-idempotency)
+- Windows feature parity with equiv. Python modules
+  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#feature-parity-with-python-modules)
+- Add diff support to Windows modules
+  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-diff-support)
+
+## Individual actions
 
 - Upstream win_oneget -- *trondhindenes*
 - Mutually reference Windows and non-Windows modules in documentation -- *dagwieers*
   [#25482](https://github.com/ansible/ansible/pull/25482)
-- Add integration tests to all Windows modules -- *jborean93, dagwieers*
-  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-integration-tests)
-- Add idempotency and check-mode to all Windows modules -- *jborean, dagwieers*
-  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-idempotency)
-- Windows feature parity with equiv. Python modules
-  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#feature-parity-with-python-modules)
 - Threaded Ansible implementation -- *jimi-c*
 - Integrate Powershell coding style and syntax checking, coverage support -- *mattclay*
   [#63](https://github.com/ansible/proposals/issues/63)
