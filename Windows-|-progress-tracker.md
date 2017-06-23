@@ -50,9 +50,9 @@ Review all integration tests for Windows modules, add missing tests
 - ~win_firewall_rule  --  https://github.com/ansible/ansible/pull/23162 (dagwieers)~
 - win_iis_virtualdirectory
 - win_iis_webapplication
-- win_iis_webapppool  --  PR for tests - https://github.com/ansible/ansible/pull/25869 (jborean93)
+- win_iis_webapppool  --  https://github.com/ansible/ansible/pull/25869 (jborean93)
 - win_iis_webbinding
-- win_iis_website -- PR for tests https://github.com/ansible/ansible/pull/25902 (jborean93)
+- win_iis_website -- https://github.com/ansible/ansible/pull/25902 (jborean93)
 - win_msg :-)
 - win_nssm
 - ~win_owner  --  https://github.com/ansible/ansible/pull/25088 (jborean93)~
@@ -66,7 +66,7 @@ Review all integration tests for Windows modules, add missing tests
 - win_share (core)  --  https://github.com/ansible/ansible/pull/25691 (jborean93)
 - ~win_tempfile  --  https://github.com/ansible/ansible/pull/25069 (jborean93)~
 - ~win_timezone  --  https://github.com/ansible/ansible/pull/25284 (dagwieers)~
-- win_unzip  --  PR for tests - https://github.com/ansible/ansible/pull/25335 (dagwieers)
+- win_unzip  --  https://github.com/ansible/ansible/pull/25335 (dagwieers)
 - win_updates (core)
 - win_uri  --  dagwieers is currently working on tests
 - win_webipcmd
