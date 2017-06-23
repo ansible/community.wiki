@@ -1,3 +1,5 @@
+This page lists the progress of various ongoing cleanup actions
+
 ## Missing idempotency
 Make all Windows modules idempotent and add check-mode !
 - win_acl
