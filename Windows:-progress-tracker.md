@@ -84,8 +84,8 @@ Review all integration tests for Windows modules, add missing tests
   - Somewhat tricky to integration test I think
   - Get a microphone in AWS and record sounds from the servers :)
   - Actually even if there was just a capabilities check (which would fail in AWS) you could have a test which at least demonstrates how it behaves on hardware without sound capabilties.
-- win_scheduled_task  --
-  [#22833](https://github.com/ansible/ansible/pull/22833) (dagwieers)
+- ~win_scheduled_task  --
+  [#22833](https://github.com/ansible/ansible/pull/22833) (dagwieers)~
 - win_share (core)  --
   [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)
 - ~win_tempfile  --
@@ -103,9 +103,9 @@ Review all integration tests for Windows modules, add missing tests
 - copy and win_copy
 - file and win_file
 - find and win_find
-- get_url and win_get_url -- 
-  [#19573](https://github.com/ansible/ansible/issues/19573) + 
-  [#19817](https://github.com/ansible/ansible/issues/19817)
+- get_url and win_get_url
+  - See [#19573](https://github.com/ansible/ansible/issues/19573) + 
+    [#19817](https://github.com/ansible/ansible/issues/19817)
 - group and win_group
 - lineinfile and win_lineinfile
 - ping and win_ping  --
