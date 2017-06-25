@@ -9,6 +9,6 @@
 * [[Testing|Testing]]
 
 **Windows**
-* [[Windows|Windows]]
-* [[Ideas|Windows: community plan]]
-* [[Progress trackers|Windows: progress tracker]]
+* [[Action plan|Windows: Action list]]
+* [[Ideas|Windows: Community plan]]
+* [[Progress tracker|Windows: Progress tracker]]
