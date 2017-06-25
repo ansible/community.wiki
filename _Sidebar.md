@@ -1,14 +1,10 @@
-**Intro**
 * [[Home |]]
 
+**[[Network|]]**
 
-**Networking**
-* [[Network|Network]]
+**[[Testing|]]**
 
-**Testing**
-* [[Testing|Testing]]
-
-**Windows**
+**[[Windows|]]**
 * [[Action plan|Windows: Action list]]
 * [[Ideas|Windows: Community plan]]
 * [[Progress tracker|Windows: Progress tracker]]
