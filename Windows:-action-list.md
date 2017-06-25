@@ -32,3 +32,7 @@
 - Review new modules
 - Review pull-requests
 - Reproduce issues
+
+## Roadmap
+
+- https://github.com/ansible/ansible/blob/devel/ROADMAP.rst
