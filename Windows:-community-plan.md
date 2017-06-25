@@ -21,6 +21,11 @@
 - Decent Examples for Windows Usage on Document Page, when i started with Ansible(working in mostly windows company) we where pretty much building always our on module stuff because the aviable Galaxyroles and Modules are not feature complete or extreme buggy.
   - Would help if someone will tell me where to put, we are in the same situation that most stuff avil not realy works for us, and we building custom roles and so on(@daBONDi)
 
+- DSC documentation with insights, recommendations and examples
+  - [DSC examples by trondhindenes](https://github.com/trondhindenes/Ansible-win_dsc/tree/master/examples)
+  - [DSC built-in Windows resources](https://msdn.microsoft.com/en-us/powershell/dsc/builtinresource)
+  - [DSC built-in Linux resources](https://msdn.microsoft.com/en-us/powershell/dsc/lnxbuiltinresources)
+
 - Maybe a community wiki for it, mostly stuff for windows is shooting out a ps command to the host and there are not really feature complete roles for it, i always found something really annoying missing.
 
 - Mutually reference Windows and non-Windows modules in their documentation
