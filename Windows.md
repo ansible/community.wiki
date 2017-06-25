@@ -6,8 +6,8 @@ The team consists of people from various timezones.
 More information at: https://github.com/ansible/community/tree/master/group-windows
 
 This wiki consists of:
-- [[an action plan|Windows: action list]]
 - [[a list of ideas|Windows: community plan]]
-- [[a progress trackers|Windows: progress tracker]]
+- [[an action plan|Windows: action list]]
+- [[a progress tracker|Windows: progress tracker]]
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible on Windows !
