@@ -2,8 +2,8 @@
 
 ## Community effort (help welcomed !)
 
-- Help with [opened issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
-- Review [opened pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows)  --  *review, feedback*
+- Help with [open issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
+- Review [open pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows)  --  *review, feedback*
 - Add integration tests to all Windows modules --
   [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-integration-tests)
 - Add idempotency and check-mode to all Windows modules --
