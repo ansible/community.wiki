@@ -18,6 +18,8 @@
 - Upstream win_oneget -- *trondhindenes*
 - Mutually reference Windows and non-Windows modules in documentation -- *dagwieers*
   [#25482](https://github.com/ansible/ansible/pull/25482)
+- Fix inconsistent parameters -- *dagwieers*
+  [#20160](https://github.com/ansible/ansible/issues/20160)
 - Threaded Ansible implementation -- *jimi-c*
 - Integrate Powershell coding style and syntax checking, coverage support -- *mattclay*
   [#63](https://github.com/ansible/proposals/issues/63)
