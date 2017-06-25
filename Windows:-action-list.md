@@ -31,12 +31,6 @@
 - Re-enable non-pipeline mode for Powershell -- *nitzmahone*
   [#25012](https://github.com/ansible/ansible/pull/25012)
 
-## Business as usual
-
-- Review new modules
-- Review pull-requests
-- Reproduce issues
-
 ## Roadmap
 
 - https://github.com/ansible/ansible/blob/devel/ROADMAP.rst
