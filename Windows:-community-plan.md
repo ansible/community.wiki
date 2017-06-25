@@ -1,7 +1,5 @@
 *This document lists various items discussed for future development*
 
-More information regarding the Windows Working Group is available from: https://github.com/ansible/community/tree/master/group-windows
-
 ## Module development
 - Good sources of info for picking up powershell
 - Thoughts on good practices for module writing (e.g. coding standard 
