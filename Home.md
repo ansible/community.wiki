@@ -2,6 +2,6 @@ Welcome to the community wiki!
 
 ## Working Groups
 - [[Core|Core]]
-- [[Networking|Networking]]
+- [[Network|Network]]
 - [[Testing|Testing]]
 - [[Windows|Windows]]
