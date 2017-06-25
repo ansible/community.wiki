@@ -1,4 +1,4 @@
-*This page lists actionable items discussed in meetings or on IRC.*
+*This document lists actionable items discussed in meetings or on IRC.*
 
 ## Community effort (help welcomed !)
 
