@@ -1,6 +1,6 @@
 *This page lists actionable items discussed in meetings or on IRC.*
 
-## Community effort (help appreciated !)
+## Community effort (help welcomed !)
 
 - Add integration tests to all Windows modules --
   [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-integration-tests)
