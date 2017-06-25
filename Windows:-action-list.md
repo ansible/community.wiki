@@ -3,11 +3,11 @@
 ## Community effort (help welcomed !)
 
 - Add integration tests to all Windows modules --
-  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-integration-tests)
+  [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-integration-tests)
 - Add idempotency and check-mode to all Windows modules --
-  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-idempotency)
+  [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-idempotency)
 - Windows feature parity with equiv. Python modules --
-  [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#feature-parity-with-python-modules)
+  [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#feature-parity-with-python-modules)
 - Add diff support to Windows modules --
   [progress](https://github.com/ansible/community/wiki/Windows-%7C-progress-tracker#missing-diff-support)
 - Help with [opened issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)
