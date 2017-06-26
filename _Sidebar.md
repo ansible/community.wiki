@@ -1,12 +1,9 @@
-**[[Home|]]**
-
-**[[Community|]]**
-
-**[[Network|]]**
-
-**[[Testing|]]**
-
-**[[Windows|]]**
-- [[Ideas|Windows: Community plan]]
-- [[Action plan|Windows: Action list]]
-- [[Progress tracker|Windows: Progress tracker]]
+- **[[Home|]]**
+- **[[CloudStack|]]**
+- **[[Community|]]**
+- **[[Network|]]**
+- **[[Testing|]]**
+- **[[Windows|]]**
+  - [[Ideas|Windows: Community plan]]
+  - [[Plans|Windows: Action list]]
+  - [[Progress|Windows: Progress tracker]]
