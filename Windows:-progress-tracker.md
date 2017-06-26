@@ -17,7 +17,8 @@ Make all Windows modules idempotent and add check-mode !
 - win_iis_webbinding
 - win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
-- win_msi
+- win_msi  --
+  [#26086](https://github.com/ansible/ansible/pull/26086) (dagwieers)
 - win_nssm
 - win_owner
   - See comment on [#21385 (comment)](https://github.com/ansible/ansible/pull/21385)
