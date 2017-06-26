@@ -46,7 +46,8 @@ Add diff support
 - win_regmerge
 
 ## Missing integration tests
-Review all integration tests for Windows modules, add missing tests
+Review all integration tests for Windows modules, add missing tests, also see the meeting agenda at [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-306452743)
+
 - win_acl (core)  --  jborean93 currently working on tests
   - Waiting on [#22969](https://github.com/ansible/ansible/pull/22969) to be merged before creating tests
 - ~win_acl_inheritance (core)  --
