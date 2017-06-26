@@ -8,9 +8,10 @@ Make all Windows modules idempotent and add check-mode !
 - win_chocolatey
 - win_dotnet_ngen
 - ~win_firewall_rule  --
-  [#23162](https://github.com/ansible/ansible/pull/23162)~
+  [#23162](https://github.com/ansible/ansible/pull/23162) (dagwieers)~
 - win_iis_virtualdirectory
-- win_iis_webapplication
+- win_iis_webapplication  --
+  [#26082](https://github.com/ansible/ansible/pull/26082) (dagwieers)
 - win_iis_webapppool  --
   [#25869](https://github.com/ansible/ansible/pull/25869) (jborean93)
 - win_iis_webbinding
