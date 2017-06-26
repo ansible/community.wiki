@@ -1,7 +1,5 @@
 **[[Home|]]**
 
-**[[CloudStack|]]**
-
 **[[Community|]]**
 
 **[[Network|]]**
