@@ -33,8 +33,8 @@
 
 - Maybe a community wiki for it, mostly stuff for windows is shooting out a ps command to the host and there are not really feature complete roles for it, i always found something really annoying missing.
 
-- Mutually reference Windows and non-Windows modules in their documentation
-  [#25482](https://github.com/ansible/ansible/pull/25482) (dagwieers)
+- ~Mutually reference Windows and non-Windows modules in their documentation
+  [#25482](https://github.com/ansible/ansible/pull/25482) (dagwieers)~
 
 
 ## Clean up actions
