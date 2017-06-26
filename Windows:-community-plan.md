@@ -10,6 +10,11 @@
 - Consider moving the ConfigureRemotingForAnsible.ps1 into a proper PS module which we could publish on the Powershell Gallery? That would allow us to break it down into manageable chunks and would also ease setup for nodes on PSv5 and higher (with access to the gallery). We'd need a very simple CI pipeline for this.
   - `Install-module AnsibleSystemPrep -force;invoke-ansiblesystemprep`
 - CI testing on Windows 10 and Windows 2016 !
+- Improve [module development checklist for Windows](http://docs.ansible.com/ansible/dev_guide/developing_modules_checklist.html#windows-modules-checklist)
+- Powershell coding style and CI testing ansible/proposals#63
+    - Implement in Shippable
+    - Discuss configuration/rules
+- Windows coverage support
 
 ## Documentation
 - Ansible Windows Powershell 'cookbook' / 1 liners
@@ -53,10 +58,11 @@ For various progress trackers on module cleanup look at [[our progress tracker|W
 
 
 ## The future
-
-- What do we do for Group Policies ?
-- How about a library of registry keys to modify Windows system settings ?
-  ~[#20992 (comment)](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)~
+- Decide what to do wrt. group policies (on standalone systems, driving AD ?)
+- Decide what to do with functional lists of registry keys;
+  - i.e. some have been proposed as modules 
+    [#20992](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)
+  - One or more roles with registry keys and vars to influence them
 - ~Running Ansible on Windows (WSL) as control master~
 - Using SSH as a transport for Windows
 - Using Powershell on Unix/Linux (for DSC resources)
