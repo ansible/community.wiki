@@ -83,7 +83,7 @@ Review all integration tests for Windows modules, add missing tests
 - win_robocopy  --
   [#25410](https://github.com/ansible/ansible/pull/25410) (dagwieers)
 - win_say  --
-  [#26089)(https://github.com/ansible/ansible/pull/26089) (dagwieers)
+  [#26089](https://github.com/ansible/ansible/pull/26089) (dagwieers)
 - ~win_scheduled_task  --
   [#22833](https://github.com/ansible/ansible/pull/22833) (dagwieers)~
 - win_share (core)  --
