@@ -1,0 +1,28 @@
+The main goals for a Sprint are:
+- Close more issues and PRs in a timely fashion
+- Get more people involved in the process and grow the community
+- Create better standards while doing
+- Increase common sense of achievement and improve team collaboration
+
+# 2017-07-04: Sprint 1
+## Scope:
+- Review easy-to-test issues for **win_regedit**, **win_shortcut**, **win_chocolatey**
+  - [win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit)
+    - https://github.com/ansible/ansible/issues/26049
+    - https://github.com/ansible/ansible/issues/23677
+    - https://github.com/ansible/ansible/issues/20123
+    - https://github.com/ansible/ansible/issues/19213
+    - https://github.com/ansible/ansible/issues/18883
+    - https://github.com/ansible/ansible/issues/18880
+  - [win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut)
+    - https://github.com/ansible/ansible/issues/24494
+  - [win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey)
+    - https://github.com/ansible/ansible/issues/25516
+    - https://github.com/ansible/ansible/issues/25393
+    - https://github.com/ansible/ansible/issues/25018
+    - https://github.com/ansible/ansible/issues/24569
+    - https://github.com/ansible/ansible/issues/24333
+    - https://github.com/ansible/ansible/issues/22892
+    - https://github.com/ansible/ansible/issues/21886
+    - https://github.com/ansible/ansible/issues/19725
+    - https://github.com/ansible/ansible/issues/19725
