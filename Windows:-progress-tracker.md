@@ -29,8 +29,8 @@ Make all Windows modules idempotent and add check-mode !
   [#25410](https://github.com/ansible/ansible/pull/25410) (dagwieers)
 - ~win_scheduled_task  --
   [#22611](https://github.com/ansible/ansible/pull/22611) (dagwieers)~
-- win_share  --
-  [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)
+- ~win_share  --
+  [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)~
 - win_unzip  --
   [#25335](https://github.com/ansible/ansible/pull/25335) (dagwieers)
 - win_updates
@@ -87,8 +87,8 @@ Review all integration tests for Windows modules, add missing tests, also see th
   [#26089](https://github.com/ansible/ansible/pull/26089) (dagwieers)
 - ~win_scheduled_task  --
   [#22833](https://github.com/ansible/ansible/pull/22833) (dagwieers)~
-- win_share (core)  --
-  [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)
+- ~win_share (core)  --
+  [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)~
 - ~win_tempfile  --
   [#25069](https://github.com/ansible/ansible/pull/25069) (jborean93)~
 - ~win_timezone  --
