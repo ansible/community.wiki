@@ -74,7 +74,8 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - win_iis_webbinding
 - win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
-- win_msg :-)
+- win_msg  --
+  [#26126](https://github.com/ansible/ansible/pull/26126) (dagwieers)
 - win_nssm
 - ~win_owner  --
   [#25088](https://github.com/ansible/ansible/pull/25088) (jborean93)~
