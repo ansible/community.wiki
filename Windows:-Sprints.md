@@ -7,16 +7,16 @@ The main goals for a Sprint are:
 # 2017-07-04: Sprint 1
 ## Scope:
 - Review easy-to-test issues for **win_regedit**, **win_shortcut**, **win_chocolatey**
-  - [win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit)
+  - [win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6
     - https://github.com/ansible/ansible/issues/26049
     - https://github.com/ansible/ansible/issues/23677
     - https://github.com/ansible/ansible/issues/20123
     - https://github.com/ansible/ansible/issues/19213
     - https://github.com/ansible/ansible/issues/18883
     - https://github.com/ansible/ansible/issues/18880
-  - [win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut)
+  - [win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut) -- 1
     - https://github.com/ansible/ansible/issues/24494
-  - [win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey)
+  - [win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 10
     - https://github.com/ansible/ansible/issues/25516
     - https://github.com/ansible/ansible/issues/25393
     - https://github.com/ansible/ansible/issues/25018
@@ -24,5 +24,6 @@ The main goals for a Sprint are:
     - https://github.com/ansible/ansible/issues/24333
     - https://github.com/ansible/ansible/issues/22892
     - https://github.com/ansible/ansible/issues/21886
-    - https://github.com/ansible/ansible/issues/19725
+    - https://github.com/ansible/ansible/issues/21873
+    - https://github.com/ansible/ansible/issues/21538
     - https://github.com/ansible/ansible/issues/19725
