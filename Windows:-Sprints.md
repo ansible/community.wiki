@@ -5,7 +5,12 @@ The main goals for a Sprint are:
 - Increase common sense of achievement and improve team collaboration
 
 # 2017-07-04: Sprint 1
-## Scope:
+## Collaborators
+- Jon Hawkesworth (jhawkesworth)
+- Trond Hindenes (trondhindenes)
+- Dag Wieers (dagwieers)
+- *add yourself here*
+## Scope
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
     - https://github.com/ansible/ansible/issues/26049
