@@ -36,6 +36,8 @@
   [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
 - Re-enable non-pipeline mode for Powershell -- *nitzmahone* --
   [#25012](https://github.com/ansible/ansible/pull/25012)
+- Add GitHub badges for PRs by-label so we can track issues/PRs on our Wiki -- *dagwieers* --
+  [badges/shields#1020](https://github.com/badges/shields/pull/1020)
 
 ## Roadmap
 
