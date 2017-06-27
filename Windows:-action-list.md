@@ -32,7 +32,8 @@
   [#24938](https://github.com/ansible/ansible/pull/24938)
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
-- Implement #Requires-alike functionality to check support beforehand -- *nitzmahone*
+- Implement #AnsibleRequires functionality -- *nitzmahone*
+  [meeting notes](https://meetbot.fedoraproject.org/sresults/?group_id=ansible-windows&type=channel)
 - Re-enable non-pipeline mode for Powershell -- *nitzmahone*
   [#25012](https://github.com/ansible/ansible/pull/25012)
 
