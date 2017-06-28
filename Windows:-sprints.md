@@ -35,3 +35,5 @@ The main goals for a Sprint are:
   - **[win_robocopy](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_robocopy) -- 2**
     - https://github.com/ansible/ansible/issues/25302
     - https://github.com/ansible/ansible/issues/23183
+  - **[win_file](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_file) -- 1**
+    - https://github.com/ansible/ansible/issues/25278
