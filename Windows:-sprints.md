@@ -14,7 +14,7 @@ The main goals for a Sprint are:
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
     - https://github.com/ansible/ansible/issues/26049
-    - https://github.com/ansible/ansible/issues/23677
+    - ~https://github.com/ansible/ansible/issues/23677 (dagwieers)~
     - https://github.com/ansible/ansible/issues/20123
     - https://github.com/ansible/ansible/issues/19213
     - https://github.com/ansible/ansible/issues/18883
