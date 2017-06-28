@@ -110,8 +110,8 @@ Review all integration tests for Windows modules, add missing tests, also see th
     [#19817](https://github.com/ansible/ansible/issues/19817)
 - group and win_group
 - lineinfile and win_lineinfile
-- ping and win_ping  --
-  [#26028](https://github.com/ansible/ansible/pull/26028) (dagwieers)
+- ~ping and win_ping  --
+  [#26028](https://github.com/ansible/ansible/pull/26028) (dagwieers)~
 - ~shell and win_shell~
 - stat and win_stat
 - ~tempfile and win_tempfile~
