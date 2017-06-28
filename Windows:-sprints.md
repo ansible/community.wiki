@@ -5,25 +5,27 @@ The main goals for a Sprint are:
 - Increase common sense of achievement and improve team collaboration
 
 The Sprint works like this:
-1. Everyone joins IRC (or maybe use Bluejeans instead ?)
+1. Everyone joins IRC (or rather use Bluejeans instead !)
 2. We quickly synchronize on methodology and goals
-3. Either individually or in group items on the list are taken (add your name to it)
+3. Either individually or in group, items on the list are taken (add your name to it)
 4. Discuss when question are raised, improve standard documentation at the same time
 5. When you close the item, strike it. Otherwise, append a small status indication when you move on
 6. At the end, we celebrate our achievement !
 
 Preparations include:
-- Announce the Sprint widely (mailinglist, agenda, IRC, Twitter, ...)
+- Announce the Sprint widely (mailing list, agenda, IRC, Twitter, ...)
 - Update all tickets so the reporter can join the Sprint
 - Everyone buys alcoholic beverages and snacks of their choice for the celebration :-)
 
-# 2017-07-04: Sprint 1
+# 2017-07-04 19:00 UTC: Sprint 1
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
 - Trond Hindenes (@trondhindenes)
 - Dag Wieers (@dagwieers)
 - John Barker (@gundalow)
 - *add yourself here*
+## Location
+On the #ansible-windows IRC channel, but we plan to use Bluejeans !
 ## Scope
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
