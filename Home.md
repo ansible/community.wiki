@@ -6,4 +6,5 @@ Welcome to the community wiki!
 - [[Community|]]
 - [[Network|]]
 - [[Testing|]]
+- [[VMware|]]
 - [[Windows|]]
