@@ -1,16 +1,21 @@
 The main goals for a Sprint are:
-- Close more issues and PRs in a timely fashion
+- Close as many issues and PRs as possible in a timely fashion
 - Get more people involved in the process and grow the community
 - Create better standards while doing
 - Increase common sense of achievement and improve team collaboration
 
-The sprint works like this:
-- Everyone joins IRC (or maybe use Bluejeans instead ?)
-- We quickly synchronize on methodology and goals
-- Either individually or in group items on the list are taken (add your name to it)
-- Discuss when question are raised, improve standard documentation at the same time
-- When you close the item, strike it. Otherwise, append a small status indication when you move on
-- At the end, we celebrate our achievement !
+The Sprint works like this:
+1. Everyone joins IRC (or maybe use Bluejeans instead ?)
+2. We quickly synchronize on methodology and goals
+3. Either individually or in group items on the list are taken (add your name to it)
+4. Discuss when question are raised, improve standard documentation at the same time
+5. When you close the item, strike it. Otherwise, append a small status indication when you move on
+6. At the end, we celebrate our achievement !
+
+Preparations include:
+- Announce the Sprint widely (mailinglist, agenda, IRC, Twitter, ...)
+- Update all tickets so the reporter can join the Sprint
+- Everyone buys alcoholic beverages and snacks of their choice for the celebration :-)
 
 # 2017-07-04: Sprint 1
 ## Collaborators
