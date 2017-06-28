@@ -5,7 +5,7 @@ The main goals for a Sprint are:
 - Increase common sense of achievement and improve team collaboration
 
 The Sprint works like this:
-1. Everyone joins IRC (or rather use Bluejeans instead !)
+1. Everyone joins IRC (or rather use BlueJeans instead !)
 2. We quickly synchronize on methodology and goals
 3. Either individually or in group, items on the list are taken (add your name to it)
 4. Discuss when question are raised, improve standard documentation at the same time
@@ -25,7 +25,7 @@ Preparations include:
 - John Barker (@gundalow)
 - *add yourself here*
 ## Location
-On the #ansible-windows IRC channel, but we plan to use Bluejeans !
+On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
