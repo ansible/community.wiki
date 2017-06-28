@@ -4,11 +4,20 @@ The main goals for a Sprint are:
 - Create better standards while doing
 - Increase common sense of achievement and improve team collaboration
 
+The sprint works like this:
+- Everyone joins IRC (or maybe use Bluejeans instead ?)
+- We quickly synchronize on methodology and goals
+- Either individually or in group items on the list are taken (add your name to it)
+- Discuss when question are raised, improve standard documentation at the same time
+- When you close the item, strike it. Otherwise, append a small status indication when you move on
+- At the end, we celebrate our achievement !
+
 # 2017-07-04: Sprint 1
 ## Collaborators
-- Jon Hawkesworth (jhawkesworth)
-- Trond Hindenes (trondhindenes)
-- Dag Wieers (dagwieers)
+- Jon Hawkesworth (@jhawkesworth)
+- Trond Hindenes (@trondhindenes)
+- Dag Wieers (@dagwieers)
+- John Barker (@gundalow)
 - *add yourself here*
 ## Scope
 - Review easy-to-test issues
