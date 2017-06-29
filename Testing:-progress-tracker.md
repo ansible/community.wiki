@@ -1,7 +1,7 @@
 *This document lists the progress of various ongoing cleanup actions*
 
 ## Tests to update to stop using requirements.txt
-- List of tests here
+- Shaps to list them
 
 ## Tests that use external dependencies rather than httptester, and therefore are occasionally unstable
 - List of tests here, and what should be used instead
