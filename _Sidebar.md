@@ -3,7 +3,7 @@
 - **[[CloudStack|]]**
 - **[[Community|]]**
 - **[[Network|]]**
-- **[[Testing|]]**
+- **[[Testing|]]:**
     [[Plan|Windows: Action list]]
 - **[[VMware|]]**
 - **[[Windows|]]:**
