@@ -12,7 +12,11 @@
 
 ## Individual actions
 
-- what -- *who*
+- Integrate Powershell coding style and syntax checking, coverage support -- *jborean93, mattclay*
+  [#63](https://github.com/ansible/proposals/issues/63)
+- Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
+- Add Windows 2016 (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
+- Make httptester available for Windows VMs -- *mattclay*
 
 ## Roadmap
 
