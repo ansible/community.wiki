@@ -3,7 +3,7 @@
 
 ## Community effort (help welcome!)
 
-- Tests to update to stop using requirements.txt
+- Tests to update to stop using [requirements.txt](https://github.com/ansible/ansible/blob/devel/test/runner/requirements/integration.txt)
 - Tests that use external dependencies rather than httptester, and therefore are occasionally unstable
 - List of important modules that don't have integration tests
 - List of things that need unit tests (e.g libraries under module_utils)
