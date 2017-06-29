@@ -40,6 +40,9 @@
   [badges/shields#1020](https://github.com/badges/shields/pull/1020)
 - Add Windows 2016 (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs -- *mattclay*
+- Restructure Windows documentation, start with demo structure -- *dagwieers*
+- Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
+- Improve the speed of win_copy for multiple files -- *nitzmahone*
 
 ## Roadmap
 
