@@ -34,8 +34,8 @@
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
 - Implement #AnsibleRequires functionality -- *nitzmahone* --
   [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
-- Re-enable non-pipeline mode for Powershell -- *nitzmahone* --
-  [#25012](https://github.com/ansible/ansible/pull/25012)
+- ~Re-enable non-pipeline mode for Powershell -- *nitzmahone* --
+  [#25012](https://github.com/ansible/ansible/pull/25012)~
 - Add GitHub badges for PRs by-label for our Wiki -- *dagwieers* --
   [badges/shields#1020](https://github.com/badges/shields/pull/1020)
 
