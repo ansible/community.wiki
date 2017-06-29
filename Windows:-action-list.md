@@ -38,6 +38,8 @@
   [#25012](https://github.com/ansible/ansible/pull/25012)~
 - Add GitHub badges for PRs by-label for our Wiki -- *dagwieers* --
   [badges/shields#1020](https://github.com/badges/shields/pull/1020)
+- Add Windows 2016 (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
+- Make httptester available for Windows VMs -- *mattclay*
 
 ## Roadmap
 
