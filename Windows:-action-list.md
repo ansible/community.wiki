@@ -26,7 +26,7 @@
 - Fix inconsistent parameters -- *dagwieers*
   [#20160](https://github.com/ansible/ansible/issues/20160)
 - Threaded Ansible implementation -- *jimi-c*
-- Integrate Powershell coding style and syntax checking, coverage support -- *mattclay*
+- Integrate Powershell coding style and syntax checking, coverage support -- *jborean93, mattclay*
   [#63](https://github.com/ansible/proposals/issues/63)
 - Work out matrix of options wrt. ConfigurRemotingForAnsible.ps1 -- *jhawkesworth, trondhindenes*
   [#24938](https://github.com/ansible/ansible/pull/24938)
