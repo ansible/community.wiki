@@ -4,7 +4,7 @@
 - **[[Community|]]**
 - **[[Network|]]**
 - **[[Testing|]]:**
-    [[Plan|Windows: Action list]]
+    [[Plan|Testing: Action list]]
 - **[[VMware|]]**
 - **[[Windows|]]:**
     [[Ideas|Windows: Community plan]],
