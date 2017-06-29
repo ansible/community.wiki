@@ -12,3 +12,7 @@ mattclay has some sql to generate this
 ## List of things that need unit tests (e.g libraries under module_utils)
 
 ## Tracking and fixing instability issues
+
+## dev_guide/testing
+- ~~Main pages done~~
+- Codecover detail
