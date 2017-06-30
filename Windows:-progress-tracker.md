@@ -115,7 +115,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - ~shell and win_shell~
 - stat and win_stat
 - ~tempfile and win_tempfile --
-  [#21623](https://github.com/ansible/ansible/pull/21623)~
+  [#21623](https://github.com/ansible/ansible/pull/21623) (dagwieers)~
 - template and win_template
 - ~uri and win_uri  --
   [#25373](https://github.com/ansible/ansible/pull/25373) (dagwieers)~
