@@ -8,5 +8,6 @@ This wiki consists of:
 - [[a list of ideas|VMware: community plan]]
 - [[an action plan|VMware: action list]]
 - [[a progress tracker|VMWare: progress tracker]]
+- [[Testing efforts|VMware: Testing Efforts]]
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible on VMware !
