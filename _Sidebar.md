@@ -6,10 +6,10 @@
 - **[[Testing|]]:**
     [[Plan|Testing: Action list]],
     [[Progress|Testing: Progress tracker]]
-- **[[VMware|]]**
+- **[[VMware|]]:**
     [[Ideas|VMware: Community plan]],
     [[Plan|VMware: Action list]],
-    [[Progress|VMware: Progress tracker]],
+    [[Progress|VMware: Progress tracker]]
 - **[[Windows|]]:**
     [[Ideas|Windows: Community plan]],
     [[Plan|Windows: Action list]],
