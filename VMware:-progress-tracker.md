@@ -7,7 +7,7 @@
  - vca_fw
  - vca_nat
  - vca_vapp
- - vmware_cluster - In Review - akasurde - [#26281](https://github.com/ansible/ansible/26281)
+ - vmware_cluster - In Review - akasurde - [#26281](https://github.com/ansible/ansible/pull/26281)
  - ~~vmware_datacenter - Done - akasurde - [#26133](https://github.com/ansible/ansible/pull/26133)~~
  - vmware_dns_config
  - vmware_dvs_host
