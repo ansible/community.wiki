@@ -31,6 +31,6 @@
  - vmware_vmkernel_ip_config
  - vmware_vmotion
  - vmware_vsan_cluster
- - vmware_vswitch - In Review - akasurde - [PR](https://github.com/ansible/ansible/pull/26076)
+ - ~~vmware_vswitch - Done - akasurde - [PR](https://github.com/ansible/ansible/pull/26076)~~
  - vsphere_copy
  - vsphere_guest
