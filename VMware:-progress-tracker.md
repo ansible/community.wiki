@@ -15,7 +15,7 @@
  - ~~vmware_dvswitch - Done - akasurde - [#26193](https://github.com/ansible/ansible/pull/26193)~~
  - vmware_guest
  - vmware_guest_facts
- - vmware_guest_find
+ - ~~vmware_guest_find - Done - jctanner - [#24260](https://github.com/ansible/ansible/pull/24260)~~
  - vmware_guest_snapshot
  - vmware_host
  - vmware_local_user_manager
