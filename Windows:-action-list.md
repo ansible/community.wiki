@@ -5,8 +5,8 @@
 
 ## Community effort (help welcome !)
 
-- Help with [open Windows issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
-- Review [open Windows pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows)  --  *review, feedback*
+- Help with [Windows issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
+- Review [Windows pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows)  --  *review, feedback*
 - Test [new Windows modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows+label:new_module)  --  *test, review* -- [agenda](https://github.com/ansible/community/issues/153#issuecomment-301128352)
 - Add integration tests to all Windows modules --
   [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-integration-tests)  --
