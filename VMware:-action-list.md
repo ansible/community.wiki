@@ -5,8 +5,8 @@
 
 ## Community effort (help welcome !)
 
-- Help with [open VMware issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware)  --  *reproduce, interact, fix/close*
-- Review [open VMware pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:vmware)  --  *review, feedback*
+- Help with [VMware issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware)  --  *reproduce, interact, fix/close*
+- Review [VMware pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:vmware)  --  *review, feedback*
 - Test [new VMware modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:vmware+label:new_module)  --  *test, review*
 
 ## Individual actions
