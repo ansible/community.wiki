@@ -22,7 +22,28 @@ Files pulled from `ansible-ci-files.s3.amazonaws.com/` are OK.
 - List of tests here, and what should be used instead
 
 ## List of important modules that don't have integration tests
-mattclay has some sql to generate this
+
+Generated using:
+`sqlite> select m.namespace || '/' || m.module from modules m join module_coverage mc on m.module = mc.module where m.supported_by == 'core' and m.namespace != 'windows' and mc.coverage == 0 and mc.lines > 4 order by m.module;`
+
+- files/acl
+- utilities/logic/async_status
+- packaging/os/rhn_channel
+- packaging/os/rhn_register
+- packaging/os/rpm_key
+- system/iptables
+- system/seboolean
+- system/selinux
+- network/eos/eos_facts - With Networking Team
+- network/eos/eos_vlan - With Networking Team
+- network/eos/eos_vrf - With Networking Team
+- network/ios/ios_facts - With Networking Team
+- network/junos/junos_interface - With Networking Team
+- network/junos/junos_system - With Networking Team
+- network/junos/junos_user - With Networking Team
+- network/junos/junos_vlan - With Networking Team
+- network/nxos/nxos_user - With Networking Team
+
 
 ## List of things that need unit tests (e.g libraries under module_utils)
 
