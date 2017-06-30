@@ -12,7 +12,7 @@
  - vmware_dns_config
  - vmware_dvs_host
  - vmware_dvs_portgroup
- - vmware_dvswitch - In Review - akasurde - [#26193](https://github.com/ansible/ansible/pull/26193)
+ - ~~vmware_dvswitch - Done - akasurde - [#26193](https://github.com/ansible/ansible/pull/26193)~~
  - vmware_guest
  - vmware_guest_facts
  - vmware_guest_find
