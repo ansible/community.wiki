@@ -8,11 +8,16 @@ A number of pull data over http(s) (and other protocols) occasionally these fail
 The integration test should setup what it needs locally.
 We shouldn't add more into `httptester` for the reasons stated in https://github.com/ansible/ansible/issues/16864
 
+Files pulled from `ansible-ci-files.s3.amazonaws.com/` are OK.
+
 - apt
 - apt_repository
+- get_url
+- git
 - yum
 - yum_repository
-- + others
+- zipper_repository
+- and others
 
 - List of tests here, and what should be used instead
 
