@@ -7,12 +7,12 @@
  - vca_fw
  - vca_nat
  - vca_vapp
- - vmware_cluster - In progress - akasurde - [#26281](https://github.com/ansible/ansible/26281)
+ - vmware_cluster - In Review - akasurde - [#26281](https://github.com/ansible/ansible/26281)
  - ~~vmware_datacenter - Done - akasurde - [#26133](https://github.com/ansible/ansible/pull/26133)~~
  - vmware_dns_config
  - vmware_dvs_host
  - vmware_dvs_portgroup
- - vmware_dvswitch - In Progress - akasurde - [#26193](https://github.com/ansible/ansible/pull/26193)
+ - vmware_dvswitch - In Review - akasurde - [#26193](https://github.com/ansible/ansible/pull/26193)
  - vmware_guest
  - vmware_guest_facts
  - vmware_guest_find
@@ -31,6 +31,6 @@
  - vmware_vmkernel_ip_config
  - vmware_vmotion
  - vmware_vsan_cluster
- - vmware_vswitch - In Progress - akasurde - [PR](https://github.com/ansible/ansible/pull/26076)
+ - vmware_vswitch - In Review - akasurde - [PR](https://github.com/ansible/ansible/pull/26076)
  - vsphere_copy
  - vsphere_guest
