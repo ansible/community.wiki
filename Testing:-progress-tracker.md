@@ -3,7 +3,17 @@
 ## Tests to update to stop using requirements.txt
 - Shaps to list them
 
-## Tests that use external dependencies rather than httptester, and therefore are occasionally unstable
+## Tests that use external dependencies, and therefore are occasionally unstable
+A number of pull data over http(s) (and other protocols) occasionally these fail due to unrelated issues.
+The integration test should setup what it needs locally.
+We shouldn't add more into `httptester` for the reasons stated in https://github.com/ansible/ansible/issues/16864
+
+- apt
+- apt_repository
+- yum
+- yum_repository
+- + others
+
 - List of tests here, and what should be used instead
 
 ## List of important modules that don't have integration tests
