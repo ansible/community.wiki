@@ -4,14 +4,15 @@
 - **[[Community|]]**
 - **[[Network|]]**
 - **[[Testing|]]:**
-    [[Plan|Testing: Action list]],
-    [[Progress|Testing: Progress tracker]]
+    [[Plan|Testing: action list]],
+    [[Progress|Testing: progress tracker]]
 - **[[VMware|]]:**
-    [[Ideas|VMware: Community plan]],
-    [[Plan|VMware: Action list]],
-    [[Progress|VMware: Progress tracker]]
+    [[Ideas|VMware: community plan]],
+    [[Plan|VMware: action list]],
+    [[Progress|VMware: progress tracker]],
+    [[Testing|VMware: testing efforts]]
 - **[[Windows|]]:**
-    [[Ideas|Windows: Community plan]],
-    [[Plan|Windows: Action list]],
-    [[Progress|Windows: Progress tracker]],
-    [[Sprints|Windows: Sprints]]
+    [[Ideas|Windows: community plan]],
+    [[Plan|Windows: action list]],
+    [[Progress|Windows: progress tracker]],
+    [[Sprints|Windows: sprints]]
