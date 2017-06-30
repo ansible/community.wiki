@@ -1,0 +1,36 @@
+*This document lists the progress of various ongoing cleanup actions*
+
+## Missing idempotency
+
+## Missing integration tests
+
+ - vca_fw
+ - vca_nat
+ - vca_vapp
+ - vmware_cluster - In progress - akasurde - [PR](https://github.com/ansible/ansible/26281)
+ - vmware_datacenter - Done - akasurde
+ - vmware_dns_config
+ - vmware_dvs_host
+ - vmware_dvs_portgroup
+ - vmware_dvswitch - In Progress - akasurde - [PR](https://github.com/ansible/ansible/pull/26193)
+ - vmware_guest
+ - vmware_guest_facts
+ - vmware_guest_find
+ - vmware_guest_snapshot
+ - vmware_host
+ - vmware_local_user_manager
+ - vmware_maintenancemode
+ - vmware_migrate_vmk
+ - vmware_portgroup
+ - vmware_resource_pool
+ - vmware_target_canonical_facts
+ - vmware_vm_facts
+ - vmware_vm_shell
+ - vmware_vm_vss_dvs_migrate
+ - vmware_vmkernel
+ - vmware_vmkernel_ip_config
+ - vmware_vmotion
+ - vmware_vsan_cluster
+ - vmware_vswitch - In Progress - akasurde - [PR](https://github.com/ansible/ansible/pull/26076)
+ - vsphere_copy
+ - vsphere_guest
