@@ -5,6 +5,7 @@ The team consists of people from various timezones.
 More information at: https://github.com/ansible/community/tree/master/group-vmware
 
 This wiki consists of:
+- [[Links to VMware documentation|VMware: Documentation]]
 - [[a list of ideas|VMware: community plan]]
 - [[an action plan|VMware: action list]]
 - [[a progress tracker|VMWare: progress tracker]]
