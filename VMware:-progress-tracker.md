@@ -18,10 +18,10 @@
  - ~~vmware_guest_find - Done - jctanner - [#24260](https://github.com/ansible/ansible/pull/24260)~~
  - vmware_guest_snapshot
  - vmware_host - In Progress - akasurde - [#26326](https://github.com/ansible/ansible/pull/26326)
- - vmware_local_user_manager
- - vmware_maintenancemode
+ - vmware_local_user_manager - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
+ - vmware_maintenancemode - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
  - vmware_migrate_vmk
- - vmware_portgroup
+ - vmware_portgroup - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
  - vmware_resource_pool
  - vmware_target_canonical_facts
  - vmware_vm_facts
