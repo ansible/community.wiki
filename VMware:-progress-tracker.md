@@ -24,13 +24,13 @@
  - vmware_portgroup - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
  - vmware_resource_pool
  - vmware_target_canonical_facts
- - vmware_vm_facts
+ - vmware_vm_facts - In Progress - akasurde - [#26342](https://github.com/ansible/ansible/pull/26342)
  - vmware_vm_shell
  - vmware_vm_vss_dvs_migrate
  - vmware_vmkernel
  - vmware_vmkernel_ip_config
  - vmware_vmotion
  - vmware_vsan_cluster
- - ~~vmware_vswitch - Done - akasurde - [PR](https://github.com/ansible/ansible/pull/26076)~~
+ - ~~vmware_vswitch - Done - akasurde - [#26076](https://github.com/ansible/ansible/pull/26076)~~
  - vsphere_copy
  - vsphere_guest
