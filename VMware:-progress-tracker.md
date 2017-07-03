@@ -27,7 +27,7 @@
  - vmware_vm_facts - In Progress - akasurde - [#26342](https://github.com/ansible/ansible/pull/26342)
  - vmware_vm_shell
  - vmware_vm_vss_dvs_migrate
- - vmware_vmkernel
+ - vmware_vmkernel - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
  - vmware_vmkernel_ip_config
  - vmware_vmotion
  - vmware_vsan_cluster
