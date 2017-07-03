@@ -7,7 +7,7 @@
   [[Plan|Testing: action list]],
   [[Progress|Testing: progress tracker]]
 - **[[VMware|]]:**
-  [[VMware Documentation|VMware: Documentation]],
+  [[Docs|VMware: Documentation]],
   [[Ideas|VMware: community plan]],
   [[Plan|VMware: action list]],
   [[Progress|VMware: progress tracker]],
