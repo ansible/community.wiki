@@ -17,7 +17,7 @@
  - vmware_guest_facts
  - ~~vmware_guest_find - Done - jctanner - [#24260](https://github.com/ansible/ansible/pull/24260)~~
  - vmware_guest_snapshot
- - vmware_host
+ - vmware_host - In Progress - akasurde - [#26326](https://github.com/ansible/ansible/pull/26326)
  - vmware_local_user_manager
  - vmware_maintenancemode
  - vmware_migrate_vmk
