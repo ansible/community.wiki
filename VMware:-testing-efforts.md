@@ -4,17 +4,16 @@
 
 Following section discusses about various limitations of VCSIM (VMware vCenter Simulator)
 
-* vmware_portgroup - addition of Portgroup fails with following error
+* vmware_portgroup - addition of Portgroup raises following error
 
   ```HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig```
 
 
-* vmware_maintenancemode - Entering hostsystem in maintenance mode raise following error
+* vmware_maintenancemode - Entering hostsystem in maintenance mode raises following error
 
   ```HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task```
 
 
+* vmware_local_user_manager - Adding new user raises following error
 
-
-
- 
+  ```managed object not found: UserDirectory:UserDirectory```
