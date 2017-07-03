@@ -8,7 +8,6 @@
   [[Progress|Testing: progress tracker]]
 - **[[VMware|]]:**
   [[Docs|VMware: Documentation]],
-  [[Ideas|VMware: community plan]],
   [[Plan|VMware: action list]],
   [[Progress|VMware: progress tracker]],
   [[Testing|VMware: testing efforts]]
