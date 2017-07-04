@@ -14,8 +14,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
-    - https://github.com/ansible/ansible/issues/26049
-      (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412))
+    - ~https://github.com/ansible/ansible/issues/26049
+      (jborean93) -- [#26412](https://github.com/ansible/ansible/pull/26412) [#26415](https://github.com/ansible/ansible/pull/26415)~
     - ~https://github.com/ansible/ansible/issues/23677 --
       fixed in [#20599](https://github.com/ansible/ansible/pull/20599)~
     - https://github.com/ansible/ansible/issues/20123 (feature request, will take some time to do)
