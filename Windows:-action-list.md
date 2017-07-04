@@ -46,6 +46,7 @@
 - Document the old/new syntax for specifying a path (with backslashes) -- *dagwieers*
   [#25278](https://github.com/ansible/ansible/issues/25278)
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
+  [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
 - Reimplementation of win_regedit module -- *jborean93*
 
 ## Roadmap
