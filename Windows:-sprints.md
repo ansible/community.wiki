@@ -35,4 +35,4 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - https://github.com/ansible/ansible/issues/25302
     - https://github.com/ansible/ansible/issues/23183
   - **[win_file](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_file) -- 1**
-    - https://github.com/ansible/ansible/issues/25278
+    - https://github.com/ansible/ansible/issues/25278 (dagwieers will document this)
