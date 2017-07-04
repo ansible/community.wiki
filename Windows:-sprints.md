@@ -19,7 +19,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - https://github.com/ansible/ansible/issues/18883
     - https://github.com/ansible/ansible/issues/18880
   - **[win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut) -- 1**
-    - https://github.com/ansible/ansible/issues/24494 -- (dagwieers will implement option 2)
+    - https://github.com/ansible/ansible/issues/24494
+      (dagwieers will implement option 2)
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 10**
     - https://github.com/ansible/ansible/issues/25516
     - https://github.com/ansible/ansible/issues/25393
@@ -34,5 +35,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_robocopy](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_robocopy) -- 2**
     - https://github.com/ansible/ansible/issues/25302
     - https://github.com/ansible/ansible/issues/23183
+      (fixed with [#25410](https://github.com/ansible/ansible/pull/25410)
   - **[win_file](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_file) -- 1**
-    - https://github.com/ansible/ansible/issues/25278 (dagwieers will document this)
+    - https://github.com/ansible/ansible/issues/25278
+      (dagwieers will document this)
