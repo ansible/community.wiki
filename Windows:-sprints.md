@@ -14,7 +14,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
     - https://github.com/ansible/ansible/issues/26049
-      (dagwieers has a fix at [@26412](https://github.com/ansible/ansible/pull/26412))
+      (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412))
     - ~https://github.com/ansible/ansible/issues/23677 (dagwieers)~
     - https://github.com/ansible/ansible/issues/20123 (feature request, will take some time to do)
     - https://github.com/ansible/ansible/issues/19213
@@ -22,14 +22,15 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - https://github.com/ansible/ansible/issues/18883
       (jborean93 will also integrate a fix for this in his rewrite)
     - https://github.com/ansible/ansible/issues/18880
-      (dagwieers has a fix at [@26412](https://github.com/ansible/ansible/pull/26412))
+      (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412))
   - **[win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut) -- 1**
     - https://github.com/ansible/ansible/issues/24494
       (dagwieers will implement option 2)
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 10**
     - https://github.com/ansible/ansible/issues/25393
-      (dagwieers fixed this with [#26416](https://github.com/ansible/ansible/pull/26416))
-    - https://github.com/ansible/ansible/issues/25018 (needs contributor issue can be reproduced)
+      (dagwieers) -- [#26416](https://github.com/ansible/ansible/pull/26416)
+    - ~https://github.com/ansible/ansible/issues/25018
+      (dagwieers) -- [#26417](https://github.com/ansible/ansible/pull/26417)~
     - https://github.com/ansible/ansible/issues/24569 (another feature request)
     - https://github.com/ansible/ansible/issues/24333
     - https://github.com/ansible/ansible/issues/22892
