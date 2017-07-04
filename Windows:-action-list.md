@@ -43,6 +43,8 @@
 - Restructure Windows documentation, start with demo structure -- *dagwieers*
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
 - Improve the speed of win_copy for multiple files -- *nitzmahone*
+- Document the old/new syntax for specifying a path (with backslashes) -- *dagwieers*
+  [#25278](https://github.com/ansible/ansible/issues/25278)
 
 ## Roadmap
 
