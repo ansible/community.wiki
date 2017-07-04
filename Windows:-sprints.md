@@ -15,7 +15,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
     - https://github.com/ansible/ansible/issues/26049
       (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412))
-    - ~https://github.com/ansible/ansible/issues/23677 (dagwieers)~
+    - ~https://github.com/ansible/ansible/issues/23677 --
+      fixed in [#20599](https://github.com/ansible/ansible/pull/20599)~
     - https://github.com/ansible/ansible/issues/20123 (feature request, will take some time to do)
     - https://github.com/ansible/ansible/issues/19213
       (jborean93 knows how to do this)
@@ -41,8 +42,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_robocopy](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_robocopy) -- 2**
     - https://github.com/ansible/ansible/issues/25302
       (may need retesting with [#25410](https://github.com/ansible/ansible/pull/25410))
-    - https://github.com/ansible/ansible/issues/23183
-      (fixed with [#25410](https://github.com/ansible/ansible/pull/25410))
+    - ~https://github.com/ansible/ansible/issues/23183 --
+      fixed in [#25410](https://github.com/ansible/ansible/pull/25410)~
   - **[win_file](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_file) -- 1**
     - https://github.com/ansible/ansible/issues/25278
       (dagwieers will document this)
