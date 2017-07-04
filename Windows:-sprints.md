@@ -13,6 +13,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
     - https://github.com/ansible/ansible/issues/26049
+      (dagwieers has a fix at [@26412](https://github.com/ansible/ansible/pull/26412))
     - ~https://github.com/ansible/ansible/issues/23677 (dagwieers)~
     - https://github.com/ansible/ansible/issues/20123
     - https://github.com/ansible/ansible/issues/19213
