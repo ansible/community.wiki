@@ -16,7 +16,6 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       (dagwieers has a fix at [@26412](https://github.com/ansible/ansible/pull/26412))
     - ~https://github.com/ansible/ansible/issues/23677 (dagwieers)~
     - https://github.com/ansible/ansible/issues/20123
-      (this is a feature request !)
     - https://github.com/ansible/ansible/issues/19213
       (jborean93 knows how to do this)
     - https://github.com/ansible/ansible/issues/18883
@@ -27,7 +26,6 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - https://github.com/ansible/ansible/issues/24494
       (dagwieers will implement option 2)
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 10**
-    - https://github.com/ansible/ansible/issues/25516
     - https://github.com/ansible/ansible/issues/25393
     - https://github.com/ansible/ansible/issues/25018
     - https://github.com/ansible/ansible/issues/24569
