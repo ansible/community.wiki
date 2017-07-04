@@ -8,6 +8,7 @@ More information about Sprints is available from: https://github.com/ansible/com
 - John Barker (@gundalow)
 - Richard Levenberg (@richardcs)
 - Jordan Borean (@jborean93)
+- Bob Tanner (@basictheprogram)
 ## Location
 On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
