@@ -20,11 +20,11 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       fixed in [#20599](https://github.com/ansible/ansible/pull/20599)~
     - https://github.com/ansible/ansible/issues/20123 (feature request, will take some time to do)
     - https://github.com/ansible/ansible/issues/19213
-      (jborean93 knows how to do this)
+      (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412)
     - https://github.com/ansible/ansible/issues/18883
       (jborean93 will also integrate a fix for this in his rewrite)
     - https://github.com/ansible/ansible/issues/18880
-      (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412))
+      (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412)
   - **[win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut) -- 1**
     - https://github.com/ansible/ansible/issues/24494
       (dagwieers will implement option 2)
