@@ -29,7 +29,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - https://github.com/ansible/ansible/issues/25393
       (dagwieers fixed this with [#26416](https://github.com/ansible/ansible/pull/26416))
     - https://github.com/ansible/ansible/issues/25018 (needs contributor issue can be reproduced)
-    - https://github.com/ansible/ansible/issues/24569
+    - https://github.com/ansible/ansible/issues/24569 (another feature request)
     - https://github.com/ansible/ansible/issues/24333
     - https://github.com/ansible/ansible/issues/22892
     - https://github.com/ansible/ansible/issues/21886
