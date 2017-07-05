@@ -18,7 +18,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       (jborean93) -- [#26412](https://github.com/ansible/ansible/pull/26412) [#26415](https://github.com/ansible/ansible/pull/26415)~
     - ~https://github.com/ansible/ansible/issues/23677 --
       fixed in [#20599](https://github.com/ansible/ansible/pull/20599)~
-    - https://github.com/ansible/ansible/issues/20123 (feature request, will take some time to do)
+    - https://github.com/ansible/ansible/issues/20123 (*needs_contributor*)
     - https://github.com/ansible/ansible/issues/19213
       (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412)
     - https://github.com/ansible/ansible/issues/18883
@@ -33,7 +33,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       (dagwieers) -- [#26416](https://github.com/ansible/ansible/pull/26416)~
     - ~https://github.com/ansible/ansible/issues/25018
       (dagwieers) -- [#26417](https://github.com/ansible/ansible/pull/26417)~
-    - https://github.com/ansible/ansible/issues/24569 (another feature request)
+    - https://github.com/ansible/ansible/issues/24569 (*needs_contributor*)
     - https://github.com/ansible/ansible/issues/24333
     - https://github.com/ansible/ansible/issues/22892
     - https://github.com/ansible/ansible/issues/21886
