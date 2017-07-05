@@ -48,6 +48,8 @@
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
 - Reimplementation of win_regedit module -- *jborean93*
+- Implement absolute src= path for win_shortcut -- *dagwieers*
+  [#24494](https://github.com/ansible/ansible/issues/24494)
 
 ## Roadmap
 
