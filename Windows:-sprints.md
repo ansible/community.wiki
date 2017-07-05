@@ -14,20 +14,21 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
-    - ~https://github.com/ansible/ansible/issues/26049
-      @trigger305 -- [#26412](https://github.com/ansible/ansible/pull/26412) [#26415](https://github.com/ansible/ansible/pull/26415)~
-    - ~https://github.com/ansible/ansible/issues/23677 @xingshao-ye --
+    - ~[issue #26409](https://github.com/ansible/ansible/issues/26049) by @trigger305 --
+       [#26412](https://github.com/ansible/ansible/pull/26412)
+       [#26415](https://github.com/ansible/ansible/pull/26415)~
+    - ~[issue #23677](https://github.com/ansible/ansible/issues/23677) by @xingshao-ye --
       fixed in [#20599](https://github.com/ansible/ansible/pull/20599)~
-    - https://github.com/ansible/ansible/issues/20123 @you-n-g --
+    - [issue #20123](https://github.com/ansible/ansible/issues/20123) by @you-n-g --
       (*needs_contributor*)
-    - https://github.com/ansible/ansible/issues/19213 @chrwen-omicron --
+    - [issue #19213](https://github.com/ansible/ansible/issues/19213) by @chrwen-omicron --
       [#26412](https://github.com/ansible/ansible/pull/26412)
-    - https://github.com/ansible/ansible/issues/18883 @jmighion --
+    - [issue #18883](https://github.com/ansible/ansible/issues/18883) by @jmighion --
       (jborean93 will also integrate a fix for this in his rewrite)
-    - https://github.com/ansible/ansible/issues/18880 @jmighion --
+    - [issue #18880](https://github.com/ansible/ansible/issues/18880) by @jmighion --
       [#26412](https://github.com/ansible/ansible/pull/26412)
   - **[win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut) -- 1**
-    - https://github.com/ansible/ansible/issues/24494 @dagwieers --
+    - [issue #24494](https://github.com/ansible/ansible/issues/24494) by @dagwieers --
       (dagwieers will implement option 2)
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 9**
     - ~https://github.com/ansible/ansible/issues/25393
