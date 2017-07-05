@@ -19,32 +19,37 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - ~[issue #23677](https://github.com/ansible/ansible/issues/23677) by @xingshao-ye --
       fixed in [#20599](https://github.com/ansible/ansible/pull/20599)~
     - [issue #20123](https://github.com/ansible/ansible/issues/20123) by @you-n-g --
-      (*needs_contributor*)
+      *needs_contributor*
     - [issue #19213](https://github.com/ansible/ansible/issues/19213) by @chrwen-omicron --
       fixed by [#26412](https://github.com/ansible/ansible/pull/26412)
     - [issue #18883](https://github.com/ansible/ansible/issues/18883) by @jmighion --
-      (jborean93 will also integrate a fix for this in his rewrite)
+      jborean93 will also integrate a fix for this in his rewrite
     - [issue #18880](https://github.com/ansible/ansible/issues/18880) by @jmighion --
       fixed by [#26412](https://github.com/ansible/ansible/pull/26412)
   - **[win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut) -- 1**
     - [issue #24494](https://github.com/ansible/ansible/issues/24494) by @dagwieers --
-      (dagwieers will implement option 2)
+      dagwieers will implement option 2
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 9**
     - ~[issue #25393](https://github.com/ansible/ansible/issues/25393) by @maxim0r  --
       fixed by [#26416](https://github.com/ansible/ansible/pull/26416)~
     - ~[issue #15018](https://github.com/ansible/ansible/issues/25018) by @basictheprogram --
       fixed by [#26417](https://github.com/ansible/ansible/pull/26417)~
     - [issue #24569](https://github.com/ansible/ansible/issues/24569) by @ferventcoder --
-      (*needs_contributor*)
+      *needs_contributor*
     - [issue #24333](https://github.com/ansible/ansible/issues/24333) by @chrisvire --
-    - [issue #22892](https://github.com/ansible/ansible/issues/22892) by @basictheprogram -- *needs_info*
-    - [issue #21886](https://github.com/ansible/ansible/issues/21886) by @ptemplier -- *needs_contributor*
-    - [issue #21873](https://github.com/ansible/ansible/issues/21873) by @basictheprogram -- can be closed ?
-    - [issue #21538](https://github.com/ansible/ansible/issues/21538) by @mvleandro -- *needs_info*
-    - [issue #19725](https://github.com/ansible/ansible/issues/19725) by @leynos -- *needs_contributor*, **easy_fix**
+    - [issue #22892](https://github.com/ansible/ansible/issues/22892) by @basictheprogram --
+      *needs_info*
+    - [issue #21886](https://github.com/ansible/ansible/issues/21886) by @ptemplier --
+      *needs_contributor*
+    - [issue #21873](https://github.com/ansible/ansible/issues/21873) by @basictheprogram --
+      can be closed ?
+    - [issue #21538](https://github.com/ansible/ansible/issues/21538) by @mvleandro --
+      *needs_info*
+    - [issue #19725](https://github.com/ansible/ansible/issues/19725) by @leynos --
+      *needs_contributor*, **easy_fix**
   - **[win_robocopy](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_robocopy) -- 2**
     - [issue #25302](https://github.com/ansible/ansible/issues/25302) by @davidhulick -- 
-      (may need retesting with [#25410](https://github.com/ansible/ansible/pull/25410))
+      may need retesting with [#25410](https://github.com/ansible/ansible/pull/25410)
     - ~[issue #23183](https://github.com/ansible/ansible/issues/23183) by @leonidlee --
       fixed by [#25410](https://github.com/ansible/ansible/pull/25410)~
   - **[win_file](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_file) -- 1**
