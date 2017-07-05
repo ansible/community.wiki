@@ -14,19 +14,19 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Review easy-to-test issues
   - **[win_regedit](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_regedit) -- 6**
-    - ~https://github.com/ansible/ansible/issues/26049
+    - ~@trigger305: https://github.com/ansible/ansible/issues/26049
       (jborean93) -- [#26412](https://github.com/ansible/ansible/pull/26412) [#26415](https://github.com/ansible/ansible/pull/26415)~
-    - ~https://github.com/ansible/ansible/issues/23677 --
+    - ~@xingshao-ye: https://github.com/ansible/ansible/issues/23677 --
       fixed in [#20599](https://github.com/ansible/ansible/pull/20599)~
-    - https://github.com/ansible/ansible/issues/20123 (*needs_contributor*)
-    - https://github.com/ansible/ansible/issues/19213
+    - @you-n-g: https://github.com/ansible/ansible/issues/20123 (*needs_contributor*)
+    - @chrwen-omicron: https://github.com/ansible/ansible/issues/19213
       (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412)
-    - https://github.com/ansible/ansible/issues/18883
+    - @jmighion: https://github.com/ansible/ansible/issues/18883
       (jborean93 will also integrate a fix for this in his rewrite)
-    - https://github.com/ansible/ansible/issues/18880
+    - @jmighion: https://github.com/ansible/ansible/issues/18880
       (dagwieers) -- [#26412](https://github.com/ansible/ansible/pull/26412)
   - **[win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut) -- 1**
-    - https://github.com/ansible/ansible/issues/24494
+    - @dagwieers: https://github.com/ansible/ansible/issues/24494
       (dagwieers will implement option 2)
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 9**
     - ~https://github.com/ansible/ansible/issues/25393
