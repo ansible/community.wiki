@@ -36,17 +36,17 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       fixed by [#26417](https://github.com/ansible/ansible/pull/26417)~
     - [issue #24569](https://github.com/ansible/ansible/issues/24569) by @ferventcoder --
       (*needs_contributor*)
-    - [issue #24333](https://github.com/ansible/ansible/issues/24333)
-    - [issue #22892](https://github.com/ansible/ansible/issues/22892) (*needs_info*)
-    - [issue #21886](https://github.com/ansible/ansible/issues/21886) (*needs_contributor*)
-    - [issue #21873](https://github.com/ansible/ansible/issues/21873) (can be closed ?)
-    - [issue #21538](https://github.com/ansible/ansible/issues/21538) (*needs_info*)
-    - [issue #19725](https://github.com/ansible/ansible/issues/19725) (*needs_contributor*, **easy_fix**)
+    - [issue #24333](https://github.com/ansible/ansible/issues/24333) by @chrisvire --
+    - [issue #22892](https://github.com/ansible/ansible/issues/22892) by @basictheprogram -- *needs_info*
+    - [issue #21886](https://github.com/ansible/ansible/issues/21886) by @ptemplier -- *needs_contributor*
+    - [issue #21873](https://github.com/ansible/ansible/issues/21873) by @basictheprogram -- can be closed ?
+    - [issue #21538](https://github.com/ansible/ansible/issues/21538) by @mvleandro -- *needs_info*
+    - [issue #19725](https://github.com/ansible/ansible/issues/19725) by @leynos -- *needs_contributor*, **easy_fix**
   - **[win_robocopy](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_robocopy) -- 2**
-    - [issue #25302](https://github.com/ansible/ansible/issues/25302)
+    - [issue #25302](https://github.com/ansible/ansible/issues/25302) by @davidhulick -- 
       (may need retesting with [#25410](https://github.com/ansible/ansible/pull/25410))
-    - ~[issue #23183](https://github.com/ansible/ansible/issues/23183) --
+    - ~[issue #23183](https://github.com/ansible/ansible/issues/23183) by @leonidlee --
       fixed by [#25410](https://github.com/ansible/ansible/pull/25410)~
   - **[win_file](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_file) -- 1**
-    - [issue #25278](https://github.com/ansible/ansible/issues/25278)
+    - [issue #25278](https://github.com/ansible/ansible/issues/25278) by @suryajak --
       (dagwieers will document this)
