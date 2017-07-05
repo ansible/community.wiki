@@ -37,9 +37,9 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - https://github.com/ansible/ansible/issues/24333
     - https://github.com/ansible/ansible/issues/22892 (*needs_info*)
     - https://github.com/ansible/ansible/issues/21886 (*needs_contributor*)
-    - https://github.com/ansible/ansible/issues/21873
-    - https://github.com/ansible/ansible/issues/21538
-    - https://github.com/ansible/ansible/issues/19725
+    - https://github.com/ansible/ansible/issues/21873 (can be closed ?)
+    - https://github.com/ansible/ansible/issues/21538 (*needs_info*)
+    - https://github.com/ansible/ansible/issues/19725 (*needs_contributor*, **easy_fix**)
   - **[win_robocopy](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_robocopy) -- 2**
     - https://github.com/ansible/ansible/issues/25302
       (may need retesting with [#25410](https://github.com/ansible/ansible/pull/25410))
