@@ -38,7 +38,7 @@ EXAMPLES TO FOLLOW
 ### From a playbook
 In a playbook the syntax conforms to using strings with double quotes in YAML. This means that the backslash is an escape character, and to produce a real backslash you have to escape it (so double backslashes).
 
-```ini
+```bash
 BEST
 tempdir=C:\\Windows\\Temp
 
