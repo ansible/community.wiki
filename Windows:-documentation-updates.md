@@ -78,16 +78,24 @@ If you are using the `ansible` command using the `-a` or `-e` option to define p
 
 ```bash
 GOOD
-ansible WIN-TEST -m win_environment -a 'level=machine name=DONTDOTHIS value=C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\' 
+ansible WIN-TEST -m win_environment -a 'level=machine name=DOTHIS value=C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\' 
 
-ansible-playbook promote-component.yml -e 'installer=B:\Artifacts\components\testComponent\1.2.3.4\testComponent.1.2.3.4.zip' -c local
+ansible-playbook promote-component.yml -e 'installer=B:\\artifacts\\components\\testComponent\\1.2.3.4\\testComponent.1.2.3.4.zip' -c local
+
+
+BAD, BUT WORKS
+ansible WIN-TEST -m win_environment -a 'level=machine name=DONTDOTHIS value=C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\V1.0\' 
+
+ansible-playbook promote-component.yml -e 'installer=B:\Artifacts\components\TestComponent\1.2.3.4\TestComponent.1.2.3.4.zip' -c local
+
 
 BAD
 ansible WIN-TEST -m win_environment -a 'level=machine name=DONTDOTHIS value=C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\' 
 
 ansible-playbook promote-component.yml -e 'installer=B:\artifacts\components\testComponent\1.2.3.4\testComponent.1.2.3.4.zip' -c local
 ```
-The first bad example will create a broken path due to the \v (vertical tab), the second will fail because \a is the 'alert' sequence.
+The first bad example will create a broken path due to the `\v` (vertical tab).
+The second bad example will fail because `\a` is the 'alert' sequence and `\t` is the 'tab' sequence.
 
 #### From a playbook
 Below an overview of what we would recommend, what also works and what will fail.
