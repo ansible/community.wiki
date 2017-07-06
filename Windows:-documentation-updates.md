@@ -100,6 +100,7 @@ tempdir="C:\\Windows\\Temp
 Time to split up the Windows documentation into various sections, as we want to document DSC usage with plenty of examples and best-practices:
 
 - Getting started / Introduction
+- Setting up Windows Hosts
 - Authentication options
 - Windows modules
 - Desired State Configuration
