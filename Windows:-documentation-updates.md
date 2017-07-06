@@ -44,7 +44,8 @@ FAILS
 tempdir: "C:\\Windows\\Temp\"
 ```
 
-**NOTE:** If you cannot avoid double quoting a windows path, you need to use double backslashes. TODO find better example.
+**NOTE:** If you cannot avoid double quoting a windows path, you need to use double backslashes.
+**TODO:** Find a better example.
 
 ```yaml
 vars:
@@ -65,6 +66,9 @@ The Ansible key=value parser `parse_kv()` considers the following escape-sequenc
 - \N{...}     -- *Unicode character by name*
 - \\, \', \", \a, \b, \f, \n, \r, \t and \v  -- *Single character escape*
 
+This means that the backslash is an escape character for some sequences, and it is usually safer to escape a backslash to avoid accidental escape sequences when using single backslashes.
+
+**NOTE:** This syntax conforms to using strings with double quotes in YAML, except that the escape sequences slightly differ from YAML escape sequences.
 
 #### From the shell
 If you are using the `ansible` command using the `-a` or `-e` option to define parameters or variables, it is common that the whole argument is quoted.
@@ -83,7 +87,7 @@ ansible-playbook promote-component.yml -e 'installer=B:\artifacts\components\tes
 The first bad example will create a broken path due to the \v (vertical tab), the second will fail because \a is the 'alert' sequence.
 
 #### From a playbook
-In a playbook the syntax conforms to using strings with double quotes in YAML, except that the escape sequences sligtly differ (see the overview above). This means that the backslash is an escape character for some sequences, and it is safer to escape a backslash to avoid confusion.
+Below an overview of what we would recommend, what also works and what will fail.
 
 ```ini
 GOOD
@@ -105,7 +109,8 @@ tempdir='C:\Windows\temp'
 tempdir="C:\Windows\temp"
 ```
 
-**TODO:** We will have to create integration tests to check that the behaviour conforms to these docs.
+The failing examples will actually work fine in Ansible, however it will not do what one would expect as `tempdir` is considered to be `C:\Windows<TAB>emp`.
+
 
 ## Reorganize Windows docs
 Time to split up the Windows documentation into various sections, as we want to document DSC usage with plenty of examples and best-practices:
