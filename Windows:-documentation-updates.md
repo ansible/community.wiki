@@ -74,6 +74,17 @@ tempdir='C:\\Windows\\Temp'
 tempdir="C:\\Windows\\Temp
 ```
 
+If you cannot avoid double quoting a windows path, use double backslashes. TODO find better example.
+
+```yaml
+vars:
+   tc_home: C:\Tomcat
+- name: add log4j configuration file to tomcat
+  win_copy:
+    src: log4j.xml
+    dest: "{{tc_home}}\\lib\\log4j.xml"
+```
+
 NOTE: We will have to create integration tests to check that the behaviour conforms to these docs.
 
 ## Reorganize Windows docs
