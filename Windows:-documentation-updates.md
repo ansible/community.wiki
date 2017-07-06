@@ -48,7 +48,6 @@ tempdir: "C:\\Windows\\Temp\"
 ```
 
 **NOTE:** If you cannot avoid double quoting a windows path, you need to use double backslashes.
-**TODO:** Find a better example.
 
 ```yaml
 vars:
@@ -58,6 +57,7 @@ vars:
     src: log4j.xml
     dest: "{{tc_home}}\\lib\\log4j.xml"
 ```
+**TODO:** Find a better example.
 
 ### Legacy key=value syntax
 The legacy key=value syntax is used on the command-line for adhoc commands, or inside playbooks (not recommended). This syntax depends on the specific implementation in Ansible.
