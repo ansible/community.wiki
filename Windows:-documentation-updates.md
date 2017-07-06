@@ -56,13 +56,18 @@ vars:
 ```
 
 ### Legacy key=value syntax
-The legacy key=value syntax is more complicated, because it depends on when it is used.
+The legacy key=value syntax is used on the command-line for adhoc commands, or inside playbooks (not recommended). This syntax depends on the specific implementation in Ansible.
+
+The Ansible key=value parser `parse_kv()` considers the following escape-sequences:
+- \U........  -- *8-digit hex escape*
+- \u....      -- *4-digit hex escape*
+- \x..        -- *2-digit hex escape*
+- \N{...}     -- *Unicode character by name*
+- \\, \', \", \a, \b, \f, \n, \r, \t and \v  -- *Single character escape*
+
 
 #### From the shell
-If you are using the `ansible` command using the `-a` or `-e` option to define parameters or variables, it is common that the whole argument is quoted, this impacts how the string is interpreted.
-
-When using `bash` shell, the following characters inside quotes have special meanings (see `man bash` and search for `Quoting` for details) and need to be avoided.  
-\a, \b, \e, \E, \f, \n, \r, \t, \v, \0, \x, \u
+If you are using the `ansible` command using the `-a` or `-e` option to define parameters or variables, it is common that the whole argument is quoted.
 
 ```bash
 GOOD
@@ -75,23 +80,29 @@ ansible WIN-TEST -m win_environment -a 'level=machine name=DONTDOTHIS value=C:\W
 
 ansible-playbook promote-component.yml -e 'installer=B:\artifacts\components\testComponent\1.2.3.4\testComponent.1.2.3.4.zip' -c local
 ```
-The first bad example will create a broken path due to the \v (vertical tab), the second will fail because \a is the 'alert' sequence.  With the exception of \E these can be avoided by using an upper case letter.
+The first bad example will create a broken path due to the \v (vertical tab), the second will fail because \a is the 'alert' sequence.
 
 #### From a playbook
-In a playbook the syntax conforms to using strings with single quotes in YAML. This means that the backslash is NOT an escape character, and a backslash always produces a normal backslash.
+In a playbook the syntax conforms to using strings with double quotes in YAML, except that the escape sequences sligtly differ (see the overview above). This means that the backslash is an escape character for some sequences, and it is safer to escape a backslash to avoid confusion.
 
-```shell
+```ini
 GOOD
-tempdir=C:\Windows\Temp
+tempdir=C:\\Windows\\Temp
 
 WORKS
+tempdir='C:\\Windows\\Temp'
+tempdir="C:\\Windows\\Temp"
+
+BAD, BUT WORKS
+tempdir=C:\Windows\Temp
 tempdir='C:\Windows\Temp'
 tempdir="C:\Windows\Temp"
+tempdir=C:/Windows/Temp
 
 FAILS
-tempdir=C:\\Windows\\Temp
-tempdir='C:\\Windows\\Temp'
-tempdir="C:\\Windows\\Temp
+tempdir=C:\Windows\temp
+tempdir='C:\Windows\temp'
+tempdir="C:\Windows\temp"
 ```
 
 **TODO:** We will have to create integration tests to check that the behaviour conforms to these docs.
