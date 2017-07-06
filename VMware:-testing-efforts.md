@@ -4,20 +4,27 @@
 
 Following section discusses about various limitations of VCSIM (VMware vCenter Simulator)
 
+* vcenter_license - adding a license raises an error, using govc:
+  ```
+  govc: ServerFaultCode: LicenseManager:LicenseManager does not implement: AddLicense
+  ```
+
 * vmware_portgroup - addition of Portgroup raises following error
-
-  ```HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig```
-
+  ```
+  HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig
+  ```
 
 * vmware_maintenancemode - Entering hostsystem in maintenance mode raises following error
-
-  ```HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task```
-
+  ```
+  HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task
+  ```
 
 * vmware_local_user_manager - Adding new user raises following error
-
-  ```managed object not found: UserDirectory:UserDirectory```
+  ```
+  managed object not found: UserDirectory:UserDirectory
+  ```
 
 * vmware_vmkernel - Adding new vmkernel raises following error 
-
-  ```HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig```
+  ```
+  HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig
+  ```
