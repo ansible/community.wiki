@@ -1,4 +1,4 @@
-*This document details Windows documentation updates we want to discuss/improve before making the change upstream.*
+*This document details Windows documentation updates we want to discuss/improve before integrating these changes in the official documentation. As a result this content is temporary in nature.*
 
 ## Windows paths
 Ansible has 2 ways of specifying parameters: the YAML syntax and the key=value pair syntax.
@@ -60,7 +60,7 @@ vars:
 **TODO:** Find a better example.
 
 ### Legacy key=value syntax
-The legacy key=value syntax is used on the command-line for adhoc commands, or inside playbooks (not recommended). This syntax depends on the specific implementation in Ansible.
+The legacy key=value syntax is used on the command-line for adhoc commands, or inside playbooks (not recommended). This syntax depends on the specific implementation in Ansible, and quoting (single, double) does not have any effect on how it is parsed by Ansible.
 
 The Ansible key=value parser `parse_kv()` considers the following escape-sequences:
 - \U........  -- *8-digit hex escape*
