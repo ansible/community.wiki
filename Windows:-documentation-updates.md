@@ -40,16 +40,16 @@ In a playbook the syntax conforms to using strings with double quotes in YAML. T
 
 ```shell
 BEST
-tempdir=C:\\Windows\\Temp
+tempdir=C:\Windows\Temp
 
 GOOD
-tempdir='C:\\Windows\Temp'
-tempdir="C:\\Windows\Temp"
+tempdir='C:\Windows\Temp'
+tempdir="C:\Windows\Temp"
 
 FAILS
-tempdir=C:\Windows\Temp
-tempdir='C:\Windows\Temp'
-tempdir="C:\Windows\Temp
+tempdir=C:\\Windows\\Temp
+tempdir='C:\\Windows\\Temp'
+tempdir="C:\\Windows\\Temp
 ```
 
 NOTE: We will have to create integration tests to check that the behaviour conforms to these docs.
