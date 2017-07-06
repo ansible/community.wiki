@@ -47,6 +47,7 @@
 - Make httptester available for Windows VMs -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Restructure Windows documentation, start with demo structure -- *dagwieers*
+  [docs](https://github.com/ansible/community/wiki/Windows:-documentation-updates#reorganize-windows-docs)
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
 - Improve the speed of win_copy for multiple files -- *nitzmahone*
 - Document the old/new syntax for specifying a path (with backslashes) -- *dagwieers*
