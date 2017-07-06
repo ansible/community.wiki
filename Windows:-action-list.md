@@ -52,6 +52,7 @@
 - Improve the speed of win_copy for multiple files -- *nitzmahone*
 - Document the old/new syntax for specifying a path (with backslashes) -- *dagwieers*
   [docs](https://github.com/ansible/community/wiki/Windows:-documentation#windows-paths)
+  [#15787](https://github.com/ansible/ansible/issues/15787)
   [#25278](https://github.com/ansible/ansible/issues/25278)
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
