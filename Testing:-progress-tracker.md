@@ -1,7 +1,12 @@
 *This document lists the progress of various ongoing cleanup actions*
 
 ## Tests to update to stop using requirements.txt
-- Shaps to list them
+- filters ( `json_query` -> `jmespath`  )
+- expect ( `expect` )
+- htpasswd ( `passlib` )
+- user ( `passlib` on OSX )
+- password_hash ( `passlib` on OSX )
+
 
 ## Tests that use external dependencies, and therefore are occasionally unstable
 A number of pull data over http(s) (and other protocols) occasionally these fail due to unrelated issues.
