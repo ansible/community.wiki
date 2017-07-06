@@ -12,6 +12,7 @@
   [[Progress|VMware: progress tracker]],
   [[Testing|VMware: testing efforts]]
 - **[[Windows|]]:**
+  [[Docs|Windows: documentation]],
   [[Ideas|Windows: community plan]],
   [[Plan|Windows: action list]],
   [[Progress|Windows: progress tracker]],
