@@ -4,6 +4,8 @@
 Ansible has 2 ways of specifying parameters: the YAML syntax and the key=value pair syntax.
 Both behave differently in how they handle quoting and backslashes.
 
+In Windows backslashes are often used as the path-delimiter so it nec special attention.
+
 ### YAML syntax (preferred)
 When using the YAML syntax for your tasks, the rules are well-defined by the YAML standard.
 
@@ -41,6 +43,7 @@ tempdir: 'C:\Windows\Temp\'
 tempdir: "C:\\Windows\\Temp\\"
 
 FAILS
+tempdir: "C:\Windows\Temp\"
 tempdir: "C:\\Windows\\Temp\"
 ```
 
