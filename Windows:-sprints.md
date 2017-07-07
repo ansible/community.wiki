@@ -56,4 +56,4 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       fixed by [#25410](https://github.com/ansible/ansible/pull/25410)~
   - **[win_file](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_file) -- 1**
     - ~[issue #25278](https://github.com/ansible/ansible/issues/25278) by @suryajak --
-      fixed by (updating docs)[https://github.com/ansible/community/wiki/Windows:-documentation-updates]~
+      fixed by [updating docs](https://github.com/ansible/community/wiki/Windows:-documentation)~
