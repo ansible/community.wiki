@@ -28,7 +28,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       fixed by [#26412](https://github.com/ansible/ansible/pull/26412)
   - **[win_shortcut](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_shortcut) -- 1**
     - [issue #24494](https://github.com/ansible/ansible/issues/24494) by @dagwieers --
-      dagwieers will implement option 2
+      fixed by [#26533](https://github.com/ansible/ansible/issues/26533)
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 10**
     - [issue #25516](https://github.com/ansible/ansible/issues/25516) by @nmulvihill --
       fixed by [#26523](https://github.com/ansible/ansible/pull/26523)
