@@ -4,7 +4,6 @@
 ## Community effort (help welcome!)
 Unless otherwise stated these items are tracked on the [[Progress|Testing: progress tracker]]
 
-- Tests to update to stop using [requirements.txt](https://github.com/ansible/ansible/blob/devel/test/runner/requirements/integration.txt)
 - Tests that use external dependencies rather than setting up their own infrastructure, and therefore are occasionally unstable
 - List of important modules that don't have integration tests
 - List of things that need unit tests (e.g libraries under module_utils)
@@ -13,6 +12,7 @@ Unless otherwise stated these items are tracked on the [[Progress|Testing: progr
 
 ## Individual actions
 
+- Tests to update to stop using [requirements.txt](https://github.com/ansible/ansible/blob/devel/test/runner/requirements/integration.txt) -- *shaps*
 - Integrate Powershell coding style and syntax checking, coverage support -- *jborean93, mattclay*
   [#63](https://github.com/ansible/proposals/issues/63)
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
