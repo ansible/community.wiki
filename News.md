@@ -1,0 +1,1 @@
+This is the wiki space for the Ansible News Working Group!
