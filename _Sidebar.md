@@ -3,6 +3,7 @@
 - **[[CloudStack|]]**
 - **[[Community|]]**
 - **[[Network|]]**
+- **[[News|]]**
 - **[[Testing|]]:**
   [[Plan|Testing: action list]],
   [[Progress|Testing: progress tracker]]
