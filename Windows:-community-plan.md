@@ -31,7 +31,7 @@
   - [DSC built-in Windows resources](https://msdn.microsoft.com/en-us/powershell/dsc/builtinresource)
   - [DSC built-in Linux resources](https://msdn.microsoft.com/en-us/powershell/dsc/lnxbuiltinresources)
 
-- Maybe a community wiki for it, mostly stuff for windows is shooting out a ps command to the host and there are not really feature complete roles for it, i always found something really annoying missing.
+- ~Maybe a community wiki for it, mostly stuff for windows is shooting out a ps command to the host and there are not really feature complete roles for it, i always found something really annoying missing.~
 
 - ~Mutually reference Windows and non-Windows modules in their documentation
   [#25482](https://github.com/ansible/ansible/pull/25482) (dagwieers)~
