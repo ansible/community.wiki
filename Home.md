@@ -5,6 +5,7 @@ Welcome to the community wiki!
 - [[CloudStack]]
 - [[Community|]]
 - [[Network|]]
+- [[News|]]
 - [[Testing|]]
 - [[VMware|]]
 - [[Windows|]]
