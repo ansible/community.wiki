@@ -39,7 +39,7 @@
 
 
 ## Clean up actions
-For various progress trackers on module cleanup look at [[our progress tracker|Windows: progress tracker]]
+For progress on module cleanup projects, look at [[our progress tracker|Windows: progress tracker]]
 
 - Bug/PR triage (lots of bugs are waiting for feedback or PRs for review)
   - ~All open issues in ansible-modules-core and ansible-modules-extras have been reviewed, closed or migrated to ansible/ansible~
