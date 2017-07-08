@@ -62,7 +62,7 @@ For various progress trackers on module cleanup look at [[our progress tracker|W
 - Decide what to do wrt. group policies (on standalone systems, driving AD ?)
 - Decide what to do with functional lists of registry keys;
   - i.e. some have been proposed as modules 
-    [#20992](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)
+    [#20992 (comment)](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)
   - One or more roles with registry keys and vars to influence them
 - ~Running Ansible on Windows (WSL) as control master~
 - Using SSH as a transport for Windows
@@ -70,9 +70,11 @@ For various progress trackers on module cleanup look at [[our progress tracker|W
 - DSC-based modules
   - Ship ~win_dsc5, win_lcm,~ win_oneget as default, but need a little rewrite
     ~[#24872](https://github.com/ansible/ansible/pull/24872)~
-  - There should be very little reason to adjust the LCM since the *-DscResrouce cmdlets no longer requires it
-DSC Module to Execute a Hole configuration, so you could jinja2 a dsc config out and execute it on the client
-  - Focus on DSC i think it will be a good call because looks like microsoft is forcing it,  with current Powershell Integration in Ansible, is like writing a DSC Resource on its own for Ansible, maybe make a strong Support for DSC
-What i found out, also most DSC Modules are also buggy as hell, and need constant fixing. And the NDA Stuff on Github for this Microsoft DSC Modules, also don't help them, but the Ecosystem is surly a GOTO.(@daBONDi]
+    - There should be very little reason to adjust the LCM since the *-DscResrouce cmdlets no longer requires it
+  - DSC Module to Execute a Hole configuration, so you could jinja2 a dsc config out and execute it on the client
+  - Focus on DSC i think it will be a good call because looks like microsoft is forcing it,  with current Powershell 
+    Integration in Ansible, is like writing a DSC Resource on its own for Ansible, maybe make a strong Support for DSC
+    - What i found out, also most DSC Modules are also buggy as hell, and need constant fixing. And the NDA Stuff on 
+      Github for this Microsoft DSC Modules, also don't help them, but the Ecosystem is surly a GOTO.(@daBONDi]
 - Ansible threaded implementation
   - Makes it possible to run Ansible on Windows natively, and helps conserve memory
