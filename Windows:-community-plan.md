@@ -44,8 +44,9 @@ For various progress trackers on module cleanup look at [[our progress tracker|W
 - Bug/PR triage (lots of bugs are waiting for feedback or PRs for review)
   - ~All open issues in ansible-modules-core and ansible-modules-extras have been reviewed, closed or migrated to ansible/ansible~
   - Open issues/PRs in ansible/ansible keep growing steadily :-(
-    - From my PoV the Issues are not getting closed, we need more ppl with Rights to close issues, every time i got some sparetime i scan trough it but cannot find anything i could work on :-), most of them Open and waiting for answers of the issuer (@daBONDi)
-    - Agreed, there are a lot of older issues that either are not relevant anymore or duplicated issues, probably need a cleanup at some point.
+    - ~From my PoV the Issues are not getting closed, we need more ppl with Rights to close issues, every time i got some sparetime i scan trough it but cannot find anything i could work on :-), most of them Open and waiting for answers of the issuer (@daBONDi)~
+    - ~Agreed, there are a lot of older issues that either are not relevant anymore or duplicated issues, probably need a cleanup at some point.~
+    - We are now having meetings and doing sprints to tackle this problem.
 
 - Improve module_utils/powershell.ps1
   - ~Implement -type "dict" and -type "omap" (and use it for win_nssm)  -->  Deferred~
