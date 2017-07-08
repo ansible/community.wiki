@@ -1,6 +1,6 @@
 ## Welcome to the Windows Working Group
 
-We have **weekly meetings on Tuesdays** and an IRC channel to collaborate.
+We have **weekly meetings on Tuesdays** and IRC channel #ansible-windows to collaborate.
 The team consists of people from various timezones.
 
 More information at: https://github.com/ansible/community/tree/master/group-windows
