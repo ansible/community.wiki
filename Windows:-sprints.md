@@ -30,8 +30,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - [issue #24494](https://github.com/ansible/ansible/issues/24494) by @dagwieers --
       fixed by [#26533](https://github.com/ansible/ansible/issues/26533)
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_chocolatey) -- 10**
-    - [issue #25516](https://github.com/ansible/ansible/issues/25516) by @nmulvihill --
-      fixed by [#26523](https://github.com/ansible/ansible/pull/26523)
+    - ~[issue #25516](https://github.com/ansible/ansible/issues/25516) by @nmulvihill --
+      fixed by [#26523](https://github.com/ansible/ansible/pull/26523)~
     - ~[issue #25393](https://github.com/ansible/ansible/issues/25393) by @maxim0r  --
       fixed by [#26416](https://github.com/ansible/ansible/pull/26416)~
     - ~[issue #15018](https://github.com/ansible/ansible/issues/25018) by @basictheprogram --
