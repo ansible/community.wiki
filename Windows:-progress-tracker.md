@@ -106,7 +106,9 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - copy and win_copy
 - file and win_file
 - find and win_find
-- get_url and win_get_url
+- get_url and win_get_url --
+  [#26464](https://github.com/ansible/ansible/issues/26464) +
+  [#26612](https://github.com/ansible/ansible/issues/26612) (dagwieers)
   - See [#19573](https://github.com/ansible/ansible/issues/19573) + 
     [#19817](https://github.com/ansible/ansible/issues/19817)
 - group and win_group
