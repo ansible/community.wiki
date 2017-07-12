@@ -6,7 +6,7 @@
   [#63](https://github.com/ansible/proposals/issues/63)
   - ~Select a Windows reference module (win_environment)
     [#20505](https://github.com/ansible/ansible/issues/20505)~
-- ~Document how to debug now that KEEP_REMOTE_FILES no longer works (or Matt might be working on fixing this?) (jhawkesworth)~
+- ~Document how to debug now that KEEP_REMOTE_FILES no longer works (or Matt might be working on fixing this?) (trondhindenes)~
 - Consider moving the ConfigureRemotingForAnsible.ps1 into a proper PS module which we could publish on the Powershell Gallery? That would allow us to break it down into manageable chunks and would also ease setup for nodes on PSv5 and higher (with access to the gallery). We'd need a very simple CI pipeline for this. (trondhindenes)
   - `Install-module AnsibleSystemPrep -force;invoke-ansiblesystemprep`
 - CI testing on Windows 10 and Windows 2016 ! (dagwieers)
@@ -73,10 +73,10 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
   - Ship ~win_dsc5, win_lcm,~ win_oneget as default, but need a little rewrite (trondhindenes)
     ~[#24872](https://github.com/ansible/ansible/pull/24872)~
     - There should be very little reason to adjust the LCM since the *-DscResrouce cmdlets no longer requires it (trondhindenes)
-  - DSC Module to Execute a Hole configuration, so you could jinja2 a dsc config out and execute it on the client
+  - DSC Module to Execute a Hole configuration, so you could jinja2 a dsc config out and execute it on the client (daBondi)
   - Focus on DSC i think it will be a good call because looks like microsoft is forcing it,  with current Powershell 
-    Integration in Ansible, is like writing a DSC Resource on its own for Ansible, maybe make a strong Support for DSC
+    Integration in Ansible, is like writing a DSC Resource on its own for Ansible, maybe make a strong Support for DSC (@daBondi)
     - What i found out, also most DSC Modules are also buggy as hell, and need constant fixing. And the NDA Stuff on 
-      Github for this Microsoft DSC Modules, also don't help them, but the Ecosystem is surly a GOTO.(@daBONDi]
+      Github for this Microsoft DSC Modules, also don't help them, but the Ecosystem is surly a GOTO (@daBONDi]
 - Ansible threaded implementation (jhawkesworth)
   - Makes it possible to run Ansible on Windows natively, and helps conserve memory
