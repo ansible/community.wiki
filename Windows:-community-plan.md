@@ -6,7 +6,7 @@
   [#63](https://github.com/ansible/proposals/issues/63)
   - ~Select a Windows reference module (win_environment)
     [#20505](https://github.com/ansible/ansible/issues/20505)~
-- Document how to debug now that KEEP_REMOTE_FILES no longer works (or Matt might be working on fixing this?)
+- ~Document how to debug now that KEEP_REMOTE_FILES no longer works (or Matt might be working on fixing this?)~
 - Consider moving the ConfigureRemotingForAnsible.ps1 into a proper PS module which we could publish on the Powershell Gallery? That would allow us to break it down into manageable chunks and would also ease setup for nodes on PSv5 and higher (with access to the gallery). We'd need a very simple CI pipeline for this.
   - `Install-module AnsibleSystemPrep -force;invoke-ansiblesystemprep`
 - CI testing on Windows 10 and Windows 2016 !
