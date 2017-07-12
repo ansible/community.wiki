@@ -1,4 +1,6 @@
-### Navigation
+### Greetings
+You've reached the wiki for the JBoss Working Group.
+
 - [[Background|JBoss: Background]]
 - [[Roadmap|JBoss: Roadmap]]
 - [[Planning|JBoss: Planning]]
