@@ -72,6 +72,8 @@
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-312738930)
 - Create integration tests for glob-paths to determine scope of -LiteralPath issues
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-313718853)
+- Fix win_chocolatey tests to be robust to flaky network conditions (S3 Nuget for packages, active mirror deploy script/bits?) --
+  [discussion](https://github.com/ansible/ansible/pull/26523#issuecomment-314874892)
 
 ## Roadmaps
 
