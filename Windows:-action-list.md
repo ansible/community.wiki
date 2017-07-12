@@ -61,6 +61,12 @@
 - Implement absolute src= path for win_shortcut -- *dagwieers*
   [#24494](https://github.com/ansible/ansible/issues/24494)
 
+## TODO
+- Implement WinRM connection parameters (and general Windows options) to Ansible config --
+  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-303340639)
+- List new/missing facts from win_setup and make a plan --
+  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-312738930)
+
 ## Roadmaps
 
 - **[Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)**
