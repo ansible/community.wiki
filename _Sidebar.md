@@ -4,6 +4,8 @@
 - **[[Community|]]**
 - **[[JBoss|]]**
   [[Background|JBoss: Background]]
+  [[Roadmap|JBoss: Roadmap]]
+  [[Planning|JBoss: Planning]]
 - **[[Network|]]**
 - **[[News|]]**
 - **[[Testing|]]:**
