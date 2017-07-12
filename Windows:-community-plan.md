@@ -49,7 +49,7 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
     - We are now having meetings and doing sprints to tackle this problem. *(dagwieers)*
 
 - Improve module_utils/powershell.ps1 *(dagwieers)*
-  - ~Implement -type "dict" and -type "omap"~
+  - ~Implement -type "dict" and -type "omap" (deferred)~
   - Implement -type "psobject" (and use it for win_nssm) *(trondhindenes)*
   - Bring it more in line with the Python library
     - failifempty -> required
