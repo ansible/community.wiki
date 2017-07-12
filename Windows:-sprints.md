@@ -13,7 +13,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 4**
   - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 7**
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 1**
-  - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 5**
+  - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 4**
 
 # 2017-07-04 19:00 UTC: Sprint 1
 ## Collaborators
