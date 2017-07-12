@@ -61,6 +61,9 @@
 - Implement absolute src= path for win_shortcut -- *dagwieers*
   [#24494](https://github.com/ansible/ansible/issues/24494)
 
-## Roadmap
+## Roadmaps
 
-- https://github.com/ansible/ansible/blob/devel/ROADMAP.rst
+- **[Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)**
+  - [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
+  - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
+  - [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
