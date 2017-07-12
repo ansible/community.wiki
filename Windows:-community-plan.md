@@ -61,8 +61,8 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
 
 
 ## The future
-- Decide what to do wrt. group policies (on standalone systems, driving AD ?)
-- Decide what to do with functional lists of registry keys;
+- Decide what to do wrt. group policies (on standalone systems, driving AD ?) *(dagwieers)*
+- Decide what to do with functional lists of registry keys *(dagwieers)*
   - i.e. some have been proposed as modules 
     [#20992 (comment)](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)
   - One or more roles with registry keys and vars to influence them
