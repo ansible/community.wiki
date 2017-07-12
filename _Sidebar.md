@@ -2,6 +2,7 @@
 - **[[AWS]]**
 - **[[CloudStack|]]**
 - **[[Community|]]**
+  [[Ambassadors|Community: Ambassadors]]
 - **[[JBoss|]]**
   [[Background|JBoss: Background]],
   [[Roadmap|JBoss: Roadmap]],
