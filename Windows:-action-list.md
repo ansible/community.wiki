@@ -62,6 +62,8 @@
   [#24494](https://github.com/ansible/ansible/issues/24494)
 - Create a diagnostic script for common WinRM configuration issues -- jborean93
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
+- Ensire service accounts don't need `NT AUTHORITY\` prepended for convenience -- @jborean
+  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314325343)
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
