@@ -1,1 +1,4 @@
-This is the wiki space for the AWS working group!
+The wiki space for the AWS working group is currently unused.
+
+More information related to the AWS working group at:
+https://github.com/ansible/community/tree/master/group-aws
