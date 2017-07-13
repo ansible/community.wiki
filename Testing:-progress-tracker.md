@@ -52,8 +52,16 @@ Generated using:
 
 ## List of things that need unit tests (e.g libraries under module_utils)
 
+## Fixing broken imports
+https://github.com/ansible/ansible/blob/devel/test/sanity/import/skip.txt defines a number of files that fail the import test `ansible-test sanity --test import`
+
+These can be attacked one at a time, or a group in a single PR
+
+They are not particularly complex, there are just a lot of them.
+
 ## Tracking and fixing instability issues
 
 ## dev_guide/testing
 - ~~Main pages done~~
 - Codecover detail
+~ Quickstart page
