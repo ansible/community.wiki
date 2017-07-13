@@ -55,9 +55,27 @@ Generated using:
 ## Fixing broken imports
 https://github.com/ansible/ansible/blob/devel/test/sanity/import/skip.txt defines a number of files that fail the import test `ansible-test sanity --test import`
 
-These can be attacked one at a time, or a group in a single PR
+These can be attacked one at a time, or a group in a single PR.
 
 They are not particularly complex, there are just a lot of them.
+
+An example (discussed [here](https://meetbot.fedoraproject.org/ansible-meeting/2017-07-13/testing_working_group.2017-07-13-17.02.log.html)):
+```
+$ ansible-test sanity --python 2.7 --tox --test import
+[...]
+ERROR: Found 1 import issue(s) on python 2.7 which need to be resolved:
+ERROR: lib/ansible/modules/cloud/amazon/cloudformation.py:259:0: ImportError: No module named utils.hashing
+```
+
+`cloudformation` module imports something from outside `module_utils`: 
+```
+lib/ansible/modules/cloud/amazon/cloudformation.py:259:from ansible.utils.hashing import secure_hash_s
+```
+it probably works for most people because they run the `cloudformation` module on their local host where ansible is installed. If you ran the module on a remote host without ansible it would fail.
+
+Therefore `ansible.utils.hashing.secure_hash_s` needs to be copied to `module_utils` or the `cloudformation` module itself. Since `ansible.utils.hashing.secure_hash_s` is only used by `cloudformation` module, it might be better to copy the code to the `cloudformation` module.
+
+Note that `module_utils` source code is BSD licensed and `ansible.utils.hashing.secure_hash_s` is GPL licensed: the consent of all authors of `ansible.utils.hashing.secure_hash_s` must be checked. In practice an email (with complete headers) is one way to get consent, we have started to use acceptance on a Github ticket for that purpose as well.                                                                    
 
 ## Tracking and fixing instability issues
 
