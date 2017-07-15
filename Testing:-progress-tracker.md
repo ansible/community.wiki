@@ -53,13 +53,15 @@ Generated using:
 ## List of things that need unit tests (e.g libraries under module_utils)
 
 ## Fixing broken imports
-https://github.com/ansible/ansible/blob/devel/test/sanity/import/skip.txt defines a number of files that fail the import test `ansible-test sanity --test import`
+[test/sanity/import/skip.txt](https://github.com/ansible/ansible/blob/devel/test/sanity/import/skip.txt) defines a number of files that fail the import test `ansible-test sanity --test import`.
 
 These can be attacked one at a time, or a group in a single PR.
 
 They are not particularly complex, there are just a lot of them.
 
-An example (discussed [here](https://meetbot.fedoraproject.org/ansible-meeting/2017-07-13/testing_working_group.2017-07-13-17.02.log.html)):
+Progress is tracked down here: https://public.etherpad-mozilla.org/p/ansible-fixing-broken-import.
+
+### An example (discussed [here](https://meetbot.fedoraproject.org/ansible-meeting/2017-07-13/testing_working_group.2017-07-13-17.02.log.html)):
 ```
 $ ansible-test sanity --python 2.7 --tox --test import
 [...]
