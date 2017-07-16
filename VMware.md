@@ -10,5 +10,6 @@ This wiki consists of:
 - [[an action plan|VMware: action list]]
 - [[a progress tracker|VMWare: progress tracker]]
 - [[Testing efforts|VMware: Testing Efforts]]
+  - [[Installing and configuring govcsim|VMware: govcsim]]
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible on VMware !
