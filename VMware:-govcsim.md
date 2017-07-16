@@ -15,7 +15,7 @@ govcsim simulates vCenter Server model by creating various vCenter related objec
 
 ### Install Golang
 
-Refer detailed steps from (Official Golang Page](https://golang.org/doc/install)
+Refer detailed steps from [Official Golang Page](https://golang.org/doc/install)
 
 ### Installing govcsim
 
