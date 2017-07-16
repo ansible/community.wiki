@@ -2,7 +2,7 @@
 
 ## Missing idempotency
 
-## Missing integration tests - Total: 30, In-Progress: 2, Done: 7, Exceptions: 4, Pending - 17
+## Missing integration tests - Total: 30, In-Progress: 3, Done: 7, Exceptions: 4, Pending - 16
 
  - vca_fw
  - vca_nat
