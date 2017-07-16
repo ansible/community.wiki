@@ -13,7 +13,7 @@
  - vmware_dvs_host
  - vmware_dvs_portgroup
  - ~~vmware_dvswitch - Done - akasurde - [#26193](https://github.com/ansible/ansible/pull/26193)~~
- - vmware_guest
+ - ~~vmware_guest - Done - jctanner - [#26511](https://github.com/ansible/ansible/pull/26511)~~
  - vmware_guest_facts
  - ~~vmware_guest_find - Done - jctanner - [#24260](https://github.com/ansible/ansible/pull/24260)~~
  - vmware_guest_snapshot
@@ -22,9 +22,9 @@
  - vmware_maintenancemode - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
  - vmware_migrate_vmk
  - vmware_portgroup - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
- - vmware_resource_pool
+ - vmware_resource_pool - In Progress - akasurde - [#26859](https://github.com/ansible/ansible/pull/26859)
  - vmware_target_canonical_facts
- - vmware_vm_facts - In Progress - akasurde - [#26342](https://github.com/ansible/ansible/pull/26342)
+ - ~~vmware_vm_facts - - Done - akasurde - [#26342](https://github.com/ansible/ansible/pull/26342)~~
  - vmware_vm_shell
  - vmware_vm_vss_dvs_migrate
  - vmware_vmkernel - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
