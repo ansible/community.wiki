@@ -14,12 +14,11 @@ When using the YAML syntax for your tasks, the rules are well-defined by the YAM
 - When using double quotes, the backslash is considered an escape-character and therefor you need to escape the backslash (double backslash).
 
 The YAML specification considers the following [escape-sequences](http://www.yaml.org/spec/current.html#id2517668):
-- \U........  -- *8-digit hex escape*
-- \u....      -- *4-digit hex escape*
-- \x..        -- *2-digit hex escape*
-- \N{...}     -- *Unicode character by name*
-- \0, \\, \", \a, \b, \e, \f, \n, \N, \r, \t and \v  -- *Single character escape*
+- \0, \\, \", \a, \b, \e, \f, \n, \r, \t and \v  -- *Single character escape*
 - \<TAB>, \<SPACE>, \<NBSP>, \<LNSP>, \<PSP>  -- *Special characters*
+- \x..        -- *2-digit hex escape*
+- \u....      -- *4-digit hex escape*
+- \U........  -- *8-digit hex escape*
 
 **NOTE:** It is recommended in Ansible playbooks to only quote strings when it is absolutely required by YAML. And if quotes are required, use single quotes as much as possible.
 
@@ -72,9 +71,9 @@ The legacy key=value syntax is used on the command-line for adhoc commands, or i
 
 The Ansible key=value parser `parse_kv()` considers the following escape-sequences:
 - \\, \', \", \a, \b, \f, \n, \r, \t and \v  -- *Single character escape*
-- \U........  -- *8-digit hex escape*
-- \u....      -- *4-digit hex escape*
 - \x..        -- *2-digit hex escape*
+- \u....      -- *4-digit hex escape*
+- \U........  -- *8-digit hex escape*
 - \N{...}     -- *Unicode character by name*
 
 This means that the backslash is an escape character for some sequences, and it is usually safer to escape a backslash to avoid accidental escape sequences when using single backslashes.
