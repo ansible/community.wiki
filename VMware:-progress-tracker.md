@@ -2,7 +2,7 @@
 
 ## Missing idempotency
 
-## Missing integration tests - Total: 30, In-Progress: 3, Done: 7, Exceptions: 4, Pending - 16
+## Missing integration tests - Total: 30, In-Progress: 2, Done: 8, Exceptions: 4, Pending - 16
 
  - vca_fw
  - vca_nat
@@ -14,7 +14,7 @@
  - vmware_dvs_portgroup
  - ~~vmware_dvswitch - Done - akasurde - [#26193](https://github.com/ansible/ansible/pull/26193)~~
  - ~~vmware_guest - Done - jctanner - [#26511](https://github.com/ansible/ansible/pull/26511)~~
- - vmware_guest_facts - In-Progress - akasurde - [#26873](https://github.com/ansible/ansible/pull/26873)
+ - ~~vmware_guest_facts - Done - akasurde - [#26873](https://github.com/ansible/ansible/pull/26873)~~
  - ~~vmware_guest_find - Done - jctanner - [#24260](https://github.com/ansible/ansible/pull/24260)~~
  - vmware_guest_snapshot
  - vmware_host - In Progress - akasurde - [#26326](https://github.com/ansible/ansible/pull/26326)
