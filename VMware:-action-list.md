@@ -11,7 +11,10 @@
 
 ## Individual actions
 
+- Implement vcenter_license to manage licenses on vCenter -- *dagwieers*
+  [#25143](https://github.com/ansible/ansible/pull/25143)
 - Implement vcenter_folder to manage folders on vCenter -- *dagwieers*
+  [#20291](https://github.com/ansible/ansible/issues/20291)
 
 ## Roadmap
 
