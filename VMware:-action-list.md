@@ -18,6 +18,6 @@
 
 ## Roadmap
 
-- https://github.com/ansible/ansible/blob/devel/ROADMAP.rst
+- [Roadmap](https://github.com/ansible/ansible/blob/devel/ROADMAP.rst)
   - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#vmware)
   - [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#vmware)
