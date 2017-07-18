@@ -11,7 +11,7 @@
 
 ## Individual actions
 
--
+- Implement vcenter_folder to manage folders on vCenter -- *dagwieers*
 
 ## Roadmap
 
