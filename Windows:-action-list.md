@@ -56,10 +56,10 @@
   [#25278](https://github.com/ansible/ansible/issues/25278)
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
-- Reimplementation of win_regedit module -- *jborean93*
-  [#26468](https://github.com/ansible/ansible/pull/26468)
-- Implement absolute src= path for win_shortcut -- *dagwieers*
-  [#24494](https://github.com/ansible/ansible/issues/24494)
+- ~Reimplementation of win_regedit module -- *jborean93*
+  [#26468](https://github.com/ansible/ansible/pull/26468)~
+- ~Implement absolute src= path for win_shortcut -- *dagwieers*
+  [#24494](https://github.com/ansible/ansible/issues/24494)~
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
 - Ensure service accounts don't need `NT AUTHORITY\` prepended for convenience -- *jborean93*
