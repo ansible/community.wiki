@@ -95,8 +95,8 @@ Review all integration tests for Windows modules, add missing tests, also see th
   [#25069](https://github.com/ansible/ansible/pull/25069) (jborean93)~
 - ~win_timezone  --
   [#25284](https://github.com/ansible/ansible/pull/25284) (dagwieers)~
-- win_unzip  --
-  [#25335](https://github.com/ansible/ansible/pull/25335) (dagwieers)
+- ~win_unzip  --
+  [#25335](https://github.com/ansible/ansible/pull/25335) (dagwieers)~
 - win_updates (core)
 - win_uri  --  dagwieers is currently working on tests
 - win_webipcmd
