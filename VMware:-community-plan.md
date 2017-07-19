@@ -8,7 +8,7 @@
 ## Documentation
 
 ## Clean up actions
-- Start tracking which modules do no have integration tests yet
+- Start tracking which modules do no have integration tests yet - [Tracker](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker)
 - Start tracking which modules should be adapted to latest capabilities of module_utils/vmware.py
 
 ## Testing
