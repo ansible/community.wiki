@@ -32,8 +32,8 @@ Make all Windows modules idempotent and add check-mode !
   - Still not idempotent (e.g. change in arguments does not trigger a change)
 - ~win_share  --
   [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)~
-- win_unzip  --
-  [#25335](https://github.com/ansible/ansible/pull/25335) (dagwieers)
+- ~win_unzip  --
+  [#25335](https://github.com/ansible/ansible/pull/25335) (dagwieers)~
 - win_updates
 - win_uri
 - win_user
