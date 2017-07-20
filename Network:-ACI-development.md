@@ -1,0 +1,12 @@
+## TODO
+- ~Create ACI module_utils library
+  [#27070](https://github.com/ansible/ansible/pull/27070) *(dagwieers)*~
+- Module idempotency using before/after checking
+  - This will bring us diff-support automagically !
+- Add `use_proxy` and `proxy` support to ACI modules
+- Look into certificate-handling
+  - Modules to manage users and certificates
+  - Parameters for authentication using certificates
+- Check-mode support
+  - Proper check-mode support will be hard, if not impossible to get
+  - *May depend on the ACI module, so we could look into basic support for simple use-cases*
