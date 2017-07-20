@@ -24,4 +24,4 @@
   - *May depend on the ACI module, so we could look into basic support for simple use-cases*
 - Look into ACI notification handlers
   - *Maybe a generic module for waiting for some event to happen*
-- What is needed for Tower support of ACI ?
+- What is needed for ACI support in Tower ?
