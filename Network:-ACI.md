@@ -1,4 +1,6 @@
 ## TODO
+- ~Upstream **aci_rest** to ship with Ansible v2.4
+  [#26029](https://github.com/ansible/ansible/pull/26029)~
 - ~Create ACI module_utils library
   [#27070](https://github.com/ansible/ansible/pull/27070) *(dagwieers)*~
 - Module idempotency using before/after checking
