@@ -64,8 +64,8 @@
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
 - Ensure service accounts don't need `NT AUTHORITY\` prepended for convenience -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314325343)
-- Powershell module_utils loader -- *nitzmahone*
-  [#26932](https://github.com/ansible/ansible/pull/26932)
+- ~Powershell module_utils loader -- *nitzmahone*
+  [#26932](https://github.com/ansible/ansible/pull/26932)~
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
