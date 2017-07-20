@@ -8,6 +8,7 @@
   [[Roadmap|JBoss: Roadmap]],
   [[Planning|JBoss: Planning]]
 - **[[Network|]]**
+  [[Network|Network: ACI]]
 - **[[News|]]**
 - **[[Testing|]]:**
   [[Plan|Testing: action list]],
