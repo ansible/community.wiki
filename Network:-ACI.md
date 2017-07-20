@@ -12,14 +12,15 @@
 - Module idempotency using before/after checking
   - This will bring us diff-support automagically !
   - Create function *aci_query* that returns filtered JSON output
-- Look into ACI notification handlers
-  - *Maybe a generic module for waiting for some event to happen*
+- Improve ACI module_utils unit tests
 - Add `use_proxy` and `proxy` support to ACI modules
 - Look into certificate-handling
   - Modules to manage users and certificates
   - Parameters for authentication using certificates
+- Integrate ACI Simulator into Shippable
+- Add proper integration tests for ACI modules
 - Check-mode support
   - Proper check-mode support will be hard, if not impossible to get
   - *May depend on the ACI module, so we could look into basic support for simple use-cases*
-- Integrate ACI Simulator into Shippable
-- Add proper integration tests for ACI modules
+- Look into ACI notification handlers
+  - *Maybe a generic module for waiting for some event to happen*
