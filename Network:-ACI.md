@@ -1,9 +1,9 @@
 ## TODO
-- ~Upstream **aci_rest** to ship with Ansible v2.4
+- ~Upstream **aci_rest** to ship with Ansible v2.4 *(dagwieers)*
   [#26029](https://github.com/ansible/ansible/pull/26029)~
-- ~Create ACI module_utils library
-  [#27070](https://github.com/ansible/ansible/pull/27070) *(dagwieers)*~
-- Upstream **aci_tenant** to ship with Ansible v2.4
+- ~Create ACI module_utils library *(dagwieers)*
+  [#27070](https://github.com/ansible/ansible/pull/27070)~
+- Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
   [#26836](https://github.com/ansible/ansible/pull/26836)
 - Module idempotency using before/after checking
   - This will bring us diff-support automagically !
