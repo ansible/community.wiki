@@ -7,6 +7,7 @@
   [#26836](https://github.com/ansible/ansible/pull/26836)
 - Module idempotency using before/after checking
   - This will bring us diff-support automagically !
+  - Create function *aci_query* that returns filtered JSON output
 - Add `use_proxy` and `proxy` support to ACI modules
 - Look into certificate-handling
   - Modules to manage users and certificates
