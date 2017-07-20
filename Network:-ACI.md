@@ -12,6 +12,8 @@
 - Module idempotency using before/after checking
   - This will bring us diff-support automagically !
   - Create function *aci_query* that returns filtered JSON output
+- Look into ACI notification handlers
+  - *Maybe a generic module for waiting for some event to happen*
 - Add `use_proxy` and `proxy` support to ACI modules
 - Look into certificate-handling
   - Modules to manage users and certificates
