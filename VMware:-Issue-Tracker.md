@@ -1,6 +1,6 @@
 # Issue Tracker
 
-This is a issue tracker for tracking progress on various issues and PRs. The main aim of this is to avoid re-work on same issue.
+This is a issue tracker for tracking progress on various issues and PRs. The main aim of this is to avoid re-work and duplication on same issue. It is ideal for a person to add his/her name here before proceeding to work on any issue.
 
 | Issue | Contact person | Status | Integration test |
 | ----- | -------------- | ------ | ----------------- | 
