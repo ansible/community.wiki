@@ -9,6 +9,7 @@ This wiki consists of:
 - [[a list of ideas|VMware: community plan]]
 - [[an action plan|VMware: action list]]
 - [[a progress tracker|VMWare: progress tracker]]
+- [[Issue Tracker|VMware: Issue Tracker]]
 - [[Testing efforts|VMware: Testing Efforts]]
   - [[Installing and configuring govcsim|VMware: govcsim]]
 
