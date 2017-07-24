@@ -13,6 +13,13 @@
 
 ## Missing idempotency
 
+| Module name   | Missing functionality | Contributor Needed | 
+| ------------- | -------------  | -------------  |
+| vmware_portgroup | Update portgroup | Yes | 
+| vmware_vswitch | Update vswitch | Yes | 
+| vmware_dvswitch | Update dvswitch | Yes | 
+| vmware_dvs_portgroup | Update dvs_portgroup | Yes |
+
 ## Missing integration tests - Total: 30, In-Progress: 2, Done: 8, Exceptions: 4, Pending - 16
 
  - vca_fw
