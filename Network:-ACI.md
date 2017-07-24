@@ -11,7 +11,7 @@
   - ~Add diff-mode support *(dagwieers)*~
 - ~Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
   [#26836](https://github.com/ansible/ansible/pull/26836)~
-- Improve ACI module_utils unit tests
+- ~Improve ACI module_utils unit tests *(dagwieers)*~
 - Add `use_proxy` and `proxy` support to ACI modules
 - Look into certificate-handling
   - Modules to manage users and certificates
