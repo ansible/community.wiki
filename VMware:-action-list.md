@@ -15,9 +15,15 @@
   [#25143](https://github.com/ansible/ansible/pull/25143)
 - Implement vcenter_folder to manage folders on vCenter -- *dagwieers*
   [#20291](https://github.com/ansible/ansible/issues/27005)
-- Merge existing vmware_host PRs -- *dagwieers*
+- ~~Merge existing vmware_host PRs -- *dagwieers*
   [#25144](https://github.com/ansible/ansible/issues/25144)
-  [#26326](https://github.com/ansible/ansible/issues/26326)
+  [#26326](https://github.com/ansible/ansible/issues/26326)~~
+- Expand goal in VMware wiki for goals - *Akasurde*
+- Add a tracker page for work in progress - *Akasurde*
+- Add sample testcase for VMware module in wiki - *Akasurde*
+- Create a page for vsphere_guest deprecation - *Akasurde*
+- List of missing things in vmware_guest and vsphere_guest in wiki page - *DMarby*
+- ~~Add page for missing update functionality - *Akasurde*~~ - [here](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker#missing-idempotency)
 
 ## Roadmap
 
