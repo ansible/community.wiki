@@ -20,7 +20,9 @@
 | vmware_dvswitch | Update dvswitch | Yes | 
 | vmware_dvs_portgroup | Update dvs_portgroup | Yes |
 
-## Missing integration tests - Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
+## Missing integration tests 
+
+Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 
 | Module name   | Test status | Contributor Needed | 
 | ------------- | -------------  | -------------  |
