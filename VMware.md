@@ -11,6 +11,7 @@ This wiki consists of:
 - [[a progress tracker|VMWare: progress tracker]]
 - [[Issue Tracker|VMware: Issue Tracker]]
 - [[Testing efforts|VMware: Testing Efforts]]
-  - [[Installing and configuring govcsim|VMware: govcsim]]
+- [[Installing and configuring govcsim|VMware: govcsim]]
+- [[vsphere_guest deprecation | VMware: vsphere_guest_deprecation]]
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible on VMware !
