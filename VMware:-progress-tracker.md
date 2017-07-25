@@ -20,35 +20,37 @@
 | vmware_dvswitch | Update dvswitch | Yes | 
 | vmware_dvs_portgroup | Update dvs_portgroup | Yes |
 
-## Missing integration tests - Total: 30, In-Progress: 2, Done: 8, Exceptions: 4, Pending - 16
+## Missing integration tests - Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 
- - vca_fw
- - vca_nat
- - vca_vapp
- - ~~vmware_cluster - Done - akasurde - [#26281](https://github.com/ansible/ansible/pull/26281)~~
- - ~~vmware_datacenter - Done - akasurde - [#26133](https://github.com/ansible/ansible/pull/26133)~~
- - vmware_dns_config
- - vmware_dvs_host
- - vmware_dvs_portgroup
- - ~~vmware_dvswitch - Done - akasurde - [#26193](https://github.com/ansible/ansible/pull/26193)~~
- - ~~vmware_guest - Done - jctanner - [#26511](https://github.com/ansible/ansible/pull/26511)~~
- - ~~vmware_guest_facts - Done - akasurde - [#26873](https://github.com/ansible/ansible/pull/26873)~~
- - ~~vmware_guest_find - Done - jctanner - [#24260](https://github.com/ansible/ansible/pull/24260)~~
- - vmware_guest_snapshot
- - vmware_host - In Progress - akasurde - [#26326](https://github.com/ansible/ansible/pull/26326)
- - vmware_local_user_manager - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
- - vmware_maintenancemode - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
- - vmware_migrate_vmk
- - vmware_portgroup - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
- - vmware_resource_pool - In Progress - akasurde - [#26859](https://github.com/ansible/ansible/pull/26859)
- - vmware_target_canonical_facts
- - ~~vmware_vm_facts - - Done - akasurde - [#26342](https://github.com/ansible/ansible/pull/26342)~~
- - vmware_vm_shell
- - vmware_vm_vss_dvs_migrate
- - vmware_vmkernel - Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
- - vmware_vmkernel_ip_config
- - vmware_vmotion
- - vmware_vsan_cluster
- - ~~vmware_vswitch - Done - akasurde - [#26076](https://github.com/ansible/ansible/pull/26076)~~
- - vsphere_copy
- - vsphere_guest
+| Module name   | Test status | Contributor Needed | 
+| ------------- | -------------  | -------------  |
+| vca_fw | Missing | Yes |
+| vca_nat | Missing | Yes |
+| vca_vapp | Missing | Yes |
+| vmware_dns_config | Missing | Yes |  
+| vmware_dvs_host | Missing | Yes |
+| vmware_dvs_portgroup | Missing | Yes |
+| vmware_guest_snapshot | Missing | Yes |
+| vmware_migrate_vmk | Missing | Yes |
+| vmware_target_canonical_facts | Missing | Yes |
+| vmware_vm_shell | Missing | Yes |
+| vmware_vm_vss_dvs_migrate | Missing | Yes |
+| vmware_vmkernel_ip_config | Missing | Yes |
+| vmware_vmotion | Missing | Yes |
+| vmware_vsan_cluster | Missing | Yes |
+| vsphere_copy | Missing | Yes |
+| vsphere_guest | Missing | Yes |
+| vmware_cluster | Done - akasurde | [#26281](https://github.com/ansible/ansible/pull/26281) |
+| vmware_datacenter | Done - akasurde | [#26133](https://github.com/ansible/ansible/pull/26133) | 
+| vmware_dvswitch | Done - akasurde | [#26193](https://github.com/ansible/ansible/pull/26193) | 
+| vmware_guest |  Done - jctanner | [#26511](https://github.com/ansible/ansible/pull/26511) |
+| vmware_guest_facts | Done - akasurde | [#26873](https://github.com/ansible/ansible/pull/26873) | 
+| vmware_guest_find | Done - jctanner | [#24260](https://github.com/ansible/ansible/pull/24260)| 
+| vmware_vswitch | Done - akasurde | [#26076](https://github.com/ansible/ansible/pull/26076) |
+| vmware_vm_facts | Done - akasurde | [#26342](https://github.com/ansible/ansible/pull/26342) |
+| vmware_host | Done - akasurde, dag | [#26326](https://github.com/ansible/ansible/pull/26326) |
+| vmware_resource_pool | In Progress - akasurde | [#26859](https://github.com/ansible/ansible/pull/26859) | 
+| vmware_local_user_manager | Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim) | issue against vcsim | 
+| vmware_maintenancemode | Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim) | issue against vcsim | 
+| vmware_portgroup | Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim) | issue against vcsim |
+| vmware_vmkernel | Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim) | issue against vcsim |
