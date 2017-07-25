@@ -19,7 +19,7 @@
   [#25144](https://github.com/ansible/ansible/issues/25144)
   [#26326](https://github.com/ansible/ansible/issues/26326)~~
 - Expand goal in VMware wiki for goals - *Akasurde*
-- Add a tracker page for work in progress - *Akasurde*
+- ~~Add a tracker page for work in progress - *Akasurde*~~ - [here](https://github.com/ansible/community/wiki/VMware%3A-Issue-Tracker)
 - Add sample testcase for VMware module in wiki - *Akasurde*
 - ~~Create a page for vsphere_guest deprecation - *Akasurde*~~ - [here](https://github.com/ansible/community/wiki/VMware:-vsphere_guest_deprecation)
 - List of missing things in vmware_guest and vsphere_guest in wiki page - *DMarby*
