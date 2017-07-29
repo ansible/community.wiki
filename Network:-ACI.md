@@ -1,6 +1,6 @@
 ## Community
-- Dag Wieers (@dagwieers)
-- Swetha Chunduri (@schunduri)
+- [[Dag Wieers|https://github.com/dagwieers]] (@dagwieers)
+- [[Swetha Chunduri|https://github.com/schunduri]] (@schunduri)
 
 ## TODO
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(dagwieers)*
