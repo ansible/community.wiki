@@ -8,6 +8,7 @@
 - ~Create ACI module_utils library *(dagwieers)*
   [#27070](https://github.com/ansible/ansible/pull/27070)~
   - ~Make ACI modules idempotent *(dagwieers)*~
+  - ~Make ACI modules declarative *(dagwieers)*~ 
   - ~Add diff-mode support *(dagwieers)*~
 - ~Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
   [#26836](https://github.com/ansible/ansible/pull/26836)~
