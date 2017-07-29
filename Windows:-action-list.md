@@ -46,8 +46,6 @@
 - Add Windows 2016 (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
-- Restructure Windows documentation, start with demo structure -- *dagwieers*
-  [docs](https://github.com/ansible/community/wiki/Windows:-documentation#reorganize-windows-docs)
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
 - Improve the speed of win_copy for multiple files -- *nitzmahone*
 - Document the old/new syntax for specifying a path (with backslashes) -- *dagwieers*
@@ -76,6 +74,8 @@
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-313718853)
 - Fix win_chocolatey tests to be robust to flaky network conditions (S3 Nuget for packages, active mirror deploy script/bits?) --
   [discussion](https://github.com/ansible/ansible/pull/26523#issuecomment-314874892)
+- Restructure Windows documentation, start with demo structure
+  [docs](https://github.com/ansible/community/wiki/Windows:-documentation#reorganize-windows-docs)
 
 ## Roadmaps
 
