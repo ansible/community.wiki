@@ -17,7 +17,7 @@
   - Modules to manage users and certificates
   - Parameters for authentication using certificates
 - Integrate ACI Simulator into Shippable
-- Add proper integration tests for ACI modules
+- Add proper integration tests for ACI modules (requires ACI Simulator)
 - Check-mode support
   - Proper check-mode support will be hard, if not impossible to get
   - *May depend on the ACI module, so we could look into basic support for simple use-cases*
