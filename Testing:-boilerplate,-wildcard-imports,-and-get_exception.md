@@ -1,0 +1,58 @@
+We're working on enabling two new tests for ansible and upping the coverage on a third to 100%.  In order to get there, we have to make many files pass the tests first.  This page tracks the progress towards the tests passing.  We're using it to coordinate effort so that we don't duplicate effort.
+
+## The files needing changing
+
+Ordered by approximate work, lowest to highest
+
+<b>Key:</b>
+* [*]: import * fixes
+* [!]: many get_exception fixes
+* [i]: a few get_exception fixes
+* everything listed needs boilerplate added
+
+**Priorities:** import*, get_exception, then boilerplate-only
+
+* database/proxysql [!]
+* network/ios
+* network/eos [i]
+* network/netvisor
+* network/aos [!]
+* network/vyos [i]
+* identity [!]
+* network/lenovo
+* network/panos [!]
+* network/junos [i]
+* files [!]
+* network/avi
+* network/f5 [*][i]
+* monitoring [*][!]
+* packaging/os [*][i]
+* cloud/cloudstack [*]
+* cloud/openstack [*]
+* contrib   [Not a priority: these will transition to inventory plugins over time]
+* cloud/ovirt
+* network/cloudengine [i]
+* network/nxos [*][i]
+* cloud/amazon [*]
+* module_utils [*][!]
+
+## What work needs doing
+
+### boilerplate
+
+We have an existing boilerplate test that makes sure we have ```from __future__ import absolute_import, division, print_function``` are in every file.  These help with python3 compatibility.  This test did not include modules and module_utils due to most futures needing python-2.6 or greater.  Now that we've dropped compat for 2.4 and 2.5, we want to change the modules and module_utils and enable the boilerplate for them.
+
+### wildcard imports
+
+Wildcard imports like ```from ansible.module_utils.basic import *``` are bad style and cause problems for many static analysis tools.  To take full advantage of pylint, we want to remove wildcard imports from all files.  Due to limitations in our pylint test suite, we have to port all files to not use wildcard imports before we can enable this test.
+
+### remove get_exception
+
+get_exception is a compatibility function we maintain for compatibility with python-2.4 and python-2.5.  Since we now require python-2.6 and above, we want to get rid of get_exception() usage so that we can deprecate the function.
+
+## How to do the work
+
+* 27 minute asciicast that goes through the process of porting a module: https://asciinema.org/a/131481
+* Notes from the tutorial: https://toshio.fedorapeople.org/ansible/cleanup-wildcard.txt
+
+Ask abadger1999 for more information on irc.freenode.net (#ansible-devel is a good channel to ask him)
