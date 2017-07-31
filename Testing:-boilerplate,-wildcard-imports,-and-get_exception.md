@@ -2,6 +2,8 @@ We're working on enabling two new tests for ansible and upping the coverage on a
 
 ## The files needing changing
 
+When you take one of these, please put your github and irc nick by the directory that you're working on so other people know to coordinate with you if they're going to work on one.  You can also talk to abadger1999 on irc.freenode.net.
+
 Ordered by approximate work, lowest to highest
 
 <b>Key:</b>
