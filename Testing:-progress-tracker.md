@@ -85,3 +85,9 @@ Note that `module_utils` source code is BSD licensed and `ansible.utils.hashing.
 - ~~Main pages done~~
 - Codecover detail
 ~ Quickstart page
+
+## Testing: boilerplate, wildcard imports, and get_exception
+
+Tracking three cleanups to the code here: https://github.com/ansible/community/wiki/Testing:-boilerplate,-wildcard-imports,-and-get_exception
+
+Once clean we'll be able to enable test coverage for all three of them.
