@@ -58,3 +58,7 @@ get_exception is a compatibility function we maintain for compatibility with pyt
 * Notes from the tutorial: https://toshio.fedorapeople.org/ansible/cleanup-wildcard.txt
 
 Ask abadger1999 for more information on irc.freenode.net (#ansible-devel is a good channel to ask him)
+
+## Currently in progress
+
+* @robinro: packaging/os
