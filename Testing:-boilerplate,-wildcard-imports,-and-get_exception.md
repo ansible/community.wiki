@@ -14,29 +14,29 @@ Ordered by approximate work, lowest to highest
 
 **Priorities:** import*, get_exception, then boilerplate-only
 
-* database/proxysql [!]
-* network/ios
-* network/eos [i]
-* network/netvisor
-* network/aos [!]
-* network/vyos [i]
-* identity [!]
-* network/lenovo
-* network/panos [!]
-* network/junos [i]
-* files [!]
-* network/avi
-* network/f5 [*][i]
-* monitoring [*][!]
+* database/proxysql [!][b]
+* network/ios [b]
+* network/eos [i][b]
+* network/netvisor [b]
+* network/aos [!][b]
+* network/vyos [i][b]
+* identity [!][b]
+* network/lenovo [b]
+* network/panos [!][b]
+* network/junos [i][b]
+* files [!][b]
+* network/avi [b]
+* network/f5 [*][i][b]
+* monitoring [*][!][b]
 * packaging/os [*][i]
-* cloud/cloudstack [*]
-* cloud/openstack [*]
+* cloud/cloudstack [*][b]
+* cloud/openstack [*][b]
 * contrib   [Not a priority: these will transition to inventory plugins over time]
-* cloud/ovirt
-* network/cloudengine [i]
-* network/nxos [*][i]
-* cloud/amazon [*]
-* module_utils [*][!]
+* cloud/ovirt [b]
+* network/cloudengine [i][b]
+* network/nxos [*][i][b]
+* cloud/amazon [*][b]
+* module_utils [*][!][b]
 
 ## What work needs doing
 
