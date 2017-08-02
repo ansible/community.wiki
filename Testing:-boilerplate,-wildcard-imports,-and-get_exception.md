@@ -10,7 +10,7 @@ Ordered by approximate work, lowest to highest
 * [*]: import * fixes
 * [!]: many get_exception fixes
 * [i]: a few get_exception fixes
-* everything listed needs boilerplate added
+* [b]: Needs to have the boilerplate added and GPL header changed
 
 **Priorities:** import*, get_exception, then boilerplate-only
 
@@ -43,6 +43,8 @@ Ordered by approximate work, lowest to highest
 ### boilerplate
 
 We have an existing boilerplate test that makes sure we have ```from __future__ import absolute_import, division, print_function``` are in every file.  These help with python3 compatibility.  This test did not include modules and module_utils due to most futures needing python-2.6 or greater.  Now that we've dropped compat for 2.4 and 2.5, we want to change the modules and module_utils and enable the boilerplate for them.
+
+We're also changing the GPL header from the verbose, multiline format to a one0line format as part of this.  Although this is optional in the guidelines, it makes a lot of sense for modules and module_utils as it reduces that size of files that have to be shipped across the network to the managed hosts.
 
 ### wildcard imports
 
