@@ -35,8 +35,14 @@ Ordered by approximate work, lowest to highest
 * cloud/ovirt [b]
 * network/cloudengine [i][b]
 * network/nxos [*][i][b]
-* cloud/amazon [*][b]
+* cloud/amazon [*][b] 
 * module_utils [*][!][b]
+
+### Currently in progress
+
+* packaging/os: @robinro
+* cloud/amazon/cloudformation.py: @akasurde  [PR just for cloudformation](https://github.com/ansible/ansible/pull/27629)
+* identity: @akasurde  [PR for all of identity](https://github.com/ansible/ansible/pull/27625)
 
 ## What work needs doing
 
@@ -60,7 +66,3 @@ get_exception is a compatibility function we maintain for compatibility with pyt
 * Notes from the tutorial: https://toshio.fedorapeople.org/ansible/cleanup-wildcard.txt
 
 Ask abadger1999 for more information on irc.freenode.net (#ansible-devel is a good channel to ask him)
-
-## Currently in progress
-
-* @robinro: packaging/os
