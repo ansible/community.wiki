@@ -66,3 +66,11 @@ get_exception is a compatibility function we maintain for compatibility with pyt
 * Notes from the tutorial: https://toshio.fedorapeople.org/ansible/cleanup-wildcard.txt
 
 Ask abadger1999 for more information on irc.freenode.net (#ansible-devel is a good channel to ask him)
+
+## Addendum
+
+**Some things have changed since the ascii-cast  Read here for updates**
+### 2017-08-02
+* Addition to the boilerplate changes:  If there's no existing copyright header, add 
+`# Copyright: Ansible Project`
+* Use this page to track work and have latest updates to how we're working on these problems.
