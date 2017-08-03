@@ -48,13 +48,19 @@ We have an existing boilerplate test that makes sure we have ```from __future__ 
 
 We're also changing the GPL header from the verbose, multiline format to a one0line format as part of this.  Although this is optional in the guidelines, it makes a lot of sense for modules and module_utils as it reduces that size of files that have to be shipped across the network to the managed hosts.
 
+The test for this lives in test/sanity/code-smell/boilerplate.sh
+
 ### wildcard imports
 
 Wildcard imports like ```from ansible.module_utils.basic import *``` are bad style and cause problems for many static analysis tools.  To take full advantage of pylint, we want to remove wildcard imports from all files.  Due to limitations in our pylint test suite, we have to port all files to not use wildcard imports before we can enable this test.
 
+The test for this lives in test/sanity/code-smell/no-wildcard-import.sh
+
 ### remove get_exception
 
 get_exception is a compatibility function we maintain for compatibility with python-2.4 and python-2.5.  Since we now require python-2.6 and above, we want to get rid of get_exception() usage so that we can deprecate the function.
+
+The test for this lives in test/sanity/code-smell/no-get-exception.sh
 
 ## How to do the work
 
@@ -66,6 +72,10 @@ Ask abadger1999 for more information on irc.freenode.net (#ansible-devel is a go
 ## Addendum
 
 **Some things have changed since the ascii-cast  Read here for updates**
+
+### 2017-08-03
+* There are now three test scripts, one for each of the cleanups.  Remove ported modules from all three.
+
 ### 2017-08-02
 * Addition to the boilerplate changes:  If there's no existing copyright header, add 
 `# Copyright: Ansible Project`
