@@ -14,17 +14,15 @@ Ordered by approximate work, lowest to highest
 
 **Priorities:** import*, get_exception, then boilerplate-only
 
-* database/proxysql [!][b]
 * network/ios [b]
 * network/eos [i][b]
 * network/netvisor [b]
 * network/aos [!][b]
 * network/vyos [i][b]
-* identity [!][b]
 * network/lenovo [b]
 * network/panos [!][b]
 * network/junos [i][b]
-* files [!][b]
+* files [i]
 * network/avi [b]
 * network/f5 [*][i][b]
 * monitoring [*][!][b]
@@ -41,8 +39,6 @@ Ordered by approximate work, lowest to highest
 ### Currently in progress
 
 * packaging/os: @robinro
-* cloud/amazon/cloudformation.py: @akasurde  [PR just for cloudformation](https://github.com/ansible/ansible/pull/27629)
-* identity: @akasurde  [PR for all of identity](https://github.com/ansible/ansible/pull/27625)
 
 ## What work needs doing
 
