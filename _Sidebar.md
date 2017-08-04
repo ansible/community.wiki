@@ -1,13 +1,13 @@
 **[[Home|]]**
 - **[[AWS]]**
 - **[[CloudStack|]]**
-- **[[Community|]]**
+- **[[Community|]]:**
   [[Ambassadors|Community: Ambassadors]]
-- **[[JBoss|]]**
+- **[[JBoss|]]:**
   [[Background|JBoss: Background]],
   [[Roadmap|JBoss: Roadmap]],
   [[Planning|JBoss: Planning]]
-- **[[Network|]]**
+- **[[Network|]]:**
   [[ACI|Network: ACI]]
 - **[[News|]]**
 - **[[Testing|]]:**
