@@ -24,6 +24,8 @@
     [#14387 (comment)](https://github.com/ansible/ansible/issues/14387#issuecomment-271366101)~
     - There is a win_certificate module for doing exactly this: [#25837](https://github.com/ansible/ansible/pull/25837) *(dagwieers)*
   - I guess making into a galaxy role is always an option but might be overkill for simple 1-liners like the above.
+  - Add the following advice on *Ansible service accounts*
+    [#25298 (comment)](https://github.com/ansible/ansible/issues/25298#issuecomment-319690993)
 
 - Decent Examples for Windows Usage on Document Page, when i started with Ansible(working in mostly windows company) we where pretty much building always our on module stuff because the aviable Galaxyroles and Modules are not feature complete or extreme buggy.
   - Would help if someone will tell me where to put, we are in the same situation that most stuff avil not realy works for us, and we building custom roles and so on *(daBondi)*
