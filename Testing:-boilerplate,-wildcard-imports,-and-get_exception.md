@@ -22,7 +22,6 @@ Ordered by approximate work, lowest to highest
 * network/lenovo [b]
 * network/panos [!][b]
 * network/junos [i][b]
-* files [i]
 * network/avi [b]
 * network/f5 [*][i][b]
 * monitoring [*][!][b]
