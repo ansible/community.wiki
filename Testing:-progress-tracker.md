@@ -33,8 +33,8 @@ Generated using:
 
 - files/acl
 - utilities/logic/async_status
-- packaging/os/rhn_channel
-- packaging/os/rhn_register: [#26878](https://github.com/ansible/ansible/pull/26878) adds unit tests
+- packaging/os/rhn_channel: [#26841](https://github.com/ansible/ansible/pull/26841) add unit tests (not merged)
+- packaging/os/rhn_register: [#26878](https://github.com/ansible/ansible/pull/26878) adds unit tests (merged)
 - packaging/os/rpm_key
 - system/iptables
 - system/seboolean
