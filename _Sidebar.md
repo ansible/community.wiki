@@ -18,6 +18,7 @@
   [[Ideas|VMware: community plan]],
   [[Plan|VMware: action list]],
   [[Progress|VMware: progress tracker]],
+  [[Sprints|VMware: sprints]],
   [[Testing|VMware: testing efforts]]
 - **[[Windows|]]:**
   [[Docs|Windows: documentation]],
