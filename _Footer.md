@@ -1,1 +1,1 @@
-*This Wiki is for collaboration and reporting, not documentation.*
+*This Wiki is for collaboration and reporting, not as documentation.*
