@@ -8,7 +8,7 @@ More information about Sprints is available from: https://github.com/ansible/com
 ## Location
 On the #ansible-vmware IRC channel, but we plan to use BlueJeans !
 ## Scope
-- Review easy-to-test issues ([open VMware bugs](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report))
+- Review [open VMware bugs](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report)
   - **[vmware_guest](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report+vmware_guest) -- 29**
   - **[vsphere_guest](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report+vsphere_guest) -- 9**
   - **[vmware_guest_snapshot](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report+vmware_guest_snapshot) -- 3**
