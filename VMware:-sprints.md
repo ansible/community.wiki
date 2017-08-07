@@ -1,7 +1,7 @@
 More information about Sprints is available from: https://github.com/ansible/community/tree/master/SPRINTS.md
 
 # Sprint 1
-**TBA -- 2017-07-XX 19:00 UTC**
+**TBA -- 2017-08-XX 19:00 UTC**
 ## Collaborators
 - Abhijeet Kasurde (akasurde)
 - Dag Wieers (@dagwieers)
