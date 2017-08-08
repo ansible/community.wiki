@@ -12,7 +12,6 @@ This wiki consists of:
 - [[Issue Tracker|VMware: Issue Tracker]]
 - [[Testing efforts|VMware: Testing Efforts]]
 - [[Installing and configuring govcsim|VMware: govcsim]]
-- [[vsphere_guest deprecation | VMware: vsphere_guest_deprecation]]
 - [[How to write a sample testcase for an Ansible module for VMware| VMware: sample_testcase_playbook]]
 - [[FAQs| VMware: faqs]]
 
