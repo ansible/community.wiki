@@ -10,6 +10,7 @@
 | vcenter_license| [#25143](https://github.com/ansible/ansible/pull/25143) | |
 | vmware_cfg_backups| [#21070](https://github.com/ansible/ansible/pull/21070) | |
 | vmware_add_nic |  [#19394](https://github.com/ansible/ansible/pull/19394) | |
+| vmware_guest_tools_wait | [#27236](https://github.com/ansible/ansible/pull/27236) | |
 
 ## Missing idempotency
 
