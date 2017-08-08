@@ -22,7 +22,7 @@
     [#27738](https://github.com/ansible/ansible/pull/27738)~
 - Check-mode support and improved idempotency -- *(jmcgill)*
 - Dynamically construct payload (to avoid null-values) -- *(jmcgill)*
-- Add proper integration tests for ACI modules (requires ACI Simulator)
+- Add proper integration tests for ACI modules
 - Integrate ACI Simulator into Shippable
 
 ## Ideas
