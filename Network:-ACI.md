@@ -1,7 +1,7 @@
 ## Community
 - [[Dag Wieers|https://github.com/dagwieers]] (@dagwieers)
 - [[Swetha Chunduri|https://github.com/schunduri]] (@schunduri)
-- [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill)
+- [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill298)
 
 ## Action plan
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(dagwieers)*
