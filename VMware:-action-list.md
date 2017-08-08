@@ -25,7 +25,7 @@
 - ~List of missing things in vmware_guest and vsphere_guest in wiki page - *DMarby*~
 - ~~Add page for missing update functionality - *Akasurde*~~ - [here](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker#missing-idempotency)
 - Migrate or close [open ansible-module-core issues](https://github.com/ansible/ansible-modules-core/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*
-- Migrate or close [open ansible-modules-extras issues](https://github.com/ansible/ansible-modules-extras/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*
+- ~Migrate or close [open ansible-modules-extras issues](https://github.com/ansible/ansible-modules-extras/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*~
 - Rename module vsphere_copy to vcenter_copy, refactor -- *dagwieers*
 
 ## Roadmap
