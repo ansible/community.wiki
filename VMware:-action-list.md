@@ -11,8 +11,8 @@
 
 ## Individual actions
 
-- Implement vcenter_license to manage licenses on vCenter -- *dagwieers*
-  [#25143](https://github.com/ansible/ansible/pull/25143)
+- ~Implement vcenter_license to manage licenses on vCenter -- *dagwieers*
+  [#25143](https://github.com/ansible/ansible/pull/25143)~
 - Implement vcenter_folder to manage folders on vCenter -- *dagwieers*
   [#20291](https://github.com/ansible/ansible/issues/27005)
 - ~~Merge existing vmware_host PRs -- *dagwieers*
@@ -24,6 +24,8 @@
 - ~~Create a page for vsphere_guest deprecation - *Akasurde*~~ - [here](https://github.com/ansible/community/wiki/VMware:-vsphere_guest_deprecation)
 - List of missing things in vmware_guest and vsphere_guest in wiki page - *DMarby*
 - ~~Add page for missing update functionality - *Akasurde*~~ - [here](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker#missing-idempotency)
+- Migrate or close [open ansible-module-core issues](https://github.com/ansible/ansible-modules-core/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*
+- Migrate or close [open ansible-modules-extras issues](https://github.com/ansible/ansible-modules-extras/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*
 
 ## Roadmap
 
