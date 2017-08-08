@@ -21,8 +21,8 @@
   - Modules to manage users and certificates
   - ~Parameters for authentication using certificates -- *(dagwieers)*
     [#27738](https://github.com/ansible/ansible/pull/27738)~
-- Check-mode support and improved idempotency -- *(jmcgill)*
-- Dynamically construct payload (to avoid null-values) -- *(jmcgill)*
+- Check-mode support and improved idempotency -- *(jmcgill298)*
+- Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*
 - Add proper integration tests for ACI modules
 - Integrate ACI Simulator into Shippable
 
