@@ -60,4 +60,4 @@ Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 
 ## Deprecating vsphere_guest (in favor of vmware_guest)
 Missing functionality in vmware_guest:
-- CD ROM support - [#21112](https://github.com/ansible/ansible/pull/21112)
+- CD ROM support - [#21112](https://github.com/ansible/ansible/issues/21112)
