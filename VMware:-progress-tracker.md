@@ -52,7 +52,8 @@ Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 | vmware_vm_facts | Done - akasurde | [#26342](https://github.com/ansible/ansible/pull/26342) |
 | vmware_host | Done - akasurde, dag | [#26326](https://github.com/ansible/ansible/pull/26326) |
 | vmware_resource_pool | In Progress - akasurde | [#26859](https://github.com/ansible/ansible/pull/26859) | 
-| vmware_local_user_manager | Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim) | issue against vcsim | 
-| vmware_maintenancemode | Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim) | issue against vcsim | 
-| vmware_portgroup | Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim) | issue against vcsim |
-| vmware_vmkernel | Exception from vcsim - [see Limitations of vcsim](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim) | issue against vcsim |
+| vcenter_license | VCSIM: LicenseManager:LicenseManager does not implement: AddLicense | issue against vcsim | 
+| vmware_local_user_manager | VCSIM: managed object not found: UserDirectory:UserDirectory | issue against vcsim | 
+| vmware_maintenancemode | VCSIM: HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task | issue against vcsim | 
+| vmware_portgroup | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | issue against vcsim |
+| vmware_vmkernel | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | issue against vcsim |
