@@ -57,3 +57,7 @@ Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 | vmware_maintenancemode | VCSIM: HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task | issue against vcsim | 
 | vmware_portgroup | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | issue against vcsim |
 | vmware_vmkernel | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | issue against vcsim |
+
+## Deprecating vsphere_guest (in favor of vmware_guest)
+Missing functionality in vmware_guest:
+- CD ROM support - [#21112](https://github.com/ansible/ansible/pull/21112)
