@@ -58,6 +58,6 @@ Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 | vmware_portgroup | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | issue against vcsim |
 | vmware_vmkernel | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | issue against vcsim |
 
-## Deprecating vsphere_guest (in favor of vmware_guest)
-Missing functionality in vmware_guest:
+## Deprecating vsphere_guest
+The plan is to deprecate vsphere_guest (using pySphere) in favor of vmware_guest (using pyvmomi). But currently the following functionality is missing in vmware_guest:
 - CD ROM support - [#21112](https://github.com/ansible/ansible/issues/21112)
