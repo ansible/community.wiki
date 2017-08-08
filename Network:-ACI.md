@@ -20,11 +20,10 @@
   - Modules to manage users and certificates
   - ~Parameters for authentication using certificates -- *(dagwieers)*
     [#27738](https://github.com/ansible/ansible/pull/27738)~
-- Integrate ACI Simulator into Shippable
+- Check-mode support and improved idempotency -- *(jmcgill)*
+- Dynamically construct payload (to avoid null-values) -- *(jmcgill)*
 - Add proper integration tests for ACI modules (requires ACI Simulator)
-- Check-mode support
-  - Proper check-mode support will be hard, if not impossible to get
-  - *May depend on the ACI module, so we could look into basic support for simple use-cases*
+- Integrate ACI Simulator into Shippable
 
 ## Ideas
 - Look into ACI notification handlers
