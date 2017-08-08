@@ -15,4 +15,5 @@ This wiki consists of:
 - [[vsphere_guest deprecation | VMware: vsphere_guest_deprecation]]
 - [[How to write a sample testcase for an Ansible module for VMware| VMware: sample_testcase_playbook]]
 - [[FAQs| VMware: faqs]]
+
 Feel free to discuss anything you like and dive into the wonderful world of Ansible on VMware !
