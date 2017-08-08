@@ -32,3 +32,4 @@
 - What is needed for ACI support in Tower ?
 - Add support for ports other than 80 and 443
 - Add support for provider
+- Add facts module
