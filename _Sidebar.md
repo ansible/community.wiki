@@ -1,5 +1,6 @@
 **[[Home|]]**
-**[Module communities|]]**
+
+---
 - **[[AWS]]**
 - **[[CloudStack|]]**
 - **[[Community|]]:**
@@ -27,3 +28,6 @@
   [[Plan|Windows: action list]],
   [[Progress|Windows: progress tracker]],
   [[Sprints|Windows: sprints]]
+---
+
+**[[Module communities|]]**
