@@ -1,8 +1,16 @@
-*This is the xml module community page. This space is to collaborate on the xml module in Ansible.*
+***This is the xml module community page**. This space is to collaborate on the xml module in Ansible.*
+
+The original repository for this module was located at: https://github.com/cmprescott/ansible-xml
 
 ## Collaborators
 - Dag Wieers (@dagwieers)
 
-## Plan
-- Add diff support
-- Add backup support
+## TODO
+- Close all open issues on original repository -- [[open issues|https://github.com/cmprescott/ansible-xml/issues]]
+- Add diff support -- [[#27952|https://github.com/ansible/ansible/issues/27952]]
+- Add backup support -- [[#27949|https://github.com/ansible/ansible/issues/27949]]
+- Document reading attribute value in Ansible [[27951|https://github.com/ansible/ansible/issues/27951]]
+
+## Action plan
+- Add examples using namespaces to module document -- *(@sm4rk0)*
+  [[cmprescott/ansible-xml#118 (comment)|https://github.com/cmprescott/ansible-xml/issues/118#issuecomment-321301357]]
