@@ -5,7 +5,7 @@ The original repository for this module was located at: https://github.com/cmpre
 
 ## Action plan
 - Add examples using namespaces to module document -- *(@sm4rk0)*
-  [[cmprescott/ansible-xml#118 (comment)|https://github.com/cmprescott/ansible-xml/issues/118#issuecomment-321301357]]
+  [[ansible-xml#118 (comment)|https://github.com/cmprescott/ansible-xml/issues/118#issuecomment-321301357]]
 
 ## TODO
 - Close all open issues on original repository --
