@@ -1,6 +1,6 @@
 Welcome to the community wiki!
 
-## Working Groups
+## Working groups
 - [[AWS|]]
 - [[CloudStack]]
 - [[Community|]]
@@ -10,3 +10,6 @@ Welcome to the community wiki!
 - [[Testing|]]
 - [[VMware|]]
 - [[Windows|]]
+
+## Module communities
+- [[xml|Module: xml]]
