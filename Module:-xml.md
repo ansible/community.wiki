@@ -23,7 +23,7 @@
   [[#27951|https://github.com/ansible/ansible/issues/27951]]
 
 ## Notes/Caveats
-- lxml >= 2.3.0 is required but CentOS 6.x has 2.2.3. Workaround: install pip, libxml2-devel and libxslt-devel (using yum) and then sudo pip install lxml (gets you v3.8.0 at the moment - August 2017.) References: [cmprescott/ansible-xml#114](https://github.com/cmprescott/ansible-xml/issues/114), [cmprescott/ansible-xml#115](https://github.com/cmprescott/ansible-xml/issues/115)
+- lxml >= 2.3.0 is required but CentOS 6.x has 2.2.3. Workaround: install pip, libxml2-devel and libxslt-devel (using yum) and then `sudo pip install lxml` (gets you v3.8.0 at the moment - August 2017.) References: [cmprescott/ansible-xml#114](https://github.com/cmprescott/ansible-xml/issues/114), [cmprescott/ansible-xml#115](https://github.com/cmprescott/ansible-xml/issues/115)
 - White spaces between tags will break `pretty_print` and that's a feature of lxml. Reference: [cmprescott/ansible-xml#84](https://github.com/cmprescott/ansible-xml/issues/84)
 
 The original repository for this module was located at: https://github.com/cmprescott/ansible-xml
