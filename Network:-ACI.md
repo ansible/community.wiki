@@ -47,7 +47,6 @@
 - aci_epg.py
 - aci_contract_subjects.py
 - aci_filter_entry.py
-
 - aci_aep.py -- [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - aci_action_rule_profile.py
 - aci_dhcp_association.py
