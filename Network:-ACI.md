@@ -37,17 +37,17 @@
 
 ## Progress
 - ~aci_rest.py -- @dagwieers~
-- aci_fabric_inventory.py
+- aci_fabric_inventory.py -- *Special case*
 - aci_tenant.py -- ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-- aci_context.py
-- aci_bridge_domain.py
-- aci_anp.py -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
-- aci_filter.py
-- aci_contract.py
-- aci_epg.py
-- aci_contract_subjects.py
-- aci_filter_entry.py
-- aci_aep.py -- [[#27987|https://github.com/ansible/ansible/pull/27987]]
+- aci_context.py -- @jmcgill
+- aci_bridge_domain.py -- @jmcgill *Special case*
+- aci_anp.py -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
+- aci_filter.py -- @dagwieers
+- aci_contract.py -- @dagwieers
+- aci_epg.py -- *Special case*
+- aci_contract_subjects.py -- @schunduri
+- aci_filter_entry.py -- @jmcgill
+- aci_aep.py -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - aci_action_rule_profile.py
 - aci_dhcp_association.py
 - aci_epg_domain_binding.py
