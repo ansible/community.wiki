@@ -7,6 +7,7 @@
 - Dag Wieers (@dagwieers)
 
 ## Action plan
+- ~Upstream xml module to ship with Ansible v2.4 -- *(@dagwieers)*~
 - Add examples using namespaces to module document -- *(@sm4rk0)*
   [[ansible-xml#118 (comment)|https://github.com/cmprescott/ansible-xml/issues/118#issuecomment-321301357]]
 
