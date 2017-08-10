@@ -5,6 +5,7 @@
 
 ## Contact
 - Dag Wieers (@dagwieers)
+- Marko Stanković (@sm4rk0)
 
 ## Action plan
 - ~Upstream xml module to ship with Ansible v2.4 -- *(@dagwieers)*~
