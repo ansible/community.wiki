@@ -37,22 +37,22 @@
 
 ## Progress
 - ~aci_rest.py -- @dagwieers~
+- aci_fabric_inventory.py
 - aci_tenant.py -- ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+- aci_context.py
+- aci_bridge_domain.py
 - aci_anp.py -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
+- aci_filter.py
+- aci_contract.py
+- aci_epg.py
+- aci_contract_subjects.py
+- aci_filter_entry.py
 - aci_aep.py -- [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - aci_action_rule_profile.py
-- aci_bridge_domain.py
-- aci_context.py
-- aci_contract.py
-- aci_contract_subjects.py
 - aci_dhcp_association.py
-- aci_epg.py
 - aci_epg_domain_binding.py
 - aci_epr.py
-- aci_fabric_inventory.py
 - aci_fiber_channel_policy
-- aci_filter.py
-- aci_filter_entry.py
 - aci_l2_interface_policy.py
 - aci_l3Out.py
 - aci_lldp_interface_policy.py
