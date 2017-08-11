@@ -39,12 +39,12 @@
 
 ## Progress
 ### Done
-- ~aci_rest -- @dagwieers~
+- aci_rest -- @dagwieers
 
 ### Needs integration tests
-- ~aci_tenant -- @jmcgill~ ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-- ~aci_context -- @jmcgill~
-- ~aci_filter -- @dagwieers~
+- aci_tenant -- @jmcgill ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+- aci_context -- @jmcgill
+- aci_filter -- @dagwieers
 
 ### Needs review
 - aci_anp -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
