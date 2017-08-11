@@ -64,7 +64,7 @@
 - aci_contract_subjects -- @schunduri
 - aci_filter_entry -- @jmcgill
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
-- aci_action_rule_profile
+- aci_action_rule_profile -- @dagwieers
 - aci_dhcp_association
 - aci_epg_domain_binding
 - aci_l3out
@@ -72,6 +72,6 @@
 - aci_mcp_interface --@schunduri
 - aci_port_channel_interface -- @schunduri
 - aci_port_security -- @schunduri
-- aci_span_dst_group
-- aci_span_src_group
-- aci_taboo_contracts
+- aci_span_dst_group -- @dagwieers
+- aci_span_src_group -- @dagwieers
+- aci_taboo_contracts -- @dagwieers
