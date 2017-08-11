@@ -41,7 +41,7 @@
 - ~aci_rest.py -- @dagwieers~
 - aci_fabric_inventory.py -- *Special case*
 - aci_tenant.py -- ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-- aci_context.py -- @jmcgill
+- ~aci_context.py -- @jmcgill~
 - aci_bridge_domain.py -- @jmcgill *Special case*
 - aci_anp.py -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - aci_filter.py -- @dagwieers
