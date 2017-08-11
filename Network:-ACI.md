@@ -59,7 +59,6 @@
 - aci_action_rule_profile -- @dagwieers
 - aci_taboo_contracts -- @dagwieers
 - aci_span_dst_group -- @dagwieers
-- aci_span_src_group -- @dagwieers
 
 ### To do
 - **aci_fabric_inventory** -- @schunduri **Special case**
@@ -75,3 +74,4 @@
 - aci_mcp_interface --@schunduri
 - aci_port_channel_interface -- @schunduri
 - aci_port_security -- @schunduri
+- aci_span_src_group
