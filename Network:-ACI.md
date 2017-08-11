@@ -47,7 +47,7 @@
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
 - **aci_contract** -- @dagwieers
   [[#28093|https://github.com/ansible/ansible/pull/28093]]
-- aci_fibre_channel_policy -- @dagwieers
+- aci_fc_policy -- @dagwieers
   [[#28095|https://github.com/ansible/ansible/pull/28095]]
 - **aci_filter** -- @dagwieers
   [[#28094|https://github.com/ansible/ansible/pull/28094]]
