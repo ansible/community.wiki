@@ -47,11 +47,11 @@
 - aci_context -- @jmcgill
 - aci_filter -- @dagwieers
 - aci_contract -- @dagwieers
+- aci_fibre_channel_policy -- @dagwieers
 
 ### Needs review
 - aci_anp -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - aci_epr -- @schunduri
-- aci_fiber_channel_policy -- @dagwieers
 - aci_l2_interface_policy -- @dagwieers
 - aci_lldp_interface_policy -- @dagwieers
 - aci_monitoring_policy -- @dagwieers
