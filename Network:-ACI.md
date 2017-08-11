@@ -50,18 +50,18 @@
 - aci_anp -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - aci_contract -- @dagwieers
 - aci_epr -- @schunduri
+- aci_fiber_channel_policy -- @dagwieers
 
 ### To do
-- aci_fabric_inventory -- *Special case* -- @schunduri
-- aci_bridge_domain -- @jmcgill *Special case*
-- aci_epg -- *Special case* -- @schunduri
+- aci_fabric_inventory -- @schunduri **Special case**
+- aci_bridge_domain -- @jmcgill **Special case**
+- aci_epg -- @schunduri **Special case**
 - aci_contract_subjects -- @schunduri
 - aci_filter_entry -- @jmcgill
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - aci_action_rule_profile
 - aci_dhcp_association
 - aci_epg_domain_binding
-- aci_fiber_channel_policy -- @dagwieers
 - aci_l2_interface_policy -- @dagwieers
 - aci_l3out
 - aci_lldp_interface_policy -- @dagwieers
