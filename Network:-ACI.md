@@ -22,6 +22,7 @@
   - ~Parameters for authentication using certificates -- *(dagwieers)*
     [#27738](https://github.com/ansible/ansible/pull/27738)~
 - ~Check-mode support and improved idempotency -- *(jmcgill298)*~
+- ~Add Travis python syntax and PEP8 checks -- *(dagwieers)*~
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
