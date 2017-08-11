@@ -43,7 +43,7 @@
 - **aci_rest** -- @dagwieers
 
 ### Needs integration tests
-- **aci_context** -- @jmcgill
+- **aci_context** -- @jmcgill298
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
 - **aci_contract** -- @dagwieers
   [[#28093|https://github.com/ansible/ansible/pull/28093]]
@@ -51,7 +51,7 @@
   [[#28095|https://github.com/ansible/ansible/pull/28095]]
 - **aci_filter** -- @dagwieers
   [[#28094|https://github.com/ansible/ansible/pull/28094]]
-- **aci_tenant** -- @jmcgill
+- **aci_tenant** -- @jmcgill298
   ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
@@ -68,10 +68,10 @@
 
 ### To do
 - **aci_fabric_inventory** -- @schunduri **Special case**
-- **aci_bridge_domain** -- @jmcgill **Special case**
+- **aci_bridge_domain** -- @jmcgill298 **Special case**
 - **aci_epg** -- @schunduri **Special case**
 - **aci_contract_subjects** -- @schunduri
-- aci_filter_entry -- @jmcgill
+- aci_filter_entry -- @jmcgill298
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - aci_dhcp_association
 - aci_epg_domain_binding
