@@ -40,17 +40,17 @@
 
 ## Progress
 ### Done
-- aci_rest -- @dagwieers
+- **aci_rest** -- @dagwieers
 
 ### Needs integration tests
-- aci_tenant -- @jmcgill ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-- aci_context -- @jmcgill
-- aci_filter -- @dagwieers
-- aci_contract -- @dagwieers
+- **aci_tenant** -- @jmcgill ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+- **aci_context** -- @jmcgill
+- **aci_filter** -- @dagwieers
+- **aci_contract** -- @dagwieers
 - aci_fibre_channel_policy -- @dagwieers
 
 ### Needs review
-- aci_anp -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
+- **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - aci_epr -- @schunduri
 - aci_l2_interface_policy -- @dagwieers
 - aci_lldp_interface_policy -- @dagwieers
@@ -58,10 +58,10 @@
 - aci_route_tag_policy -- @dagwieers
 
 ### To do
-- aci_fabric_inventory -- @schunduri **Special case**
-- aci_bridge_domain -- @jmcgill **Special case**
-- aci_epg -- @schunduri **Special case**
-- aci_contract_subjects -- @schunduri
+- **aci_fabric_inventory** -- @schunduri **Special case**
+- **aci_bridge_domain** -- @jmcgill **Special case**
+- **aci_epg** -- @schunduri **Special case**
+- **aci_contract_subjects** -- @schunduri
 - aci_filter_entry -- @jmcgill
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - aci_action_rule_profile -- @dagwieers
