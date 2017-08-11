@@ -41,10 +41,13 @@
 ## Progress
 ### Done
 - **aci_rest** -- @dagwieers
+- **aci_context** -- @jmcgill
+  [[#28091|https://github.com/ansible/ansible/pull/28091]]
+- **aci_tenant** -- @jmcgill
+  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Needs integration tests
-- **aci_tenant** -- @jmcgill ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-- **aci_context** -- @jmcgill
 - **aci_filter** -- @dagwieers
 - **aci_contract** -- @dagwieers
 - aci_fibre_channel_policy -- @dagwieers
