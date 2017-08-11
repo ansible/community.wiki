@@ -38,14 +38,22 @@
 - Add facts module
 
 ## Progress
+### Done
 - ~aci_rest -- @dagwieers~
-- aci_fabric_inventory -- *Special case* -- @schunduri
+
+### Needs integration tests
 - ~aci_tenant -- @jmcgill~ ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
 - ~aci_context -- @jmcgill~
-- aci_bridge_domain -- @jmcgill *Special case*
-- aci_anp -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - ~aci_filter -- @dagwieers~
+
+### Needs review
+- aci_anp -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - aci_contract -- @dagwieers
+- aci_epr -- @schunduri
+
+### To do
+- aci_fabric_inventory -- *Special case* -- @schunduri
+- aci_bridge_domain -- @jmcgill *Special case*
 - aci_epg -- *Special case* -- @schunduri
 - aci_contract_subjects -- @schunduri
 - aci_filter_entry -- @jmcgill
@@ -53,10 +61,9 @@
 - aci_action_rule_profile
 - aci_dhcp_association
 - aci_epg_domain_binding
-- aci_epr -- @schunduri
 - aci_fiber_channel_policy -- @dagwieers
 - aci_l2_interface_policy -- @dagwieers
-- aci_l3Out
+- aci_l3out
 - aci_lldp_interface_policy -- @dagwieers
 - aci_login_domain -- @schunduri
 - aci_mcp_interface --@schunduri
