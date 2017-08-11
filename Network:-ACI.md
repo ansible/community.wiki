@@ -14,7 +14,7 @@
 - ~Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
   [#26836](https://github.com/ansible/ansible/pull/26836)~
 - ~Improve ACI module_utils unit tests *(dagwieers)*~
-- Refactor existing [[Cisco's ACI modules|https://github.com/datacenter/aci-ansible]] one-by-one *see progress below*
+- Refactor existing [[Cisco's ACI modules|https://github.com/datacenter/aci-ansible]] one-by-one -- *See progress below*
 - ~Add `use_proxy` and proxy support to ACI modules *(dagwieers*)
   [#27735](https://github.com/ansible/ansible/pull/27735)~
 - Look into certificate-handling
