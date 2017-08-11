@@ -40,11 +40,11 @@
 ## Progress
 - ~aci_rest.py -- @dagwieers~
 - aci_fabric_inventory.py -- *Special case* -- @schunduri
-- aci_tenant.py -- ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+- ~aci_tenant.py -- @jmcgill~ ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
 - ~aci_context.py -- @jmcgill~
 - aci_bridge_domain.py -- @jmcgill *Special case*
 - aci_anp.py -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
-- aci_filter.py -- @dagwieers
+- ~aci_filter.py -- @dagwieers~
 - aci_contract.py -- @dagwieers
 - aci_epg.py -- *Special case* -- @schunduri
 - aci_contract_subjects.py -- @schunduri
