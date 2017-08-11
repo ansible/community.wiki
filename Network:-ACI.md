@@ -39,31 +39,31 @@
 
 ## Progress
 - ~aci_rest.py -- @dagwieers~
-- aci_fabric_inventory.py -- *Special case*
+- aci_fabric_inventory.py -- *Special case* -- @schunduri
 - aci_tenant.py -- ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
 - ~aci_context.py -- @jmcgill~
 - aci_bridge_domain.py -- @jmcgill *Special case*
 - aci_anp.py -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - aci_filter.py -- @dagwieers
 - aci_contract.py -- @dagwieers
-- aci_epg.py -- *Special case*
+- aci_epg.py -- *Special case* -- @schunduri
 - aci_contract_subjects.py -- @schunduri
 - aci_filter_entry.py -- @jmcgill
 - aci_aep.py -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - aci_action_rule_profile.py
 - aci_dhcp_association.py
 - aci_epg_domain_binding.py
-- aci_epr.py
+- aci_epr.py -- @schunduri
 - aci_fiber_channel_policy -- @dagwieers
 - aci_l2_interface_policy.py -- @dagwieers
 - aci_l3Out.py
 - aci_lldp_interface_policy.py -- @dagwieers
-- aci_login_domain.py
-- aci_mcp_interface.py
+- aci_login_domain.py -- @schunduri
+- aci_mcp_interface.py --@schunduri
 - aci_monitoring_policy.py -- @dagwieers
-- aci_port_channel_interface.py
-- aci_port_security.py
+- aci_port_channel_interface.py -- @schunduri
+- aci_port_security.py -- @schunduri
 - aci_route_tag_policy.py -- @dagwieers
 - aci_span_dst_group.py
 - aci_span_src_group.py
-- aci_taboo_contracts.py
+- aci_taboo_contracts.py 
