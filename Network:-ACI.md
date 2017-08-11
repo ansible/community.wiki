@@ -53,6 +53,9 @@
 - aci_epr -- @schunduri
 - aci_fiber_channel_policy -- @dagwieers
 - aci_l2_interface_policy -- @dagwieers
+- aci_lldp_interface_policy -- @dagwieers
+- aci_monitoring_policy -- @dagwieers
+- aci_route_tag_policy -- @dagwieers
 
 ### To do
 - aci_fabric_inventory -- @schunduri **Special case**
@@ -65,13 +68,10 @@
 - aci_dhcp_association
 - aci_epg_domain_binding
 - aci_l3out
-- aci_lldp_interface_policy -- @dagwieers
 - aci_login_domain -- @schunduri
 - aci_mcp_interface --@schunduri
-- aci_monitoring_policy -- @dagwieers
 - aci_port_channel_interface -- @schunduri
 - aci_port_security -- @schunduri
-- aci_route_tag_policy -- @dagwieers
 - aci_span_dst_group
 - aci_span_src_group
 - aci_taboo_contracts
