@@ -56,6 +56,7 @@
 - aci_lldp_interface_policy -- @dagwieers
 - aci_monitoring_policy -- @dagwieers
 - aci_route_tag_policy -- @dagwieers
+- aci_action_rule_profile -- @dagwieers
 
 ### To do
 - **aci_fabric_inventory** -- @schunduri **Special case**
@@ -64,7 +65,6 @@
 - **aci_contract_subjects** -- @schunduri
 - aci_filter_entry -- @jmcgill
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
-- aci_action_rule_profile -- @dagwieers
 - aci_dhcp_association
 - aci_epg_domain_binding
 - aci_l3out
