@@ -56,25 +56,25 @@
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Needs review
+- aci_action_rule_profile -- @dagwieers
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - aci_epr -- @schunduri
 - aci_l2_interface_policy -- @dagwieers
 - aci_lldp_interface_policy -- @dagwieers
 - aci_monitoring_policy -- @dagwieers
 - aci_route_tag_policy -- @dagwieers
-- aci_action_rule_profile -- @dagwieers
-- aci_taboo_contracts -- @dagwieers
 - aci_span_dst_group -- @dagwieers
+- aci_taboo_contracts -- @dagwieers
 
 ### To do
-- **aci_fabric_inventory** -- @schunduri **Special case**
-- **aci_bridge_domain** -- @jmcgill298 **Special case**
-- **aci_epg** -- @schunduri **Special case**
-- **aci_contract_subjects** -- @schunduri
-- aci_filter_entry -- @jmcgill298
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
+- **aci_bridge_domain** -- @jmcgill298 **Special case**
+- **aci_contract_subjects** -- @schunduri
 - aci_dhcp_association
+- **aci_epg** -- @schunduri **Special case**
 - aci_epg_domain_binding
+- **aci_fabric_inventory** -- @schunduri **Special case**
+- aci_filter_entry -- @jmcgill298
 - aci_l3out
 - aci_login_domain -- @schunduri
 - aci_mcp_interface --@schunduri
