@@ -45,15 +45,14 @@
 ### Needs integration tests
 - **aci_context** -- @jmcgill
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
-- **aci_filter** -- @dagwieers
-  [[#28094|https://github.com/ansible/ansible/pull/28094]]
 - **aci_contract** -- @dagwieers
   [[#28093|https://github.com/ansible/ansible/pull/28093]]
+- aci_fibre_channel_policy -- @dagwieers
+- **aci_filter** -- @dagwieers
+  [[#28094|https://github.com/ansible/ansible/pull/28094]]
 - **aci_tenant** -- @jmcgill
   ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
-- aci_fibre_channel_policy -- @dagwieers
-
 
 ### Needs review
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
