@@ -46,10 +46,10 @@
 - aci_tenant -- @jmcgill ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
 - aci_context -- @jmcgill
 - aci_filter -- @dagwieers
+- aci_contract -- @dagwieers
 
 ### Needs review
 - aci_anp -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
-- aci_contract -- @dagwieers
 - aci_epr -- @schunduri
 - aci_fiber_channel_policy -- @dagwieers
 - aci_l2_interface_policy -- @dagwieers
