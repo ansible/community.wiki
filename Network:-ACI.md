@@ -24,9 +24,9 @@
 - ~Check-mode support and improved idempotency -- *(jmcgill298)*~
 - ~Add Travis python syntax and PEP8 checks -- *(dagwieers)*~
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
+- Add proper integration tests for ACI modules -- *See progress below*
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
-- Add proper integration tests for ACI modules
 - Integrate ACI Simulator into Shippable
 - Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created.
 
