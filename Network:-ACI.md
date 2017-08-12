@@ -77,7 +77,7 @@
 - **aci_fabric_inventory** -- @schunduri **Special case**
 - aci_l3out
 - aci_login_domain -- @schunduri
-- aci_mcp_interface --@schunduri
+- aci_mcp_interface --@dagwieers
 - aci_port_channel_interface -- @schunduri
-- aci_port_security -- @schunduri
+- aci_port_security -- @dagwieers
 - aci_span_src_group
