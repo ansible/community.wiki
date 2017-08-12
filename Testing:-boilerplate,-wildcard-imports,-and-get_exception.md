@@ -24,7 +24,6 @@ Ordered by approximate work, lowest to highest
 * network/junos [i][b]
 * network/avi [b]
 * network/f5 [*][i][b]
-* monitoring [*][!][b]
 * packaging/os [*][i]
 * cloud/cloudstack [*][b]
 * cloud/openstack [*][b]
