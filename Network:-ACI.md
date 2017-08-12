@@ -51,6 +51,8 @@
   [[#28095|https://github.com/ansible/ansible/pull/28095]]
 - **aci_filter** -- @dagwieers
   [[#28094|https://github.com/ansible/ansible/pull/28094]]
+- aci_lldp_interface_policy -- @dagwieers
+  [[#28099|https://github.com/ansible/ansible/pull/28099]]
 - **aci_tenant** -- @jmcgill298
   ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
@@ -61,7 +63,6 @@
 - aci_epr -- @schunduri
 - aci_filter_entry -- @jmcgill298
 - aci_l2_interface_policy -- @dagwieers
-- aci_lldp_interface_policy -- @dagwieers
 - aci_mcp_interface --@dagwieers
 - aci_monitoring_policy -- @dagwieers
 - aci_port_security -- @dagwieers
