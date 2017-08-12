@@ -59,6 +59,7 @@
 - aci_action_rule_profile -- @dagwieers
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - aci_epr -- @schunduri
+- aci_filter_entry -- @jmcgill298
 - aci_l2_interface_policy -- @dagwieers
 - aci_lldp_interface_policy -- @dagwieers
 - aci_monitoring_policy -- @dagwieers
@@ -74,7 +75,6 @@
 - **aci_epg** -- @schunduri **Special case**
 - aci_epg_domain_binding
 - **aci_fabric_inventory** -- @schunduri **Special case**
-- aci_filter_entry -- @jmcgill298
 - aci_l3out
 - aci_login_domain -- @schunduri
 - aci_mcp_interface --@schunduri
