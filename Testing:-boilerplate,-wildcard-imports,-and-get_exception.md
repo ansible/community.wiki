@@ -37,7 +37,7 @@ Ordered by approximate work, lowest to highest
 ### Currently in progress
 
 * packaging/os: @robinro
-
+* cloud/amazon:  @abadger
 ## What work needs doing
 
 ### boilerplate
