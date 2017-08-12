@@ -41,6 +41,9 @@
 ## Progress
 ### Done
 - **aci_rest** -- @dagwieers
+- **aci_tenant** -- @jmcgill298
+  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Needs integration tests
 - **aci_context** -- @jmcgill298
@@ -53,9 +56,6 @@
   [[#28094|https://github.com/ansible/ansible/pull/28094]]
 - aci_lldp_interface_policy -- @dagwieers
   [[#28099|https://github.com/ansible/ansible/pull/28099]]
-- **aci_tenant** -- @jmcgill298
-  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Needs review
 - aci_action_rule_profile -- @dagwieers
