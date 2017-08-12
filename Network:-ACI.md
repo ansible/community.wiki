@@ -62,7 +62,9 @@
 - aci_filter_entry -- @jmcgill298
 - aci_l2_interface_policy -- @dagwieers
 - aci_lldp_interface_policy -- @dagwieers
+- aci_mcp_interface --@dagwieers
 - aci_monitoring_policy -- @dagwieers
+- aci_port_security -- @dagwieers
 - aci_route_tag_policy -- @dagwieers
 - aci_span_dst_group -- @dagwieers
 - aci_taboo_contracts -- @dagwieers
@@ -77,7 +79,5 @@
 - **aci_fabric_inventory** -- @schunduri **Special case**
 - aci_l3out
 - aci_login_domain -- @schunduri
-- aci_mcp_interface --@dagwieers
 - aci_port_channel_interface -- @schunduri
-- aci_port_security -- @dagwieers
 - aci_span_src_group
