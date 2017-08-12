@@ -33,7 +33,7 @@ Ordered by approximate work, lowest to highest
 * network/cloudengine [i][b]
 * network/nxos [*][i][b]
 * cloud/amazon [*][b] 
-* module_utils [*][!][b]
+* module_utils [b]
 
 ### Currently in progress
 
