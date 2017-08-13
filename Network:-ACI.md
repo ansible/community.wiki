@@ -52,7 +52,7 @@
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Needs integration tests
-- **aci_bridge_domain** -- @jmcgill298 **Special case**
+- **aci_bridge_domain** -- @jmcgill298 (*)
 - **aci_context** -- @jmcgill298
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
 - **aci_contract** -- @dagwieers
@@ -79,13 +79,13 @@
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - **aci_contract_subject** -- @schunduri
-- **aci_epg** -- @schunduri **Special case**
+- **aci_epg** -- @schunduri (*)
 - aci_epr -- @schunduri
 
 ### To do
 - aci_dhcp_association
 - aci_epg_domain_binding
-- **aci_fabric_inventory** -- @schunduri **Special case**
+- **aci_fabric_inventory** -- @schunduri (*)
 - aci_l3out
 - aci_login_domain -- @schunduri
 - aci_span_src_group
