@@ -65,6 +65,7 @@
 - **aci_bridge_domain** -- @jmcgill298 **Special case**
 - **aci_contract_subjects** -- @schunduri
 - aci_epr -- @schunduri
+- **aci_epg** -- @schunduri **Special case**
 - aci_filter_entry -- @jmcgill298
 - aci_l2_interface_policy -- @dagwieers
 - aci_mcp_interface --@dagwieers
@@ -78,7 +79,6 @@
 
 ### To do
 - aci_dhcp_association
-- **aci_epg** -- @schunduri **Special case**
 - aci_epg_domain_binding
 - **aci_fabric_inventory** -- @schunduri **Special case**
 - aci_l3out
