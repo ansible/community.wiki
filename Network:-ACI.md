@@ -24,6 +24,7 @@
 - ~Check-mode support and improved idempotency -- *(jmcgill298)*~
 - ~Add Travis python syntax and PEP8 checks -- *(dagwieers)*~
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
+- ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(dagwieers)*~
 - Add proper integration tests for ACI modules -- *See progress below*
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
