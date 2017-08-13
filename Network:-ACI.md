@@ -29,6 +29,8 @@
 - Decide on result values and document them
 - Set defaults as it was designed in the documentation
 - Fix proper short_description and description
+- Test integer values are within range
+- Ensure integers and booleans are converted to strings
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
