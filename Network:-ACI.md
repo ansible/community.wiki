@@ -29,7 +29,7 @@
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
-- Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created.
+- ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
 
 ## Ideas
 - Look into ACI notification handlers
