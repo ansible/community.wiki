@@ -60,6 +60,7 @@
 ### Needs review
 - aci_action_rule_profile -- @dagwieers
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
+- **aci_bridge_domain** -- @jmcgill298 **Special case**
 - aci_epr -- @schunduri
 - aci_filter_entry -- @jmcgill298
 - aci_l2_interface_policy -- @dagwieers
@@ -73,7 +74,6 @@
 
 ### To do
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
-- **aci_bridge_domain** -- @jmcgill298 **Special case**
 - **aci_contract_subjects** -- @schunduri
 - aci_dhcp_association
 - **aci_epg** -- @schunduri **Special case**
