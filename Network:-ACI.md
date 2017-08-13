@@ -73,6 +73,7 @@
 - aci_port_security -- @dagwieers
 - aci_route_tag_policy -- @dagwieers
 - aci_span_dst_group -- @dagwieers
+- aci_subnet -- @jmcgill
 - aci_taboo_contracts -- @dagwieers
 
 ### To do
