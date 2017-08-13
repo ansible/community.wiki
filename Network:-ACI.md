@@ -27,6 +27,8 @@
 - ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(dagwieers)*~
 - Add proper integration tests for ACI modules -- *See progress below*
 - Decide on result values and document them
+- Set defaults as it was designed in the documentation
+- Fix proper short_description and description
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
