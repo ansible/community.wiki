@@ -48,6 +48,7 @@
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Needs integration tests
+- **aci_bridge_domain** -- @jmcgill298 **Special case**
 - **aci_context** -- @jmcgill298
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
 - **aci_contract** -- @dagwieers
@@ -56,10 +57,15 @@
   [[#28095|https://github.com/ansible/ansible/pull/28095]]
 - **aci_filter** -- @dagwieers
   [[#28094|https://github.com/ansible/ansible/pull/28094]]
+- aci_filter_entry -- @jmcgill298
+- aci_l2_interface_policy -- @dagwieers
 - aci_lldp_interface_policy -- @dagwieers
   [[#28099|https://github.com/ansible/ansible/pull/28099]]
-- **aci_bridge_domain** -- @jmcgill298 **Special case**
+- aci_monitoring_policy -- @dagwieers
+- aci_route_tag_policy -- @dagwieers
+- aci_span_dst_group -- @dagwieers
 - aci_subnet -- @jmcgill
+- aci_taboo_contracts -- @dagwieers
 
 ### Needs review
 - aci_action_rule_profile -- @dagwieers
@@ -68,15 +74,9 @@
 - **aci_contract_subjects** -- @schunduri
 - **aci_epg** -- @schunduri **Special case**
 - aci_epr -- @schunduri
-- aci_filter_entry -- @jmcgill298
-- aci_l2_interface_policy -- @dagwieers
 - aci_mcp_interface --@dagwieers
-- aci_monitoring_policy -- @dagwieers
 - aci_port_channel_interface -- @dagwieers
 - aci_port_security -- @dagwieers
-- aci_route_tag_policy -- @dagwieers
-- aci_span_dst_group -- @dagwieers
-- aci_taboo_contracts -- @dagwieers
 
 ### To do
 - aci_dhcp_association
