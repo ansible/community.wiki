@@ -26,6 +26,7 @@
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
 - ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(dagwieers)*~
 - Add proper integration tests for ACI modules -- *See progress below*
+- Decide on result values and document them
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
