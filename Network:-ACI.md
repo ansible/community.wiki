@@ -22,7 +22,7 @@
   - ~Parameters for authentication using certificates -- *(dagwieers)*
     [#27738](https://github.com/ansible/ansible/pull/27738)~
 - ~Check-mode support and improved idempotency -- *(jmcgill298)*~
-- ~Add Travis python syntax and PEP8 checks -- *(dagwieers)*~
+- ~Add Travis python syntax checking, analysis and PEP8 checks -- *(dagwieers)*~
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
 - ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(dagwieers)*~
 - Add proper integration tests for ACI modules -- *See progress below*
