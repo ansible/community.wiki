@@ -58,12 +58,13 @@
   [[#28094|https://github.com/ansible/ansible/pull/28094]]
 - aci_lldp_interface_policy -- @dagwieers
   [[#28099|https://github.com/ansible/ansible/pull/28099]]
+- **aci_bridge_domain** -- @jmcgill298 **Special case**
+- aci_subnet -- @jmcgill
 
 ### Needs review
 - aci_action_rule_profile -- @dagwieers
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
-- **aci_bridge_domain** -- @jmcgill298 **Special case**
 - **aci_contract_subjects** -- @schunduri
 - **aci_epg** -- @schunduri **Special case**
 - aci_epr -- @schunduri
@@ -75,7 +76,6 @@
 - aci_port_security -- @dagwieers
 - aci_route_tag_policy -- @dagwieers
 - aci_span_dst_group -- @dagwieers
-- aci_subnet -- @jmcgill
 - aci_taboo_contracts -- @dagwieers
 
 ### To do
