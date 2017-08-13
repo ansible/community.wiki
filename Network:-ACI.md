@@ -67,18 +67,18 @@
   [[#28099|https://github.com/ansible/ansible/pull/28099]]
 - aci_mcp_interface --@dagwieers
 - aci_monitoring_policy -- @dagwieers
-- aci_port_channel_interface -- @dagwieers
+- aci_port_channel -- @dagwieers
 - aci_port_security -- @dagwieers
 - aci_route_tag_policy -- @dagwieers
 - aci_span_dst_group -- @dagwieers
 - aci_subnet -- @jmcgill
-- aci_taboo_contracts -- @dagwieers
+- aci_taboo_contract -- @dagwieers
 
 ### Needs review
 - aci_action_rule_profile -- @dagwieers
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
-- **aci_contract_subjects** -- @schunduri
+- **aci_contract_subject** -- @schunduri
 - **aci_epg** -- @schunduri **Special case**
 - aci_epr -- @schunduri
 
@@ -89,4 +89,4 @@
 - aci_l3out
 - aci_login_domain -- @schunduri
 - aci_span_src_group
-- aci_taboo_contract_subjects
+- aci_taboo_contract_subject
