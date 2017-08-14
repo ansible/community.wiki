@@ -88,6 +88,7 @@
 - **aci_epg** -- @schunduri (*)
 - aci_epr -- @schunduri
 - aci_subject_bind_filter -- @jmcgill298
+- aci_bd_bind_l3out -- @jmcgill298
 
 ### To do
 - aci_dhcp_association
