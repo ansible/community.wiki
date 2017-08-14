@@ -86,6 +86,7 @@
 - aci_subnet -- @jmcgill
 - aci_taboo_contract -- @dagwieers
   [[#28144|https://github.com/ansible/ansible/pull/28144]]
+- aci_epg_domain_binding -- @jmcgill298
 
 ### Needs review / changes
 - **aci_contract_subject** -- @schunduri
@@ -93,7 +94,6 @@
 
 ### To do
 - aci_dhcp_association
-- aci_epg_domain_binding
 - **aci_fabric_inventory** -- @schunduri (*)
 - aci_l3out
 - aci_login_domain -- @schunduri
