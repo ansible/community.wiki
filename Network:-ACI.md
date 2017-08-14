@@ -53,6 +53,7 @@
 
 ### Needs integration tests
 - aci_action_rule_profile -- @dagwieers
+  [[#28139|https://github.com/ansible/ansible/pull/28139]]
 - **aci_bridge_domain** -- @jmcgill298 (*)
 - **aci_context** -- @jmcgill298
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
@@ -68,12 +69,17 @@
   [[#28099|https://github.com/ansible/ansible/pull/28099]]
 - aci_mcp_interface --@dagwieers
 - aci_monitoring_policy -- @dagwieers
+  [[#28140|https://github.com/ansible/ansible/pull/28140]]
 - aci_port_channel -- @dagwieers
+  [[#28141|https://github.com/ansible/ansible/pull/28141]]
 - aci_port_security -- @dagwieers
+  [[#28142|https://github.com/ansible/ansible/pull/28142]]
 - aci_route_tag_policy -- @dagwieers
 - aci_span_dst_group -- @dagwieers
+  [[#28143|https://github.com/ansible/ansible/pull/28143]]
 - aci_subnet -- @jmcgill
 - aci_taboo_contract -- @dagwieers
+  [[#28144|https://github.com/ansible/ansible/pull/28144]]
 
 ### Needs review
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
