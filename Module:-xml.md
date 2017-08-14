@@ -10,7 +10,7 @@
 
 ## Action plan
 - ~Upstream xml module to ship with Ansible v2.4 -- *(@dagwieers)* Done: [[PR#25323|https://github.com/ansible/ansible/pull/25323]]~
-- Add examples using namespaces to module document -- *(@sm4rk0)* WIP: [[PR#28113|https://github.com/ansible/ansible/pull/28113]]
+- ~Add examples using namespaces to module document -- *(@sm4rk0)* Done: [[PR#28113|https://github.com/ansible/ansible/pull/28113]]~
 - Add examples from [README.md](https://github.com/cmprescott/ansible-xml/blob/master/README.md) to module
 
 ## TODO
