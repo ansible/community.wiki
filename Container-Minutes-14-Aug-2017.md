@@ -1,4 +1,4 @@
-Present:
+## Present:
 * chouseknecht
 * j00bar
 * tima
@@ -6,6 +6,7 @@ Present:
 * funzo
 * marc-sensenich
 
+## Business
 * chouseknecht wants to release a 0.9.3
   * No opposition - j00bar and tima in favor
 * tima asks about 1.0 release timeline ballpark
