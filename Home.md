@@ -4,6 +4,7 @@ Welcome to the community wiki!
 - [[AWS|]]
 - [[CloudStack]]
 - [[Community|]]
+- [[Container|]]
 - [[JBoss]]
 - [[Network|]]
 - [[News|]]
