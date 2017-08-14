@@ -31,6 +31,7 @@
 - Fix proper short_description and description
 - Test integer values are within range
 - Ensure integers and booleans are converted to strings
+- Hostname could be a list APICs so playbooks still work if one is down or in maintenance
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
