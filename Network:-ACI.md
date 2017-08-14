@@ -52,6 +52,7 @@
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Needs integration tests
+- aci_action_rule_profile -- @dagwieers
 - **aci_bridge_domain** -- @jmcgill298 (*)
 - **aci_context** -- @jmcgill298
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
@@ -75,7 +76,6 @@
 - aci_taboo_contract -- @dagwieers
 
 ### Needs review
-- aci_action_rule_profile -- @dagwieers
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - **aci_contract_subject** -- @schunduri
