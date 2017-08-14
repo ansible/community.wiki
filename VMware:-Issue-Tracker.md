@@ -4,6 +4,6 @@ This is a issue tracker for tracking progress on various issues and PRs. The mai
 
 | Issue | Contact person | Status | Integration test |
 | ----- | -------------- | ------ | ----------------- | 
-| [#23522](https://github.com/ansible/ansible/issues/23522) | akasurde | Waiting on review | No | 
+| [#23522](https://github.com/ansible/ansible/issues/23522) | akasurde | Done | No | 
 | [#25378](https://github.com/ansible/ansible/issues/25378) | akasurde | Waiting on review | No |
   
