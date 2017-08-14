@@ -1,3 +1,5 @@
-The wiki space for the Container working group is currently unused.
+# Container Working Group
 
-More information related to the AWS working group at: https://github.com/ansible/community/tree/master/group-container
+## Past meeting minutes
+
+* [[Container/Minutes/7-Aug-2017|]]
