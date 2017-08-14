@@ -25,6 +25,7 @@
 - ~Add Travis python syntax checking, analysis and PEP8 checks -- *(dagwieers)*~
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
 - ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(dagwieers)*~
+- ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
 - Add proper integration tests for ACI modules -- *See progress below*
 - Decide on result values and document them
 - Set defaults as it was designed in the documentation
@@ -35,7 +36,6 @@
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
-- ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
 
 ## Ideas
 - Look into ACI notification handlers
@@ -55,11 +55,15 @@
 ### Needs integration tests
 - aci_action_rule_profile -- @dagwieers
   [[#28139|https://github.com/ansible/ansible/pull/28139]]
+- aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
+- **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
+- aci_bd_bind_l3out -- @jmcgill298
 - **aci_bridge_domain** -- @jmcgill298 (*)
 - **aci_context** -- @jmcgill298
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
 - **aci_contract** -- @dagwieers
   [[#28093|https://github.com/ansible/ansible/pull/28093]]
+- **aci_epg** -- @schunduri (*)
 - aci_fc_policy -- @dagwieers
   [[#28095|https://github.com/ansible/ansible/pull/28095]]
 - **aci_filter** -- @dagwieers
@@ -78,18 +82,14 @@
 - aci_route_tag_policy -- @dagwieers
 - aci_span_dst_group -- @dagwieers
   [[#28143|https://github.com/ansible/ansible/pull/28143]]
+- aci_subject_bind_filter -- @jmcgill298
 - aci_subnet -- @jmcgill
 - aci_taboo_contract -- @dagwieers
   [[#28144|https://github.com/ansible/ansible/pull/28144]]
 
 ### Needs review / changes
-- aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
-- **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - **aci_contract_subject** -- @schunduri
-- **aci_epg** -- @schunduri (*)
 - aci_epr -- @schunduri
-- aci_subject_bind_filter -- @jmcgill298
-- aci_bd_bind_l3out -- @jmcgill298
 
 ### To do
 - aci_dhcp_association
