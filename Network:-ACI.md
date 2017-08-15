@@ -97,11 +97,11 @@
   [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - **aci_anp** -- @schunduri
   [[#27984|https://github.com/ansible/ansible/pull/27984]]
+- **aci_contract_subject** -- @schunduri
 - **aci_epg** -- @schunduri (*)
+- aci_epr_policy -- @schunduri
 
 ### Needs review / changes
-- **aci_contract_subject** -- @schunduri
-- aci_epr -- @schunduri
 
 ### To do
 - aci_dhcp_association
