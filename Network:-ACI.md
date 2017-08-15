@@ -99,6 +99,7 @@
   [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - **aci_contract_subject** -- @schunduri
 - **aci_epg** -- @schunduri (*)
+  [[#28207|https://github.com/ansible/ansible/pull/28207]]
 - aci_epr_policy -- @schunduri
 
 ### Needs review / changes
