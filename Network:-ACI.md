@@ -57,7 +57,7 @@
   [[#28139|https://github.com/ansible/ansible/pull/28139]]
 - aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
 - **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
-- aci_bd_bind_l3out -- @jmcgill298
+- aci_bd_l3out_binding -- @jmcgill298
 - **aci_bridge_domain** -- @jmcgill298 (*)
 - **aci_context** -- @jmcgill298
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
@@ -82,7 +82,7 @@
 - aci_route_tag_policy -- @dagwieers
 - aci_span_dst_group -- @dagwieers
   [[#28143|https://github.com/ansible/ansible/pull/28143]]
-- aci_subject_bind_filter -- @jmcgill298
+- aci_subject_filter_binding -- @jmcgill298
 - aci_subnet -- @jmcgill
 - aci_taboo_contract -- @dagwieers
   [[#28144|https://github.com/ansible/ansible/pull/28144]]
