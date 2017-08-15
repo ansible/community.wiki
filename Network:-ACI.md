@@ -57,6 +57,12 @@
   ~[[#28095|https://github.com/ansible/ansible/pull/28095]]~
 - **aci_filter** -- @dagwieers
   ~[[#28094|https://github.com/ansible/ansible/pull/28094]]~
+- aci_l2_policy -- @dagwieers
+  ~[[#28205|https://github.com/ansible/ansible/pull/28205]]~
+- aci_lldp_policy -- @dagwieers
+  ~[[#28099|https://github.com/ansible/ansible/pull/28099]]~
+- aci_mcp -- @dagwieers
+  ~[[#28206|https://github.com/ansible/ansible/pull/28206]]~
 - aci_monitoring_policy -- @dagwieers
   ~[[#28140|https://github.com/ansible/ansible/pull/28140]]~
 - aci_port_channel -- @dagwieers
@@ -64,6 +70,8 @@
 - aci_port_security -- @dagwieers
   ~[[#28142|https://github.com/ansible/ansible/pull/28142]]~
 - **aci_rest** -- @dagwieers
+- aci_route_tag_policy -- @dagwieers
+  ~[[#28204|https://github.com/ansible/ansible/pull/28204]]~
 - aci_span_dst_group -- @dagwieers
   ~[[#28143|https://github.com/ansible/ansible/pull/28143]]~
 - aci_taboo_contract -- @dagwieers
