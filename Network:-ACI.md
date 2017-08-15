@@ -100,6 +100,7 @@
 
 ### Waiting to upstream
 - **aci_contract_subject** -- @schunduri
+- aci_epg_contract_binding -- @jmcgill298
 - aci_epr_policy -- @schunduri
 
 ### Needs review / changes
