@@ -46,47 +46,47 @@
 - Add facts module
 
 ## Progress
-### Done
-- **aci_rest** -- @dagwieers
-- **aci_tenant** -- @jmcgill298
-  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
-
-### Needs integration tests
+### Upstream
 - aci_action_rule_profile -- @dagwieers
-  [[#28139|https://github.com/ansible/ansible/pull/28139]]
-- aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
-- **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
-- aci_bd_l3out_binding -- @jmcgill298
-- **aci_bridge_domain** -- @jmcgill298 (*)
 - **aci_context** -- @jmcgill298
   [[#28091|https://github.com/ansible/ansible/pull/28091]]
 - **aci_contract** -- @dagwieers
   [[#28093|https://github.com/ansible/ansible/pull/28093]]
-- **aci_epg** -- @schunduri (*)
 - aci_fc_policy -- @dagwieers
   [[#28095|https://github.com/ansible/ansible/pull/28095]]
 - **aci_filter** -- @dagwieers
   [[#28094|https://github.com/ansible/ansible/pull/28094]]
-- aci_filter_entry -- @jmcgill298
-- aci_l2_interface_policy -- @dagwieers
-- aci_lldp_interface_policy -- @dagwieers
-  [[#28099|https://github.com/ansible/ansible/pull/28099]]
-- aci_mcp_interface --@dagwieers
 - aci_monitoring_policy -- @dagwieers
   [[#28140|https://github.com/ansible/ansible/pull/28140]]
 - aci_port_channel -- @dagwieers
   [[#28141|https://github.com/ansible/ansible/pull/28141]]
 - aci_port_security -- @dagwieers
   [[#28142|https://github.com/ansible/ansible/pull/28142]]
-- aci_route_tag_policy -- @dagwieers
+- **aci_rest** -- @dagwieers
 - aci_span_dst_group -- @dagwieers
   [[#28143|https://github.com/ansible/ansible/pull/28143]]
-- aci_subject_filter_binding -- @jmcgill298
-- aci_subnet -- @jmcgill
 - aci_taboo_contract -- @dagwieers
   [[#28144|https://github.com/ansible/ansible/pull/28144]]
+- **aci_tenant** -- @jmcgill298
+  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
+  [[#28139|https://github.com/ansible/ansible/pull/28139]]
+
+### Waiting to upstream
+- aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
+- **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
+- aci_bd_l3out_binding -- @jmcgill298
+- **aci_bridge_domain** -- @jmcgill298 (*)
+- **aci_epg** -- @schunduri (*)
 - aci_epg_domain_binding -- @jmcgill298
+- aci_filter_entry -- @jmcgill298
+- aci_l2_interface_policy -- @dagwieers
+- aci_lldp_interface_policy -- @dagwieers
+  [[#28099|https://github.com/ansible/ansible/pull/28099]]
+- aci_mcp_interface --@dagwieers
+- aci_route_tag_policy -- @dagwieers
+- aci_subject_filter_binding -- @jmcgill298
+- aci_subnet -- @jmcgill
 
 ### Needs review / changes
 - **aci_contract_subject** -- @schunduri
