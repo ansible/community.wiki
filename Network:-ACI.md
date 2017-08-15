@@ -87,6 +87,7 @@
 - aci_filter_entry -- @jmcgill298
   [[#28200|https://github.com/ansible/ansible/pull/28200]]
 - aci_l2_policy -- @dagwieers
+  [[#28205|https://github.com/ansible/ansible/pull/28205]]
 - aci_lldp_policy -- @dagwieers
   [[#28099|https://github.com/ansible/ansible/pull/28099]]
 - aci_mcp -- @dagwieers
