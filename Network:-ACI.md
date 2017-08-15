@@ -49,14 +49,20 @@
 ### Upstream
 - aci_action_rule_profile -- @dagwieers
   ~[[#28139|https://github.com/ansible/ansible/pull/28139]]~
+- aci_aep -- @schunduri
+  ~[[#27987|https://github.com/ansible/ansible/pull/27987]]~
+- **aci_anp** -- @schunduri
+  ~[[#27984|https://github.com/ansible/ansible/pull/27984]]~
 - aci_bd_l3out_binding -- @jmcgill298
-  ~[[28199|https://github.com/ansible/ansible/pull/28199]]~
+  ~[[#28199|https://github.com/ansible/ansible/pull/28199]]~
 - **aci_bridge_domain** -- @jmcgill298 (*)
   ~[[#28196|https://github.com/ansible/ansible/pull/28196]]~
 - **aci_context** -- @jmcgill298
   ~[[#28091|https://github.com/ansible/ansible/pull/28091]]~
 - **aci_contract** -- @dagwieers
   ~[[#28093|https://github.com/ansible/ansible/pull/28093]]~
+- **aci_epg** -- @schunduri (*)
+  ~[[#28207|https://github.com/ansible/ansible/pull/28207]]~
 - aci_epg_domain_binding -- @jmcgill298
   ~[[#28203|https://github.com/ansible/ansible/pull/28203]]~
 - aci_fc_policy -- @dagwieers
@@ -85,7 +91,7 @@
 - aci_subject_filter_binding -- @jmcgill298
   ~[[#28201|https://github.com/ansible/ansible/pull/28201]]~
 - aci_subnet -- @jmcgill
-  ~[[#2802|https://github.com/ansible/ansible/pull/28202]]~
+  ~[[#28202|https://github.com/ansible/ansible/pull/28202]]~
 - aci_taboo_contract -- @dagwieers
   ~[[#28144|https://github.com/ansible/ansible/pull/28144]]~
 - **aci_tenant** -- @jmcgill298
@@ -93,13 +99,7 @@
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Waiting to upstream
-- aci_aep -- @schunduri
-  [[#27987|https://github.com/ansible/ansible/pull/27987]]
-- **aci_anp** -- @schunduri
-  [[#27984|https://github.com/ansible/ansible/pull/27984]]
 - **aci_contract_subject** -- @schunduri
-- **aci_epg** -- @schunduri (*)
-  [[#28207|https://github.com/ansible/ansible/pull/28207]]
 - aci_epr_policy -- @schunduri
 
 ### Needs review / changes
