@@ -73,17 +73,23 @@
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Waiting to upstream
-- aci_aep -- @schunduri [[#27987|https://github.com/ansible/ansible/pull/27987]]
-- **aci_anp** -- @schunduri -- [[#27984|https://github.com/ansible/ansible/pull/27984]]
-- aci_bd_l3out_binding -- @jmcgill298 -- [[28199|https://github.com/ansible/ansible/pull/28199]]
-- **aci_bridge_domain** -- @jmcgill298 (*) -- [[#28196|https://github.com/ansible/ansible/pull/28196]]
+- aci_aep -- @schunduri
+  [[#27987|https://github.com/ansible/ansible/pull/27987]]
+- **aci_anp** -- @schunduri
+  [[#27984|https://github.com/ansible/ansible/pull/27984]]
+- aci_bd_l3out_binding -- @jmcgill298
+  [[28199|https://github.com/ansible/ansible/pull/28199]]
+- **aci_bridge_domain** -- @jmcgill298 (*)
+  [[#28196|https://github.com/ansible/ansible/pull/28196]]
 - **aci_epg** -- @schunduri (*)
-- aci_epg_domain_binding -- @jmcgill298 -- [[#28203|https://github.com/ansible/ansible/pull/28203]]
-- aci_filter_entry -- @jmcgill298 -- [[#28200|https://github.com/ansible/ansible/pull/28200]]
-- aci_l2_interface_policy -- @dagwieers
-- aci_lldp_interface_policy -- @dagwieers
+- aci_epg_domain_binding -- @jmcgill298
+  [[#28203|https://github.com/ansible/ansible/pull/28203]]
+- aci_filter_entry -- @jmcgill298
+  [[#28200|https://github.com/ansible/ansible/pull/28200]]
+- aci_l2_policy -- @dagwieers
+- aci_lldp_policy -- @dagwieers
   [[#28099|https://github.com/ansible/ansible/pull/28099]]
-- aci_mcp_interface --@dagwieers
+- aci_mcp -- @dagwieers
 - aci_route_tag_policy -- @dagwieers
 - aci_subject_filter_binding -- @jmcgill298 -- [[#28201|https://github.com/ansible/ansible/pull/28201]]
 - aci_subnet -- @jmcgill -- [[#2802|https://github.com/ansible/ansible/pull/28202]]
