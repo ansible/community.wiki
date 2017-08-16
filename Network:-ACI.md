@@ -3,6 +3,9 @@
 - [[Swetha Chunduri|https://github.com/schunduri]] (@schunduri)
 - [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill298)
 
+## Main repository
+- https://github.com/datacenter/aci-ansible
+
 ## Important development links
 - [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
 
