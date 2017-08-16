@@ -130,7 +130,7 @@
 - aci_leaf_interface_profile_accesport_selector_binding (infra:RssAccPortP) *(horrible name)
 - aci_aep_domain_binding (infra:RsDomP)
 - aci_aep_portgroup_binding (infra:RsAttEntP)
-- aci_ap (fv:App)
+- aci_ap (fv:Ap)
 - aci_bd_context_binding (fv:RsCtx)
 - aci_domain_profile (infra:DomP)
 - aci_domain_vlan_binding (infra:RsVlanNs)
