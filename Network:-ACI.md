@@ -125,23 +125,24 @@
 ### Needed
 - aci_accessport_selector (infra:HPortS)
 - aci_accessport_block (infra:PortBlk)
-- aci_accessport_selector_policy_group_binding (infra:RssAccBaseGrp) *(horrible name)*
-- aci_accessport_group (infra:AccPortGrp)
-- aci_leaf_interface_profile_accesport_selector_binding (infra:RssAccPortP) *(horrible name)
+- aci_accessport_selector_policy_group_binding (infra:RssAccBaseGrp)
+- aci_interface_profile (infra:AccPortGrp) *(not aci_accessport_group)
+- aci_interface_profile_accesport_selector_binding (infra:RssAccPortP) *(not aci_leaf_interface_profile_accesport_selector_binding)*
 - aci_aep_domain_binding (infra:RsDomP)
-- aci_aep_portgroup_binding (infra:RsAttEntP)
-- aci_ap (fv:Ap)
+- aci_aep_infra (infra:ProvAcc)
+- aci_aep_policygroup_binding (infra:RsAttEntP)
+- aci_ap (fv:Ap) *(instead of aci_anp)*
 - aci_bd_context_binding (fv:RsCtx)
-- aci_domain_profile (infra:DomP)
+- aci_physical_domain (infra:DomP) *(not aci_domain_profile)
 - aci_domain_vlan_binding (infra:RsVlanNs)
 - aci_epg_bd_binding (fv:RsBd)
 - aci_epg_domain_binding (fv:RsDomAtt)
-- aci_interface (infra:AccPortP)
-- aci_leaf_interface_profile (infra:NodeP) *(horrible name)*
-- aci_node_block (infra:NodeBlk)
-- aci_range (fvns:EncapBlk)
-- aci_switch_association (infra:LeafS)
-- aci_vlan_encap (infra:ProvAcc) *(maybe better name ? aci_infra_vlan ?)*
-- aci_vlan_pool (fvns:VlanInstP)
+- aci_leaf_interface (infra:AccPortP)
+- aci_switch_leaf_profile (infra:NodeP)
+- aci_switch_leaf_selector (infra:LeafS)
+- aci_switch_leaf_selector_node_block (infra:NodeBlk) *(not aci_node_block)*
+- aci_vlan_encap_block (fvns:EncapBlk)
+- aci_vlan (fvns:VlanInstP)
 - aci_vmm_controller (vmm:CtrlrP)
 - aci_vmm_domain (vmm:DomP)
+- aci_vrf (infra:context) *(not aci_context)*
