@@ -123,7 +123,14 @@
 - aci_taboo_contract_subject
 
 ### Needed
-- aci_vlan_pool
-- aci_aep_pool ?
-- aci_scvmm_connection ?
-- 
+- aci_aep_domain_binding (infra:RsDomP)
+- aci_app_profile (fv:App)
+- aci_bd_context_binding (fv:RsCtx)
+- aci_domain_profile (infra:DomP)
+- aci_domain_vlan_binding (infra:RsVlanNs)
+- aci_epg_bd_binding (fv:RsBd)
+- aci_epg_domain_binding (fv:RsDomAtt)
+- aci_range (fvns:EncapBlk)
+- aci_vlan_encap (infra:ProvAcc)
+- aci_vlan_pool (fvns:VlanInstP)
+- aci_vmm_controller_profile (vmm:CtrlrP)
