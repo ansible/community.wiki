@@ -63,6 +63,8 @@
   ~[[#28093|https://github.com/ansible/ansible/pull/28093]]~
 - **aci_epg** -- @schunduri (*)
   ~[[#28207|https://github.com/ansible/ansible/pull/28207]]~
+- aci_epg_contract_binding -- @jmcgill298
+  [[#28251|https://github.com/ansible/ansible/pull/28251]]
 - aci_epg_domain_binding -- @jmcgill298
   ~[[#28203|https://github.com/ansible/ansible/pull/28203]]~
 - aci_fc_policy -- @dagwieers
@@ -97,8 +99,6 @@
 - **aci_tenant** -- @jmcgill298
   ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
-- aci_epg_contract_binding -- @jmcgill298
-  [[#28251|https://github.com/ansible/ansible/pull/28251]]
 
 ### Waiting to upstream
 - **aci_contract_subject** -- @schunduri
