@@ -48,11 +48,14 @@
 
 ## Progress
 ### Upstream with integration tests
+- **aci_filter** -- @dagwieers
+  ~[[#28094|https://github.com/ansible/ansible/pull/28094]]~
+  ~[[#28256|https://github.com/ansible/ansible/pull/28256]]~
 - **aci_rest** -- @dagwieers
 - **aci_tenant** -- @jmcgill298
   ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
-  [[#28255|https://github.com/ansible/ansible/pull/28255]]
+  ~[[#28255|https://github.com/ansible/ansible/pull/28255]]~
 
 ### Upstream without integration tests
 - aci_action_rule_profile -- @dagwieers
@@ -77,8 +80,6 @@
   ~[[#28203|https://github.com/ansible/ansible/pull/28203]]~
 - aci_fc_policy -- @dagwieers
   ~[[#28095|https://github.com/ansible/ansible/pull/28095]]~
-- **aci_filter** -- @dagwieers
-  ~[[#28094|https://github.com/ansible/ansible/pull/28094]]~
 - aci_filter_entry -- @jmcgill298
   ~[[#28200|https://github.com/ansible/ansible/pull/28200]]~
 - aci_l2_policy -- @dagwieers
