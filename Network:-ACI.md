@@ -123,26 +123,26 @@
 - aci_taboo_contract_subject
 
 ### Needed
-- aci_accessport_selector (infra:HPortS)
-- aci_accessport_block (infra:PortBlk)
-- aci_accessport_selector_policy_group_binding (infra:RssAccBaseGrp)
-- aci_interface_profile (infra:AccPortGrp) *(not aci_accessport_group)
-- aci_interface_profile_accesport_selector_binding (infra:RssAccPortP) *(not aci_leaf_interface_profile_accesport_selector_binding)*
-- aci_aep_domain_binding (infra:RsDomP)
-- aci_aep_infra (infra:ProvAcc)
-- aci_aep_policygroup_binding (infra:RsAttEntP)
-- aci_ap (fv:Ap) *(instead of aci_anp)*
-- aci_bd_context_binding (fv:RsCtx)
-- aci_physical_domain (infra:DomP) *(not aci_domain_profile)
-- aci_domain_vlan_binding (infra:RsVlanNs)
-- aci_epg_bd_binding (fv:RsBd)
-- aci_epg_domain_binding (fv:RsDomAtt)
-- aci_leaf_interface (infra:AccPortP)
-- aci_switch_leaf_profile (infra:NodeP)
-- aci_switch_leaf_selector (infra:LeafS)
-- aci_switch_leaf_selector_node_block (infra:NodeBlk) *(not aci_node_block)*
-- aci_vlan_encap_block (fvns:EncapBlk)
-- aci_vlan (fvns:VlanInstP)
-- aci_vmm_controller (vmm:CtrlrP)
-- aci_vmm_domain (vmm:DomP)
-- aci_vrf (infra:context) *(not aci_context)*
+- **aci_accessport_block** (infra:PortBlk)
+- **aci_accessport_selector** (infra:HPortS)
+- **aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp)
+- **aci_interface_profile** (infra:AccPortGrp) *-- not aci_accessport_group*
+- **aci_interface_profile_to_accessport_selector** (infra:RssAccPortP)
+- **aci_aep_infra** (infra:ProvAcc)
+- **aci_aep_to_domain** (infra:RsDomP)
+- **aci_aep_to_policy_group** (infra:RsAttEntP)
+- **aci_ap** (fv:Ap) *-- not aci_anp*
+- ~**aci_bd_to_context** (fv:RsCtx)~
+- **aci_domain_to_vlan** (infra:RsVlanNs)
+- ~**aci_epg_to_bd** (fv:RsBd)~
+- **aci_epg_to_domain** (fv:RsDomAtt)
+- **aci_leaf_interface** (infra:AccPortP)
+- **aci_physical_domain** (infra:DomP) *-- not aci_domain_profile*
+- **aci_switch_leaf_profile** (infra:NodeP)
+- **aci_switch_leaf_selector** (infra:LeafS)
+- **aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*
+- **aci_vlan_encap_block** (fvns:EncapBlk)
+- **aci_vlan** (fvns:VlanInstP)
+- **aci_vmm_controller** (vmm:CtrlrP)
+- **aci_vmm_domain** (vmm:DomP)
+- **aci_vrf** (fv:Ctx) *(not aci_context)*
