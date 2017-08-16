@@ -52,6 +52,7 @@
 - **aci_tenant** -- @jmcgill298
   ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
+  ~[[#28255|https://github.com/ansible/ansible/pull/28255]]
 
 ### Upstream without integration tests
 - aci_action_rule_profile -- @dagwieers
