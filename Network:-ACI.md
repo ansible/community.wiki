@@ -97,10 +97,11 @@
 - **aci_tenant** -- @jmcgill298
   ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
+- aci_epg_contract_binding -- @jmcgill298
+  [[#28251|https://github.com/ansible/ansible/pull/28251]]
 
 ### Waiting to upstream
 - **aci_contract_subject** -- @schunduri
-- aci_epg_contract_binding -- @jmcgill298
 - aci_epr_policy -- @schunduri
 
 ### Needs review / changes
