@@ -3,6 +3,9 @@
 - [[Swetha Chunduri|https://github.com/schunduri]] (@schunduri)
 - [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill298)
 
+## Important development links
+- [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
+
 ## Action plan
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(dagwieers)*
   [#26029](https://github.com/ansible/ansible/pull/26029)~
@@ -118,3 +121,9 @@
 - aci_login_domain -- @schunduri
 - aci_span_src_group
 - aci_taboo_contract_subject
+
+### Needed
+- aci_vlan_pool
+- aci_aep_pool ?
+- aci_scvmm_connection ?
+- 
