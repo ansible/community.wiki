@@ -26,13 +26,14 @@
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
 - ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(dagwieers)*~
 - ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
-- Add proper integration tests for ACI modules -- *See progress below*
-- Decide on result values and document them
-- Set defaults as it was designed in the documentation
-- Fix proper short_description and description
+- Add proper integration tests for all ACI modules -- *See progress below*
+- *Hostname could be a list APICs so playbooks still work if one is down or in maintenance*
+- *Add proper examples for all ACI modules*
+- *Decide on result values and document them*
+- *Set defaults as it was designed in the documentation*
+- ~Fix proper short_description and description~
 - Test integer values are within range
 - Ensure integers and booleans are converted to strings
-- Hostname could be a list APICs so playbooks still work if one is down or in maintenance
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
@@ -46,7 +47,13 @@
 - Add facts module
 
 ## Progress
-### Upstream
+### Upstream with integration tests
+- **aci_rest** -- @dagwieers
+- **aci_tenant** -- @jmcgill298
+  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
+
+### Upstream without integration tests
 - aci_action_rule_profile -- @dagwieers
   ~[[#28139|https://github.com/ansible/ansible/pull/28139]]~
 - aci_aep -- @schunduri
@@ -85,7 +92,6 @@
   ~[[#28141|https://github.com/ansible/ansible/pull/28141]]~
 - aci_port_security -- @dagwieers
   ~[[#28142|https://github.com/ansible/ansible/pull/28142]]~
-- **aci_rest** -- @dagwieers
 - aci_route_tag_policy -- @dagwieers
   ~[[#28204|https://github.com/ansible/ansible/pull/28204]]~
 - aci_span_dst_group -- @dagwieers
@@ -96,9 +102,6 @@
   ~[[#28202|https://github.com/ansible/ansible/pull/28202]]~
 - aci_taboo_contract -- @dagwieers
   ~[[#28144|https://github.com/ansible/ansible/pull/28144]]~
-- **aci_tenant** -- @jmcgill298
-  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
 
 ### Waiting to upstream
 - **aci_contract_subject** -- @schunduri
