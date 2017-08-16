@@ -72,7 +72,7 @@
 - **aci_epg** -- @schunduri (*)
   ~[[#28207|https://github.com/ansible/ansible/pull/28207]]~
 - aci_epg_contract_binding -- @jmcgill298
-  [[#28251|https://github.com/ansible/ansible/pull/28251]]
+  ~[[#28251|https://github.com/ansible/ansible/pull/28251]]~
 - aci_epg_domain_binding -- @jmcgill298
   ~[[#28203|https://github.com/ansible/ansible/pull/28203]]~
 - aci_fc_policy -- @dagwieers
