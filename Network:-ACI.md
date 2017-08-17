@@ -133,7 +133,7 @@
 - **aci_aep_to_domain** (infra:RsDomP)
 - **aci_aep_to_policy_group** (infra:RsAttEntP)
 - **aci_config_backup** (@jmcgill298)
-- **aci_config_restor** (@jmcgill298)
+- **aci_config_restore** (@jmcgill298)
 - **aci_domain_to_vlan** (infra:RsVlanNs)
 - **aci_epg_to_domain** (fv:RsDomAtt)
 - **aci_intf_profile** (infra:AccPortGrp) *-- not aci_accessport_group*
