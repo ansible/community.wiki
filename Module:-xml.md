@@ -1,7 +1,9 @@
 # Welcome to the xml module community page
 *This space is to collaborate on the Ansible xml module. Feel free to add ideas or help out where you can.*
 
-**The xml module is looking for more active maintainers. If you want to help, let us know !**
+## News
+- **This module ships with Ansible v2.4 !**
+- **We are looking for more active maintainers. If you want to help, let us know !**
 
 ## Contact
 - Dag Wieers (@dagwieers)
