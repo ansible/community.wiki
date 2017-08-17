@@ -76,6 +76,8 @@
   ~[[#28202|https://github.com/ansible/ansible/pull/28202]]~
 - **aci_contract** -- @dagwieers
   ~[[#28093|https://github.com/ansible/ansible/pull/28093]]~
+- aci_contract_subject_to_filter -- @jmcgill298
+  ~[[#28201|https://github.com/ansible/ansible/pull/28201]]~
 - **aci_epg** -- @schunduri (*)
   ~[[#28207|https://github.com/ansible/ansible/pull/28207]]~
 - aci_epg_monitoring_policy -- @dagwieers
@@ -100,8 +102,6 @@
   ~[[#28142|https://github.com/ansible/ansible/pull/28142]]~
 - aci_l3out_route_tag_policy -- @dagwieers
   ~[[#28204|https://github.com/ansible/ansible/pull/28204]]~
-- aci_subject_to_filter -- @jmcgill298
-  ~[[#28201|https://github.com/ansible/ansible/pull/28201]]~
 - aci_taboo_contract -- @dagwieers
   ~[[#28144|https://github.com/ansible/ansible/pull/28144]]~
 - aci_tenant_action_rule_profile -- @dagwieers
