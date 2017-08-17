@@ -68,12 +68,12 @@
   ~[[#27987|https://github.com/ansible/ansible/pull/27987]]~
 - **aci_ap** -- @schunduri
   ~[[#27984|https://github.com/ansible/ansible/pull/27984]]~
-- aci_bd_to_l3out -- @jmcgill298
-  ~[[#28199|https://github.com/ansible/ansible/pull/28199]]~
 - **aci_bd** -- @jmcgill298 (*)
   ~[[#28196|https://github.com/ansible/ansible/pull/28196]]~
 - aci_bd_subnet -- @jmcgill
   ~[[#28202|https://github.com/ansible/ansible/pull/28202]]~
+- aci_bd_to_l3out -- @jmcgill298
+  ~[[#28199|https://github.com/ansible/ansible/pull/28199]]~
 - **aci_contract** -- @dagwieers
   ~[[#28093|https://github.com/ansible/ansible/pull/28093]]~
 - aci_contract_subject_to_filter -- @jmcgill298
