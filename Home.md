@@ -1,3 +1,5 @@
+# Ansible community wiki
+
 Welcome to the community wiki!
 
 ## Working groups
