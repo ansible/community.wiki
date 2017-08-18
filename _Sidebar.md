@@ -26,3 +26,7 @@
   [[Plan|Windows: action list]],
   [[Progress|Windows: progress tracker]],
   [[Sprints|Windows: sprints]]
+
+**Modules**
+
+  [[unarchive|Module: unarchive]] · [[xml|Module: xml]] · [[yum|Module: yum]]
