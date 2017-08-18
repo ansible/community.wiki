@@ -34,14 +34,13 @@
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
 - ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(dagwieers)*~
 - ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
-- Add proper integration tests for all ACI modules -- *See progress below*
-- **Hostname could be a list APICs so playbooks still work if one is down or in maintenance**
-- **Add proper examples for all ACI modules**
+- Add proper integration tests for all ACI modules -- *See progress below* -- *(@schunduri)*
+- **Hostname could be a list APICs so playbooks still work if one is down or in maintenance** -- *(dagwieers)*
+- **Add proper examples for all ACI modules** -- *(@schunduri)*
 - **Decide on result values and document them**
-- **Set defaults as it was designed in the documentation**
+- **Set defaults as it was designed in the documentation** -- *(@schunduri)*
 - ~Fix proper short_description and description~
-- Test integer values are within range
-- Ensure integers and booleans are converted to strings
+- Test integer values are within range -- #schunduri
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
