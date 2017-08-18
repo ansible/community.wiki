@@ -1,4 +1,5 @@
-**[[Home|]]**
+**Working groups **
+
 - **[[AWS]]**
 - **[[CloudStack|]]**
 - **[[Community|]]:**
