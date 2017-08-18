@@ -30,4 +30,6 @@
 
 **Modules**
 
-  [[unarchive|Module: unarchive]] - [[xml|Module: xml]] - [[yum|Module: yum]]
+[[unarchive|Module: unarchive]] -
+[[xml|Module: xml]] -
+[[yum|Module: yum]]
