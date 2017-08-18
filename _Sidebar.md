@@ -1,4 +1,4 @@
-**Working groups **
+**Working groups**
 
 - **[[AWS]]**
 - **[[CloudStack|]]**
