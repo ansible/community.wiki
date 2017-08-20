@@ -9,6 +9,8 @@ Following section discusses about various limitations of VCSIM (VMware vCenter S
   govc: ServerFaultCode: LicenseManager:LicenseManager does not implement: AddLicense
   ```
 
+vmware/govmomi issue : [#818](https://github.com/vmware/govmomi/issues/818)
+
 * vmware_portgroup - addition of Portgroup raises following error
   ```
   HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig
