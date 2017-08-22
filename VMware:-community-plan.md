@@ -9,7 +9,7 @@ Feel free to add your ideas, concerns, solutions to this list.
   - We need help in reviewing code and help with design decisions
   - As a result the breaking folder-changes may not actually the best way forward, but it will ship in v2.4...
 - Quality of VMware modules is lacking
-  - We have no real infrastructure for testing
+  - We have no real infrastructure for testing (no ESXi, no vCenter...)
     - vcsim has a lot of limitations - [details](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
   - A lot of VMware modules are not idempotent or do not support check-mode - [Details](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker#missing-idempotency)
   - Most VMware modules lack integration tests - [Details](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker#missing-integration-tests)
