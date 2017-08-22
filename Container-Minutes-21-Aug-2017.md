@@ -6,7 +6,7 @@ Present
 
 Minutes
 
-* Update on Buildah engine from ttomecek
+* Update on Buildah engine from ttomecek:
     * Spent some time on it yesterday, made some progress
     * That's pretty much it :D 
     * Right now I'm basically duplicating this function: https://github.com/ansible/ansible-container/blob/develop/container/docker/engine.py#L840
