@@ -23,6 +23,6 @@ Minutes
 * Update on and Call for Additional KubeCon papers
     * tima mentioned tha j00bar submitted a talk already
     * the deadline for submitting has been extended another week
-    * tima suggested submitting talks regarding 'more introductory hands-on topics on a-c'
+    * tima suggested submitting talks regarding "more introductory hands-on topics on a-c"
 
 Meeting adjourned at 12:31pm US/Eastern
