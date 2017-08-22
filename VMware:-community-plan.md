@@ -1,4 +1,4 @@
-# Ansible VMware community ideas, concerns, solutions
+# VMware community ideas, concerns, solutions
 *This document lists various items discussed for future development*
 
 Feel free to add your ideas, concerns, solutions to this list.
