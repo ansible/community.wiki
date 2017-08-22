@@ -20,7 +20,7 @@ Minutes
     *  The 'module_utils' directory, was removed by chouseknecht, because it seemed to confuse potential maintainers regarding where to submit code changes for `k8s_common.py`.
     * chouseknecht agreed to restore `module_utils` until it lands in an official release.
     * fabianvf volunteered to be a primary maintainer of the openshift-restclient project 
-* Update on and Call for Additional KubeCon papers
+* Update on, and Call for, KubeCon 2017 papers
     * tima mentioned tha j00bar submitted a talk already
     * the deadline for submitting has been extended another week
     * tima suggested submitting talks regarding "more introductory hands-on topics on a-c"
