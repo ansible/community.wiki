@@ -11,7 +11,7 @@ Minutes
     * That's pretty much it :D 
     * Right now I'm basically duplicating this function: https://github.com/ansible/ansible-container/blob/develop/container/docker/engine.py#L840
 
-* Discussion regarding openshift-restclient-python, the Python module that enables the Ansible Kubernetes modules
+* Discussion regarding [openshift-restclient-python](https://github.com/openshift/openshift-restclient-python), the Python module that enables the Ansible Kubernetes modules
     * chouseknecht mentioned that, in a conversation outside of this meeting, flaper87 requested status on tests, as they appear to be broken.
     * fabianvf responded, "haven't been active on them in a little while, wonder if something changed. I think we were seeing rare intermittent failures that seemed to be related to test order or timing, could also be related to that. I can take some time this week and dig a little."
     * fabianvf continued, "I think there are also some pretty high impact PRs open on the modules related to fixing ConfigMap and a few other resources that behave differently"
