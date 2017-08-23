@@ -36,7 +36,7 @@
 - **Hostname could be a list APICs so playbooks still work if one is down or in maintenance** -- *(dagwieers)*
 - **Add proper examples for all ACI modules** -- *(@schunduri)*
 - **Decide on result values and document them**
-- **Set defaults as it was designed in the documentation** -- *(@schunduri)*
+- **Set defaults as it was designed in the documentation** -- *(@jmcgill298)*
 - ~Fix proper short_description and description~
 - Test integer values are within range -- #schunduri
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
