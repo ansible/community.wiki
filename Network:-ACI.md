@@ -152,4 +152,6 @@
 - **aci_vmm_controller** (vmm:CtrlrP)
 - **aci_vmm_domain** (vmm:DomP)
 
-Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI. If you feel ready, you can implement your own ACI modules by looking at the existing ones. **Actually we made it quite easy to create your own ACI modules from the ACI documentation.**
+Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
+
+If you feel up to it, you can implement your own ACI modules by looking at the existing ones. **Actually we made it quite easy to create your own ACI modules from the ACI documentation.** Challenge accepted ?
