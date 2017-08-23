@@ -60,3 +60,4 @@ Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 ## Deprecating vsphere_guest
 The plan is to deprecate vsphere_guest (using pySphere) in favor of vmware_guest (using pyvmomi). But currently the following functionality is missing in vmware_guest:
 - CD ROM support - [#21112](https://github.com/ansible/ansible/issues/21112)
+- Modifying MAC address of existing interface [ansible-modules-core#3615](https://github.com/ansible/ansible-modules-core/issues/3615)
