@@ -8,9 +8,6 @@
 ## Main repository
 - https://github.com/datacenter/aci-ansible
 
-## Important development links
-- [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
-
 ## Action plan
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(dagwieers)*
   [#26029](https://github.com/ansible/ansible/pull/26029)~
@@ -155,3 +152,6 @@
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
 If you feel up to it, you can implement your own ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
+
+## Important development links
+- [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
