@@ -35,6 +35,7 @@
 - ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(dagwieers)*~
 - ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
 - Add proper integration tests for all ACI modules -- *See progress below* -- *(@schunduri)*
+  - Not having integration tests does *not* mean the modules have not been tested, they're not tested automatically.
 - **Hostname could be a list APICs so playbooks still work if one is down or in maintenance** -- *(dagwieers)*
 - **Add proper examples for all ACI modules** -- *(@schunduri)*
 - **Decide on result values and document them**
@@ -44,8 +45,10 @@
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
+  - This is required if we want the modules to be tested automatically on every change
+  - This is mandatory to guarantee quality (fit-for-purpose)
 
-## Ideas
+## Free flow of ideas
 - Look into ACI notification handlers
   - *Maybe a generic module for waiting for some event to happen*
 - What is needed for ACI support in Tower ?
