@@ -51,11 +51,11 @@ Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 | vmware_vm_facts | Done - akasurde | [#26342](https://github.com/ansible/ansible/pull/26342) |
 | vmware_host | Done - akasurde, dag | [#26326](https://github.com/ansible/ansible/pull/26326) |
 | vmware_resource_pool | In Progress - akasurde | [#26859](https://github.com/ansible/ansible/pull/26859) | 
-| vcenter_license | VCSIM: LicenseManager:LicenseManager does not implement: AddLicense | [vmware/govmomi#818](https://github.com/vmware/govmomi/issues/818) | 
-| vmware_local_user_manager | VCSIM: managed object not found: UserDirectory:UserDirectory | [vmware/govmomi#821](https://github.com/vmware/govmomi/issues/821) | 
-| vmware_maintenancemode | VCSIM: HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task | [vmware/govmomi#820](https://github.com/vmware/govmomi/issues/820) | 
-| vmware_portgroup | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | [vmware/govmomi#819](https://github.com/vmware/govmomi/issues/819) |
-| vmware_vmkernel | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | [vmware/govmomi#822](https://github.com/vmware/govmomi/issues/822) |
+| vcenter_license | VCSIM: LicenseManager:LicenseManager does not implement: AddLicense | [vcsim#818](https://github.com/vmware/govmomi/issues/818) | 
+| vmware_local_user_manager | VCSIM: managed object not found: UserDirectory:UserDirectory | [vcsim#821](https://github.com/vmware/govmomi/issues/821) | 
+| vmware_maintenancemode | VCSIM: HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task | [vcsim#820](https://github.com/vmware/govmomi/issues/820) | 
+| vmware_portgroup | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | [vcsim#819](https://github.com/vmware/govmomi/issues/819) |
+| vmware_vmkernel | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | [vcsim#822](https://github.com/vmware/govmomi/issues/822) |
 
 ## Deprecating vsphere_guest
 The plan is to deprecate vsphere_guest (using pySphere) in favor of vmware_guest (using pyvmomi). But currently the following functionality is missing in vmware_guest:
