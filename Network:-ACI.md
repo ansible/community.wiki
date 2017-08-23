@@ -38,7 +38,7 @@
 - **Decide on result values and document them**
 - **Set defaults as it was designed in the documentation** -- *(@jmcgill298)*
 - ~Fix proper short_description and description~
-- Test integer values are within range -- #schunduri
+- Test integer values are within range -- *(@jmmcgill)*
 - Make tenant names optional when querying objects -- *See aci_vrf as example*
 - Use tenant name when provided when querying objects -- *See aci_vrf as example*
 - Integrate ACI Simulator into Shippable
