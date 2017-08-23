@@ -17,10 +17,9 @@ Feel free to add your ideas, concerns, solutions to this list.
   - Most VMware modules lack integration tests --
     [details](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker#missing-integration-tests)
 - There is no holistic view to VMware support
-  - What are we working towards
-  - What modules do we lack
-  - How are modules supposed to work together
-
+  - How do we expect users to manage their VMware and vCenter infrastructure (What are we working towards ?)
+  - What modules do we lack to cover thise ?
+  - How are modules supposed to work together (common functionality, standard interfaces, parameters, result values)
 
 ## Module development
 - We are making changes between versions which break backward compatibility, as a result playbooks will only work for a single Ansible release, and porting them can be a huge task. --
