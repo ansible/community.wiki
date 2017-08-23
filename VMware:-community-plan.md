@@ -23,7 +23,8 @@ Feel free to add your ideas, concerns, solutions to this list.
 
 
 ## Module development
-- We are making changes between versions which break backward compatibility, as a result playbooks will only work for a single Ansible release, and porting them can be a huge task.
+- We are making changes between versions which break backward compatibility, as a result playbooks will only work for a single Ansible release, and porting them can be a huge task. --
+  [example](https://github.com/ansible/ansible/pull/28510)
 - What to do with the Ansible modules from VMware at https://github.com/vmware/ansible-modules-extras-gpl3 *(dagwieers)*
 
 ## Documentation
