@@ -38,9 +38,7 @@
 - **Decide on result values and document them**
 - **Set defaults as it was designed in the documentation** -- *(@jmcgill298)*
 - ~Fix proper short_description and description~
-- Test integer values are within range -- *(@jmmcgill)*
-- Make tenant names optional when querying objects -- *See aci_vrf as example*
-- Use tenant name when provided when querying objects -- *See aci_vrf as example*
+- Test integer values are within range -- *(@jmcgill298)*
 - Integrate ACI Simulator into Shippable
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
