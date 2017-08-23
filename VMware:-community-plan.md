@@ -20,6 +20,7 @@ Feel free to add your ideas, concerns, solutions to this list.
   - What are we working towards
   - What modules do we lack
   - How are modules supposed to work together
+- We are making changes between versions which break backward compatibility, as a result playbooks will only work for a single Ansible release, and porting them can be a huge task.
 
 ## Module development
 - What to do with the Ansible modules from VMware at https://github.com/vmware/ansible-modules-extras-gpl3 *(dagwieers)*
