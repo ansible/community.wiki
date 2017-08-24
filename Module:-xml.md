@@ -1,5 +1,6 @@
 # Welcome to the xml module community page
-*This space is to collaborate on the Ansible xml module. Feel free to add ideas or help out where you can.*
+*This space is to collaborate on [the Ansible xml module](https://github.com/ansible/ansible/blob/devel/lib/ansible/modules/files/xml.py).
+Feel free to add ideas or help out where you can.*
 
 ## News
 - **This module ships with Ansible v2.4 !**
@@ -14,7 +15,7 @@
 - ~Upstream xml module to ship with Ansible v2.4 -- *(@dagwieers)* Done: [[PR#25323|https://github.com/ansible/ansible/pull/25323]]~
 - ~Add examples using namespaces to module document -- *(@sm4rk0)* Done: [[PR#28113|https://github.com/ansible/ansible/pull/28113]]~
 - ~Add stub issue/PR templates in https://github.com/cmprescott/ansible-xml *(@sm4rk0)* Done~
-- Update README and repo title at https://github.com/cmprescott/ansible-xml
+- ~Update README and repo title at https://github.com/cmprescott/ansible-xml~
 
 ## TODO
 - Close all open issues on original repository --
