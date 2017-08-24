@@ -16,15 +16,16 @@ Feel free to add ideas or help out where you can.*
 - ~Add examples using namespaces to module document -- *(@sm4rk0)* Done: [[PR#28113|https://github.com/ansible/ansible/pull/28113]]~
 - ~Add stub issue/PR templates in https://github.com/cmprescott/ansible-xml *(@sm4rk0)* Done~
 - ~Update README and repo title at https://github.com/cmprescott/ansible-xml~
+- ~Add diff support -- *(@dagwieers)*
+  [[#27952|https://github.com/ansible/ansible/issues/27952]]
+  [[#28592|https://github.com/ansible/ansible/pull/28592]]~
+- ~Add backup support -- *(@dagwieers)*
+  [[#27949|https://github.com/ansible/ansible/issues/27949]]
+  [[#28595|https://github.com/ansible/ansible/issues/28595]]~
 
 ## TODO
 - Close all open issues on original repository --
   [[open issues|https://github.com/cmprescott/ansible-xml/issues]]
-- ~Add diff support --
-  [[#27952|https://github.com/ansible/ansible/issues/27952]]
-  [[#28592|https://github.com/ansible/ansible/pull/28592]]~
-- Add backup support --
-  [[#27949|https://github.com/ansible/ansible/issues/27949]]
 - Document reading attribute value in Ansible --
   [[#27951|https://github.com/ansible/ansible/issues/27951]]
 
