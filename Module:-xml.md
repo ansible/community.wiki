@@ -1,4 +1,4 @@
-# Welcome to the xml module community page
+# Welcome to the xml module community
 *This space is to collaborate on [the Ansible xml module](https://github.com/ansible/ansible/blob/devel/lib/ansible/modules/files/xml.py).
 Feel free to add ideas or help out where you can.*
 
