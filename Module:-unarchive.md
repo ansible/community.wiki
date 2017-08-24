@@ -9,5 +9,5 @@
   - Idempotency is a huge problem as we are depending on the tool's output
 - The module offers download functionality
   - But everyone has different needs for downloading stuff (proxy, authentication, headers, ...)
-  - Ansible has specialized functionality for downloading files, we don't want unarchive to become a specialized download module
-  - Actually we prefer that this functionality gets deprecated
+  - Ansible has specialized functionality for downloading files (**get_url**, **uri**), we don't want unarchive to become a specialized download module of its own
+  - Actually we prefer that this functionality gets deprecated altogether
