@@ -113,6 +113,7 @@
 ### Waiting to upstream
 - **aci_contract_subject** -- @schunduri
 - aci_tenant_ep_retention_policy -- @schunduri
+- aci_tenant_span_src_group -- @jmcgill298
 
 ### Needs review / changes
 
@@ -121,7 +122,6 @@
 - **aci_fabric_inventory** -- @schunduri (*)
 - aci_l3out
 - aci_aaa_login_domain -- @schunduri
-- aci_tenant_span_src_group
 - aci_taboo_contract_subject
 
 ### Needed
