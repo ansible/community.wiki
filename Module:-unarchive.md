@@ -1,4 +1,4 @@
-# Welcome to the unarchive module community page
+# Welcome to the unarchive module community
 *This space is to collaborate on [the Ansible unarchive module](https://github.com/ansible/ansible/blob/devel/lib/ansible/modules/files/unarchive.py).
 Feel free to add ideas or help out where you can.*
 
