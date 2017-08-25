@@ -26,7 +26,7 @@ Feel free to add ideas or help out where you can.*
   [[#28657|https://github.com/ansible/ansible/pull/28657]]~
   - ~Implement required_by functionality in param_spec -- *(@dagwieers)*
      [[#28662|https://github.com/ansible/ansible/pull/28662]]~
-- ~Fix issue with idempotency -- *(@dagwieers)*
+- ~Fix issues with idempotency/change detection -- *(@dagwieers)*
   [[#28460|https://github.com/ansible/ansible/pull/28460]]~
 
 ## TODO
