@@ -40,5 +40,8 @@ Feel free to add ideas or help out where you can.*
 
 ## Ideas / Questiones
 - Currently `pretty_print` forces `remove_blank_text` and maybe that's not always needed/wanted ?
+- What is considered a change ?
+  - Does a modification to the XML file or the xmlstring count as a change ?
+  - Or do we only look at XML object changes ?
 
 The original repository for this module was located at: https://github.com/cmprescott/ansible-xml
