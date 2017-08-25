@@ -12,8 +12,8 @@ Make all Windows modules idempotent and add check-mode !
 - win_iis_virtualdirectory
 - ~win_iis_webapplication  --
   [#26082](https://github.com/ansible/ansible/pull/26082) (dagwieers)~
-- win_iis_webapppool  --
-  [#25869](https://github.com/ansible/ansible/pull/25869) (jborean93)
+- ~win_iis_webapppool  --
+  [#25869](https://github.com/ansible/ansible/pull/25869) (jborean93)~
 - win_iis_webbinding - in progress (jborean93)
 - win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
@@ -25,8 +25,7 @@ Make all Windows modules idempotent and add check-mode !
 - win_package  --
   [#25398](https://github.com/ansible/ansible/pull/25398) (dagwieers)
 - win_regmerge
-- win_robocopy  --
-  [#25410](https://github.com/ansible/ansible/pull/25410) (dagwieers)
+- win_robocopy
 - win_scheduled_task  --
   ~[#22611](https://github.com/ansible/ansible/pull/22611) (dagwieers)~
   - Still not idempotent (e.g. change in arguments does not trigger a change)
@@ -70,8 +69,8 @@ Review all integration tests for Windows modules, add missing tests, also see th
   [#23162](https://github.com/ansible/ansible/pull/23162) (dagwieers)~
 - win_iis_virtualdirectory
 - win_iis_webapplication
-- win_iis_webapppool  --
-  [#25869](https://github.com/ansible/ansible/pull/25869) (jborean93)
+- ~win_iis_webapppool  --
+  [#25869](https://github.com/ansible/ansible/pull/25869) (jborean93)~
 - win_iis_webbinding
 - win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
@@ -83,8 +82,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - ~win_psexec  --
   [#23422](https://github.com/ansible/ansible/pull/23422) (dagwieers)~
 - win_reboot  --  *This one is tested by win_region, may be sufficient ?*
-- win_robocopy  --
-  [#25410](https://github.com/ansible/ansible/pull/25410) (dagwieers)
+- win_robocopy
 - ~win_say  --
   [#26089](https://github.com/ansible/ansible/pull/26089) (dagwieers)~
 - ~win_scheduled_task  --
