@@ -28,12 +28,13 @@ Feel free to add ideas or help out where you can.*
      [[#28662|https://github.com/ansible/ansible/pull/28662]]~
 - ~Fix issues with idempotency/change detection -- *(@dagwieers)*
   [[#28460|https://github.com/ansible/ansible/pull/28460]]~
+- ~Document reading attribute value in Ansible -- *(@dagwieers)*
+  [[#27951|https://github.com/ansible/ansible/issues/27951]]~
 
 ## TODO
 - Close all open issues on original repository --
   [[open issues|https://github.com/cmprescott/ansible-xml/issues]]
-- Document reading attribute value in Ansible --
-  [[#27951|https://github.com/ansible/ansible/issues/27951]]
+- Make adding attribute values work with just xpath (no attribute parameter)
 
 ## Notes/Caveats
 - lxml >= 2.3.0 is required but CentOS 6.x has 2.2.3. Workaround: install pip, libxml2-devel and libxslt-devel (using yum) and then `sudo pip install lxml` (gets you v3.8.0 at the moment - August 2017.) References: [cmprescott/ansible-xml#114](https://github.com/cmprescott/ansible-xml/issues/114), [cmprescott/ansible-xml#115](https://github.com/cmprescott/ansible-xml/issues/115)
