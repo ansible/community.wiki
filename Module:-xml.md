@@ -22,6 +22,10 @@ Feel free to add ideas or help out where you can.*
 - ~Add backup support -- *(@dagwieers)*
   [[#27949|https://github.com/ansible/ansible/issues/27949]]
   [[#28595|https://github.com/ansible/ansible/issues/28595]]~
+- ~Make parameters combinations more restricted -- *(@dagwieers)*
+  [[#28657|https://github.com/ansible/ansible/pull/28657]]~
+  - ~Implement required_by functionality in param_spec -- *(@dagwieers)*
+     [[#28662|https://github.com/ansible/ansible/pull/28662]]~
 
 ## TODO
 - Close all open issues on original repository --
@@ -33,5 +37,8 @@ Feel free to add ideas or help out where you can.*
 - lxml >= 2.3.0 is required but CentOS 6.x has 2.2.3. Workaround: install pip, libxml2-devel and libxslt-devel (using yum) and then `sudo pip install lxml` (gets you v3.8.0 at the moment - August 2017.) References: [cmprescott/ansible-xml#114](https://github.com/cmprescott/ansible-xml/issues/114), [cmprescott/ansible-xml#115](https://github.com/cmprescott/ansible-xml/issues/115)
 - lxml >= 3.0.0 is required for predictable ordering of attributes, the module will warn if the lxml version is lower than 3.0.0.
 - White spaces between tags will break `pretty_print`. Reference: [cmprescott/ansible-xml#84](https://github.com/cmprescott/ansible-xml/issues/84)
+
+## Ideas / Questiones
+- Currently `pretty_print` forces `remove_blank_text` and maybe that's not always needed/wanted ?
 
 The original repository for this module was located at: https://github.com/cmprescott/ansible-xml
