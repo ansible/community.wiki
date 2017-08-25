@@ -6,7 +6,7 @@ Feel free to add your ideas, concerns, solutions to this list.
 ## Major problems
 - We lack experienced VMware people with a deep understanding of VMware internals
   - Although we seem to have a very large/interested community, only 3 people are active
-  - We need help in reviewing code and help with design decisions
+  - We need help in reviewing code and help with design decisions and implementation
   - As a result the breaking folder-changes may not actually the best way forward, but it will ship in v2.4...
 - Quality of VMware modules is lacking
   - We have no real infrastructure for testing (no ESXi, no vCenter...)
