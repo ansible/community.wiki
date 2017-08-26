@@ -34,6 +34,8 @@ Feel free to add ideas or help out where you can.*
 ## TODO
 - Close all open issues on original repository --
   [[open issues|https://github.com/cmprescott/ansible-xml/issues]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+xml+module+in:title]]
 - Make adding attribute values work with just xpath (no attribute parameter)
 
 ## Notes/Caveats
