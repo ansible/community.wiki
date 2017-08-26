@@ -109,13 +109,19 @@
   ~[[#28143|https://github.com/ansible/ansible/pull/28143]]~
 - **aci_vrf** -- @jmcgill298
   ~[[#28091|https://github.com/ansible/ansible/pull/28091]]~
+- **aci_contract_subject** -- @schunduri
+  ~[[#28620|https://github.com/ansible/ansible/pull/28620]]~
+- aci_tenant_ep_retention_policy -- @schunduri
+  ~[[#28642|https://github.com/ansible/ansible/pull/28642]]~
+- aci_tenant_span_src_group -- @jmcgill298
+  ~[[#28644|https://github.com/ansible/ansible/pull/28644]]~
+- aci_tenant_span_src_group_to_dst_group -- @jmcgill298
+  ~[[#28645|https://github.com/ansible/ansible/pull/28645]]~
 
 ### Waiting to upstream
-- **aci_contract_subject** -- @schunduri
-- aci_tenant_ep_retention_policy -- @schunduri
-- aci_tenant_span_src_group -- @jmcgill298
 
 ### Needs review / changes
+- **aci_config_backup** (@jmcgill298)
 
 ### To do
 - aci_bd_dhcp_association
@@ -131,10 +137,8 @@
 - **aci_aep_infra** (infra:ProvAcc)
 - **aci_aep_to_domain** (infra:RsDomP)
 - **aci_aep_to_policy_group** (infra:RsAttEntP)
-- **aci_config_backup** (@jmcgill298)
 - **aci_config_restore** (@jmcgill298)
 - **aci_domain_to_vlan** (infra:RsVlanNs)
-- **aci_epg_to_domain** (fv:RsDomAtt)
 - **aci_intf_profile** (infra:AccPortGrp) *-- not aci_accessport_group*
 - **aci_intf_profile_to_accessport_selector** (infra:RssAccPortP)
 - **aci_leaf_interface** (infra:AccPortP)
