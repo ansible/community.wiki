@@ -23,7 +23,7 @@ Feel free to add your ideas, concerns, solutions to this list.
 
 ## Ansible v2.4 freeze
 - Adding support for configuring a CD-rom iso image [[#28155|https://github.com/ansible/ansible/pull/28155]]
-- Added folder and datacenter to the examples [[#25221|https://github.com/ansible/ansible/pull/25221]]
+- ~Added folder and datacenter to the examples [[#25221|https://github.com/ansible/ansible/pull/25221]]~
 
 ## Module development
 - We are making changes between versions which break backward compatibility, as a result playbooks will only work for a single Ansible release, and porting them can be a huge task. --
