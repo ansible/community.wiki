@@ -21,6 +21,9 @@ Feel free to add your ideas, concerns, solutions to this list.
   - What modules do we lack to cover thise ?
   - How are modules supposed to work together (common functionality, standard interfaces, parameters, result values)
 
+## Ansible v2.4 freeze
+- Adding support for configuring a CD-rom iso image [[#28155|https://github.com/ansible/ansible/pull/28155]]
+
 ## Module development
 - We are making changes between versions which break backward compatibility, as a result playbooks will only work for a single Ansible release, and porting them can be a huge task. --
   [example](https://github.com/ansible/ansible/pull/28510)
