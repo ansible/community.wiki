@@ -19,7 +19,7 @@
   [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-diff-support)
 
 ## Easy fixes
-- [issue #19725](https://github.com/ansible/ansible/issues/19725): Use environment variable to find/use executable
+- ~[issue #19725](https://github.com/ansible/ansible/issues/19725): Use environment variable to find/use executable~
 
 ## Individual actions
 
