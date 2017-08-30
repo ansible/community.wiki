@@ -1,6 +1,6 @@
 ## Welcome to the VMware Working Group
 
-The team consists of people from various timezones.
+We have weekly meetings on Mondays and an IRC channel #ansible-vmware to collaborate.
 
 More information at: https://github.com/ansible/community/tree/master/group-vmware
 
