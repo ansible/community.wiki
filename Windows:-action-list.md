@@ -26,10 +26,10 @@
 - Upstream win_oneget -- *trondhindenes*
 - ~Mutually reference Windows and non-Windows modules in documentation -- *dagwieers*
   [#25482](https://github.com/ansible/ansible/pull/25482)~
-- Fix inconsistent parameters cfr. [#20160](https://github.com/ansible/ansible/issues/20160) -- *dagwieers*
+- ~Fix inconsistent parameters cfr. [#20160](https://github.com/ansible/ansible/issues/20160) -- *dagwieers*
   [#25398](https://github.com/ansible/ansible/pull/25398)
-  ~[#26464](https://github.com/ansible/ansible/pull/26464)~
-  [#26466](https://github.com/ansible/ansible/pull/26466)
+  [#26464](https://github.com/ansible/ansible/pull/26464)
+  [#26466](https://github.com/ansible/ansible/pull/26466)~
 - Threaded Ansible implementation -- *jimi-c*
 - Integrate Powershell coding style and syntax checking, coverage support -- *jborean93, mattclay*
   [#63](https://github.com/ansible/proposals/issues/63)
@@ -47,7 +47,7 @@
 - Make httptester available for Windows VMs -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
-- Improve the speed of win_copy for multiple files -- *nitzmahone*
+- ~Improve the speed of win_copy for multiple files -- *jborean93*~
 - Document the old/new syntax for specifying a path (with backslashes) -- *dagwieers*
   [docs](https://github.com/ansible/community/wiki/Windows:-documentation#windows-paths)
   [#15787](https://github.com/ansible/ansible/issues/15787)
