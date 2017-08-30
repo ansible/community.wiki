@@ -55,15 +55,15 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       fixed by [#26417](https://github.com/ansible/ansible/pull/26417)~
     - [issue #24569](https://github.com/ansible/ansible/issues/24569) by @ferventcoder --
       *needs_contributor*
-    - [issue #24333](https://github.com/ansible/ansible/issues/24333) by @chrisvire --
+    - ~[issue #24333](https://github.com/ansible/ansible/issues/24333) by @chrisvire --~
     - [issue #22892](https://github.com/ansible/ansible/issues/22892) by @basictheprogram --
       *needs_info*
-    - [issue #21886](https://github.com/ansible/ansible/issues/21886) by @ptemplier --
-      fixed by [#22515](https://github.com/ansible/ansible/pull/22515)
+    - ~[issue #21886](https://github.com/ansible/ansible/issues/21886) by @ptemplier --
+      fixed by [#22515](https://github.com/ansible/ansible/pull/22515)~
     - ~[issue #21873](https://github.com/ansible/ansible/issues/21873) by @basictheprogram --
       bug_resolved~
-    - [issue #21538](https://github.com/ansible/ansible/issues/21538) by @mvleandro --
-      *needs_info*
+    - ~[issue #21538](https://github.com/ansible/ansible/issues/21538) by @mvleandro --
+      *needs_info*~
     - ~[issue #19725](https://github.com/ansible/ansible/issues/19725) by @leynos --
       fixed by [#19725](https://github.com/ansible/ansible/pull/27812)~
   - **[win_robocopy](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_robocopy) -- 2**
