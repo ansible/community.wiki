@@ -106,8 +106,8 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - find and win_find
 - get_url and win_get_url --
   ~[#26464](https://github.com/ansible/ansible/issues/26464)~ +
-  [#26612](https://github.com/ansible/ansible/issues/26612) (dagwieers)
-  - See [#19573](https://github.com/ansible/ansible/issues/19573) + 
+  ~[#26612](https://github.com/ansible/ansible/issues/26612)~ (dagwieers)
+  - See ~[#19573](https://github.com/ansible/ansible/issues/19573)~ + 
     [#19817](https://github.com/ansible/ansible/issues/19817)
 - group and win_group
 - lineinfile and win_lineinfile
@@ -123,3 +123,4 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - user and win_user
 - ~wakeonlan and win_wakeonlan
   [#26232](https://github.com/ansible/ansible/pull/26232) (dagwieers)~
+- xml and win_xml
