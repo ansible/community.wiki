@@ -22,8 +22,8 @@ Make all Windows modules idempotent and add check-mode !
 - win_nssm
 - win_owner
   - See comment on [#21385 (comment)](https://github.com/ansible/ansible/pull/21385)
-- win_package  --
-  [#25398](https://github.com/ansible/ansible/pull/25398) (dagwieers)
+- ~win_package  --
+  [#27470](https://github.com/ansible/ansible/pull/27470) (jborean93)~
 - win_regmerge
 - win_robocopy
 - win_scheduled_task  --
