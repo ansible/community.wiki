@@ -117,17 +117,20 @@
   ~[[#28644|https://github.com/ansible/ansible/pull/28644]]~
 - aci_tenant_span_src_group_to_dst_group -- @jmcgill298
   ~[[#28645|https://github.com/ansible/ansible/pull/28645]]~
+- aci_config_backup -- (@jmcgill298)
+  ~[[#28784|https://github.com/ansible/ansible/pull/28784]]~
+- aci_config_rollback -- (@jmcgill298)
+  ~[[#28811|https://github.com/ansible/ansible/pull/28811]]~
 
 ### Waiting to upstream
 
 ### Needs review / changes
-- **aci_config_backup** (@jmcgill298)
+- aci_aaa_login_domain -- @schunduri
 
 ### To do
 - aci_bd_dhcp_association
 - **aci_fabric_inventory** -- @schunduri (*)
 - aci_l3out
-- aci_aaa_login_domain -- @schunduri
 - aci_taboo_contract_subject
 
 ### Needed
@@ -137,7 +140,6 @@
 - **aci_aep_infra** (infra:ProvAcc)
 - **aci_aep_to_domain** (infra:RsDomP)
 - **aci_aep_to_policy_group** (infra:RsAttEntP)
-- **aci_config_restore** (@jmcgill298)
 - **aci_domain_to_vlan** (infra:RsVlanNs)
 - **aci_intf_profile** (infra:AccPortGrp) *-- not aci_accessport_group*
 - **aci_intf_profile_to_accessport_selector** (infra:RssAccPortP)
