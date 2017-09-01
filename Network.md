@@ -13,7 +13,7 @@ Network Sub Working Groups:
   - [[a list of ideas|Network:Core-community plan]]
   - [[an action plan|Network:Core-action-list]]
   - [[a progress tracker|Network:Core-progress-tracker-2.5]]
-- **Network Sub groups**
+- **Network Subgroups**
   - [[Cisco ACI|Network: ACI]]
 
 
