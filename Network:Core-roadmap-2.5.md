@@ -27,6 +27,10 @@ TBD
 - Remove network.py
 - Refactor netcli --> network/??? (perhaps remove, needs eval)
 
+## Common library for DI
+
+TBD
+
 ## Network connection plugin work
 
 - REQ: make network_cli first class connection (eq connection=network_cli)
