@@ -10,8 +10,12 @@
   [[Roadmap|JBoss: Roadmap]],
   [[Planning|JBoss: Planning]]
 - **[[Network|]]:**
-  [[Core|Network:Core]],
-  [[ACI|Network: ACI]]
+  - **Core**:
+    [[Docs|Network:Core documentation]],
+    [[Ideas|Network:Core community plan]],
+    [[Plan|Network:Core action list]]
+  - **Sub**:
+    [[ACI|Network: ACI]]
 - **[[News|]]**
 - **[[Testing|]]:**
   [[Plan|Testing: action list]],
