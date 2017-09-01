@@ -6,7 +6,7 @@ Status: **DRAFT**
 
 TBD
 
-## Convert existing non-DI NXOS modules into DI
+## Convert existing non-DI NXOS modules into DI (declarative intent)
 
 - nxos_interface
 - nxos_portchannel --> nxos_linkagg
