@@ -30,10 +30,10 @@ Feel free to add ideas or help out where you can.*
   [[#28460|https://github.com/ansible/ansible/pull/28460]]~
 - ~Document reading attribute value in Ansible -- *(@dagwieers)*
   [[#27951|https://github.com/ansible/ansible/issues/27951]]~
+- ~Close all open issues on original repository --
+  [[open issues|https://github.com/cmprescott/ansible-xml/issues]]~
 
 ## TODO
-- Close all open issues on original repository --
-  [[open issues|https://github.com/cmprescott/ansible-xml/issues]]
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+xml+module+in:title]]
 - Make adding attribute values work with just xpath (no attribute parameter)
