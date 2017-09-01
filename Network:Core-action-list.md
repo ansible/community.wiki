@@ -4,14 +4,13 @@
 
 ## Community effort (help welcome !)
 
-- Help with [Network issues](https://github.com/~+label:networking) -- reproduce, interact, fix/close
-- Review [Network pull-requests](https://github.com/~+label:networking) -- review, feedback
-- Test [new network modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:networking+label:new_module) -- *test, review* -- [agenda](https://github.com/ansible/community/issues/110)
+- Help with [Network issues](https://github.com/ansible/ansible/labels/networking) -- reproduce, interact, fix/close
+- Review [Network pull-requests](https://github.com/ansible/ansible/pulls?q=is%3Aopen+is%3Apr+label%3Anetworking) -- review, feedback
+- Test [new network modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:networking+label:new_module) -- *test, review* -- [agenda](https://github.com/ansible/community/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Ameeting_agenda%20label%3Anetwork)
 
 ## Backlog
 
-- NETCONF fact module
-  [#26883](https://github.com/~/26883)
+- [#26883 NETCONF fact module](https://github.com/ansible/ansible/issues/26883)
 
 ## Roadmaps
 
