@@ -17,5 +17,4 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Windows|]]
 
 ## Module communities
-- [[unarchive|Module: unarchive]]
-- [[xml|Module: xml]]
+[[unarchive|Module: unarchive]] - [[xml|Module: xml]]
