@@ -10,6 +10,7 @@
   [[Roadmap|JBoss: Roadmap]],
   [[Planning|JBoss: Planning]]
 - **[[Network|]]:**
+  [[Core|Network:Core]]
   [[ACI|Network: ACI]]
 - **[[News|]]**
 - **[[Testing|]]:**
