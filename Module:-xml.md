@@ -49,6 +49,6 @@ Feel free to add ideas or help out where you can.*
   - Does a modification to the XML file or the xmlstring count as a change ?
   - Or do we only look at XML object changes ?
 - Implement different XML output rules
-  [[ansible-xml#70|https://github.com/cmprescott/ansible-xml/issues/70]]
+  [[#28920|https://github.com/ansible/ansible/issues/28920]]
 
 The original repository for this module was located at: https://github.com/cmprescott/ansible-xml
