@@ -1,6 +1,5 @@
-*This is an uncommitted roadmap for 2.5* 
-
 Status: **DRAFT**
+*This is an uncommitted roadmap for 2.5* 
 
 ## Stability and making future development easier
 
