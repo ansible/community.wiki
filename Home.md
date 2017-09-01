@@ -2,7 +2,7 @@
 
 This is a collaborative space which serves as the *"community memory"*. It is actively used for planning and tracking progress of working groups, as well as module communities. As such, the information stored in this wiki is temporary/fluid in nature and requires frequent updates to keep fresh and relevant.
 
-Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute effectively.
+Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute more effectively.
 
 ## Working groups
 - [[AWS|]]
