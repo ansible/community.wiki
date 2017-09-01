@@ -35,7 +35,7 @@ TBD
 
 - REQ: make network_cli first class connection (eq connection=network_cli)
 - REQ: make netconf first class connection (eq connection=netconf)
-- REQ: import error handling / feedback to user (unable to open shell)
+- REQ: improve error handling / feedback to user (unable to open shell)
 - REQ: maintain backwards compatibility with connection=local
 - REQ: logging and instrumentation improvements
 - OPT: make API (nxapi, eapi) first class connection
