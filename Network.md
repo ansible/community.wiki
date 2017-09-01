@@ -6,8 +6,6 @@ More information at: https://github.com/ansible/community/tree/master/group-netw
 
 The Ansible Network Working group provides a number of subgroups focus on specific technologies and/or platforms.  Please visit the subgroups for more information.  If you would like to organize a subgroup, please come visit us in the weekly IRC meeting and we will be happy to discuss it with you.
 
-Network Sub Working Groups:
-
 - **Network Core**
   - [[documentation work|Network:Core-documentation]]
   - [[a list of ideas|Network:Core-community plan]]
@@ -15,6 +13,5 @@ Network Sub Working Groups:
   - [[a progress tracker|Network:Core-progress-tracker-2.5]]
 - **Network Subgroups**
   - [[Cisco ACI|Network: ACI]]
-
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
