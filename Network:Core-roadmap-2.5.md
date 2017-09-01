@@ -27,7 +27,7 @@ TBD
 - Remove network.py
 - Refactor netcli --> network/??? (perhaps remove, needs eval)
 
-## Common library for DI
+## Common library for Declarative Intent (DI)
 
 TBD
 
