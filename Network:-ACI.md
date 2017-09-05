@@ -33,7 +33,7 @@
 - ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
 - Add proper integration tests for all ACI modules -- *See progress below* -- *(@schunduri)*
   - Not having integration tests does *not* mean the modules have not been tested, they're not tested automatically through Ansible CI.
-- **Hostname could be a list APICs so playbooks still work if one is down or in maintenance** -- *(dagwieers)*
+- **Hostname could be a list of APICs so playbooks still work if one is down or in maintenance** -- *(dagwieers)*
 - **Add proper examples for all ACI modules** -- *(@schunduri)*
 - **Decide on result values and document them**
 - **Set defaults as it was designed in the documentation** -- *(@jmcgill298)*
