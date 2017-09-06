@@ -1,4 +1,4 @@
-# Ansible modules for managing Avi Networks Modules
+# Ansible modules for managing Ansible Modules for Avi Vantage
 
 ## Community
 * [grastogi23](https://github.com/grastogi23)
