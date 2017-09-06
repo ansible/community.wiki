@@ -7,7 +7,7 @@
 - **[[Container|]]**
 - **[[JBoss|]]:**
   [[Background|JBoss: Background]],
-  [[Roadmap|JBoss: Roadmap]],
+  [[Roadmap|JBoss: Roadmap]]
 - **[[Network|]]:**
   - **Core**:
     [[Docs|Network:Core documentation]],
