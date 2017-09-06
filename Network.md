@@ -13,5 +13,6 @@ The Ansible Network Working group provides a number of subgroups focus on specif
   - [[a progress tracker|Network:Core-roadmap-2.5]]
 - **Network Subgroups**
   - [[Cisco ACI|Network: ACI]]
+  - [[F5|Network: F5]]
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
