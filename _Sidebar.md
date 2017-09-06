@@ -8,7 +8,6 @@
 - **[[JBoss|]]:**
   [[Background|JBoss: Background]],
   [[Roadmap|JBoss: Roadmap]],
-  [[Planning|JBoss: Planning]]
 - **[[Network|]]:**
   - **Core**:
     [[Docs|Network:Core documentation]],
