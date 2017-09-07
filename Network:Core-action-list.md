@@ -1,5 +1,3 @@
-[![GitHub issues](https://img.shields.io/github/issues/badges/shields.svg)](https://github.com/ansible/ansible/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Anetworking) [![GitHub pull requests](https://img.shields.io/github/issues-pr/cdnjs/cdnjs.svg)](https://github.com/ansible/ansible/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20label%3Anetworking) 
-
 *This document lists actionable items discussed in meetings or on IRC.*
 
 ## Community effort (help welcome !)
