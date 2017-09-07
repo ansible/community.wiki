@@ -5,10 +5,10 @@ We have **weekly meetings on Tuesdays** and IRC channel **#ansible-windows** to 
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:windows).
 
 This wiki consists of:
-- [[documentation work|Windows: documentation]]
 - [[a list of ideas|Windows: community plan]]
 - [[an action plan|Windows: action list]]
 - [[a progress tracker|Windows: progress tracker]]
 - [[sprint information|Windows: sprints]]
+- [[documentation work|Windows: documentation]]
 
 More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-windows
