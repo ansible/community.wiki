@@ -43,12 +43,13 @@ Feel free to add ideas or help out where you can.*
 - lxml >= 3.0.0 is required for predictable ordering of attributes, the module will warn if the lxml version is lower than 3.0.0.
 - White spaces between tags will break `pretty_print`. Reference: [cmprescott/ansible-xml#84](https://github.com/cmprescott/ansible-xml/issues/84)
 
-## Ideas / Questiones
+## Ideas / Questions
 - Currently `pretty_print` forces `remove_blank_text` and maybe that's not always needed/wanted ?
 - What is considered a change ?
   - Does a modification to the XML file or the xmlstring count as a change ?
   - Or do we only look at XML object changes ?
 - Implement different XML output rules
   [[#28920|https://github.com/ansible/ansible/issues/28920]]
+- Specific error message in case of XPath exceptions due to missing namespace argument, as this is the common stumbling stone for this module.
 
 The original repository for this module was located at: https://github.com/cmprescott/ansible-xml
