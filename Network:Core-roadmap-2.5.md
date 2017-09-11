@@ -2,6 +2,9 @@ Status: **DRAFT**
 
 *This is an uncommitted roadmap for 2.5* 
 
+Feedback welcome in `#ansible-network`
+
+
 ## Stability and making future development easier
 
 TBD
@@ -21,11 +24,15 @@ TBD
 
 ## network common libraries
 
+FIXME define what directories are for, i.e. is `module_utils/network` only for network code that's common across all platforms?
+
 - Refactor shared network libraries to module_utils/network package
 - Refactor netcfg --> network/config.py
 - Refactor network_common --> network/common.py
 - Remove network.py
 - Refactor netcli --> network/??? (perhaps remove, needs eval)
+
+TBD: What if anything do partners need to do with there code?
 
 ## Common library for Declarative Intent (DI)
 
@@ -33,12 +40,12 @@ TBD
 
 ## Network connection plugin work
 
-- REQ: make network_cli first class connection (eq connection=network_cli)
-- REQ: make netconf first class connection (eq connection=netconf)
-- REQ: improve error handling / feedback to user (unable to open shell)
-- REQ: maintain backwards compatibility with connection=local
+- REQ: make network_cli first class connection (eq `connection=network_cli`)
+- REQ: make netconf first class connection (eq `connection=netconf`)
+- REQ: improve error handling / feedback to user (`unable to open shell`)
+- REQ: maintain backwards compatibility with `connection=local`
 - REQ: logging and instrumentation improvements
-- OPT: make API (nxapi, eapi) first class connection
+- OPT: make API (`nxapi`, `eapi`) first class connection
 
 ## common platform libraries to CliConf plugin
 
