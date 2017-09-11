@@ -6,7 +6,7 @@ Attendees:
 * gregdek
 * chouseknecht
 
-Discusson:
+Discussion:
 
 * Roadmap in relationship to 1.0.0
     * j00bar suggested that we make the following roadmap items part of 1.0.0
