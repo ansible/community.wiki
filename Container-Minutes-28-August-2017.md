@@ -24,7 +24,7 @@ Minutes
     * ryansb felt that pushing right now without further testing might break existing projects
     * j00bar asserted that none of the outstanding issues were blockers to merging the 'pre-baked conductor images' branch into the `develop` branch.
     * chouseknecht raised the point that the branch contains no documentation, which is a blocker to including it in a release.
-    * The discussion concluded, with agreement that ryansb would work to complete the following tasks by the end of the week:
+    * The discussion concluded with agreement that ryansb would work to complete the following tasks by the end of the week:
         * Merge the pre-bake branch `develop`
         * Finish the release script
         * Write docs
@@ -32,9 +32,9 @@ Minutes
     * fabianvf took ownership of the project
     * chouseknecht gave him admin access to the repo
     * fabianvf stated that he will have time during each ASB sprint to work on maintaining the project
-* Discussion of submitting talks to any upcoming conferences
-    * j00bar submitted to kubecon
+* Submitting talks to any upcoming conferences
+    * j00bar submitted to Kubecon
     * It was noted that we missed the windows for All Things Open
     * No other upcoming conferences in the near term 
-* Discussion of any outstanding items preventing the 1.0.0 release
+* Any outstanding items preventing the 1.0.0 release
     * j00bar noted we should bump the version we're shipping in the Conductor images to latests CE release
