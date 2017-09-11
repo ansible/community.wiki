@@ -8,7 +8,7 @@ Present
 Minutes
 * Pre-baked conductor images and release 1.0.0
     * chouseknecht opened the meeting with two items left over from the prior meeting:
-        * point release prior to 1.0.0 and release of 'pre-baked conductor images'
+        * possible point release prior to 1.0.0
         * status of releasing 1.0.0 
     * j00bar reiterated that he was happy to do a point release, but if 'pre-baked conductor images' is only a week or two away, it might be better to hold off. 
     * j00bar asked ryansb for a status on 'pre-baked conductor images'
@@ -18,13 +18,13 @@ Minutes
         * Fix the strange docker/jessie bug mentioned here https://github.com/ansible/ansible-container/pull/681#issuecomment-320706362
     * gregdek asked for instructions on testing. ryansb replied:
         * basically same instructions as running from source to get my branch down locally
-        * python ./setup.py prebake --debug --distros centos:7
+        * `python ./setup.py prebake --debug --distros centos:7`, where `centos:7` is your favorite distro.
         * then use a-c as you would on your existing projects
     * gregdek asked, could we push a 0.99 release to accelerate testing? Advisable or no?
-    * ryansb feels that pushing right now without further testing might break existing projects
+    * ryansb felt that pushing right now without further testing might break existing projects
     * j00bar asserted that none of the outstanding issues were blockers to merging the 'pre-baked conductor images' branch into the `develop` branch.
-    * chouseknecht raised the point that the branch contains no documentation, which is a blocker to including 'pre-baked conductor images' in a release.
-    * The discussion of 'pre-baked conductor images' concluded, with agreement that ryansb would work to complete the following tasks by the end of the week:
+    * chouseknecht raised the point that the branch contains no documentation, which is a blocker to including it in a release.
+    * The discussion concluded, with agreement that ryansb would work to complete the following tasks by the end of the week:
         * Merge the pre-bake branch `develop`
         * Finish the release script
         * Write docs
