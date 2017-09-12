@@ -1,1 +1,1 @@
-*This Wiki is used for collaboration and reporting, not for support or documentation.*
+*This Wiki is used for collaboration and reporting (temporary content), not for support or documentation (permanent content).*
