@@ -68,3 +68,13 @@ TBD
 - Log XML documents send and responses received
 - Use vault to encrypt logging
 - Add Ansible CLI flags to enable / disable session tracing
+
+## Documentation: Use Cases
+
+New documentation section for samples
+
+- http://docs.ansible.com/ansible/latest/intro_networking.html rewrite
+- Example: `_facts`
+- Example: `_command` `show version`
+- Example: Download config and write using `copy` module
+- Example: Filters - Show how to filter to only show which interfaces are up
