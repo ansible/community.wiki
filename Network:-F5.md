@@ -14,7 +14,7 @@ Ideas and issues should be filed at the `f5-ansible` repo first
 
 And in the Ansible core issues page secondarily.
 
-*Note:*
+**Note:**
 If you do file in Ansible core though, @caphrim007 is usually called out in the issue, so it will come to the F5 developer's attention. The standard procedure is,
 
 - Clone the Ansible issue into the F5Networks repository
