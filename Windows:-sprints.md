@@ -56,8 +56,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - [issue #24569](https://github.com/ansible/ansible/issues/24569) by @ferventcoder --
       *needs_contributor*
     - ~[issue #24333](https://github.com/ansible/ansible/issues/24333) by @chrisvire --~
-    - [issue #22892](https://github.com/ansible/ansible/issues/22892) by @basictheprogram --
-      *needs_info*
+    - ~[issue #22892](https://github.com/ansible/ansible/issues/22892) by @basictheprogram --
+      *closed*~
     - ~[issue #21886](https://github.com/ansible/ansible/issues/21886) by @ptemplier --
       fixed by [#22515](https://github.com/ansible/ansible/pull/22515)~
     - ~[issue #21873](https://github.com/ansible/ansible/issues/21873) by @basictheprogram --
