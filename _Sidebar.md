@@ -16,6 +16,7 @@
     [[2.5|Network:Core roadmap 2.5]]
   - **Sub**:
     [[ACI|Network: ACI]],
+    [[AVI|Network: AVI]],
     [[F5|Network: F5]]
 - **[[News|]]**
 - **[[Testing|]]:**
