@@ -36,3 +36,11 @@ Further information
 (the gory details re YAML spec and shell escape sequences from https://github.com/ansible/community/wiki/Windows%3A-documentation)
 
 see also link to integration tests.
+
+
+***
+
+Suggestions.
+
+
+Add something about where you can use %environment% values and how this can be useful workaround for tricky paths such as c:\Program Files (x86)\ - see comment here https://github.com/ansible/ansible/issues/30315#issuecomment-329328785
