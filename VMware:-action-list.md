@@ -27,7 +27,7 @@
 - Migrate or close [open ansible-module-core issues](https://github.com/ansible/ansible-modules-core/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*
 - ~Migrate or close [open ansible-modules-extras issues](https://github.com/ansible/ansible-modules-extras/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*~
 - Rename module vsphere_copy to vcenter_copy, refactor -- *dagwieers*
-- Implement guest_resources to manage resource settings (reservations, limits) of VMs -- *pdellaert*
+- Implement guest_resources to manage resource settings (reservations, limits, low latency, ...) of VMs -- *pdellaert*
 - Implement guest_advanced_config to manage advanced configuration parameters of VMs -- *pdellaert*
 
 ## Roadmap
