@@ -1,7 +1,7 @@
 More information about Sprints is available from: https://github.com/ansible/community/tree/master/SPRINTS.md
 
 # Sprint 2
-**TBA -- 2017-08-19 19:00 UTC**
+**TBA -- 2017-09-19 19:00 UTC**
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
 - Dag Wieers (@dagwieers)
@@ -15,7 +15,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Awindows%20-label%3Aneeds_info%20-label%3Afeature_idea%20%20win_chocolatey) -- 6**
 
-Postpone
+Postpone for later sprint
   - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 8** (because jborean93 has WIP on this module)
 
 # Sprint 1
