@@ -1,7 +1,7 @@
 More information about Sprints is available from: https://github.com/ansible/community/tree/master/SPRINTS.md
 
 # Sprint 2
-**TBA -- 2017-07-XX 19:00 UTC**
+**TBA -- 2017-08-19 19:00 UTC**
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
 - Dag Wieers (@dagwieers)
@@ -9,12 +9,14 @@ More information about Sprints is available from: https://github.com/ansible/com
 On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Review easy-to-test issues
-  - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 5**
-  - **[win_dns_client](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_dns_client) -- 1**
-  - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 4**
-  - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 7**
-  - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 1**
-  - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 4**
+  - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 1**
+  - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
+  - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
+  - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
+  - **[win_chocolatey](https://github.com/ansible/ansible/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Awindows%20-label%3Aneeds_info%20-label%3Afeature_idea%20%20win_chocolatey) -- 6**
+
+Postpone
+  - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 8** (because jborean93 has WIP on this module)
 
 # Sprint 1
 **2017-07-04 19:00 UTC**
