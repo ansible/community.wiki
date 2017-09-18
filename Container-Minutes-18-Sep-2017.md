@@ -16,7 +16,7 @@ Discussion:
     * chouseknecht started an ansible/hello-world example project based on j00bar's Fest demo. 
         * j00bar will review and provide updates to make it more like the actual demo     
     * No updates on pre-baked image scans and container catalog. J00bar may have some new info later today, after meetings with OpenShift team. 
-    * No updates on daily pre-back, scanning, pushing of images in Travis
+    * No updates on daily pre-bake, scanning, pushing of images in Travis
 
 * [PR #719](https://github.com/ansible/ansible-container/pull/719)
     * Author has made some changes, and the PR needs to be reviewed.
@@ -29,8 +29,8 @@ Discussion:
 * Update on K8s modules from fabianvf:
     * There are issues getting the modules to generate with recent 3.6 API changes
     * The names in the swagger.json all changed with 3.6, and they changed the whole generation procedure with 1.6
-    * Currently working on bringing us to the point where we can use like 90% of the same generation procedure
-    * It's slow but I'm hoping to have something significant running this week
+    * Currently working on bringing us to the point where we can use at least 90% of the same generation procedure
+    * It's slow, but hoping to have something significant running this week
     * Also adding build stages to Travis, with a deploy step that will automatically do a pypi release when a release is tagged
 
 * Ansible Docker modules
