@@ -5,6 +5,7 @@ Attendees:
 * j00bar
 * gregdek
 * chouseknecht
+* tima
 
 Discussion:
 
