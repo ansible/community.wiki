@@ -31,7 +31,7 @@
   [#26464](https://github.com/ansible/ansible/pull/26464)
   [#26466](https://github.com/ansible/ansible/pull/26466)~
 - Threaded Ansible implementation -- *jimi-c*
-- Integrate Powershell coding style and syntax checking, coverage support -- *jborean93, mattclay*
+- Integrate Powershell coding style and syntax checking, coverage support -- *nitzmahone*
   [#63](https://github.com/ansible/proposals/issues/63)
 - Work out matrix of options wrt. ConfigurRemotingForAnsible.ps1 -- *jhawkesworth, trondhindenes*
   [#24938](https://github.com/ansible/ansible/pull/24938)
