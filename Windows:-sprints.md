@@ -1,5 +1,7 @@
 More information about Sprints is available from: https://github.com/ansible/community/tree/master/SPRINTS.md
 
+The scope of the Windows Sprints are currently based on [open issues, excl. features or PRs](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea)
+
 # Sprint 2
 **2017-09-19 19:00 UTC**
 ## Collaborators
