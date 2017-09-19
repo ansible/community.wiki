@@ -15,10 +15,12 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - [issue #25475](https://github.com/ansible/ansible/issues/25475) by @philicious --
       *needs_info (@dagwieers wants to refactor code)*
   - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
-    - [issue #25265](https://github.com/ansible/ansible/issues/25265) by @5f6b3fb8
+    - [issue #25265](https://github.com/ansible/ansible/issues/25265) by @5f6b3fb8 --
+      *@dagwieers will refactor*
     - [issue #20625](https://github.com/ansible/ansible/issues/20625) by @strangeman --
-      *@dagwieers will refactor code*
-    - [issue #20032](https://github.com/ansible/ansible/issues/20032) by @caveman-dick
+      *@dagwieers will refactor*
+    - [issue #20032](https://github.com/ansible/ansible/issues/20032) by @caveman-dick --
+      *@dagwieers will refactor*
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
     - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0 --
       *needs_contributor*
