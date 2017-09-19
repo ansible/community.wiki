@@ -33,7 +33,7 @@
 - Threaded Ansible implementation -- *jimi-c*
 - Integrate Powershell coding style and syntax checking, coverage support -- *nitzmahone*
   [#63](https://github.com/ansible/proposals/issues/63)
-- Work out matrix of options wrt. ConfigurRemotingForAnsible.ps1 -- *jhawkesworth, trondhindenes*
+- Work out matrix of options wrt. ConfigureRemotingForAnsible.ps1 -- *jhawkesworth, trondhindenes*
   [#24938](https://github.com/ansible/ansible/pull/24938)
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
@@ -48,7 +48,7 @@
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
 - ~Improve the speed of win_copy for multiple files -- *jborean93*~
-- Document the old/new syntax for specifying a path (with backslashes) -- *dagwieers*
+- Document the old/new syntax for specifying a path (with backslashes) -- *jhawkesworth*
   [docs](https://github.com/ansible/community/wiki/Windows:-documentation#windows-paths)
   [#15787](https://github.com/ansible/ansible/issues/15787)
   [#25278](https://github.com/ansible/ansible/issues/25278)
@@ -62,8 +62,6 @@
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
 - ~Ensure service accounts don't need `NT AUTHORITY\` prepended for convenience~ (use module_utils to pick this up). -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314325343)
-- ~Powershell module_utils loader -- *nitzmahone*
-  [#26932](https://github.com/ansible/ansible/pull/26932)~
 - merge the winrm connection plugin docs -- *nitzmahone*
 
 ## TODO
@@ -82,6 +80,13 @@
 ## Roadmaps
 
 - **[Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)**
+
+
+## Look what we have done already
+
+- ~Powershell module_utils loader -- *nitzmahone*
+  [#26932](https://github.com/ansible/ansible/pull/26932)~
+
   - [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
   - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
   - [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
