@@ -37,7 +37,7 @@
   [#24938](https://github.com/ansible/ansible/pull/24938)
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
-- Implement #AnsibleRequires functionality -- *nitzmahone* --
+- Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become-- *nitzmahone* --
   [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
 - ~Re-enable non-pipeline mode for Powershell -- *nitzmahone* --
   [#25012](https://github.com/ansible/ansible/pull/25012)~
@@ -60,10 +60,11 @@
   [#24494](https://github.com/ansible/ansible/issues/24494)~
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
-- Ensure service accounts don't need `NT AUTHORITY\` prepended for convenience -- *jborean93*
+- ~Ensure service accounts don't need `NT AUTHORITY\` prepended for convenience~ (use module_utils to pick this up). -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314325343)
 - ~Powershell module_utils loader -- *nitzmahone*
   [#26932](https://github.com/ansible/ansible/pull/26932)~
+- merge the winrm connection plugin docs -- *nitzmahone*
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
@@ -76,6 +77,7 @@
   [discussion](https://github.com/ansible/ansible/pull/26523#issuecomment-314874892)
 - Restructure Windows documentation, start with demo structure
   [docs](https://github.com/ansible/community/wiki/Windows:-documentation#reorganize-windows-docs)
+- Implement a solution for updating facts from modules in a more granular fashion.
 
 ## Roadmaps
 
