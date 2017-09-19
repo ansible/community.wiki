@@ -1,14 +1,30 @@
 More information about Sprints is available from: https://github.com/ansible/community/tree/master/SPRINTS.md
 
 # Sprint 2
-**TBA -- 2017-09-19 19:00 UTC**
+** -- 2017-09-19 19:00 UTC**
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
 - Dag Wieers (@dagwieers)
 ## Location
 On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
-- Review easy-to-test issues
+- Issues to review (picked to be easyish to test and likely of interest to many users)
+  - win_acl - https://github.com/ansible/ansible/issues/25475
+  - win_nssm - https://github.com/ansible/ansible/issues/25265
+  - win_nssm - https://github.com/ansible/ansible/issues/20625
+  - win_nssm - https://github.com/ansible/ansible/issues/20032
+  - win_service - https://github.com/ansible/ansible/issues/24098
+  - win_service - https://github.com/ansible/ansible/issues/20505
+  - win_user - https://github.com/ansible/ansible/issues/24884
+  - win_user - https://github.com/ansible/ansible/issues/20369
+  - win_chocolatey - https://github.com/ansible/ansible/issues/29072
+  - win_chocolatey - https://github.com/ansible/ansible/issues/27155
+  - win_chocolatey - https://github.com/ansible/ansible/issues/26385
+  - win_chocolatey - https://github.com/ansible/ansible/issues/23863
+  - win_chocolatey - https://github.com/ansible/ansible/issues/22660
+  - win_chocolatey - https://github.com/ansible/ansible/issues/22272
+
+- For reference, the same issues as above by module
   - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 1**
   - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
