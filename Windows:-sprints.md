@@ -9,7 +9,7 @@ More information about Sprints is available from: https://github.com/ansible/com
 On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Issues to review (picked to be easyish to test and likely of interest to many users)
-  - win_acl - https://github.com/ansible/ansible/issues/25475
+  - win_acl - https://github.com/ansible/ansible/issues/25475 by @philicious
   - win_nssm - https://github.com/ansible/ansible/issues/25265
   - win_nssm - https://github.com/ansible/ansible/issues/20625
   - win_nssm - https://github.com/ansible/ansible/issues/20032
