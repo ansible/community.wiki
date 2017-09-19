@@ -29,9 +29,6 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - https://github.com/ansible/ansible/issues/22660 by @johnboy2
     - https://github.com/ansible/ansible/issues/22272 by @basictheprogram
 
-- For reference, the same issues as above by module
-  
-
 - Postpone for later sprint
   - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 8** (because jborean93 has WIP on this module)
 
