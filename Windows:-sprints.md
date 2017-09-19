@@ -10,24 +10,24 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Issues to review (picked to be easyish to test and likely of interest to many users)
   - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 1**
-    - https://github.com/ansible/ansible/issues/25475 by @philicious
+    - [issue #25475](https://github.com/ansible/ansible/issues/25475) by @philicious
   - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
-    - https://github.com/ansible/ansible/issues/25265 by @5f6b3fb8
-    - https://github.com/ansible/ansible/issues/20625 by @strangeman
-    - https://github.com/ansible/ansible/issues/20032 by @caveman-dick
+    - [issue #25265](https://github.com/ansible/ansible/issues/25265) by @5f6b3fb8
+    - [issue #20625](https://github.com/ansible/ansible/issues/20625) by @strangeman
+    - [issue #20032](https://github.com/ansible/ansible/issues/20032) by @caveman-dick
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
-    - https://github.com/ansible/ansible/issues/24098 by @sm4rk0
-    - https://github.com/ansible/ansible/issues/20505 by @dagwieers
+    - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0
+    - [issue #20505](https://github.com/ansible/ansible/issues/20505) by @dagwieers
   - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
-    - https://github.com/ansible/ansible/issues/24884 by @garymcwilliams
-    - https://github.com/ansible/ansible/issues/20369 by @dagwieers
+    - [issue #24884](https://github.com/ansible/ansible/issues/24884) by @garymcwilliams
+    - [issue #20369](https://github.com/ansible/ansible/issues/20369) by @dagwieers
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
-    - https://github.com/ansible/ansible/issues/29072 by @basictheprogram
-    - https://github.com/ansible/ansible/issues/27155 by @lioramilbaum
-    - https://github.com/ansible/ansible/issues/26385 by @CFSworks
-    - https://github.com/ansible/ansible/issues/23863 by @yop190
-    - https://github.com/ansible/ansible/issues/22660 by @johnboy2
-    - https://github.com/ansible/ansible/issues/22272 by @basictheprogram
+    - [issue #29072](https://github.com/ansible/ansible/issues/29072) by @basictheprogram
+    - [issue #27155](https://github.com/ansible/ansible/issues/27155) by @lioramilbaum
+    - [issue #26385](https://github.com/ansible/ansible/issues/26385) by @CFSworks
+    - [issue #23863](https://github.com/ansible/ansible/issues/23863) by @yop190
+    - [issue #22660](https://github.com/ansible/ansible/issues/22660) by @johnboy2
+    - [issue #22272](https://github.com/ansible/ansible/issues/22272) by @basictheprogram
 
 - Postpone for later sprint
   - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 8** (because jborean93 has WIP on this module)
