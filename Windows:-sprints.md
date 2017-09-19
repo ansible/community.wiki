@@ -9,27 +9,28 @@ More information about Sprints is available from: https://github.com/ansible/com
 On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Issues to review (picked to be easyish to test and likely of interest to many users)
-  - win_acl - https://github.com/ansible/ansible/issues/25475 by @philicious
-  - win_nssm - https://github.com/ansible/ansible/issues/25265
-  - win_nssm - https://github.com/ansible/ansible/issues/20625
-  - win_nssm - https://github.com/ansible/ansible/issues/20032
-  - win_service - https://github.com/ansible/ansible/issues/24098
-  - win_service - https://github.com/ansible/ansible/issues/20505
-  - win_user - https://github.com/ansible/ansible/issues/24884
-  - win_user - https://github.com/ansible/ansible/issues/20369
-  - win_chocolatey - https://github.com/ansible/ansible/issues/29072
-  - win_chocolatey - https://github.com/ansible/ansible/issues/27155
-  - win_chocolatey - https://github.com/ansible/ansible/issues/26385
-  - win_chocolatey - https://github.com/ansible/ansible/issues/23863
-  - win_chocolatey - https://github.com/ansible/ansible/issues/22660
-  - win_chocolatey - https://github.com/ansible/ansible/issues/22272
+  - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 1**
+    - https://github.com/ansible/ansible/issues/25475 by @philicious
+  - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
+    - https://github.com/ansible/ansible/issues/25265
+    - https://github.com/ansible/ansible/issues/20625
+    - https://github.com/ansible/ansible/issues/20032
+  - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
+    - https://github.com/ansible/ansible/issues/24098
+    - https://github.com/ansible/ansible/issues/20505
+  - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
+    - https://github.com/ansible/ansible/issues/24884
+    - https://github.com/ansible/ansible/issues/20369
+  - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
+    - https://github.com/ansible/ansible/issues/29072
+    - https://github.com/ansible/ansible/issues/27155
+    - https://github.com/ansible/ansible/issues/26385
+    - https://github.com/ansible/ansible/issues/23863
+    - https://github.com/ansible/ansible/issues/22660
+    - https://github.com/ansible/ansible/issues/22272
 
 - For reference, the same issues as above by module
-  - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 1**
-  - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
-  - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
-  - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
-  - **[win_chocolatey](https://github.com/ansible/ansible/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aopen%20label%3Awindows%20-label%3Aneeds_info%20-label%3Afeature_idea%20%20win_chocolatey) -- 6**
+  
 
 - Postpone for later sprint
   - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 8** (because jborean93 has WIP on this module)
