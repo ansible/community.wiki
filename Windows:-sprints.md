@@ -12,17 +12,23 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Issues to review (picked to be easyish to test and likely of interest to many users)
   - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 1**
-    - [issue #25475](https://github.com/ansible/ansible/issues/25475) by @philicious
+    - [issue #25475](https://github.com/ansible/ansible/issues/25475) by @philicious --
+      needs_info (@dagwieers wants to refactor code)
   - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
     - [issue #25265](https://github.com/ansible/ansible/issues/25265) by @5f6b3fb8
-    - [issue #20625](https://github.com/ansible/ansible/issues/20625) by @strangeman
+    - [issue #20625](https://github.com/ansible/ansible/issues/20625) by @strangeman --
+      @dagwieers will refactor code
     - [issue #20032](https://github.com/ansible/ansible/issues/20032) by @caveman-dick
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
-    - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0
-    - [issue #20505](https://github.com/ansible/ansible/issues/20505) by @dagwieers
+    - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0 --
+      needs_contributor
+    - [issue #20505](https://github.com/ansible/ansible/issues/20505) by @dagwieers --
+      @dagwieers will fix the documentation
   - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
-    - [issue #24884](https://github.com/ansible/ansible/issues/24884) by @garymcwilliams
-    - [issue #20369](https://github.com/ansible/ansible/issues/20369) by @dagwieers
+    - [issue #24884](https://github.com/ansible/ansible/issues/24884) by @garymcwilliams --
+      @dagwieers will investigate
+    - [issue #20369](https://github.com/ansible/ansible/issues/20369) by @dagwieers --
+      @dagwieers will try to reproduce
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
     - [issue #29072](https://github.com/ansible/ansible/issues/29072) by @basictheprogram
     - [issue #27155](https://github.com/ansible/ansible/issues/27155) by @lioramilbaum
