@@ -12,22 +12,22 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 1**
     - https://github.com/ansible/ansible/issues/25475 by @philicious
   - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
-    - https://github.com/ansible/ansible/issues/25265
-    - https://github.com/ansible/ansible/issues/20625
-    - https://github.com/ansible/ansible/issues/20032
+    - https://github.com/ansible/ansible/issues/25265 by @5f6b3fb8
+    - https://github.com/ansible/ansible/issues/20625 by @strangeman
+    - https://github.com/ansible/ansible/issues/20032 by @caveman-dick
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
-    - https://github.com/ansible/ansible/issues/24098
-    - https://github.com/ansible/ansible/issues/20505
+    - https://github.com/ansible/ansible/issues/24098 by @sm4rk0
+    - https://github.com/ansible/ansible/issues/20505 by @dagwieers
   - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
-    - https://github.com/ansible/ansible/issues/24884
-    - https://github.com/ansible/ansible/issues/20369
+    - https://github.com/ansible/ansible/issues/24884 by @garymcwilliams
+    - https://github.com/ansible/ansible/issues/20369 by @dagwieers
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
-    - https://github.com/ansible/ansible/issues/29072
-    - https://github.com/ansible/ansible/issues/27155
-    - https://github.com/ansible/ansible/issues/26385
-    - https://github.com/ansible/ansible/issues/23863
-    - https://github.com/ansible/ansible/issues/22660
-    - https://github.com/ansible/ansible/issues/22272
+    - https://github.com/ansible/ansible/issues/29072 by @basictheprogram
+    - https://github.com/ansible/ansible/issues/27155 by @lioramilbaum
+    - https://github.com/ansible/ansible/issues/26385 by @CFSworks
+    - https://github.com/ansible/ansible/issues/23863 by @yop190
+    - https://github.com/ansible/ansible/issues/22660 by @johnboy2
+    - https://github.com/ansible/ansible/issues/22272 by @basictheprogram
 
 - For reference, the same issues as above by module
   
