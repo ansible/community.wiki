@@ -8,18 +8,18 @@ Make all Windows modules idempotent and add check-mode !
 - win_chocolatey
 - win_dotnet_ngen
 - ~win_firewall_rule  --
-  [#23162](https://github.com/ansible/ansible/pull/23162) (dagwieers)~
+  [#23162](https://github.com/ansible/ansible/pull/23162) ([[@dagwieers]])~
 - win_iis_virtualdirectory
 - ~win_iis_webapplication  --
-  [#26082](https://github.com/ansible/ansible/pull/26082) (dagwieers)~
+  [#26082](https://github.com/ansible/ansible/pull/26082) ([[@dagwieers]])~
 - ~win_iis_webapppool  --
   [#25869](https://github.com/ansible/ansible/pull/25869) (jborean93)~
 - win_iis_webbinding - in progress (jborean93)
 - win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
 - ~win_msi  --
-  [#26086](https://github.com/ansible/ansible/pull/26086) (dagwieers)~
-- win_nssm
+  [#26086](https://github.com/ansible/ansible/pull/26086) ([[@dagwieers]])~
+- win_nssm  --  [[@dagwieers]] currently working on this
 - win_owner
   - See comment on [#21385 (comment)](https://github.com/ansible/ansible/pull/21385)
 - ~win_package  --
@@ -27,12 +27,12 @@ Make all Windows modules idempotent and add check-mode !
 - win_regmerge
 - win_robocopy
 - win_scheduled_task  --
-  ~[#22611](https://github.com/ansible/ansible/pull/22611) (dagwieers)~
+  ~[#22611](https://github.com/ansible/ansible/pull/22611) ([[@dagwieers]])~
   - Still not idempotent (e.g. change in arguments does not trigger a change)
 - ~win_share  --
   [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)~
 - ~win_unzip  --
-  [#25335](https://github.com/ansible/ansible/pull/25335) (dagwieers)~
+  [#25335](https://github.com/ansible/ansible/pull/25335) ([[@dagwieers]])~
 - win_updates
 - win_uri
 - win_user
@@ -53,7 +53,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - ~win_acl_inheritance (core)  --
   [#25382](https://github.com/ansible/ansible/pull/25382) (jborean93)~
 - ~win_chocolatey  --
-  [#21930](https://github.com/ansible/ansible/pull/21930) (dagwieers)~
+  [#21930](https://github.com/ansible/ansible/pull/21930) ([[@dagwieers]])~
 - win_diskimage
 - win_dns_client
 - win_domain_controller
@@ -64,37 +64,37 @@ Review all integration tests for Windows modules, add missing tests, also see th
   [#25064](https://github.com/ansible/ansible/pull/25064) (jborean93)~
 - win_file_version
 - ~win_firewall  --
-  [#25127](https://github.com/ansible/ansible/pull/25127) (dagwieers)~
+  [#25127](https://github.com/ansible/ansible/pull/25127) ([[@dagwieers]])~
 - ~win_firewall_rule  --
-  [#23162](https://github.com/ansible/ansible/pull/23162) (dagwieers)~
+  [#23162](https://github.com/ansible/ansible/pull/23162) ([[@dagwieers]])~
 - win_iis_virtualdirectory
 - win_iis_webapplication
 - ~win_iis_webapppool  --
-  [#25869](https://github.com/ansible/ansible/pull/25869) (jborean93)~
+  [#25869](https://github.com/ansible/ansible/pull/25869) ([[@dagwieers]])~
 - win_iis_webbinding
 - win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
 - ~win_msg  --
-  [#26126](https://github.com/ansible/ansible/pull/26126) (dagwieers)~
-- win_nssm
+  [#26126](https://github.com/ansible/ansible/pull/26126) ([[@dagwieers]])~
+- win_nssm  --  [[@dagwieers]] currently working on this
 - ~win_owner  --
   [#25088](https://github.com/ansible/ansible/pull/25088) (jborean93)~
 - ~win_psexec  --
-  [#23422](https://github.com/ansible/ansible/pull/23422) (dagwieers)~
+  [#23422](https://github.com/ansible/ansible/pull/23422) ([[@dagwieers]])~
 - win_reboot  --  *This one is tested by win_region, may be sufficient ?*
 - win_robocopy
 - ~win_say  --
-  [#26089](https://github.com/ansible/ansible/pull/26089) (dagwieers)~
+  [#26089](https://github.com/ansible/ansible/pull/26089) ([[@dagwieers]])~
 - ~win_scheduled_task  --
-  [#22833](https://github.com/ansible/ansible/pull/22833) (dagwieers)~
+  [#22833](https://github.com/ansible/ansible/pull/22833) ([[@dagwieers]])~
 - ~win_share (core)  --
   [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)~
 - ~win_tempfile  --
   [#25069](https://github.com/ansible/ansible/pull/25069) (jborean93)~
 - ~win_timezone  --
-  [#25284](https://github.com/ansible/ansible/pull/25284) (dagwieers)~
+  [#25284](https://github.com/ansible/ansible/pull/25284) ([[@dagwieers]])~
 - ~win_unzip  --
-  [#25335](https://github.com/ansible/ansible/pull/25335) (dagwieers)~
+  [#25335](https://github.com/ansible/ansible/pull/25335) ([[@dagwieers]])~
 - win_updates (core)
 - win_uri  --  dagwieers is currently working on tests
 - win_webipcmd
@@ -106,21 +106,21 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - find and win_find
 - get_url and win_get_url --
   ~[#26464](https://github.com/ansible/ansible/issues/26464)~ +
-  ~[#26612](https://github.com/ansible/ansible/issues/26612)~ (dagwieers)
+  ~[#26612](https://github.com/ansible/ansible/issues/26612)~ ([[@dagwieers]])
   - See ~[#19573](https://github.com/ansible/ansible/issues/19573)~ + 
     [#19817](https://github.com/ansible/ansible/issues/19817)
 - group and win_group
 - lineinfile and win_lineinfile
 - ~ping and win_ping  --
-  [#26028](https://github.com/ansible/ansible/pull/26028) (dagwieers)~
+  [#26028](https://github.com/ansible/ansible/pull/26028) ([[@dagwieers]])~
 - ~shell and win_shell~
 - stat and win_stat
 - ~tempfile and win_tempfile --
-  [#21623](https://github.com/ansible/ansible/pull/21623) (dagwieers)~
+  [#21623](https://github.com/ansible/ansible/pull/21623) ([[@dagwieers]])~
 - template and win_template
 - ~uri and win_uri  --
-  [#25373](https://github.com/ansible/ansible/pull/25373) (dagwieers)~
+  [#25373](https://github.com/ansible/ansible/pull/25373) ([[@dagwieers]])~
 - user and win_user
 - ~wakeonlan and win_wakeonlan
-  [#26232](https://github.com/ansible/ansible/pull/26232) (dagwieers)~
+  [#26232](https://github.com/ansible/ansible/pull/26232) ([[@dagwieers]])~
 - xml and win_xml
