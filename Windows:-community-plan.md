@@ -5,12 +5,12 @@
 - ~Document how to debug now that KEEP_REMOTE_FILES no longer works (or Matt might be working on fixing this?) *(trondhindenes)*~
 - Consider moving the ConfigureRemotingForAnsible.ps1 into a proper PS module which we could publish on the Powershell Gallery? That would allow us to break it down into manageable chunks and would also ease setup for nodes on PSv5 and higher (with access to the gallery). We'd need a very simple CI pipeline for this. *(trondhindenes)*
   - `Install-module AnsibleSystemPrep -force;invoke-ansiblesystemprep`
-- CI testing on Windows 10 and Windows 2016 ! *(dagwieers)*
-- Improve [module development checklist for Windows](http://docs.ansible.com/ansible/dev_guide/developing_modules_checklist.html#windows-modules-checklist) *(dagwieers)*
+- CI testing on Windows 10 and Windows 2016 ! *([[@dagwieers]])*
+- Improve [module development checklist for Windows](http://docs.ansible.com/ansible/dev_guide/developing_modules_checklist.html#windows-modules-checklist) *([[@dagwieers]])*
 - Thoughts on good practices for module writing (e.g. coding standard) *(jborean93)*
   [#63](https://github.com/ansible/proposals/issues/63)
   - ~Select a Windows reference module (win_environment)
-    [#20505](https://github.com/ansible/ansible/issues/20505) *(dagwieers)*~
+    [#20505](https://github.com/ansible/ansible/issues/20505) *([[@dagwieers]])*~
 - Powershell coding style and CI testing *(jborean93)*
   [#63](https://github.com/ansible/proposals/issues/63)
     - Implement in Shippable
@@ -37,7 +37,7 @@
 
 - ~Maybe a community wiki for it, mostly stuff for windows is shooting out a ps command to the host and there are not really feature complete roles for it, i always found something really annoying missing.~
 
-- ~Mutually reference Windows and non-Windows modules in their documentation *(dagwieers)*
+- ~Mutually reference Windows and non-Windows modules in their documentation *([[@dagwieers]])*
   [#25482](https://github.com/ansible/ansible/pull/25482)~
 
 
@@ -49,9 +49,9 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
   - Open issues/PRs in ansible/ansible keep growing steadily :-(
     - ~From my PoV the Issues are not getting closed, we need more ppl with Rights to close issues, every time i got some sparetime i scan trough it but cannot find anything i could work on :-), most of them Open and waiting for answers of the issuer *(@daBONDi)*~
     - ~Agreed, there are a lot of older issues that either are not relevant anymore or duplicated issues, probably need a cleanup at some point.~
-    - We are now having meetings and doing sprints to tackle this problem. *(dagwieers)*
+    - We are now having meetings and doing sprints to tackle this problem. *([[@dagwieers]])*
 
-- Improve module_utils/powershell.ps1 *(dagwieers)*
+- Improve module_utils/powershell.ps1 *([[@dagwieers]])*
   - ~Implement -type "dict" and -type "omap" (deferred)~
   - Implement -type "psobject" (and use it for win_nssm) *(trondhindenes)*
   - Bring it more in line with the Python library
@@ -64,12 +64,12 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
 
 
 ## The future
-- Decide what to do wrt. group policies (on standalone systems, driving AD ?) *(dagwieers)*
-- Decide what to do with functional lists of registry keys *(dagwieers)*
+- Decide what to do wrt. group policies (on standalone systems, driving AD ?) *([[@dagwieers]])*
+- Decide what to do with functional lists of registry keys *([[@dagwieers]])*
   - i.e. some have been proposed as modules 
     [#20992 (comment)](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)
   - One or more roles with registry keys and vars to influence them
-- ~Running Ansible on Windows (WSL) as control master *(dagwieers)*~
+- ~Running Ansible on Windows (WSL) as control master *([[@dagwieers]])*~
 - Using SSH as a transport for Windows
 - Using Powershell on Unix/Linux (for DSC resources)
 - DSC-based modules
