@@ -34,7 +34,7 @@
 - Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become-- *nitzmahone* --
   [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
 
-- Add GitHub badges for PRs by-label for our Wiki -- *dagwieers* --
+- Add GitHub badges for PRs by-label for our Wiki -- *[[@dagwieers]]* --
   [badges/shields#1020](https://github.com/badges/shields/pull/1020)
 - Add Windows 2016 (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs -- *mattclay*
@@ -63,16 +63,15 @@
   [docs](https://github.com/ansible/community/wiki/Windows:-documentation#reorganize-windows-docs)
 - Implement a solution for updating facts from modules in a more granular fashion.
 
-## Roadmaps
-
+## Roadmap
 - **[Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)**
 
 ## Look what we have done already
 - ~Improve the speed of win_copy for multiple files -- *jborean93*~
 - ~[issue #19725](https://github.com/ansible/ansible/issues/19725): Use environment variable to find/use executable~
-- ~Mutually reference Windows and non-Windows modules in documentation -- *dagwieers*
+- ~Mutually reference Windows and non-Windows modules in documentation -- *[[@dagwieers]]*
   [#25482](https://github.com/ansible/ansible/pull/25482)~
-- ~Fix inconsistent parameters cfr. [#20160](https://github.com/ansible/ansible/issues/20160) -- *dagwieers*
+- ~Fix inconsistent parameters cfr. [#20160](https://github.com/ansible/ansible/issues/20160) -- *[[@dagwieers]]*
   [#25398](https://github.com/ansible/ansible/pull/25398)
   [#26464](https://github.com/ansible/ansible/pull/26464)
   [#26466](https://github.com/ansible/ansible/pull/26466)~
@@ -80,13 +79,12 @@
   [#25012](https://github.com/ansible/ansible/pull/25012)~
 - ~Reimplementation of win_regedit module -- *jborean93*
   [#26468](https://github.com/ansible/ansible/pull/26468)~
-- ~Implement absolute src= path for win_shortcut -- *dagwieers*
+- ~Implement absolute src= path for win_shortcut -- *[[@dagwieers]]*
   [#24494](https://github.com/ansible/ansible/issues/24494)~
 - ~Ensure service accounts don't need `NT AUTHORITY\` prepended for convenience~ (use module_utils to pick this up). -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314325343)
 - ~Powershell module_utils loader -- *nitzmahone*
   [#26932](https://github.com/ansible/ansible/pull/26932)~
-
-  - [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
-  - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
-  - [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
+- [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
+- [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
+- [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
