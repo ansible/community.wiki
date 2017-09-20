@@ -7,6 +7,9 @@ The scope of these Sprints is currently based on [open module issues, excluding 
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
 - Dag Wieers (@dagwieers)
+- Bob Tanner (@basictheprogram)
+- @nwsparks
+- hdms@Freenode
 ## Location
 On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
