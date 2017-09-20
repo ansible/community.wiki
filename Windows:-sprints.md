@@ -44,9 +44,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       *@jhawkesworth to document*
     - [issue #22272](https://github.com/ansible/ansible/issues/22272) by @basictheprogram --
       *needs_info, @basictheprogram reports this as fixed now*
-
-- Postpone for later sprint
-  - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 8** (likely fixed by @jborean93 in [#28995](https://github.com/ansible/ansible/pull/28995))
+  - **[win_scheduled_task](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_scheduled_task) -- 8** 
+    fixed by [#28995](https://github.com/ansible/ansible/pull/28995)
 
 ## Post mortem  [Windows Sprint 2 Post Mortem](https://github.com/ansible/community/wiki/Windows---Sprint-2-post-mortem)
 
