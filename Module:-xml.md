@@ -7,7 +7,7 @@ Feel free to add ideas or help out where you can.*
 - **We are looking for more active maintainers. If you want to help, let us know !**
 
 ## Contact
-- Dag Wieers (@dagwieers)
+- Dag Wieers ([[@dagwieers]])
 - Marko Stanković (@sm4rk0)
 - Christopher Prescott (@cmprescott)
 
