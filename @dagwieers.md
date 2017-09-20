@@ -13,9 +13,9 @@
 - Get rid of PEP8 ignore list
 - Implement Github badges for Ansible community pages
 - Implement yaml2ical for one-off events and merged ical calendars -- *Community WG*
-- Automated VCSA and ESXi
-- Implement Cisco listify Jinja2 filter (transform nested dicts into a list of dicts)
-- Implement vcenter_folder
+- Automated virtualized VCSA and ESXi installation -- *VMware WG*
+- Implement Cisco listify Jinja2 filter (transform nested dicts into a list of dicts) -- *Network WG*
+- Implement vcenter_folder -- *VMware WG*
 - Get sleep action plugin accepted upstream
 
 ## Working Group involvement
