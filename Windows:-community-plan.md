@@ -22,7 +22,7 @@
   - Would be great to capture some community experience as there are some things that are neatly achieved using a little powershell that don't necessarily have exact equivalents.
   - ~For example this trick for importing a .pfx certificate into Window's certificate store:
     [#14387 (comment)](https://github.com/ansible/ansible/issues/14387#issuecomment-271366101)~
-    - There is a win_certificate module for doing exactly this: [#25837](https://github.com/ansible/ansible/pull/25837) *(dagwieers)*
+    - There is a win_certificate module for doing exactly this: [#25837](https://github.com/ansible/ansible/pull/25837) *([[@dagwieers]])*
   - I guess making into a galaxy role is always an option but might be overkill for simple 1-liners like the above.
   - Add the following advice on *Ansible service accounts*
     [#25298 (comment)](https://github.com/ansible/ansible/issues/25298#issuecomment-319690993)
