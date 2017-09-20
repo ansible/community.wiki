@@ -2,7 +2,7 @@
 
 We have **weekly meetings on Tuesdays** and IRC channel **#ansible-windows** to collaborate.
 
-If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:windows).
+If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/windows).
 
 This wiki consists of:
 - [[a list of ideas|Windows: community plan]]
