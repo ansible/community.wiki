@@ -6,7 +6,7 @@ The scope of these Sprints is currently based on [open module issues, excluding 
 **2017-09-19 19:00 UTC**
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
-- Dag Wieers (@dagwieers)
+- Dag Wieers ([[@dagwieers]])
 - Bob Tanner (@basictheprogram)
 - @nwsparks
 - hdms@Freenode
