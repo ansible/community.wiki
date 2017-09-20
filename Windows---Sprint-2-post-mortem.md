@@ -4,8 +4,9 @@ _Please add any further oboservations or suggestions so future sprints can be im
 
 # Sprint 2 post mortem
 
-- Perhaps pick less tickets so that overall we spend less time doing triage.
-- The timeboxing idea wasn't bad but need a way to enforce it (triage2.sh).  But needs to be flexible enough to switch order of tickets, as interested parties/OPs can appear at any time.
+- Perhaps pick less issues so that overall we spend less time doing triage.
+- The timeboxing idea wasn't bad but need a way to enforce it (a shell script to echo ^G every few mins perhaps).  But needs to be flexible enough to switch order of tickets, as interested parties/OPs can appear at any time.
+- Triaged approx 12 issues in 60 mins.  Hard to say how long it to triage last 2 issues as WWG meeting conincided.
 - Should state that your ticket gets priority consideration if you show up on #ansible-windows
 when publicizing tickets.
 - Make notes on tickets as we go, it was time-consuming to have to go back to each issue and add notes later.
