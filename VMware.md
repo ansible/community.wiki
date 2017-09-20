@@ -2,7 +2,7 @@
 
 We have **weekly meetings on Mondays** and an IRC channel **#ansible-vmware** to collaborate.
 
-More information at: https://github.com/ansible/community/tree/master/group-vmware
+If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/vmware).
 
 This wiki consists of:
 - [[Links to VMware documentation|VMware: Documentation]]
@@ -15,4 +15,4 @@ This wiki consists of:
 - [[How to write a sample testcase for an Ansible module for VMware| VMware: sample_testcase_playbook]]
 - [[FAQs| VMware: faqs]]
 
-Feel free to discuss anything you like and dive into the wonderful world of Ansible on VMware !
+More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-vmware
