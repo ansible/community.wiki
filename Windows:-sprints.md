@@ -55,7 +55,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
 - Trond Hindenes (@trondhindenes)
-- Dag Wieers (@dagwieers)
+- Dag Wieers ([[@dagwieers]])
 - John Barker (@gundalow)
 - Richard Levenberg (@richardcs)
 - Jordan Borean (@jborean93)
