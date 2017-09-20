@@ -15,8 +15,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Scope
 - Issues to review (picked to be easyish to test and likely of interest to many users)
   - **[win_acl](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_acl) -- 1**
-    - [issue #25475](https://github.com/ansible/ansible/issues/25475) by @philicious --
-      *needs_info (@dagwieers wants to refactor code)*
+    - ~[issue #25475](https://github.com/ansible/ansible/issues/25475) by @philicious --
+      *wontfix*~
   - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
     - [issue #25265](https://github.com/ansible/ansible/issues/25265) by @5f6b3fb8 --
       *@dagwieers will refactor*
