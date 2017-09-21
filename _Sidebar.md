@@ -1,7 +1,11 @@
 **Working groups**
 
 - **[[AWS]]**
-- **[[Ambassadors]]**
+- **[[Ambassadors]]:**
+  [[Speakers|Ambassadors: Speakers]],
+  [[Books+Materials|Ambassadors: Books and Materials]],
+  [[Workshops|Ambassadors: Workshops]],
+  [[Outreach|Ambassadors: Outreach]]
 - **[[CloudStack|]]**
 - **[[Community|]]**
 - **[[Container|]]**
