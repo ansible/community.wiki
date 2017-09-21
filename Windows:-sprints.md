@@ -33,7 +33,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - [issue #24884](https://github.com/ansible/ansible/issues/24884) by @garymcwilliams --
       *needs_info, cannot reproduce*
     - ~[issue #20369](https://github.com/ansible/ansible/issues/20369) by [[@dagwieers]] --
-      fixed by #28402~
+      fixed by [#28402](https://github.com/ansible/ansible/issues/28402)~
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
     - [issue #29072](https://github.com/ansible/ansible/issues/29072) by @basictheprogram --
       *@basictheprogram following up suggestions (capture msi log), @jhawkesworth to document winrm limitations*
