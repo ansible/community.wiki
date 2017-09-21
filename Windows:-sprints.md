@@ -27,12 +27,12 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
     - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0 --
       *needs_contributor*
-    - [issue #20505](https://github.com/ansible/ansible/issues/20505) by @dagwieers --
-      fixed by [#30588](https://github.com/ansible/ansible/pull/30588)
+    - ~[issue #20505](https://github.com/ansible/ansible/issues/20505) by [[@dagwieers]] --
+      fixed by [#30588](https://github.com/ansible/ansible/pull/30588)~
   - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
     - [issue #24884](https://github.com/ansible/ansible/issues/24884) by @garymcwilliams --
       *@dagwieers will investigate*
-    - [issue #20369](https://github.com/ansible/ansible/issues/20369) by @dagwieers --
+    - [issue #20369](https://github.com/ansible/ansible/issues/20369) by [[@dagwieers]] --
       *@dagwieers will try to reproduce*
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
     - [issue #29072](https://github.com/ansible/ansible/issues/29072) by @basictheprogram --
