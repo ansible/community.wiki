@@ -12,7 +12,7 @@ A great set of tips can be found [here](https://docs.google.com/document/d/12G-O
 
 ## Finding Speakers
 
-Every meetup needs speakers; they are the lifeblood of any meetup. Here are some [[tips and tricks|Speakers]] for finding speakers for your meetup. At every meetup stimulate your members to speak. "Talk for a T-shirt" is a great way to get this going.
+Every meetup needs speakers; they are the lifeblood of any meetup. Here are some [[tips and tricks|Ambassadors: Speakers]] for finding speakers for your meetup. At every meetup stimulate your members to speak. "Talk for a T-shirt" is a great way to get this going.
 
 ## Books and Materials
 
