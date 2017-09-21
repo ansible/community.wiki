@@ -1,6 +1,7 @@
 **Working groups**
 
 - **[[AWS]]**
+- **[[Ambassadors]]*
 - **[[CloudStack|]]**
 - **[[Community|]]:**
   [[Ambassadors|Community: Ambassadors]]
