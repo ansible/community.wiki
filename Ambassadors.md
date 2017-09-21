@@ -16,11 +16,11 @@ Every meetup needs speakers; they are the lifeblood of any meetup. Here are some
 
 ## Books and Materials
 
-See [[coupons and other information about books and other Ansible-related materials|Books and Materials]] to help entice people to come to your meetups.
+See [[coupons and other information about books and other Ansible-related materials|Ambassadors: Books and Materials]] to help entice people to come to your meetups.
 ## Workshops and demos
 
-A starting point with [[tips and tricks|Workshops and demos]] for organizing an Ansible workshop.
+A starting point with [[tips and tricks|Ambassadors: Workshops]] for organizing an Ansible workshop.
 
 ## Reaching Out
 
-There are likely other meetups in your area. They might be interested in Ansible too! Here's a [[brief guide|Outreach]] to reaching out to them. 
+There are likely other meetups in your area. They might be interested in Ansible too! Here's a [[brief guide|Ambassadors: Outreach]] to reaching out to them. 
