@@ -1,14 +1,8 @@
 # Ansible Ambassadors Wiki
 
-Some simple tips and guidelines to help evangelize Ansible in your area.
+## Meetups
 
-## Starting Your Meetup
-
-A reminder: Ansible Inc. can help you get your meetup off the ground. The guidelines are available on the Ansible web site [here](http://www.ansible.com/ansible-meetup-organizer).
-
-## Running a Meetup
-
-A great set of tips can be found [here](https://docs.google.com/document/d/12G-O0qEB7qmhhQmZpY2LmumwAnP3Yo1EIi0GGmdEqVk/pub) (Google doc, thanks to Haisam Ido for the help).
+How to start a meetup? Look [[here|Ambassadors: Meetups]].
 
 ## Finding Speakers
 
