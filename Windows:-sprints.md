@@ -23,7 +23,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - [issue #20625](https://github.com/ansible/ansible/issues/20625) by @strangeman --
       *[[@dagwieers]] will refactor*
     - [issue #20032](https://github.com/ansible/ansible/issues/20032) by @caveman-dick --
-      *@dagwieers will refactor*
+      *[[@dagwieers]] will refactor*
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
     - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0 --
       *needs_contributor*
