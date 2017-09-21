@@ -1,9 +1,9 @@
 **Working groups**
 
 - **[[AWS]]**
+- **[[Ambassadors]]**
 - **[[CloudStack|]]**
-- **[[Community|]]:**
-  [[Ambassadors|Community: Ambassadors]]
+- **[[Community|]]**
 - **[[Container|]]**
 - **[[JBoss|]]:**
   [[Background|JBoss: Background]],
