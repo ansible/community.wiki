@@ -4,7 +4,7 @@
 - **[[Ambassadors]]:**
   [[Meetups|Ambassadors: Meetups]],
   [[Speakers|Ambassadors: Speakers]],
-  [[Books+Materials|Ambassadors: Books and Materials]],
+  [[Books+Materials|Ambassadors: Materials]],
   [[Workshops|Ambassadors: Workshops]],
   [[Outreach|Ambassadors: Outreach]]
 - **[[CloudStack|]]**
@@ -19,7 +19,7 @@
     [[Ideas|Network:Core community plan]],
     [[Plan|Network:Core action list]],
     [[2.5|Network:Core roadmap 2.5]]
-  - **Sub**:
+  - **Sub**
     [[ACI|Network: ACI]],
     [[AVI|Network: AVI]],
     [[F5|Network: F5]]
