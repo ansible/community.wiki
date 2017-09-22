@@ -10,7 +10,7 @@ This depends on the accepted proposals. It would be nice to see the below items 
 #### Monday/Tuesday (conference)
 - A session about Community (discussing contributor summit, how Working Groups work, issue/PR workflows)
 - A session about module/plugin development (could got to Wednesday)
-- A session about latest changes (v2.4+) and ongoing development ?
+- A session about latest changes (v2.4+) and what's coming ?
 - Open Q&A related to problems, ideas, improvements, etc.
 - Topics that would be favorable to have as well: Networking, Windows, AWX
 ...
