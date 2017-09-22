@@ -4,7 +4,7 @@
 - **[[Ambassadors]]:**
   [[Meetups|Ambassadors: Meetups]],
   [[Speakers|Ambassadors: Speakers]],
-  [[Books+Materials|Ambassadors: Materials]],
+  [[Materials|Ambassadors: Books+Materials]],
   [[Workshops|Ambassadors: Workshops]],
   [[Outreach|Ambassadors: Outreach]]
 - **[[CloudStack|]]**
