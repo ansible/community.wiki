@@ -9,7 +9,7 @@
   [[Outreach|Ambassadors: Outreach]]
 - **[[CloudStack|]]**
 - **[[Community|]]:**
-  [[Conferences|Community: Conferences]],
+  [[Conferences|Community: Conferences]]
 - **[[Container|]]**
 - **[[JBoss|]]:**
   [[Background|JBoss: Background]],
