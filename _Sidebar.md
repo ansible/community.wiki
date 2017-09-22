@@ -8,7 +8,8 @@
   [[Workshops|Ambassadors: Workshops]],
   [[Outreach|Ambassadors: Outreach]]
 - **[[CloudStack|]]**
-- **[[Community|]]**
+- **[[Community|]]:**
+  [[Conferences|Community: Conferences]],
 - **[[Container|]]**
 - **[[JBoss|]]:**
   [[Background|JBoss: Background]],
