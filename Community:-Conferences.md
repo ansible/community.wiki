@@ -2,7 +2,7 @@
 
 ## Cfgmgmtcamp Gent 2018
 - **URL:** http://cfgmgmtcamp.eu/
-- **Date:** 5th & 6th February 2018 (conference) + 7th February 2018 (hack day)
+- **Date:** 5 and 6 February (conference) + 7 February (hack day) *(following FOSDEM in Brussels)*
 
 ### Content
 This depends on the accepted proposals. It would be nice to see the below items covered.
