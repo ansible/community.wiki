@@ -1,5 +1,5 @@
-[![Github news issues](https://img.shields.io/github/issues/ansible/community/news.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:news)
-[![Github news PRs](https://img.shields.io/github/issues-pr/ansible/community/news.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:news)
+[![Github news issues](https://img.shields.io/github/issues/ansible/community/news.svg)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:news)
+[![Github news PRs](https://img.shields.io/github/issues-pr/ansible/community/news.svg)](https://github.com/ansible/community/issues?q=is:open+is:pr+label:news)
 
 # News Working Group
 
