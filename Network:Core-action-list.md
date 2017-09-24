@@ -1,5 +1,5 @@
-[![Github network issues](https://img.shields.io/github/issues/ansible/ansible/network.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:network)
-[![Github network PRs](https://img.shields.io/github/issues-pr/ansible/ansible/network.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:network)
+[![Github networking issues](https://img.shields.io/github/issues/ansible/ansible/networking.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:networking)
+[![Github networking PRs](https://img.shields.io/github/issues-pr/ansible/ansible/networking.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:networking)
 
 *This document lists actionable items discussed in meetings or on IRC.*
 
