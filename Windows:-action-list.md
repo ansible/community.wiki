@@ -22,7 +22,6 @@
 
 
 ## Individual actions
-
 - Upstream win_oneget -- *trondhindenes*
 - Threaded Ansible implementation -- *jimi-c*
 - Integrate Powershell coding style and syntax checking, coverage support -- *nitzmahone*
@@ -33,9 +32,6 @@
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
 - Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become-- *nitzmahone* --
   [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
-
-- Add GitHub badges for PRs by-label for our Wiki -- *[[@dagwieers]]* --
-  [badges/shields#1020](https://github.com/badges/shields/pull/1020)
 - Add Windows 2016 (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
@@ -85,6 +81,8 @@
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314325343)
 - ~Powershell module_utils loader -- *nitzmahone*
   [#26932](https://github.com/ansible/ansible/pull/26932)~
+- ~Add GitHub badges for PRs by-label for our Wiki -- *[[@dagwieers]]* --
+  [badges/shields#1020](https://github.com/badges/shields/pull/1020)~
 - [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
 - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
 - [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
