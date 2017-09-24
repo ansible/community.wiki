@@ -1,7 +1,7 @@
 [![Github networking issues](https://img.shields.io/github/issues/ansible/ansible/networking.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:networking)
 [![Github networking PRs](https://img.shields.io/github/issues-pr/ansible/ansible/networking.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:networking)
 
-## Welcome to the Network Working Group
+# Network Working Group
 
 We have **weekly meetings on Wednesdays** and an IRC channel **#ansible-network** to collaborate.
 
