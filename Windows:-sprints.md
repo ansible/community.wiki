@@ -1,3 +1,6 @@
+[![Github windows issues](https://img.shields.io/github/issues/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)
+[![Github windows PRs](https://img.shields.io/github/issues-pr/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:windows)
+
 More information about Sprints is available from: https://github.com/ansible/community/tree/master/SPRINTS.md
 
 The scope of these Sprints is currently based on [open module issues, excluding features or PRs](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+label:module+-label:needs_info+-label:feature_idea).
