@@ -1,7 +1,7 @@
 [![Github ambassadors issues](https://img.shields.io/github/issues/ansible/community/ambassadors.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:ambassadors)
 [![Github ambassadors PRs](https://img.shields.io/github/issues-pr/ansible/community/ambassadors.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:ambassadors)
 
-# Ansible Ambassadors Wiki
+# Ambassadors Working Group
 
 ## Meetups
 
