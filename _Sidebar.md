@@ -1,4 +1,4 @@
-# **Working groups**
+## **Working groups**
 
 - **[[Ambassadors]]:**
   [[Meetups|Ambassadors: Meetups]],
@@ -41,7 +41,7 @@
   [[Progress|Windows: progress tracker]],
   [[Sprints|Windows: sprints]]
 
-# **Modules**
+## **Modules**
 
 [[unarchive|Module: unarchive]] -
 [[xml|Module: xml]] -
