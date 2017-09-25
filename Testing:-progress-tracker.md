@@ -38,7 +38,7 @@ Generated using:
 - utilities/logic/async_status
 - packaging/os/rhn_channel: [#26841](https://github.com/ansible/ansible/pull/26841) add unit tests (merged)
 - packaging/os/rhn_register: [#26878](https://github.com/ansible/ansible/pull/26878) adds unit tests (merged)
-- system/iptables
+- system/iptables: [#30762](https://github.com/ansible/ansible/pull/30762) adds unit tests (open)
 - system/seboolean
 - system/selinux
 - network/eos/eos_facts - With Networking Team
