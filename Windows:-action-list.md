@@ -22,7 +22,6 @@
 
 
 ## Individual actions
-- Upstream win_oneget -- *trondhindenes*
 - Threaded Ansible implementation -- *jimi-c*
 - Integrate Powershell coding style and syntax checking, coverage support -- *nitzmahone*
   [#63](https://github.com/ansible/proposals/issues/63)
@@ -32,7 +31,7 @@
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
 - Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become-- *nitzmahone* --
   [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
-- Add Windows 2016 (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
+- Add Windows 2016, Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
@@ -44,7 +43,7 @@
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
-- merge the winrm connection plugin docs -- *nitzmahone*
+- Merge the winrm connection plugin docs -- *nitzmahone*
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
