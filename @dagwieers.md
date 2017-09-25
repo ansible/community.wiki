@@ -10,7 +10,7 @@
 - Implement "this" variable with task result in task context (for changed_when, failed_when and until)
 - Refactor win_nssm -- *Windows WG*
 - Implement platform-independent reboot action plugin
-- Get rid of PEP8 ignore list
+- Get rid of PEP8 ignore list -- *ongoing*
 - ~Implement Github badges for Ansible community pages~ -- [#1020](https://github.com/badges/shields/pull/1020)
 - Implement yaml2ical for one-off events and merged ical calendars -- *Community WG*
 - Automated virtualized VCSA and ESXi installation -- *VMware WG*
