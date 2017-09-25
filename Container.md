@@ -1,3 +1,6 @@
+[![Github container issues](https://img.shields.io/github/issues/ansible/ansible-container.svg)](https://github.com/ansible/ansible-container/issues?q=is:open+is:issue)
+[![Github container PRs](https://img.shields.io/github/issues-pr/ansible/ansible-container.svg)](https://github.com/ansible/ansible-container/issues?q=is:open+is:pr)
+
 # Container Working Group
 
 ## Past meeting minutes
