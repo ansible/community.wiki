@@ -14,7 +14,7 @@ On the #ansible-vmware IRC channel, but we plan to use BlueJeans !
 - Review [open VMware bugs](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report)
   - **[vmware_guest](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report+vmware_guest) -- 29**
   - **[vsphere_guest](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report+vsphere_guest) -- 9**
-  - **[vmware_guest_snapshot](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report+vmware_guest_snapshot) -- 3**
+  - **[vmware_guest_snapshot](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report+vmware_guest_snapshot) -- 2**
   - **[vmware_guest_find](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware+label:bug_report+vmware_guest_find) -- 1**
     - [issue #25984](https://github.com/ansible/ansible/issues/25984) by @jctanner --
       fixed by [#27472](https://github.com/ansible/ansible/pull/27472)
