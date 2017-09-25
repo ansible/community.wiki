@@ -32,7 +32,7 @@ Feel free to add ideas or help out where you can.*
   [[#27951|https://github.com/ansible/ansible/issues/27951]]~
 - ~Close all open issues on original repository --
   [[open issues|https://github.com/cmprescott/ansible-xml/issues]]~
-- Specific error message in case of XPath exceptions due to missing namespace argument, as this is the common stumbling stone for this module -- *(@sm4rk0)* [[#30271|https://github.com/ansible/ansible/issues/30271]]
+- ~Specific error message in case of XPath exceptions due to missing namespace argument, as this is the common stumbling stone for this module -- *(@sm4rk0)* [[#30271|https://github.com/ansible/ansible/issues/30271]]~
 
 ## TODO
 - Review open issues --
