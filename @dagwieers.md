@@ -11,7 +11,7 @@
 - Refactor win_nssm -- *Windows WG*
 - Implement platform-independent reboot action plugin
 - Get rid of PEP8 ignore list
-- Implement Github badges for Ansible community pages
+- ~Implement Github badges for Ansible community pages~
 - Implement yaml2ical for one-off events and merged ical calendars -- *Community WG*
 - Automated virtualized VCSA and ESXi installation -- *VMware WG*
 - Implement Cisco listify Jinja2 filter (transform nested dicts into a list of dicts) -- *Network WG*
@@ -22,7 +22,7 @@
 - Implement vcenter_host_ntp to work on standalone ESXi servers
 - Implement vmware_guest_boot (old vmware_boot from ansible-provisioning)
 - Implement imc_facts and imc_boot modules (ansible-provisioning)
-- Review datacenter.aci-model role
+- ~Review datacenter.aci-model role~
 
 ## Working Group involvement
 - Community
