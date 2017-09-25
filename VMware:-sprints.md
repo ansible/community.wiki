@@ -7,7 +7,7 @@ More information about Sprints is available from: https://github.com/ansible/com
 **TBA -- 2017-08-XX 19:00 UTC**
 ## Collaborators
 - Abhijeet Kasurde (@akasurde)
-- Dag Wieers (@dagwieers)
+- Dag Wieers ([[@dagwieers]])
 ## Location
 On the #ansible-vmware IRC channel, but we plan to use BlueJeans !
 ## Scope
