@@ -15,12 +15,12 @@
   [[Background|JBoss: Background]],
   [[Roadmap|JBoss: Roadmap]]
 - **[[Network|]]:**
-  - **Core**:
+  - **Core:**
     [[Docs|Network:Core documentation]],
     [[Ideas|Network:Core community plan]],
     [[Plan|Network:Core action list]],
     [[2.5|Network:Core roadmap 2.5]]
-  - **Sub**
+  - **Sub:**
     [[ACI|Network: ACI]],
     [[AVI|Network: AVI]],
     [[F5|Network: F5]]
