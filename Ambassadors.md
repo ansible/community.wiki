@@ -1,5 +1,5 @@
-[![Github ambassadors issues](https://img.shields.io/github/issues/ansible/community/ambassadors.svg)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:ambassadors)
-[![Github ambassadors PRs](https://img.shields.io/github/issues-pr/ansible/community/ambassadors.svg)](https://github.com/ansible/community/issues?q=is:open+is:pr+label:ambassadors)
+[![Github outreach issues](https://img.shields.io/github/issues/ansible/community/outreach.svg)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:outreach)
+[![Github outreach PRs](https://img.shields.io/github/issues-pr/ansible/community/outreach.svg)](https://github.com/ansible/community/issues?q=is:open+is:pr+label:outreach)
 
 # Ambassadors Working Group
 
