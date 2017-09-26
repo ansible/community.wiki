@@ -17,7 +17,7 @@
 - Implement Cisco listify Jinja2 filter (transform nested dicts into a list of dicts) -- *Network WG*
 - Implement vcenter_folder -- *VMware WG*
 - Get sleep action plugin accepted upstream -- [#26889](https://github.com/ansible/ansible/pull/26889)
-- Make WinRM more resilient to issue, ie Connection Refused, HTTP 500 -- *Windows WG*
+- Make WinRM more resilient to issue, ie Connection Refused, HTTP 500 -- [pywinrm#174](https://github.com/diyan/pywinrm/pull/174/) *Windows WG*
 - New mail callback plugin to escalate playbook failures
 - Implement vcenter_host_ntp to work on standalone ESXi servers
 - Implement vmware_guest_boot (old vmware_boot from ansible-provisioning)
