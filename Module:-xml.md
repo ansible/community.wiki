@@ -39,7 +39,7 @@ Feel free to add ideas or help out where you can.*
 
 ## TODO
 - Review open issues --
-  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+xml+module+in:title]]
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:xml]]
 - Make adding attribute values work with just xpath (no attribute parameter)
 
 ## Notes/Caveats
