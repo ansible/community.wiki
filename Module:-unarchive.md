@@ -16,3 +16,9 @@ Feel free to add ideas or help out where you can.*
   - But everyone has different needs for downloading stuff (proxy, authentication, headers, ...)
   - Ansible has specialized functionality for downloading files (**get_url**, **uri**), we don't want unarchive to become a specialized download module of its own
   - Actually we prefer that this functionality gets deprecated altogether
+- The module only supports (compressed) archives, not compressed files
+  - Historically it was designed only with archives in mind
+  - Most users have no clue what an archive is, or what is the difference with compressed files
+- The user interface allows to add options/flags to unzip/gtar directly
+  - This is error-prone, combinations of flags interfere with other parts of the module and may fail
+  - This makes it impossible to have a pure-python drop-in replacement
