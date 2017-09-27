@@ -1,3 +1,6 @@
+[![Github xml issues](https://img.shields.io/github/issues/ansible/ansible/xml.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:xml)
+[![Github xml PRs](https://img.shields.io/github/issues-pr/ansible/ansible/xml.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:xml)
+
 # Welcome to the xml module community
 *This space is to collaborate on [the Ansible xml module](https://github.com/ansible/ansible/blob/devel/lib/ansible/modules/files/xml.py) which is documented [here](https://docs.ansible.com/ansible/latest/xml_module.html).
 Feel free to add ideas or help out where you can.*
