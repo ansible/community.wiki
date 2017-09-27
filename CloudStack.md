@@ -20,6 +20,5 @@ We are going!
 
 | Module         | what   | PR?                                           | Target version |
 |----------------|--------|-----------------------------------------------|---------------:|
-|cs_host         | Bugfix | https://github.com/ansible/ansible/pull/25854 | 2.3            |
-|cs_serviceoffer | New    | https://github.com/ansible/ansible/pull/19041 | 2.4            |
+|cs_serviceoffer | New    | https://github.com/ansible/ansible/pull/19041 | 2.5            |
 
