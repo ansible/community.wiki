@@ -5,6 +5,8 @@
 *This space is to collaborate on [the Ansible unarchive module](https://github.com/ansible/ansible/blob/devel/lib/ansible/modules/files/unarchive.py).
 Feel free to add ideas or help out where you can.*
 
+**The unarchive module is currently unmaintained.**
+
 ## Known issues
 - The module is running unzip and gtar underneath
   - We are scraping the output of both tools, which is error-prone
