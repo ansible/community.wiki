@@ -48,8 +48,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       *needs_info*
     - ~[issue #22660](https://github.com/ansible/ansible/issues/22660) by @johnboy2 --
       fixed by [#31085](https://github.com/ansible/ansible/pull/31085)~
-    - [issue #22272](https://github.com/ansible/ansible/issues/22272) by @basictheprogram --
-      *needs_info, @basictheprogram reports this as fixed now*
+    - ~[issue #22272](https://github.com/ansible/ansible/issues/22272) by @basictheprogram --
+      already fixed~
 
 ## Post mortem  [Windows Sprint 2 Post Mortem](https://github.com/ansible/community/wiki/Windows---Sprint-2-post-mortem)
 
