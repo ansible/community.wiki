@@ -40,14 +40,14 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
     - [issue #29072](https://github.com/ansible/ansible/issues/29072) by @basictheprogram --
       fixed by [#30783](https://github.com/ansible/ansible/pull/30783)
-    - [issue #27155](https://github.com/ansible/ansible/issues/27155) by @lioramilbaum --
-      fixed by [#31085](https://github.com/ansible/ansible/pull/31085)
-    - [issue #26385](https://github.com/ansible/ansible/issues/26385) by @CFSworks --
-      fixed by [#31085](https://github.com/ansible/ansible/pull/31085)
+    - ~[issue #27155](https://github.com/ansible/ansible/issues/27155) by @lioramilbaum --
+      fixed by [#31085](https://github.com/ansible/ansible/pull/31085)~
+    - ~[issue #26385](https://github.com/ansible/ansible/issues/26385) by @CFSworks --
+      fixed by [#31085](https://github.com/ansible/ansible/pull/31085)~
     - [issue #23863](https://github.com/ansible/ansible/issues/23863) by @yop190 --
       *needs_info*
-    - [issue #22660](https://github.com/ansible/ansible/issues/22660) by @johnboy2 --
-      fixed by [#31085](https://github.com/ansible/ansible/pull/31085)
+    - ~[issue #22660](https://github.com/ansible/ansible/issues/22660) by @johnboy2 --
+      fixed by [#31085](https://github.com/ansible/ansible/pull/31085)~
     - [issue #22272](https://github.com/ansible/ansible/issues/22272) by @basictheprogram --
       *needs_info, @basictheprogram reports this as fixed now*
 
