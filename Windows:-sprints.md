@@ -41,13 +41,13 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - ~[issue #29072](https://github.com/ansible/ansible/issues/29072) by @basictheprogram --
       *closed (fixed by using become or a scheduled task)*
     - [issue #27155](https://github.com/ansible/ansible/issues/27155) by @lioramilbaum --
-      *@jhawkesworth documentation PR: https://github.com/ansible/ansible/pull/31085*
+      *@jhawkesworth documentation PR: [#31085](https://github.com/ansible/ansible/pull/31085)*
     - [issue #26385](https://github.com/ansible/ansible/issues/26385) by @CFSworks --
-      *@jhawkesworth documentation PR: https://github.com/ansible/ansible/pull/31085*
+      *@jhawkesworth documentation PR: [#31085](https://github.com/ansible/ansible/pull/31085)*
     - [issue #23863](https://github.com/ansible/ansible/issues/23863) by @yop190 --
       *needs_info*
     - [issue #22660](https://github.com/ansible/ansible/issues/22660) by @johnboy2 --
-      *@jhawkesworth documentation PR: https://github.com/ansible/ansible/pull/31085*
+      *@jhawkesworth documentation PR: [#31085](https://github.com/ansible/ansible/pull/31085)*
     - [issue #22272](https://github.com/ansible/ansible/issues/22272) by @basictheprogram --
       *needs_info, @basictheprogram reports this as fixed now*
 
