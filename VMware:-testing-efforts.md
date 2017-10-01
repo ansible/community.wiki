@@ -18,14 +18,6 @@ vmware/govmomi issue : [#818](https://github.com/vmware/govmomi/issues/818)
 
 vmware/govmomi issue : [#819](https://github.com/vmware/govmomi/issues/819)
 
-* vmware_maintenancemode - Entering hostsystem in maintenance mode raises following error
-
-  ```
-  HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task
-  ```
-
-vmware/govmomi issue : [#820](https://github.com/vmware/govmomi/issues/820)
-
 * vmware_local_user_manager - Adding new user raises following error
 
   ```
@@ -40,3 +32,14 @@ vmware/govmomi issue : [#821](https://github.com/vmware/govmomi/issues/821)
   ```
 
 vmware/govmomi issue : [#822](https://github.com/vmware/govmomi/issues/822)
+
+
+## Resolved issues
+
+* vmware_maintenancemode - Entering hostsystem in maintenance mode raises following error
+
+  ```
+  HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task
+  ```
+
+vmware/govmomi issue : [#820](https://github.com/vmware/govmomi/issues/820)
