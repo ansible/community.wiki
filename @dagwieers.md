@@ -2,7 +2,7 @@
 *Freelance Open Source consultant, mostly doing Ansible these days*
 
 - **Email:** dag@wieers.com
-- **Github:** @dagwieers
+- **Github:** [@dagwieers](https://github.com/dagwieers)
 - **IRC:** dag/Freenode
 
 ## Personal TODO list
