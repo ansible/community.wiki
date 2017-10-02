@@ -29,7 +29,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       *[[@dagwieers]] will refactor*
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
     - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0 --
-      *needs_contributor*
+      *feature request, needs_contributor*
     - ~[issue #20505](https://github.com/ansible/ansible/issues/20505) by [[@dagwieers]] --
       fixed by [#30588](https://github.com/ansible/ansible/pull/30588)~
   - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
