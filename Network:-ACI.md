@@ -35,6 +35,7 @@
 - ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
 - **Hostname could be a list of APICs so playbooks still work if one is down or in maintenance** -- *([[@dagwieers]])*
 - **Add proper examples for all ACI modules** -- *(@schunduri)*
+- **Add provider support for aci credentials**
 - **Decide on result values and document them**
 - **Set defaults as it was designed in the documentation** -- *(@jmcgill298)*
 - ~Fix proper short_description and description~
