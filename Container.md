@@ -5,6 +5,7 @@
 
 ## Past meeting minutes
 
+* [[Container/Minutes/02-Oct-2017]]
 * [[Container/Minutes/25-Sep-2017]]
 * [[Container/Minutes/18-Sep-2017]]
 * [[Container/Minutes/11-Sep-2017|]]
