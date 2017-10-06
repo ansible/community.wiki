@@ -1,11 +1,5 @@
 ## **Working groups**
 
-- **[[Ambassadors]]:**
-  [[Meetups|Ambassadors: Meetups]],
-  [[Speakers|Ambassadors: Speakers]],
-  [[Materials|Ambassadors: Books and Materials]],
-  [[Workshops|Ambassadors: Workshops]],
-  [[Outreach|Ambassadors: Outreach]]
 - **[[AWS]]**
 - **[[CloudStack|]]**
 - **[[Community|]]:**
@@ -24,6 +18,11 @@
     [[ACI|Network: ACI]],
     [[AVI|Network: AVI]],
     [[F5|Network: F5]]
+- **[[Outreach]]:**
+  [[Meetups|Outreach: Meetups]],
+  [[Speakers|Outreach: Speakers]],
+  [[Materials|Outreach: Books and Materials]],
+  [[Workshops|Outreach: Workshops]]
 - **[[News|]]**
 - **[[Testing|]]:**
   [[Plan|Testing: action list]],
