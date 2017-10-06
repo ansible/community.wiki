@@ -6,4 +6,4 @@ This is a issue tracker for tracking progress on various issues and PRs. The mai
 | ----- | -------------- | ------ | ----------------- | 
 | [#23522](https://github.com/ansible/ansible/issues/23522) | akasurde | Done | No | 
 | [#25378](https://github.com/ansible/ansible/issues/25378) | akasurde | Done | No |
-  
+| [#31322](https://github.com/ansible/ansible/pull/31322)   | strattner | Ready for review | No |
