@@ -18,6 +18,6 @@ See [[coupons and other information about books and other Ansible-related materi
 
 A starting point with [[tips and tricks|Outreach: Workshops]] for organizing an Ansible workshop.
 
-## Reaching Out
+## Reaching Out to Other Meetups
 
 There are likely other meetups in your area. They might be interested in Ansible too! Here's a [[brief guide|Outreach: Other Meetups]] to reaching out to them. 
