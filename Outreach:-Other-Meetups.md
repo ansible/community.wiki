@@ -1,4 +1,4 @@
-# Outreach
+# Reach Out to Other Meetups
 
 If there's an Ansible meetup in your area, there are probably other related meetups as well. A good way of bringing users to your meetup is participating occasionally in related meetups.
 
