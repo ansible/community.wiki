@@ -31,12 +31,12 @@ Ordered by approximate work, lowest to highest
 * cloud/ovirt [b]
 * network/cloudengine [i][b]
 * network/nxos [*][i][b]
-* cloud/amazon [*][b] 
+* cloud/amazon [b] 
 * module_utils [b]
 
 ### Currently in progress
 
-* packaging/os: @robinro
+* cloud/amazon: wildcard imports: https://github.com/ansible/ansible/pull/31451
 
 ## What work needs doing
 
