@@ -23,21 +23,24 @@ Ordered by approximate work, lowest to highest
 * network/panos [!][b]
 * network/junos [i][b]
 * network/avi [b]
-* network/f5 [*][i][b]
+* network/f5 [i][b]
 * packaging/os [*][i]
-* cloud/cloudstack [*][b]
+* cloud/cloudstack [b]
 * cloud/openstack [*][b]
 * contrib   [Not a priority: these will transition to inventory plugins over time]
 * cloud/ovirt [b]
 * network/cloudengine [i][b]
-* network/nxos [*][i][b]
+* network/nxos [i][b]
 * cloud/amazon [b] 
 * module_utils [b]
 
 ### Currently in progress
 
 * cloud/amazon: wildcard imports: https://github.com/ansible/ansible/pull/31451
-
+* wildcard imports: https://github.com/ansible/ansible/pull/31457
+  * cloud/cloudstack
+  * network/nxos
+  * network/f5
 ## What work needs doing
 
 ### boilerplate
