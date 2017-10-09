@@ -26,7 +26,6 @@ Ordered by approximate work, lowest to highest
 * network/f5 [b]
 * packaging/os [*][i]
 * cloud/cloudstack [b]
-* cloud/openstack [b]
 * contrib   [Not a priority: these will transition to inventory plugins over time]
 * cloud/ovirt [b]
 * network/cloudengine [i][b]
