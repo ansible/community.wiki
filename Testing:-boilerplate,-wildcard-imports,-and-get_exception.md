@@ -34,8 +34,6 @@ Ordered by approximate work, lowest to highest
 * module_utils [b]
 
 ### Currently in progress
-
-* cloud/amazon: wildcard imports: https://github.com/ansible/ansible/pull/31451
 * wildcard imports: https://github.com/ansible/ansible/pull/31457
   * cloud/cloudstack
   * network/nxos
