@@ -39,7 +39,6 @@ Ordered by approximate work, lowest to highest
   * network/nxos
   * network/f5
   * get_exception fixes: nxos & f5
-* openstack wildcard imports: https://github.com/ansible/ansible/pull/31461
 ## What work needs doing
 
 ### boilerplate
