@@ -23,14 +23,14 @@ Ordered by approximate work, lowest to highest
 * network/panos [!][b]
 * network/junos [i][b]
 * network/avi [b]
-* network/f5 [i][b]
+* network/f5 [b]
 * packaging/os [*][i]
 * cloud/cloudstack [b]
 * cloud/openstack [*][b]
 * contrib   [Not a priority: these will transition to inventory plugins over time]
 * cloud/ovirt [b]
 * network/cloudengine [i][b]
-* network/nxos [i][b]
+* network/nxos [b]
 * cloud/amazon [b] 
 * module_utils [b]
 
@@ -41,6 +41,7 @@ Ordered by approximate work, lowest to highest
   * cloud/cloudstack
   * network/nxos
   * network/f5
+  * get_exception fixes: nxos & f5
 ## What work needs doing
 
 ### boilerplate
