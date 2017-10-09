@@ -26,7 +26,7 @@ Ordered by approximate work, lowest to highest
 * network/f5 [b]
 * packaging/os [*][i]
 * cloud/cloudstack [b]
-* cloud/openstack [*][b]
+* cloud/openstack [b]
 * contrib   [Not a priority: these will transition to inventory plugins over time]
 * cloud/ovirt [b]
 * network/cloudengine [i][b]
@@ -42,6 +42,7 @@ Ordered by approximate work, lowest to highest
   * network/nxos
   * network/f5
   * get_exception fixes: nxos & f5
+* openstack wildcard imports: https://github.com/ansible/ansible/pull/31461
 ## What work needs doing
 
 ### boilerplate
