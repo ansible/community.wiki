@@ -34,11 +34,8 @@ Ordered by approximate work, lowest to highest
 * module_utils [b]
 
 ### Currently in progress
-* wildcard imports: https://github.com/ansible/ansible/pull/31457
-  * cloud/cloudstack
-  * network/nxos
-  * network/f5
-  * get_exception fixes: nxos & f5
+* wildcard imports network/f5: caphrim007
+  * get_exception fixes: f5
 ## What work needs doing
 
 ### boilerplate
