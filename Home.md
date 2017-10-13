@@ -5,12 +5,12 @@ This is a collaborative space which serves as the *"community memory"*. It is ac
 Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute more effectively.
 
 ## Working groups
-- [[Ambassadors]]
 - [[AWS|]]
 - [[CloudStack]]
 - [[Community|]]
 - [[Container|]]
 - [[JBoss]]
+- [[Outreach|]] (Including Meetups)
 - [[Network|]]
 - [[News|]]
 - [[Testing|]]
