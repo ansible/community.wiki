@@ -59,10 +59,10 @@ Review all integration tests for Windows modules, add missing tests, also see th
   [#21930](https://github.com/ansible/ansible/pull/21930) ([[@dagwieers]])~
 - win_diskimage
 - win_dns_client
-- win_domain_controller
-- win_domain_membership
 - win_domain
-- win_dotnet_ngen
+- win_domain_controller
+- ~win_domain_membership~
+- ~win_dotnet_ngen~
 - ~win_environment  --
   [#25064](https://github.com/ansible/ansible/pull/25064) (jborean93)~
 - win_file_version
