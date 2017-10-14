@@ -35,16 +35,11 @@
 - Make httptester available for Windows VMs -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
-- ~Document the old/new syntax for specifying a path (with backslashes) -- *jhawkesworth*
-  [docs](https://github.com/ansible/community/wiki/Windows:-documentation#windows-paths)
-  [#15787](https://github.com/ansible/ansible/issues/15787)
-  [#25278](https://github.com/ansible/ansible/issues/25278)~
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
 - Merge the winrm connection plugin docs -- *nitzmahone*
-- ~Restructure Windows documentation, start with demo structure -- *jborean93* ~
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
@@ -59,6 +54,9 @@
 
 ## Roadmap
 - **[Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)**
+- [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
+- [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
+- [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
 
 ## Look what we have done already
 - ~Improve the speed of win_copy for multiple files -- *jborean93*~
@@ -81,6 +79,8 @@
   [#26932](https://github.com/ansible/ansible/pull/26932)~
 - ~Add GitHub badges for PRs by-label for our Wiki -- *[[@dagwieers]]* --
   [badges/shields#1020](https://github.com/badges/shields/pull/1020)~
-- [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
-- [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
-- [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
+- ~Document the old/new syntax for specifying a path (with backslashes) -- *jhawkesworth*
+  [docs](https://github.com/ansible/community/wiki/Windows:-documentation#windows-paths)
+  [#15787](https://github.com/ansible/ansible/issues/15787)
+  [#25278](https://github.com/ansible/ansible/issues/25278)~
+- ~Restructure Windows documentation, start with demo structure -- *jborean93*~
