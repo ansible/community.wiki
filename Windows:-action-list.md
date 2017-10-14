@@ -35,15 +35,16 @@
 - Make httptester available for Windows VMs -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
-- Document the old/new syntax for specifying a path (with backslashes) -- *jhawkesworth*
+- ~Document the old/new syntax for specifying a path (with backslashes) -- *jhawkesworth*
   [docs](https://github.com/ansible/community/wiki/Windows:-documentation#windows-paths)
   [#15787](https://github.com/ansible/ansible/issues/15787)
-  [#25278](https://github.com/ansible/ansible/issues/25278)
+  [#25278](https://github.com/ansible/ansible/issues/25278)~
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
 - Merge the winrm connection plugin docs -- *nitzmahone*
+- ~Restructure Windows documentation, start with demo structure -- *jborean93* ~
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
@@ -54,8 +55,6 @@
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-313718853)
 - Fix win_chocolatey tests to be robust to flaky network conditions (S3 Nuget for packages, active mirror deploy script/bits?) --
   [discussion](https://github.com/ansible/ansible/pull/26523#issuecomment-314874892)
-- Restructure Windows documentation, start with demo structure
-  [docs](https://github.com/ansible/community/wiki/Windows:-documentation#reorganize-windows-docs)
 - Implement a solution for updating facts from modules in a more granular fashion.
 
 ## Roadmap
