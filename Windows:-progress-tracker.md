@@ -29,9 +29,9 @@ Make all Windows modules idempotent and add check-mode !
   [#27470](https://github.com/ansible/ansible/pull/27470) (jborean93)
 - [ ] win_regmerge
 - [ ] win_robocopy
-- [ ] win_scheduled_task  --
+- [x] win_scheduled_task  --
   ~[#22611](https://github.com/ansible/ansible/pull/22611) ([[@dagwieers]])~
-  - Still not idempotent (e.g. change in arguments does not trigger a change)
+  - Rewritten in 2.5 and now has idempotency
 - [x] win_share  --
   [#25691](https://github.com/ansible/ansible/pull/25691) (jborean93)
 - [x] win_unzip  --
