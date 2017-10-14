@@ -123,7 +123,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] template and win_template
 - [x] uri and win_uri  --
   [#25373](https://github.com/ansible/ansible/pull/25373) ([[@dagwieers]])
-- user and win_user
+- [ ] user and win_user
 - [x] wakeonlan and win_wakeonlan
   [#26232](https://github.com/ansible/ansible/pull/26232) ([[@dagwieers]])
 - [ ] xml and win_xml
