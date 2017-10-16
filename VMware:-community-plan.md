@@ -22,7 +22,7 @@ Feel free to add your ideas, concerns, solutions to this list.
   - How are modules supposed to work together (common functionality, standard interfaces, parameters, result values)
 
 ## Ansible v2.4 freeze
-- Adding support for configuring a CD-rom iso image [[#28155|https://github.com/ansible/ansible/pull/28155]]
+- ~Adding support for configuring a CD-rom iso image [[#28155|https://github.com/ansible/ansible/pull/28155]]~
 - ~Added folder and datacenter to the examples [[#25221|https://github.com/ansible/ansible/pull/25221]]~
 
 ## Module development
