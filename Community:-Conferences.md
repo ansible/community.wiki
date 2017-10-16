@@ -4,7 +4,7 @@
 - **URL:** http://cfgmgmtcamp.eu/
 - **Date:** 5-6 February 2018 (conference) + 7 February 2018 (hack day) *(following FOSDEM in Brussels)*
 - **Call For Proposals:** http://cfgmgmtcamp.eu/#cfp (closes 5 November 2017)
-- **Details:** [[Community: Conferences: Cfgmgmtcamp Gent 2018]]
+- **Details:** [[Cfgmgmgcamp Gent 2018|Community: Conferences: Cfgmgmtcamp Gent 2018]]
 
 ## Devconf.cz 2018
 - **URL:** https://devconf.cz/
