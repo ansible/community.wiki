@@ -1,5 +1,10 @@
 # Ansible conferences
 
+## FOSDEM Configuration Management Room
+- **URL:** https://fosdem.org/2018/
+- **Date:** 4 February 2018
+- **Call For Proposals:** https://penta.fosdem.org/submission/FOSDEM18 (closes 12 November 2017)
+
 ## Cfgmgmtcamp Gent 2018
 - **URL:** http://cfgmgmtcamp.eu/
 - **Date:** 5-6 February 2018 (conference) + 7 February 2018 (hack day) *(following FOSDEM in Brussels)*
