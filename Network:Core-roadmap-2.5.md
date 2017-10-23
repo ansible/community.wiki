@@ -10,7 +10,7 @@ Feedback welcome in `#ansible-network`
 
 Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [NET_CONN].
 
-## Convert existing non-DI NXOS modules into Declarative Intent [DI_NXOS]
+## Convert existing non-DI NXOS modules into Declarative Intent [[DI_NXOS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDI_NXOS%5D)
 
 ## Add missing declarative modules for supported platforms [DI_MISSING]
 
