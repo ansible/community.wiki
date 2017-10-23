@@ -8,6 +8,8 @@ Feedback welcome in `#ansible-network`
 
 [GitHub Project](https://github.com/ansible/ansible/projects/10)
 
+Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [NET_CONN].
+
 ## Stability and making future development easier
 
 TBD
