@@ -22,11 +22,11 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       *wontfix*~
   - **[win_nssm](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_nssm) -- 3**
     - [issue #25265](https://github.com/ansible/ansible/issues/25265) by @5f6b3fb8 --
-      *[[@dagwieers]] will refactor*
+      *refactoring needed*
     - [issue #20625](https://github.com/ansible/ansible/issues/20625) by @strangeman --
-      *[[@dagwieers]] will refactor*
+      *refactoring needed*
     - [issue #20032](https://github.com/ansible/ansible/issues/20032) by @caveman-dick --
-      *[[@dagwieers]] will refactor*
+      *refactoring needed*
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
     - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0 --
       *feature request, needs_contributor*
