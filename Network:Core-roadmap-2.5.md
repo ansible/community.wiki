@@ -12,16 +12,16 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 ## Convert existing non-DI NXOS modules into Declarative Intent [[DI_NXOS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDI_NXOS%5D)
 
-## Add missing declarative modules for supported platforms [DI_MISSING]
+## Add missing declarative modules for supported platforms [[DI_MISSING]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDI_MISSING%5D)
 
-## Network connection plugin work as part of core effort [NET_CONN]
+## Network connection plugin work as part of core effort [[NET_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONN%5D)
 
-## Refactor common platform libraries to using CliConf plugin [CLI_CONF] 
+## Refactor common platform libraries to using CliConf plugin [[CLI_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCI_CONF%5D)
 
-## Refactor common platform libraries to using NetConf plugin [NETCONF]
+## Refactor common platform libraries to using NetConf plugin [[NETCONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNETCONF%5D)
 
-## Parse xml filter for network use case to return a json object [XML_FILTER]
+## Parse xml filter for network use case to return a json object [[XML_FILTER]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BXML_FILTER%5D)
 
-## Continuous Integration and Testing [CI] [TESTING]
+## Continuous Integration and Testing [[CI]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCI%5D) [[TESTING]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BTESTING%5D)
 
-## Documentation [DOCS]
+## Documentation [[DOCS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDOCS%5D)
