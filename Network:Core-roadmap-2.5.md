@@ -4,6 +4,9 @@ Status: **DRAFT**
 
 Feedback welcome in `#ansible-network`
 
+## Follow the our progress
+
+[GitHub Project](https://github.com/ansible/ansible/projects/10)
 
 ## Stability and making future development easier
 
