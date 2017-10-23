@@ -14,6 +14,6 @@ I'm starting my new role as developer advocate today. And I've got to be in Rale
     - Discussion regarding topics and overall plan for upcoming "Ask an Expert" Webinar (19-Oct).
 - Ansible Container roadmap
     - j00bar is hoping to spend Wednesday (18-Oct) afternoon working on the "virtualenv" issue, and Thursday afternoon working on the "idempotent builds".
-    - j00bar reported that tests for "idempotent builds" are throwing an error
+    - j00bar reported that tests for "idempotent builds" are throwing an error that he's "still grokking".
     - j00bar will push the code to a branch for early inspection as a WIP.
     
