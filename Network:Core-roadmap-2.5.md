@@ -16,7 +16,7 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 ## Network connection plugin work as part of core effort [[NET_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONN%5D)
 
-## Refactor common platform libraries to using CliConf plugin [[CLI_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCI_CONF%5D)
+## Refactor common platform libraries to using CliConf plugin [[CLI_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_CONF%5D)
 
 ## Refactor common platform libraries to using NetConf plugin [[NETCONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNETCONF%5D)
 
