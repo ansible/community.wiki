@@ -21,6 +21,8 @@ Unless otherwise stated these items are tracked on the [[Progress|Testing: progr
 - Add Windows 2016 (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs -- *mattclay*
 - Testing ssh connection with flaky network [#17754](https://github.com/ansible/ansible/pull/17754) Maybe doable on AWS guests where we can force latency/packet loss
+- Update `validate-modules` to check `lib/ansible/plugins/lookup/`
+
 ## Roadmap
 
 - https://github.com/ansible/ansible/blob/devel/ROADMAP.rst
