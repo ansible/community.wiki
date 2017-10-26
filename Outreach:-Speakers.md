@@ -32,13 +32,13 @@ There are a lot of experienced Ansible speakers all over the world -- and with t
 * * Brian Coca, core developer at Ansible, will explain the internal workings of Ansible from the developer's perspective, with illustrative examples and a detailed Q+A session. For anyone who has ever had the urge to hack on Ansible itself, this is the talk for you.
 
 * James Cammarata (jcammarata at ansible dot com) -- **What's New in Ansible 2.0?**
-* * James Cammarata, director of core development at Ansible, will discuss new features upcoming in Ansible 2.0, as well as potential future plans for Ansible development. 
+  * James Cammarata, director of core development at Ansible, will discuss new features upcoming in Ansible 2.0, as well as potential future plans for Ansible development. 
 
 * Toshio Kuratomi (tkuratomi at ansible dot com) -- A Guide to Writing Ansible Modules
-* * Toshio Kuratomi, core engineer at Ansible, will walk through the structure of Ansible module, and provide valuable tips on how (and why) to write your own modules.
+  * Toshio Kuratomi, core engineer at Ansible, will walk through the structure of Ansible module, and provide valuable tips on how (and why) to write your own modules.
 
 * Dave Johnson (dave at ansible dot com) -- An Introduction to Ansible Tower
-* * (FIXME: abstract forthcoming)
+  * (FIXME: abstract forthcoming)
 
 * Walter Bentley (walter.bentley at rackspace dot com) -- Ansible and OpenStack
-* * How Rackspace Is Deploying OpenStack With Ansible
+  * How Rackspace Is Deploying OpenStack With Ansible
