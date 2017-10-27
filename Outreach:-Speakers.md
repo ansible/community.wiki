@@ -33,7 +33,6 @@ There are a lot of experienced Ansible speakers all over the world -- and with t
 * Brian Coca (bcoca at redhat dot com) -- **How Does Ansible Work? A Developer's Guide**
 
 * Walter Bentley (wbentley at redhat dot com) -- DevOps adoption with Ansible, Ansible and OpenStack
-  * How Rackspace Is Deploying OpenStack With Ansible
 
 * Chris Houseknecht (house at redhat dot com) -- Ansible Container, Getting Started with AWX
 
