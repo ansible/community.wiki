@@ -3,7 +3,7 @@
 - **[[AWS]]**
 - **[[CloudStack|]]**
 - **[[Community|]]:**
-  [[Conferences|Community: Conferences]]
+  [[Metrics|Community: Metrics]]
 - **[[Container|]]**
 - **[[JBoss|]]:**
   [[Background|JBoss: Background]],
@@ -22,7 +22,8 @@
   [[Meetups|Outreach: Meetups]],
   [[Speakers|Outreach: Speakers]],
   [[Materials|Outreach: Books and Materials]],
-  [[Workshops|Outreach: Workshops]]
+  [[Workshops|Outreach: Workshops]],
+  [[Conferences|Community: Conferences]]
 - **[[News|]]**
 - **[[Testing|]]:**
   [[Plan|Testing: action list]],
