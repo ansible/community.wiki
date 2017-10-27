@@ -28,8 +28,9 @@ Here's a recommended list of topics that can be useful for this purpose:
 
 There are a lot of experienced Ansible speakers all over the world -- and with teleconference/telepresence software improving all the time, remote speakers can be a good option.  The following remote speakers are experts in their topics, and may be able to do a remote session with your meetup group.  Feel free to reach out directly to any of the following speakers to schedule a session!
 
+* Greg DeKoenigsberg (gdk at redhat dot com) -- Just about any Ansible topic not covered below; I can hook you up with internal Red Hat speakers
+
 * Brian Coca (bcoca at redhat dot com) -- **How Does Ansible Work? A Developer's Guide**
-  * Brian Coca, core developer at Ansible, will explain the internal workings of Ansible from the developer's perspective, with illustrative examples and a detailed Q+A session. For anyone who has ever had the urge to hack on Ansible itself, this is the talk for you.
 
 * Walter Bentley (wbentley at redhat dot com) -- DevOps adoption with Ansible, Ansible and OpenStack
   * How Rackspace Is Deploying OpenStack With Ansible
