@@ -36,5 +36,7 @@ There are a lot of experienced Ansible speakers all over the world -- and with t
 
 * Chris Houseknecht (house at redhat dot com) -- Ansible Container, Getting Started with AWX
 
+* Colin McCarthy (cmccarth at redhat dot com) -- Network Automation with Ansible
+
 * Add your name here!
 
