@@ -33,7 +33,7 @@ Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 | vca_vapp | Missing | Yes |
 | vmware_dns_config | Missing | Yes |  
 | vmware_dvs_host | Missing | Yes |
-| vmware_dvs_portgroup | Missing | Yes |
+| vmware_dvs_portgroup | Done - pellaert | [#32298](https://github.com/ansible/ansible/pull/32298) |
 | vmware_guest_snapshot | Missing | Yes |
 | vmware_migrate_vmk | Missing | Yes |
 | vmware_target_canonical_facts | Missing | Yes |
