@@ -1,6 +1,7 @@
 ## **Working groups**
 
 - **[[AWS]]**
+- **[[Azure]]**
 - **[[CloudStack|]]**
 - **[[Community|]]:**
   [[Metrics|Community: Metrics]]
