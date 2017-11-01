@@ -39,7 +39,6 @@ Generated using:
 - packaging/os/rhn_channel: [#26841](https://github.com/ansible/ansible/pull/26841) add unit tests (merged)
 - packaging/os/rhn_register: [#26878](https://github.com/ansible/ansible/pull/26878) adds unit tests (merged)
 - system/iptables: [#30762](https://github.com/ansible/ansible/pull/30762) adds unit tests (merged)
-- system/seboolean [#32438](https://github.com/ansible/ansible/pull/32438)
 - network/eos/eos_facts - With Networking Team
 - network/eos/eos_vlan - With Networking Team
 - network/eos/eos_vrf - With Networking Team
