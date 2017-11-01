@@ -38,5 +38,7 @@ There are a lot of experienced Ansible speakers all over the world -- and with t
 
 * Colin McCarthy (cmccarth at redhat dot com) -- Network Automation with Ansible
 
+* Jonathan Lozada De La Matta (jlozadad at redhat dot com) -- Ansible Essentials, My first experience using ansible.
+
 * Add your name here!
 
