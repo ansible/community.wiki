@@ -27,3 +27,5 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 ## Continuous Integration and Testing [[CI]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCI%5D) [[TESTING]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BTESTING%5D)
 
 ## Documentation [[DOCS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDOCS%5D)
+
+## Refactor network common libraries into module_utils/network packaging [[COMMON_LIB]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5Bcommon_lib%5D)
