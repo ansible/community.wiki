@@ -34,11 +34,11 @@ Files pulled from `ansible-ci-files.s3.amazonaws.com/` are OK.
 Generated using:
 `sqlite> select m.namespace || '/' || m.module from modules m join module_coverage mc on m.module = mc.module where m.supported_by == 'core' and m.namespace != 'windows' and mc.coverage == 0 and mc.lines > 4 order by m.module;`
 
-- files/acl
+- files/acl - https://github.com/ansible/ansible/issues/32494
 - utilities/logic/async_status
-- packaging/os/rhn_channel: [#26841](https://github.com/ansible/ansible/pull/26841) add unit tests (merged)
-- packaging/os/rhn_register: [#26878](https://github.com/ansible/ansible/pull/26878) adds unit tests (merged)
-- system/iptables: [#30762](https://github.com/ansible/ansible/pull/30762) adds unit tests (merged)
+- packaging/os/rhn_channel - [#26841](https://github.com/ansible/ansible/pull/26841) add unit tests (merged)
+- packaging/os/rhn_register - [#26878](https://github.com/ansible/ansible/pull/26878) adds unit tests (merged)
+- system/iptables - [#30762](https://github.com/ansible/ansible/pull/30762) adds unit tests (merged)
 - network/eos/eos_facts - With Networking Team
 - network/eos/eos_vlan - With Networking Team
 - network/eos/eos_vrf - With Networking Team
