@@ -4,7 +4,7 @@ The wiki consists of:
 
 Links to Azure documentation
 
-a list of ideas
+[a list of ideas](https://github.com/ansible/community/wiki/Azure:-A-list-of-idea)
 
 an action plan
 
