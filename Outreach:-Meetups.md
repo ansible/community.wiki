@@ -23,7 +23,7 @@ A reminder: Ansible Inc. can help you get your meetup off the ground. The guidel
   * QUESTION: Is there a free equivalent?
 * YouTube
   * If you have the ability to record (even audio) then create a YouTube [brand account](https://support.google.com/accounts/answer/7001996?hl=en)
-  * Split talks into individual YouTube videos
+  * Split talks into individual YouTube videos: `ffmpeg -i 12_October_2017.mov -c copy  -ss 00:55:20 -t 00:09:24 checklists.mov`
   * In the comments link to slides and your Meetup
 
 ### Meetings
