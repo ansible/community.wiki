@@ -28,6 +28,8 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 ## Documentation [[DOCS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDOCS%5D)
 
+Create documentation for new users (getting started) and advanced users (such as how to authentication) to reduce confusion on how to best use Ansible to manage network devices. This will include creating a new landing page (which all network modules will link to); documenting various use-cases. Also where relevant existing Core (not network-specific) documentation will be reviewed and improved, this will be an ongoing process over the next few Ansible releases.
+
 ## Refactor network common libraries into module_utils/network packaging [[COMMON_LIB]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5Bcommon_lib%5D)
 
 The rapid pace of module development for network modules has amassed a significant amount of technical debt related to the network shared code found in ansible/module_utils. This proposal is designed to provide details on creating a stable network package in ansible/module_utils/network and move the current shared network libraries into the new package. The ansible.module_utils.network package will only contain shared code that is common for all network modules to implement and will be maintained in a stable way moving forward.
