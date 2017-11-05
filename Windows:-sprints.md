@@ -104,8 +104,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - ~[issue #19725](https://github.com/ansible/ansible/issues/19725) by @leynos --
       fixed by [#19725](https://github.com/ansible/ansible/pull/27812)~
   - **[win_robocopy](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_robocopy) -- 2**
-    - [issue #25302](https://github.com/ansible/ansible/issues/25302) by @davidhulick -- 
-      may need retesting with [#25410](https://github.com/ansible/ansible/pull/25410)
+    - ~[issue #25302](https://github.com/ansible/ansible/issues/25302) by @davidhulick -- 
+      fixed by [#25410](https://github.com/ansible/ansible/pull/25410)~
     - ~[issue #23183](https://github.com/ansible/ansible/issues/23183) by @leonidlee --
       fixed by [#25410](https://github.com/ansible/ansible/pull/25410)~
   - **[win_file](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_file) -- 1**
