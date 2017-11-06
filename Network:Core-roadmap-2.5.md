@@ -19,6 +19,7 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 ## Refactor common platform libraries to using CliConf plugin [[CLI_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_CONF%5D)
 
 ## Refactor common platform libraries to using NetConf plugin [[NETCONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNETCONF%5D)
+Add connection plugins and module utilities to support NetConf protocol based configuration management. JUNOS and IOS-XR support for 2.5 release. The plugins shall support getting device capabilities and will be build on top of ncclient. The communication between ansible-connection process and the connection plugins will be over JSONRPC 2.0
 
 ## Parse xml filter for network use case to return a json object [[XML_FILTER]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BXML_FILTER%5D)
 
