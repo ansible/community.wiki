@@ -18,6 +18,7 @@ Declarative intent modules are designed to provide playbook designers a set of n
 Add the missing declarative intent modules which were supposed to be added in 2.4. Declarative intent modules are designed to provide playbook designers a set of network modules that perform declarative configuration tasks on network devices. This includes the ability to declaratively describe a configuration set. With 2.5.0 release we aim to complete the list of the declarative intent modules.
 
 ## Network connection plugin work as part of core effort [[NET_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONN%5D)
+A lot of persistent weirdness in Ansible networking comes down to the use of `connection: local` to talk to network devices. The 2.5 release will introduce two new connection types, `network_cli` and `netconf`, for cli and netconf connections respectively. These connection types let us further harness base Ansible features, such as `become: yes` for command elevation. Additionally, connection types for eapi and nxapi will be added in 2.5 if possible.
 
 ## Refactor common platform libraries to using CliConf plugin [[CLI_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_CONF%5D)
 
