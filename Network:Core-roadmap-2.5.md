@@ -11,8 +11,11 @@ Feedback welcome in `#ansible-network`
 Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [NET_CONN].
 
 ## Convert existing non-DI NXOS modules into Declarative Intent [[DI_NXOS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDI_NXOS%5D)
+Most of the existing NXOS modules non-declarative intent which can be converted to Declarative intent.
+Declarative intent modules are designed to provide playbook designers a set of network modules that perform declarative configuration tasks on network devices. This includes the ability to declaratively describe a configuration set. With 2.5.0 release the existing NXOS modules will be converted to DI module.
 
-## Add missing declarative modules for supported platforms [[DI_MISSING]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDI_MISSING%5D)
+## Add missing declarative intent modules for supported platforms [[DI_MISSING]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BDI_MISSING%5D)
+Add the missing declarative intent modules which were supposed to be added in 2.4. Declarative intent modules are designed to provide playbook designers a set of network modules that perform declarative configuration tasks on network devices. This includes the ability to declaratively describe a configuration set. With 2.5.0 release we aim to complete the list of the declarative intent modules.
 
 ## Network connection plugin work as part of core effort [[NET_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONN%5D)
 
