@@ -31,12 +31,11 @@ If your ticket in this list then generally, by reading the comments in the ticke
 
 All tickets with Needs revision: - 
 
-https://github.com/ansible/ansible/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20label%3Aaws%20label%3Aneeds_revision%20sort%3Aupdated-desc%20`
+[is:pr is:open label:aws label:needs_revision sort:updated-desc ](https://github.com/ansible/ansible/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20label%3Aaws%20label%3Aneeds_revision%20sort%3Aupdated-desc%20)
 
+# Information on prioritization
 
-#Information on prioritization
-
-##Prioritisation principles
+## Prioritisation principles
 
 These are our current principles for prioritisation of tickets.  Since we are always thin on volunteers work 
 
@@ -49,7 +48,7 @@ These are our current principles for prioritisation of tickets.  Since we are al
 * features which have a clear maintainer / active engagement should get high priority.
 
 
-##Further reading.
+## Further reading.
 
 * [Ansible development process](https://docs.ansible.com/ansible/2.3/community/development_process.html)
 * [Integration test PR document to keep track of adding CI permissions](https://etherpad.net/p/ansible_int_test_prs)
