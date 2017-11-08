@@ -21,11 +21,15 @@ Add the missing declarative intent modules which were supposed to be added in 2.
 A lot of persistent weirdness in Ansible networking comes down to the use of `connection: local` to talk to network devices. The 2.5 release will introduce two new connection types, `network_cli` and `netconf`, for cli and netconf connections respectively. These connection types let us further harness base Ansible features, such as `become: yes` for command elevation. Additionally, connection types for eapi and nxapi will be added in 2.5 if possible.
 
 ## Refactor common platform libraries to using CliConf plugin [[CLI_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_CONF%5D)
+Refactor modules and utilities of network platforms that use `cli` transport to leverage CliConf plugins added as part of 2.4. The CliConf plugins add API abstraction for low level CLI operations and the communication between module and plugins will be over JSONRPC 2.0.
+Platforms impacted: `ios`, `iosxr`, `nxos`, `junos`, `eos`, `vyos`
 
 ## Refactor common platform libraries to using NetConf plugin [[NETCONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNETCONF%5D)
 Add connection plugins and module utilities to support NetConf protocol based configuration management. JUNOS and IOS-XR support for 2.5 release. The plugins shall support getting device capabilities and will be build on top of ncclient. The communication between ansible-connection process and the connection plugins will be over JSONRPC 2.0
 
 ## Parse xml filter for network use case to return a json object [[XML_FILTER]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BXML_FILTER%5D)
+Add `parse_xml` filter to convert the XML output of a network device command into structured JSON.
+The filter will load the spec file and pass the command output through formatted as JSON. The spec file should be valid formatted YAML, it defines how to parse the XML output and return JSON data.
 
 ## Implement more flexible action handler plugin [[ACTION_HANDLER]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BACTION_HANDLER%5D)
 
