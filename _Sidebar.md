@@ -18,7 +18,8 @@
   - **Sub:**
     [[ACI|Network: ACI]],
     [[AVI|Network: AVI]],
-    [[F5|Network: F5]]
+    [[F5|Network: F5]],
+    [[NXOS|Network: NXOS]]
 - **[[Outreach]]:**
   [[Meetups|Outreach: Meetups]],
   [[Speakers|Outreach: Speakers]],
