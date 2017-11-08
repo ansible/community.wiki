@@ -6,6 +6,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 
 ## Working groups
 - [[AWS|]]
+- [[Azure|]]
 - [[CloudStack]]
 - [[Community|]]
 - [[Container|]]
