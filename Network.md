@@ -15,8 +15,10 @@ The Ansible Network Working group provides a number of subgroups focus on specif
   - [[an action plan|Network:Core-action-list]]
   - [[a future roadmap|Network:Core-roadmap-2.5]]
 - **Network Subgroups**
-  - [[Cisco ACI|Network: ACI]]
-  - [[F5|Network: F5]]
   - [[Avi|Network: Avi]]
+  - [[Cisco ACI|Network: ACI]]
+  - [[Cisco NXOS|Network: NXOS]]
+  - [[F5|Network: F5]]
+
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
