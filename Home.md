@@ -11,9 +11,9 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Community|]]
 - [[Container|]]
 - [[JBoss]]
-- [[Outreach|]] (Including Meetups)
 - [[Network|]]
 - [[News|]]
+- [[Outreach|]] (Including Meetups)
 - [[Testing|]]
 - [[VMware|]]
 - [[Windows|]]
