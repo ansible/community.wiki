@@ -1,10 +1,12 @@
 This page shows which tickets should be prioritized by the Ansible AWS Working Group.  See the end of the list for an explanation of how issues should be prioritized
 
-## 0) Manual high priority tickets 
+## 0) Manual high priority issues 
 
-No more than 3 high priority tickets for an agreed primary goal for the AWS Working Group.  
+No more than 3 high priority tasks wo are working on as an agreed primary goal for the AWS Working Group.  N.B. we might group together multiple pull requests as one priority task if they area all needed together.  
 
-_currently there are no listed priority tickets;  to be agreed in AWS WG_
+
+1. [New RDS Module PRs ![current CI status](https://img.shields.io/github/status/s/pulls/ansible/ansible/30746.svg)](https://github.com/ansible/ansible/pull/30746)
+
 
 ## 1) Top Priority:Need Merge List
 
