@@ -34,7 +34,7 @@ Ansible VMware module communicates with govcsim through a [Flask controller app]
 #### Starting Flask controller app 
 
 ```
-% export $ANSIBLE_SRC=<path_to_your_ansible_src_dir>
+% export ANSIBLE_SRC=<path_to_your_ansible_src_dir>
 % cd $ANSIBLE_SRC/test/utils/docker/vcenter-simulator
 % python flask_control.py
 ```
