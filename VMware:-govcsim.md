@@ -22,6 +22,8 @@ Refer detailed steps from [Official Golang Page](https://golang.org/doc/install)
 ```
 % export GOPATH=<your_go_path>
 % go get -u github.com/vmware/govmomi/vcsim
+% cd $GOPATH/src/github.com/vmware/govmomi/vcsim
+% go install 
 % $GOPATH/bin/vcsim -h
 ```
 
