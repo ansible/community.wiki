@@ -32,6 +32,7 @@ Add `parse_xml` filter to convert the XML output of a network device command int
 The filter will load the spec file and pass the command output through formatted as JSON. The spec file should be valid formatted YAML, it defines how to parse the XML output and return JSON data.
 
 ## Implement more flexible action handler plugin [[ACTION_HANDLER]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BACTION_HANDLER%5D)
+Refactor network action plugins to reuse as much code as possible, as there is a lot of duplicated code amongst platform specific and platform agnostic plugins.
 
 ## Continuous Integration and Testing [[CI]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCI%5D) [[TESTING]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BTESTING%5D)
 
