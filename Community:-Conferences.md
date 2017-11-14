@@ -2,10 +2,15 @@
 
 # CFPs still open
 
-## Devconf.cz 2018
+## Devconf.cz 2018 / Brno, CZ
 - **URL:** https://devconf.cz/
 - **Date:** 26-28 January 2018
 - **Call For Proposals:** https://devconf.cz/ (closes 17 November 2017)
+
+## Red Hat Summit 2018 / San Francisco
+- **URL:** https://www.redhat.com/en/summit/2018
+- **Date:** 8-10 May 2018
+- **Call For Proposals:** https://www.redhat.com/en/summit/2018#submit-session (closes 1 December 2017)
 
 # CFPs closed, events still pending
 
