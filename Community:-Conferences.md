@@ -1,5 +1,3 @@
-# Ansible conferences
-
 # CFPs still open
 
 ## Devconf.cz 2018 / Brno, CZ
