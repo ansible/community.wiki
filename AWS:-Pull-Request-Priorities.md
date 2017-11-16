@@ -7,6 +7,7 @@ No more than 3 high priority tasks wo are working on as an agreed primary goal f
 
 1. [Fix ec2_ami backward compatibility bugs and other test failures ![current CI status](https://img.shields.io/github/status/s/pulls/ansible/ansible/32337.svg)](https://github.com/ansible/ansible/pull/32337)
 2. [New RDS Module PRs ![current CI status](https://img.shields.io/github/status/s/pulls/ansible/ansible/30746.svg)](https://github.com/ansible/ansible/pull/30746)
+3. [snake <-> camel improvements ready for 2.5 ![current CI status](https://img.shields.io/github/status/s/pulls/ansible/ansible/31400.svg)](https://github.com/ansible/ansible/pull/31400)
 
 ## 1) Top Priority:Need Merge List
 
