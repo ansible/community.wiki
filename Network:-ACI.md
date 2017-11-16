@@ -5,7 +5,7 @@
 # Ansible modules for managing Cisco ACI fabrics
 
 ## Community
-- [[Dag Wieers|https://github.com/dagwieers]] ([[@dagwieers]])
+- [[Dag Wieers|https://github.com/dagwieers]] (@dagwieers)
 - [[Swetha Chunduri|https://github.com/schunduri]] (@schunduri)
 - [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill298)
 
@@ -13,29 +13,29 @@
 - https://github.com/datacenter/aci-ansible
 
 ## Action plan
-- ~Upstream **aci_rest** to ship with Ansible v2.4 *([[@dagwieers]])*
+- ~Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
   [#26029](https://github.com/ansible/ansible/pull/26029)~
-- ~Create ACI module_utils library *([[@dagwieers]])*
+- ~Create ACI module_utils library *(@dagwieers)*
   [#27070](https://github.com/ansible/ansible/pull/27070)~
-  - ~Make ACI modules idempotent *([[@dagwieers]])*~
-  - ~Make ACI modules declarative *([[@dagwieers]])*~ 
-  - ~Add diff-mode support *([[@dagwieers]])*~
+  - ~Make ACI modules idempotent *(@dagwieers)*~
+  - ~Make ACI modules declarative *(@dagwieers)*~ 
+  - ~Add diff-mode support *(@dagwieers)*~
 - ~Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
   [#26836](https://github.com/ansible/ansible/pull/26836)~
-- ~Improve ACI module_utils unit tests *([[@dagwieers]])*~
+- ~Improve ACI module_utils unit tests *(@dagwieers)*~
 - Refactor existing [[Cisco's ACI modules|https://github.com/datacenter/aci-ansible]] one-by-one -- *See progress below*
-- ~Add `use_proxy` and proxy support to ACI modules *([[@dagwieers]])*
+- ~Add `use_proxy` and proxy support to ACI modules *(@dagwieers)*
   [#27735](https://github.com/ansible/ansible/pull/27735)~
 - Look into certificate-handling
   - Modules to manage users and certificates
-  - ~Parameters for authentication using certificates -- *([[@dagwieers]])*
+  - ~Parameters for authentication using certificates -- *(@dagwieers)*
     [#27738](https://github.com/ansible/ansible/pull/27738)~
 - ~Check-mode support and improved idempotency -- *(jmcgill298)*~
-- ~Add Travis python syntax checking, analysis and PEP8 checks -- *([[@dagwieers]])*~
+- ~Add Travis python syntax checking, analysis and PEP8 checks -- *(@dagwieers)*~
 - ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
-- ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *([[@dagwieers]])*~
+- ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(@dagwieers)*~
 - ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
-- **Hostname could be a list of APICs so playbooks still work if one is down or in maintenance** -- *([[@dagwieers]])*
+- **Hostname could be a list of APICs so playbooks still work if one is down or in maintenance** -- *(@dagwieers)*
 - **Add proper examples for all ACI modules** -- *(@schunduri)*
 - **Add provider support for aci credentials**
 - **Decide on result values and document them**
@@ -58,10 +58,10 @@
 
 ## Progress
 ### Upstream with integration tests
-- **aci_filter** -- [[@dagwieers]]
+- **aci_filter** -- @dagwieers
   ~[[#28094|https://github.com/ansible/ansible/pull/28094]]~
   ~[[#28256|https://github.com/ansible/ansible/pull/28256]]~
-- **aci_rest** -- [[@dagwieers]]
+- **aci_rest** -- @dagwieers
 - **aci_tenant** -- @jmcgill298
   ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
   ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
@@ -78,13 +78,13 @@
   ~[[#28202|https://github.com/ansible/ansible/pull/28202]]~
 - aci_bd_to_l3out -- @jmcgill298
   ~[[#28199|https://github.com/ansible/ansible/pull/28199]]~
-- **aci_contract** -- [[@dagwieers]]
+- **aci_contract** -- @dagwieers
   ~[[#28093|https://github.com/ansible/ansible/pull/28093]]~
 - aci_contract_subject_to_filter -- @jmcgill298
   ~[[#28201|https://github.com/ansible/ansible/pull/28201]]~
 - **aci_epg** -- @schunduri (*)
   ~[[#28207|https://github.com/ansible/ansible/pull/28207]]~
-- aci_epg_monitoring_policy -- [[@dagwieers]]
+- aci_epg_monitoring_policy -- @dagwieers
   ~[[#28140|https://github.com/ansible/ansible/pull/28140]]~
 - aci_epg_to_contract -- @jmcgill298
   ~[[#28251|https://github.com/ansible/ansible/pull/28251]]~
@@ -92,25 +92,25 @@
   ~[[#28203|https://github.com/ansible/ansible/pull/28203]]~
 - aci_filter_entry -- @jmcgill298
   ~[[#28200|https://github.com/ansible/ansible/pull/28200]]~
-- aci_intf_policy_fc -- [[@dagwieers]]
+- aci_intf_policy_fc -- @dagwieers
   ~[[#28095|https://github.com/ansible/ansible/pull/28095]]~
-- aci_intf_policy_l2 -- [[@dagwieers]]
+- aci_intf_policy_l2 -- @dagwieers
   ~[[#28205|https://github.com/ansible/ansible/pull/28205]]~
-- aci_intf_policy_lldp -- [[@dagwieers]]
+- aci_intf_policy_lldp -- @dagwieers
   ~[[#28099|https://github.com/ansible/ansible/pull/28099]]~
-- aci_intf_policy_mcp -- [[@dagwieers]]
+- aci_intf_policy_mcp -- @dagwieers
   ~[[#28206|https://github.com/ansible/ansible/pull/28206]]~
-- aci_intf_policy_port_channel -- [[@dagwieers]]
+- aci_intf_policy_port_channel -- @dagwieers
   ~[[#28141|https://github.com/ansible/ansible/pull/28141]]~
-- aci_intf_policy_port_security -- [[@dagwieers]]
+- aci_intf_policy_port_security -- @dagwieers
   ~[[#28142|https://github.com/ansible/ansible/pull/28142]]~
-- aci_l3out_route_tag_policy -- [[@dagwieers]]
+- aci_l3out_route_tag_policy -- @dagwieers
   ~[[#28204|https://github.com/ansible/ansible/pull/28204]]~
-- aci_taboo_contract -- [[@dagwieers]]
+- aci_taboo_contract -- @dagwieers
   ~[[#28144|https://github.com/ansible/ansible/pull/28144]]~
-- aci_tenant_action_rule_profile -- [[@dagwieers]]
+- aci_tenant_action_rule_profile -- @dagwieers
   ~[[#28139|https://github.com/ansible/ansible/pull/28139]]~
-- aci_tenant_span_dst_group -- [[@dagwieers]]
+- aci_tenant_span_dst_group -- @dagwieers
   ~[[#28143|https://github.com/ansible/ansible/pull/28143]]~
 - **aci_vrf** -- @jmcgill298
   ~[[#28091|https://github.com/ansible/ansible/pull/28091]]~
