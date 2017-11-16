@@ -9,7 +9,7 @@ The scope of these Sprints is currently based on [open module issues, excluding 
 **2017-09-19 19:00 UTC**
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
-- Dag Wieers ([[@dagwieers]])
+- Dag Wieers (@dagwieers)
 - Bob Tanner (@basictheprogram)
 - Noah Sparks (@nwsparks)
 - hdms@Freenode
@@ -30,12 +30,12 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
   - **[win_service](https://github.com/ansible/ansible/issues?q=is:issue+is:open+win_service) -- 2**
     - [issue #24098](https://github.com/ansible/ansible/issues/24098) by @sm4rk0 --
       *feature request, needs_contributor*
-    - ~[issue #20505](https://github.com/ansible/ansible/issues/20505) by [[@dagwieers]] --
+    - ~[issue #20505](https://github.com/ansible/ansible/issues/20505) by @dagwieers --
       fixed by [#30588](https://github.com/ansible/ansible/pull/30588)~
   - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
     - [issue #24884](https://github.com/ansible/ansible/issues/24884) by @garymcwilliams --
       *needs_info, cannot reproduce*
-    - ~[issue #20369](https://github.com/ansible/ansible/issues/20369) by [[@dagwieers]] --
+    - ~[issue #20369](https://github.com/ansible/ansible/issues/20369) by @dagwieers --
       resolved_by [#28402](https://github.com/ansible/ansible/issues/28402)~
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
     - ~[issue #29072](https://github.com/ansible/ansible/issues/29072) by @basictheprogram --
@@ -58,7 +58,7 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
 ## Collaborators
 - Jon Hawkesworth (@jhawkesworth)
 - Trond Hindenes (@trondhindenes)
-- Dag Wieers ([[@dagwieers]])
+- Dag Wieers (@dagwieers)
 - John Barker (@gundalow)
 - Richard Levenberg (@richardcs)
 - Jordan Borean (@jborean93)
