@@ -46,7 +46,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] win_reboot  --  *This one is tested by win_region, may be sufficient ?*
 - [ ] win_robocopy
 - [ ] win_updates (core)
-- [ ] win_uri  --  dagwieers is currently working on tests
+- [ ] win_uri
 - [ ] win_webipcmd
 
 ## Feature parity with python modules
@@ -55,7 +55,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] find and win_find
 - [ ] get_url and win_get_url --
   ~[#26464](https://github.com/ansible/ansible/issues/26464)~ +
-  ~[#26612](https://github.com/ansible/ansible/issues/26612)~ ([[@dagwieers]])
+  ~[#26612](https://github.com/ansible/ansible/issues/26612)~
   - See ~[#19573](https://github.com/ansible/ansible/issues/19573)~ + 
     [#19817](https://github.com/ansible/ansible/issues/19817)
 - [ ] group and win_group
