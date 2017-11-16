@@ -12,11 +12,11 @@
 
 ## Individual actions
 
-- ~Implement vcenter_license to manage licenses on vCenter -- *[[@dagwieers]]*
+- ~Implement vcenter_license to manage licenses on vCenter -- *dagwieers*
   [#25143](https://github.com/ansible/ansible/pull/25143)~
-- Implement vcenter_folder to manage folders on vCenter -- *[[@dagwieers]]*
+- Implement vcenter_folder to manage folders on vCenter -- *dagwieers*
   [#20291](https://github.com/ansible/ansible/issues/27005)
-- ~~Merge existing vmware_host PRs -- *[[@dagwieers]]*
+- ~~Merge existing vmware_host PRs -- *dagwieers*
   [#25144](https://github.com/ansible/ansible/issues/25144)
   [#26326](https://github.com/ansible/ansible/issues/26326)~~
 - Expand goal in VMware wiki for goals - *Akasurde*
@@ -25,9 +25,9 @@
 - ~~Create a page for vsphere_guest deprecation - *Akasurde*~~ - [here](https://github.com/ansible/community/wiki/VMware:-progress-tracker#deprecating-vsphere_guest)
 - ~List of missing things in vmware_guest and vsphere_guest in wiki page - *DMarby*~
 - ~~Add page for missing update functionality - *Akasurde*~~ - [here](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker#missing-idempotency)
-- ~Migrate or close [open ansible-module-core issues](https://github.com/ansible/ansible-modules-core/issues?q=is:open+is:issue+label:vmware) -- *[[@dagwieers]]*~
-- ~Migrate or close [open ansible-modules-extras issues](https://github.com/ansible/ansible-modules-extras/issues?q=is:open+is:issue+label:vmware) -- *[[@dagwieers]]*~
-- Rename module vsphere_copy to vcenter_copy, refactor -- *[[@dagwieers]]*
+- ~Migrate or close [open ansible-module-core issues](https://github.com/ansible/ansible-modules-core/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*~
+- ~Migrate or close [open ansible-modules-extras issues](https://github.com/ansible/ansible-modules-extras/issues?q=is:open+is:issue+label:vmware) -- *dagwieers*~
+- Rename module vsphere_copy to vcenter_copy, refactor -- *dagwieers*
 - Implement guest_resources to manage resource settings (reservations, limits, low latency, ...) of VMs -- *pdellaert*
 - Implement guest_advanced_config to manage advanced configuration parameters of VMs -- *pdellaert*
 - Implement trunk vlan, security and port policy settings in vmware_dvs_portgroup -- *pdellaert* - [#32298](https://github.com/ansible/ansible/pull/32298)
