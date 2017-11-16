@@ -9,7 +9,7 @@ Make all Windows modules idempotent and add check-mode !
 - [ ] win_chocolatey
 - [ ] win_dotnet_ngen
 - [ ] win_iis_virtualdirectory
-- [ ] win_iis_webbinding - in progress (jborean93)
+- [ ] win_iis_webbinding - in progress [[@nwsparks]]
 - [ ] win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
 - [ ] win_nssm
@@ -39,7 +39,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] win_file_version
 - [ ] win_iis_virtualdirectory
 - [ ] win_iis_webapplication
-- [ ] win_iis_webbinding
+- [ ] win_iis_webbinding -- [[@nwsparks]] working on tests
 - [ ] win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
 - [ ] win_nssm  --  [[@dagwieers]] currently working on this
