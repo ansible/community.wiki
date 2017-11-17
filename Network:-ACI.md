@@ -58,40 +58,48 @@
 
 ## Progress
 ### Upstream with integration tests
-- **aci_filter** -- @dagwieers
-  ~[[#28094|https://github.com/ansible/ansible/pull/28094]]~
-  ~[[#28256|https://github.com/ansible/ansible/pull/28256]]~
-- **aci_rest** -- @dagwieers
-- **aci_tenant** -- @jmcgill298
-  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
-  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
-  ~[[#28255|https://github.com/ansible/ansible/pull/28255]]~
-
-### Upstream without integration tests
-- aci_aep -- @schunduri
-  ~[[#27987|https://github.com/ansible/ansible/pull/27987]]~
 - **aci_ap** -- @schunduri
   ~[[#27984|https://github.com/ansible/ansible/pull/27984]]~
 - **aci_bd** -- @jmcgill298 (*)
   ~[[#28196|https://github.com/ansible/ansible/pull/28196]]~
 - aci_bd_subnet -- @jmcgill
   ~[[#28202|https://github.com/ansible/ansible/pull/28202]]~
-- aci_bd_to_l3out -- @jmcgill298
-  ~[[#28199|https://github.com/ansible/ansible/pull/28199]]~
+- aci_config_rollback -- @jmcgill
+  ~[[#28784|https://github.com/ansible/ansible/pull/28784]]~
+- aci_config_snapshot -- @jmcgill
+  ~[[#28811|https://github.com/ansible/ansible/pull/28811]]~
 - **aci_contract** -- @dagwieers
   ~[[#28093|https://github.com/ansible/ansible/pull/28093]]~
+- **aci_contract_subject** -- @schunduri
+  ~[[#28620|https://github.com/ansible/ansible/pull/28620]]~
 - aci_contract_subject_to_filter -- @jmcgill298
   ~[[#28201|https://github.com/ansible/ansible/pull/28201]]~
 - **aci_epg** -- @schunduri (*)
   ~[[#28207|https://github.com/ansible/ansible/pull/28207]]~
-- aci_epg_monitoring_policy -- @dagwieers
-  ~[[#28140|https://github.com/ansible/ansible/pull/28140]]~
 - aci_epg_to_contract -- @jmcgill298
   ~[[#28251|https://github.com/ansible/ansible/pull/28251]]~
 - aci_epg_to_domain -- @jmcgill298
   ~[[#28203|https://github.com/ansible/ansible/pull/28203]]~
+- **aci_filter** -- @dagwieers
+  ~[[#28094|https://github.com/ansible/ansible/pull/28094]]~
+  ~[[#28256|https://github.com/ansible/ansible/pull/28256]]~
 - aci_filter_entry -- @jmcgill298
   ~[[#28200|https://github.com/ansible/ansible/pull/28200]]~
+- **aci_rest** -- @dagwieers
+- **aci_tenant** -- @jmcgill298
+  ~[[#26836|https://github.com/ansible/ansible/pull/26836]]~
+  ~[[#28090|https://github.com/ansible/ansible/pull/28090]]~
+  ~[[#28255|https://github.com/ansible/ansible/pull/28255]]~
+- **aci_vrf** -- @jmcgill298
+  ~[[#28091|https://github.com/ansible/ansible/pull/28091]]~
+
+### Upstream without integration tests
+- aci_aep -- @schunduri
+  ~[[#27987|https://github.com/ansible/ansible/pull/27987]]~
+- aci_bd_to_l3out -- @jmcgill298
+  ~[[#28199|https://github.com/ansible/ansible/pull/28199]]~
+- aci_epg_monitoring_policy -- @dagwieers
+  ~[[#28140|https://github.com/ansible/ansible/pull/28140]]~
 - aci_intf_policy_fc -- @dagwieers
   ~[[#28095|https://github.com/ansible/ansible/pull/28095]]~
 - aci_intf_policy_l2 -- @dagwieers
@@ -110,22 +118,14 @@
   ~[[#28144|https://github.com/ansible/ansible/pull/28144]]~
 - aci_tenant_action_rule_profile -- @dagwieers
   ~[[#28139|https://github.com/ansible/ansible/pull/28139]]~
-- aci_tenant_span_dst_group -- @dagwieers
-  ~[[#28143|https://github.com/ansible/ansible/pull/28143]]~
-- **aci_vrf** -- @jmcgill298
-  ~[[#28091|https://github.com/ansible/ansible/pull/28091]]~
-- **aci_contract_subject** -- @schunduri
-  ~[[#28620|https://github.com/ansible/ansible/pull/28620]]~
 - aci_tenant_ep_retention_policy -- @schunduri
   ~[[#28642|https://github.com/ansible/ansible/pull/28642]]~
+- aci_tenant_span_dst_group -- @dagwieers
+  ~[[#28143|https://github.com/ansible/ansible/pull/28143]]~
 - aci_tenant_span_src_group -- @jmcgill298
   ~[[#28644|https://github.com/ansible/ansible/pull/28644]]~
 - aci_tenant_span_src_group_to_dst_group -- @jmcgill298
   ~[[#28645|https://github.com/ansible/ansible/pull/28645]]~
-- aci_config_backup -- (@jmcgill298)
-  ~[[#28784|https://github.com/ansible/ansible/pull/28784]]~
-- aci_config_rollback -- (@jmcgill298)
-  ~[[#28811|https://github.com/ansible/ansible/pull/28811]]~
 
 ### Waiting to upstream
 
@@ -153,8 +153,8 @@
 - **aci_switch_leaf_profile** (infra:NodeP)
 - **aci_switch_leaf_selector** (infra:LeafS)
 - **aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*
-- **aci_vlan** (fvns:VlanInstP)
-- **aci_vlan_encap_block** (fvns:EncapBlk)
+- **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
+- **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
 - **aci_vmm_controller** (vmm:CtrlrP)
 - **aci_vmm_domain** (vmm:DomP)
 
