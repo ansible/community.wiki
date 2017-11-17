@@ -137,6 +137,8 @@
 - **aci_fabric_inventory** -- @schunduri (*)
 - aci_l3out
 - aci_taboo_contract_subject
+- **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
+- **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
 
 ### Needed
 - **aci_accessport_block** (infra:PortBlk)
@@ -153,8 +155,6 @@
 - **aci_switch_leaf_profile** (infra:NodeP)
 - **aci_switch_leaf_selector** (infra:LeafS)
 - **aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*
-- **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
-- **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
 - **aci_vmm_controller** (vmm:CtrlrP)
 - **aci_vmm_domain** (vmm:DomP)
 
