@@ -3,6 +3,6 @@ The plan is to deprecate vsphere_guest (using pySphere) in-favour of vmware_gues
 
 - ~CD ROM support - [#21112](https://github.com/ansible/ansible/issues/21112)~
 - Modifying MAC address of existing interface [ansible-modules-core#3615](https://github.com/ansible/ansible-modules-core/issues/3615)
-- 
+- Cores per socket - [#33149](https://github.com/ansible/ansible/issues/33149)
 
 Please feel free to add features/bugs which are not available in vmware_guest as compared to vsphere_guest
