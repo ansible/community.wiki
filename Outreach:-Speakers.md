@@ -22,6 +22,9 @@ Here's a recommended list of topics that can be useful for this purpose:
 * Ansible and LXC
 * Ansible and Vagrant
 * Ansible and Jenkins
+* Module deep-dive: pick a module and start dissecting
+* Role deep-dive: pick a role and start dissecting
+* How to write a new module/role (or, how to modify someone else's module/role for your own use)
 * ...add your topic idea here!
 
 ## Remote Speakers
