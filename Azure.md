@@ -6,7 +6,7 @@ Links to Azure documentation
 
 [a list of ideas](https://github.com/ansible/community/wiki/Azure:-A-list-of-idea)
 
-[an action plan](https://github.com/ansible/community/wiki/Action-plan)
+[an action plan](https://github.com/ansible/community/wiki/Azure:-Action-plan)
 
 a progress tracker
 
