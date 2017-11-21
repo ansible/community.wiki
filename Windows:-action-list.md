@@ -32,7 +32,7 @@
 - Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become-- *nitzmahone* --
   [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
 - Add Windows 2016, Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
-- Make httptester available for Windows VMs -- *mattclay*
+- Make httptester available for Windows VMs (for testing win_get_url and win_uri) -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
