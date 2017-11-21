@@ -59,8 +59,3 @@ Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
 | vmware_local_user_manager | VCSIM: managed object not found: UserDirectory:UserDirectory | [vcsim#821](https://github.com/vmware/govmomi/issues/821) | 
 | vmware_portgroup | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | [vcsim#819](https://github.com/vmware/govmomi/issues/819) |
 | vmware_vmkernel | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | [vcsim#822](https://github.com/vmware/govmomi/issues/822) |
-
-## Deprecating vsphere_guest
-The plan is to deprecate vsphere_guest (using pySphere) in favor of vmware_guest (using pyvmomi). But currently the following functionality is missing in vmware_guest:
-- ~CD ROM support - [#21112](https://github.com/ansible/ansible/issues/21112)~
-- Modifying MAC address of existing interface [ansible-modules-core#3615](https://github.com/ansible/ansible-modules-core/issues/3615)
