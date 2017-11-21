@@ -34,7 +34,6 @@
 - Add Windows 2016, Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
-- Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
@@ -53,12 +52,14 @@
 - Implement a solution for updating facts from modules in a more granular fashion.
 
 ## Roadmap
-- **[Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)**
+- **[Roadmap v2.5](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_5.rst#windows)**
+- [Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)
 - [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
 - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
 - [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
 
 ## Look what we have done already
+- ~Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*~
 - ~Improve the speed of win_copy for multiple files -- *jborean93*~
 - ~[issue #19725](https://github.com/ansible/ansible/issues/19725): Use environment variable to find/use executable~
 - ~Mutually reference Windows and non-Windows modules in documentation -- *dagwieers*
