@@ -30,7 +30,7 @@
 - Rename module vsphere_copy to vcenter_copy, refactor -- *dagwieers*
 - Implement guest_resources to manage resource settings (reservations, limits, low latency, ...) of VMs -- *pdellaert*
 - Implement guest_advanced_config to manage advanced configuration parameters of VMs -- *pdellaert*
-- Implement trunk vlan, security and port policy settings in vmware_dvs_portgroup -- *pdellaert* - [#32298](https://github.com/ansible/ansible/pull/32298)
+- ~Implement trunk vlan, security and port policy settings in vmware_dvs_portgroup -- *pdellaert*~ - [#32298](https://github.com/ansible/ansible/pull/32298)
 
 ## Roadmap
 
