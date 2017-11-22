@@ -20,7 +20,7 @@ Current issues/PRs that people are looking at, please include a link and who is 
 * azure_rm_managed_disk
     * https://github.com/ansible/ansible/pull/32711 - @yuwzo Enable attach/detach data disk to existing VM
 * azure_rm_securitygroup
-    * https://github.com/ansible/ansible/pull/32614 - @yuwzo Update source_address_prefix
+    * ~~https://github.com/ansible/ansible/pull/32614 - @yuwzo Update source_address_prefix~~
 * azure_rm_networkinterface
     * https://github.com/ansible/ansible/pull/32882 - @yuwzho Support multiple IP configurations
 * azure_rm_acr
