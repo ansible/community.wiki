@@ -1,8 +1,8 @@
 ## **Working groups**
 
 - **[[AWS]]**
-- **[[Azure]]**
-  [[Plan|Azure: Action-plan]],
+- **[[Azure]]:**
+  [[Plan|Azure: Action-plan]]
 - **[[CloudStack|]]**
 - **[[Community|]]:**
   [[Metrics|Community: Metrics]]
