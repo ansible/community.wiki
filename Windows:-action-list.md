@@ -38,7 +38,6 @@
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
-- Merge the winrm connection plugin docs -- *nitzmahone*
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
@@ -85,3 +84,4 @@
   [#15787](https://github.com/ansible/ansible/issues/15787)
   [#25278](https://github.com/ansible/ansible/issues/25278)~
 - ~Restructure Windows documentation, start with demo structure -- *jborean93*~
+- ~Merge the winrm connection plugin docs -- *nitzmahone*~
