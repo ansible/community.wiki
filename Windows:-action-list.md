@@ -57,6 +57,68 @@
 - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
 - [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
 
+## Pywinrm Work
+Here is a list of things that need to be done in Pywinrm.
+
+### Nice to Have
+
+- Bypass Proxy
+    * https://github.com/diyan/pywinrm/pull/165 - http and https_proxy passed as separate args, no `no_proxy`
+    * https://github.com/diyan/pywinrm/pull/151 - options are passed as 1 dict
+    * Need to decide on the implementation (I prefer the latter)
+
+- Allow custom CA paths
+    * https://github.com/diyan/pywinrm/pull/182 - preferred option
+    * https://github.com/diyan/pywinrm/pull/160 - another option, not as pretty but tries to handle env overrides
+    * https://github.com/diyan/pywinrm/pull/138 - another option
+    * Without any of these, really isn't viable to not ignore certs
+
+- Automatically parse `*_timeout_sec` vars as an int and fail with a better error
+    * https://github.com/diyan/pywinrm/pull/186
+
+- Kerberos
+    * https://github.com/diyan/pywinrm/pull/144 - fix to override default service of `HTTP`
+    * No PR yet - message encryption
+
+- SSL Warning Suppression RHEL7
+    * https://github.com/diyan/pywinrm/pull/176
+
+- Send Message Retry 
+    * https://github.com/diyan/pywinrm/pull/175
+    * https://github.com/diyan/pywinrm/pull/174 - Dag's implementation
+
+- Better Exception Errors
+    * https://github.com/diyan/pywinrm/pull/148 - error in transport exception response
+    * https://github.com/diyan/pywinrm/pull/131 - error in transport exception response again
+    * nitzmahone is working on this
+
+### Don't Affect Ansible
+
+- Python 3 Fixes
+    * https://github.com/diyan/pywinrm/pull/178 - encoding fix for stream output (is this still an issue)
+    * https://github.com/diyan/pywinrm/pull/137 - fix when running `run_ps` on Python 3 so stderr is a string not bytes
+    * https://github.com/diyan/pywinrm/pull/112 - another fix for the above
+
+- Command Output
+    * https://github.com/diyan/pywinrm/pull/170 - for clixml
+    * https://github.com/diyan/pywinrm/pull/168 - convert exception output to bytes (not really needed)
+
+- Other
+    * https://github.com/diyan/pywinrm/pull/145 - `run_ps` to use UTF-8 instead of UTF-16
+    * https://github.com/diyan/pywinrm/pull/132 - override close session to not close the shell but still close TCP session
+    * https://github.com/diyan/pywinrm/pull/116 - various changes such as stdin input and lifetime fixes
+    * https://github.com/diyan/pywinrm/pull/92 - IPv6 support for the basic API
+    * https://github.com/diyan/pywinrm/pull/55 - live stdout
+    * https://github.com/diyan/pywinrm/pull/42 - cli interface
+
+### Should be Closed
+https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
+
+https://github.com/diyan/pywinrm/pull/115 - python-devel for Kerb (already done)
+
+https://github.com/diyan/pywinrm/pull/122 - don't use, set's port based on ntlm transport
+
+
 ## Look what we have done already
 - ~Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*~
 - ~Improve the speed of win_copy for multiple files -- *jborean93*~
