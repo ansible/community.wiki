@@ -68,10 +68,7 @@ Here is a list of things that need to be done in Pywinrm.
     * Need to decide on the implementation (I prefer the latter)
 
 - Allow custom CA paths
-    * https://github.com/diyan/pywinrm/pull/182 - preferred option
-    * https://github.com/diyan/pywinrm/pull/160 - another option, not as pretty but tries to handle env overrides
-    * https://github.com/diyan/pywinrm/pull/138 - another option
-    * Without any of these, really isn't viable to not ignore certs
+    * ~https://github.com/diyan/pywinrm/pull/182~
 
 - Automatically parse `*_timeout_sec` vars as an int and fail with a better error
     * https://github.com/diyan/pywinrm/pull/186
@@ -88,9 +85,7 @@ Here is a list of things that need to be done in Pywinrm.
     * https://github.com/diyan/pywinrm/pull/174 - Dag's implementation
 
 - Better Exception Errors
-    * https://github.com/diyan/pywinrm/pull/148 - error in transport exception response
-    * https://github.com/diyan/pywinrm/pull/131 - error in transport exception response again
-    * nitzmahone is working on this
+    * ~https://github.com/diyan/pywinrm/pull/189~
 
 ### Don't Affect Ansible
 
@@ -118,6 +113,11 @@ https://github.com/diyan/pywinrm/pull/115 - python-devel for Kerb (already done)
 
 https://github.com/diyan/pywinrm/pull/122 - don't use, set's port based on ntlm transport
 
+https://github.com/diyan/pywinrm/pull/160 - implemented with https://github.com/diyan/pywinrm/pull/182
+
+https://github.com/diyan/pywinrm/pull/138 - implemented with https://github.com/diyan/pywinrm/pull/182
+
+https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
 
 ## Look what we have done already
 - ~Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*~
