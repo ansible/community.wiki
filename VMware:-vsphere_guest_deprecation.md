@@ -6,7 +6,7 @@ The plan is to deprecate vsphere_guest (using pySphere) in-favour of vmware_gues
 - ~Cores per socket - [#33149](https://github.com/ansible/ansible/issues/33149)~
 - More than 15 disks - [#33338](https://github.com/ansible/ansible/pull/33338)
 - Multiple datastores for disk specified - [#33230](https://github.com/ansible/ansible/pull/33230)
-- Memory reservation - [#33080](https://github.com/ansible/ansible/pull/33080)
+- ~Memory reservation - [#33080](https://github.com/ansible/ansible/pull/33080)~
 - ~Hot Add CPU and Memory~
 - Hot remove CPU 
 
