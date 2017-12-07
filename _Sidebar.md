@@ -23,13 +23,13 @@
     [[AVI|Network: AVI]],
     [[F5|Network: F5]],
     [[NXOS|Network: NXOS]]
+- **[[News|]]**
 - **[[Outreach]]:**
   [[Meetups|Outreach: Meetups]],
   [[Speakers|Outreach: Speakers]],
   [[Materials|Outreach: Books and Materials]],
   [[Workshops|Outreach: Workshops]],
   [[Conferences|Community: Conferences]]
-- **[[News|]]**
 - **[[Testing|]]:**
   [[Plan|Testing: action list]],
   [[Progress|Testing: progress tracker]]
