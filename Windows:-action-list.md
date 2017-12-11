@@ -63,22 +63,21 @@ Here is a list of things that need to be done in Pywinrm.
 ### Nice to Have
 
 - Bypass Proxy
-    * https://github.com/diyan/pywinrm/pull/165 - http and https_proxy passed as separate args, no `no_proxy`
+    * https://github.com/diyan/pywinrm/pull/165 - (Chosen impl) http and https_proxy passed as separate args, no `no_proxy`
     * https://github.com/diyan/pywinrm/pull/151 - options are passed as 1 dict
-    * Need to decide on the implementation (I prefer the latter)
 
 - Allow custom CA paths
     * ~https://github.com/diyan/pywinrm/pull/182~
 
 - Automatically parse `*_timeout_sec` vars as an int and fail with a better error
-    * https://github.com/diyan/pywinrm/pull/186
+    * ~https://github.com/diyan/pywinrm/pull/186~
 
 - Kerberos
-    * https://github.com/diyan/pywinrm/pull/144 - fix to override default service of `HTTP`
-    * No PR yet - message encryption
+    * ~https://github.com/diyan/pywinrm/pull/144~ - fix to override default service of `HTTP` (fixed in 186
+    * ~https://github.com/diyan/pywinrm/pull/192~ - message encryption
 
 - SSL Warning Suppression RHEL7
-    * https://github.com/diyan/pywinrm/pull/176
+    * ~https://github.com/diyan/pywinrm/pull/176~
 
 - Send Message Retry 
     * https://github.com/diyan/pywinrm/pull/175
@@ -109,13 +108,13 @@ Here is a list of things that need to be done in Pywinrm.
 ### Should be Closed
 https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
 
-https://github.com/diyan/pywinrm/pull/115 - python-devel for Kerb (already done)
+~https://github.com/diyan/pywinrm/pull/115~ - python-devel for Kerb (already done)
 
-https://github.com/diyan/pywinrm/pull/122 - don't use, set's port based on ntlm transport
+~https://github.com/diyan/pywinrm/pull/122~ - don't use, set's port based on ntlm transport
 
-https://github.com/diyan/pywinrm/pull/160 - implemented with https://github.com/diyan/pywinrm/pull/182
+~https://github.com/diyan/pywinrm/pull/160~ - implemented with https://github.com/diyan/pywinrm/pull/182
 
-https://github.com/diyan/pywinrm/pull/138 - implemented with https://github.com/diyan/pywinrm/pull/182
+~https://github.com/diyan/pywinrm/pull/138~ - implemented with https://github.com/diyan/pywinrm/pull/182
 
 https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
 
