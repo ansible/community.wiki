@@ -70,7 +70,7 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
   - One or more roles with registry keys and vars to influence them
 - ~Running Ansible on Windows (WSL) as control master *(dagwieers)*~
 - Using SSH as a transport for Windows
-- Using Powershell on Unix/Linux (for DSC resources)
+- Using Powershell on Unix/Linux (for DSC resources) - The post [DSC Future Direction Update](https://blogs.msdn.microsoft.com/powershell/2017/09/12/dsc-future-direction-update/) at PowerShell Team Blog
 - ~DSC-based modules~
   - ~Ship win_dsc5, win_lcm, win_oneget as default, but need a little rewrite *(trondhindenes)*
     [#24872](https://github.com/ansible/ansible/pull/24872)~
