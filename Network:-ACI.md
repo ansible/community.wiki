@@ -15,27 +15,24 @@
 
 ## Action plan
 - Refactor existing [[Cisco's ACI modules|https://github.com/datacenter/aci-ansible]] one-by-one -- *See progress below*
-- Look into certificate-handling
-  - Modules to manage users and certificates
-- **Hostname could be a list of APICs so playbooks still work if one is down or in maintenance** -- *(@dagwieers)*
+- **Persistent connection plugin for REST/ACI** -- *(@dagwieers)*
+  - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
+  - Centralize connection information (credentials, proxy, settings)
+  - Add support for ports other than 80 and 443
+- Add facts module
 - **Add proper examples for all ACI modules** -- *(@schunduri)*
-- **Add provider support for aci credentials**
 - **Decide on result values and document them**
-- **Set defaults as it was designed in the documentation** -- *(@jmcgill298)*
-- Test integer values are within range -- *(@jmcgill298)*
 - Integrate ACI Simulator into Shippable
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
 - Add proper integration tests for all ACI modules -- *See progress below* -- *(@schunduri)*
   - Not having integration tests does *not* mean the modules have not been tested, they're not tested automatically through Ansible CI (and we don't have an integrated ACI Simulator at this time anyway)
+  - Modules to manage users and certificates
 
 ## Free flow of ideas
 - Look into ACI notification handlers
   - *Maybe a generic module for waiting for some event to happen*
 - What is needed for ACI support in Tower ?
-- Add support for ports other than 80 and 443
-- Add support for provider
-- Add facts module
 
 ## Progress
 ### Upstream with integration tests
@@ -128,16 +125,16 @@
 - **aci_aep_infra** (infra:ProvAcc)
 - **aci_aep_to_domain** (infra:RsDomP)
 - **aci_aep_to_policy_group** (infra:RsAttEntP)
-- **aci_domain_to_vlan** (infra:RsVlanNs)
+- **aci_domain_to_vlan** (infra:RsVlanNs) -- @brunocalogero
 - **aci_intf_profile** (infra:AccPortGrp) *-- not aci_accessport_group*
 - **aci_intf_profile_to_accessport_selector** (infra:RssAccPortP)
 - **aci_leaf_interface** (infra:AccPortP)
-- **aci_physical_domain** (infra:DomP) *-- not aci_domain_profile*
-- **aci_switch_leaf_profile** (infra:NodeP)
+- **aci_physical_domain** (infra:DomP) -- @brunocalogero *-- not aci_domain_profile*
+- **aci_switch_leaf_profile** (infra:NodeP) -- @brunocalogero
 - **aci_switch_leaf_selector** (infra:LeafS)
 - **aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*
-- **aci_vmm_controller** (vmm:CtrlrP)
-- **aci_vmm_domain** (vmm:DomP)
+- **aci_vmm_controller** (vmm:CtrlrP) -- @dagwieers
+- **aci_vmm_domain** (vmm:DomP) -- @dagwieers / @brunocalogero
 
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
@@ -155,13 +152,11 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Vlan Pools (COMMON, adding new vlan to existing vlan pool) (__aci_domain_to_vlan__)
 
 ### __Configuration - EPGs__
-
 - Static Bindings to EPGs ((path: tenant/application-profile/application_epgs/static-ports) (Deploy Static EPG on PC, VPC or interface), VERY COMMON)
 - Removing Static Bindings to EPGs (COMMON)
 - Creating EPG Subnets(adding subnets to EPG on top, NOT COMMON)
 
 ### __Configuration - Networking__
-
 * L3Out creation (not daily -> one time thing, not necessary to be automated, although contracts and networks are more frequent (relatively common), adding and removing would be the piece of L3out would be necessary)
   - Logical Node Profiles (NOT COMMON)
   - Logical Interface Profiles (NOT COMMON)
@@ -177,7 +172,6 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - updating of management addresses (VERY COMMON)
 
 ### __Configuration - protocol policies__ (Fabric policies)
-
 - Date/Time (NTP) Policy (NOT COMMON, one time fab setup)
 - SNMP Policy (NOT COMMON, one time fab setup)
 - TACACS Policy (NOT COMMON, one time fab setup)
@@ -188,8 +182,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - DNS - Global Policies (NOT COMMON, one time fab setup)
 
 ### __Operational - Queries__
-
-- Query APIC Cluster health (COMMON)
+- Query APIC Cluster health (COMMON) --> We have a task for this (@dagwieers)
 - find ip script (VERY COMMON --> used by IDO)
 - Find all endpoints in Fabric or specific switch (COMMON)
 - Contract Checker (identifies all contracts between any two endpoints, source/destination and handles response(if policy allows them to talk or not)) (COMMON)
@@ -200,7 +193,6 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Identification of stale tunnels (COMMON)
 - Interface CRC checks per switch(es) (COMMON)
 
-
 ### __Actions on Fabric__
 (Avoided in prod., mainly used in LAB)
 - Decommission APIC
@@ -209,11 +201,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Disable port(s)
 - Enable port(s)
 - Reload switch
-- Reload APIC
-
-
-
-
+- Reload APIC --> We have a playbook for this (@dagwieers)
 
 ## DONE
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
@@ -237,7 +225,8 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(@dagwieers)*~
 - ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
 - ~Fix proper short_description and description~
-
+- ~Set defaults as it was designed in the documentation -- *(@jmcgill298)*~
+- ~Test integer values are within range -- *(@jmcgill298)*~
 
 ## Important development links
 - [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
