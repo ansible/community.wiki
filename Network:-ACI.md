@@ -27,7 +27,7 @@
   - This is mandatory to guarantee quality (fit-for-purpose)
 - Add proper integration tests for all ACI modules -- *See progress below* -- *@schunduri*
   - Not having integration tests does *not* mean the modules have not been tested, they're not tested automatically through Ansible CI (and we don't have an integrated ACI Simulator at this time anyway)
-  - Modules to manage users and certificates
+- Modules to manage users and certificates
 
 ## Free flow of ideas
 - Look into ACI notification handlers
