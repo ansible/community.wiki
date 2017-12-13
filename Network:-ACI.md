@@ -143,6 +143,78 @@ Any functionality that is missing from the above modules can be implemented usin
 
 If you feel up to it, you can implement your own ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
 
+## Proposal
+
+### __Configuration - access policies__
+- Switch Profiles (COMMON) (__aci_switch_leaf_profile__)
+- Interface Policy Groups (COMMON)
+- Interface Profiles (VERY COMMON, creating Leaf Interface Profiles)
+- Creating FEX profiles (NOT VERY COMMON)
+- Interface Selectors (VERY COMMON, related to interface profile) 
+- Domains - Physical / External Bridged / External Routed (VERY COMMON, creating + Adding physical domain - association / VMM domain association (under application EPGs)) (__aci_physical_domain__, __aci_vmm_domain__)
+- Vlan Pools (COMMON, adding new vlan to existing vlan pool) (__aci_domain_to_vlan__)
+
+### __Configuration - EPGs__
+
+- Static Bindings to EPGs ((path: tenant/application-profile/application_epgs/static-ports) (Deploy Static EPG on PC, VPC or interface), VERY COMMON)
+- Removing Static Bindings to EPGs (COMMON)
+- Creating EPG Subnets(adding subnets to EPG on top, NOT COMMON)
+
+### __Configuration - Networking__
+
+* L3Out creation (not daily -> one time thing, not necessary to be automated, although contracts and networks are more frequent (relatively common), adding and removing would be the piece of L3out would be necessary)
+  - Logical Node Profiles (NOT COMMON)
+  - Logical Interface Profiles (NOT COMMON)
+  - Networks (COMMON)
+  - Contracts (COMMON)
+
+### __Configuration - inventory management addresses__ (COMMON)
+(all these bullets are related when setting new switch up)
+- when putting new switch and setting inband and oob addresses (COMMON)
+- ip address Pools(COMMON)
+- node management addresses (COMMON)
+- managed mode connectivity groups (COMMON)
+- updating of management addresses (VERY COMMON)
+
+### __Configuration - protocol policies__ (Fabric policies)
+
+- Date/Time (NTP) Policy (NOT COMMON, one time fab setup)
+- SNMP Policy (NOT COMMON, one time fab setup)
+- TACACS Policy (NOT COMMON, one time fab setup)
+- BGP route reflectors (NOT COMMON, one time fab setup)
+- Syslog / Monitoring Destinations (NOT COMMON, one time fab setup)
+- DHCP Protocol Policy creation (NOT COMMON, one time)
+- DHCP relay applied to bridge domain (COMMON) (__aci_bd_dhcp_association__)
+- DNS - Global Policies (NOT COMMON, one time fab setup)
+
+### __Operational - Queries__
+
+- Query APIC Cluster health (COMMON)
+- find ip script (VERY COMMON --> used by IDO)
+- Find all endpoints in Fabric or specific switch (COMMON)
+- Contract Checker (identifies all contracts between any two endpoints, source/destination and handles response(if policy allows them to talk or not)) (COMMON)
+- Checking if VLAN is in use (COMMON)
+- Query operations - DNQuery, ClassQuery (VERY COMMON)
+- Visore type queries/filters (VERY COMMON)
+- Endpoint lookups on leafs (COMMON)
+- Identification of stale tunnels (COMMON)
+- Interface CRC checks per switch(es) (COMMON)
+
+
+### __Actions on Fabric__
+(Avoided in prod., mainly used in LAB)
+- Decommission APIC
+- Decommission Switch
+- Recommission Switch (pre-provision switch)
+- Disable port(s)
+- Enable port(s)
+- Reload switch
+- Reload APIC
+
+
+
+
+
 ## DONE
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
   [#26029](https://github.com/ansible/ansible/pull/26029)~
