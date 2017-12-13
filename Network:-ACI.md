@@ -230,3 +230,4 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 
 ## Important development links
 - [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
+- [[APIC REST API Configuration Guide|https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html]]
