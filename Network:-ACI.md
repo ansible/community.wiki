@@ -8,39 +8,20 @@
 - [[Dag Wieers|https://github.com/dagwieers]] (@dagwieers)
 - [[Swetha Chunduri|https://github.com/schunduri]] (@schunduri)
 - [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill298)
+- [[Bruno Calogero|https://github.com/brunocalogero]] (@brunocalogero)
 
 ## Main repository
 - https://github.com/datacenter/aci-ansible
 
 ## Action plan
-- ~Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
-  [#26029](https://github.com/ansible/ansible/pull/26029)~
-- ~Create ACI module_utils library *(@dagwieers)*
-  [#27070](https://github.com/ansible/ansible/pull/27070)~
-  - ~Make ACI modules idempotent *(@dagwieers)*~
-  - ~Make ACI modules declarative *(@dagwieers)*~ 
-  - ~Add diff-mode support *(@dagwieers)*~
-- ~Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
-  [#26836](https://github.com/ansible/ansible/pull/26836)~
-- ~Improve ACI module_utils unit tests *(@dagwieers)*~
 - Refactor existing [[Cisco's ACI modules|https://github.com/datacenter/aci-ansible]] one-by-one -- *See progress below*
-- ~Add `use_proxy` and proxy support to ACI modules *(@dagwieers)*
-  [#27735](https://github.com/ansible/ansible/pull/27735)~
 - Look into certificate-handling
   - Modules to manage users and certificates
-  - ~Parameters for authentication using certificates -- *(@dagwieers)*
-    [#27738](https://github.com/ansible/ansible/pull/27738)~
-- ~Check-mode support and improved idempotency -- *(jmcgill298)*~
-- ~Add Travis python syntax checking, analysis and PEP8 checks -- *(@dagwieers)*~
-- ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
-- ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(@dagwieers)*~
-- ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
 - **Hostname could be a list of APICs so playbooks still work if one is down or in maintenance** -- *(@dagwieers)*
 - **Add proper examples for all ACI modules** -- *(@schunduri)*
 - **Add provider support for aci credentials**
 - **Decide on result values and document them**
 - **Set defaults as it was designed in the documentation** -- *(@jmcgill298)*
-- ~Fix proper short_description and description~
 - Test integer values are within range -- *(@jmcgill298)*
 - Integrate ACI Simulator into Shippable
   - This is required if we want the modules to be tested automatically on every change
@@ -161,6 +142,30 @@
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
 If you feel up to it, you can implement your own ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
+
+## DONE
+- ~Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
+  [#26029](https://github.com/ansible/ansible/pull/26029)~
+- ~Create ACI module_utils library *(@dagwieers)*
+  [#27070](https://github.com/ansible/ansible/pull/27070)~
+  - ~Make ACI modules idempotent *(@dagwieers)*~
+  - ~Make ACI modules declarative *(@dagwieers)*~ 
+  - ~Add diff-mode support *(@dagwieers)*~
+- ~Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
+  [#26836](https://github.com/ansible/ansible/pull/26836)~
+- ~Improve ACI module_utils unit tests *(@dagwieers)*~
+- ~Add `use_proxy` and proxy support to ACI modules *(@dagwieers)*
+  [#27735](https://github.com/ansible/ansible/pull/27735)~
+- Look into certificate-handling
+  - ~Parameters for authentication using certificates -- *(@dagwieers)*
+    [#27738](https://github.com/ansible/ansible/pull/27738)~
+- ~Check-mode support and improved idempotency -- *(jmcgill298)*~
+- ~Add Travis python syntax checking, analysis and PEP8 checks -- *(@dagwieers)*~
+- ~Dynamically construct payload (to avoid null-values) -- *(jmcgill298)*~
+- ~Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(@dagwieers)*~
+- ~Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created~ *(jmcgill298)*
+- ~Fix proper short_description and description~
+
 
 ## Important development links
 - [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
