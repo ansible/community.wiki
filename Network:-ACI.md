@@ -15,17 +15,17 @@
 
 ## Action plan
 - Refactor existing [[Cisco's ACI modules|https://github.com/datacenter/aci-ansible]] one-by-one -- *See progress below*
-- **Persistent connection plugin for REST/ACI** -- *(@dagwieers)*
+- **Persistent connection plugin for REST/ACI** -- *@dagwieers*
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
   - Centralize connection information (credentials, proxy, settings)
   - Add support for ports other than 80 and 443
 - Add facts module
-- **Add proper examples for all ACI modules** -- *(@schunduri)*
-- **Decide on result values and document them**
-- Integrate ACI Simulator into Shippable
+- **Add proper examples for all ACI modules** -- *@schunduri*
+- **Decide on result values and document them** -- *@dagwieers*
+- Integrate ACI Simulator into Shippable -- *@devarshishah3*
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
-- Add proper integration tests for all ACI modules -- *See progress below* -- *(@schunduri)*
+- Add proper integration tests for all ACI modules -- *See progress below* -- *@schunduri*
   - Not having integration tests does *not* mean the modules have not been tested, they're not tested automatically through Ansible CI (and we don't have an integrated ACI Simulator at this time anyway)
   - Modules to manage users and certificates
 
