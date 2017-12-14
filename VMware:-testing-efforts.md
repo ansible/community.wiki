@@ -4,6 +4,25 @@
 
 Following section discusses about various limitations of VCSIM (VMware vCenter Simulator)
 
+
+* vmware_vmkernel - Adding new vmkernel raises following error 
+  ```
+  HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig
+  ```
+
+vmware/govmomi issue : [#822](https://github.com/vmware/govmomi/issues/822)
+
+
+## Resolved issues
+
+* vmware_maintenancemode - Entering hostsystem in maintenance mode raises following error
+
+  ```
+  HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task
+  ```
+
+vmware/govmomi issue : [#820](https://github.com/vmware/govmomi/issues/820)
+
 * vcenter_license - adding a license raises an error, using govc:
   ```
   govc: ServerFaultCode: LicenseManager:LicenseManager does not implement: AddLicense
@@ -26,20 +45,4 @@ vmware/govmomi issue : [#819](https://github.com/vmware/govmomi/issues/819)
 
 vmware/govmomi issue : [#821](https://github.com/vmware/govmomi/issues/821)
 
-* vmware_vmkernel - Adding new vmkernel raises following error 
-  ```
-  HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig
-  ```
-
-vmware/govmomi issue : [#822](https://github.com/vmware/govmomi/issues/822)
-
-
-## Resolved issues
-
-* vmware_maintenancemode - Entering hostsystem in maintenance mode raises following error
-
-  ```
-  HostSystem:hostsystem-88 does not implement: EnterMaintenanceMode_Task
-  ```
-
-vmware/govmomi issue : [#820](https://github.com/vmware/govmomi/issues/820)
+* vmware/govmomi issue : [#947](https://github.com/vmware/govmomi/issues/947)
