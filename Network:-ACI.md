@@ -122,18 +122,18 @@
 
 - **aci_switch_leaf_policy_profile** - Create switch policy profiles - infra:NodeP -- @brunocalogero
 - **aci_leaf_selector_to_switch_leaf_policy_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk	
-- _(**aci_switch_leaf_selector** (infra:LeafS))_
-- _(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_
+    - _(**aci_switch_leaf_selector** (infra:LeafS))_
+    - _(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_
 - **aci_interface_selector_to_switch_leaf_policy_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP
 ---
 - **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP
 ---
 - **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk
-- _(**aci_accessport_block** (infra:PortBlk))_
-- _(**aci_accessport_selector** (infra:HPortS))_
-- _(**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp))_
-- _(**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP))_
-- _(**aci_leaf_interface** (infra:AccPortP))_
+    - _(**aci_accessport_block** (infra:PortBlk))_
+    - _(**aci_accessport_selector** (infra:HPortS))_
+    - _(**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp))_
+    - _(**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP))_
+    - _(**aci_leaf_interface** (infra:AccPortP))_
 ---
 - **aci_interface_policy_leaf_policy_group**
     - Add interface policy group VPC/port-channel - infra:AccBndlGrp
@@ -144,11 +144,11 @@
 ---
 - **aci_external_routed_domain** - Add router domains - l3:extDomP
 - **aci_physical_domain** - Add physical domains - physDomP
-- _(**aci_physical_domain** (infra:DomP) -- @brunocalogero *-- not aci_domain_profile*) (physDomP != infra:DomP)_
+    - _(**aci_physical_domain** (infra:DomP) -- @brunocalogero *-- not aci_domain_profile*) (physDomP != infra:DomP)_
 ---
 - **aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)
-- _(**aci_aep_infra** (infra:ProvAcc))_
-- _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
+    - _(**aci_aep_infra** (infra:ProvAcc))_
+    - _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
 - **aci_aep_to_domain** - Link AEPs to domains - infra:RsDomP
 ---
 - **aci_static_binding_to_epg** - Create static paths - fv:RsPathAtt
