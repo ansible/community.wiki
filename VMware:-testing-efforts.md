@@ -4,8 +4,15 @@
 
 Following section discusses about various limitations of VCSIM (VMware vCenter Simulator)
 
+* vmware_guest - Mark Template raises following error
+
+  ```
+  2017/12/14 19:05:29 VirtualMachine:vm-61 does not implement: MarkAsTemplate
+  ```
+vmware/govmomi issue : [#965](https://github.com/vmware/govmomi/issues/965)
 
 * vmware_vmkernel - Adding new vmkernel raises following error 
+
   ```
   HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig
   ```
