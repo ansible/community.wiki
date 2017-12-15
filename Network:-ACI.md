@@ -17,7 +17,6 @@
 - [[APIC REST API Configuration Guide|https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html]]
 
 ## Action plan
-- Refactor existing [[Cisco's ACI modules|https://github.com/datacenter/aci-ansible]] one-by-one -- *See progress below*
 - **Persistent connection plugin for REST/ACI** -- *@dagwieers*
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
   - Centralize connection information (credentials, proxy, settings)
