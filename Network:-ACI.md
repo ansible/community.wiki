@@ -28,8 +28,6 @@
 - Add proper integration tests for all ACI modules -- *See progress below* -- *@schunduri*
   - Not having integration tests does *not* mean the modules have not been tested, they're not tested automatically through Ansible CI (and we don't have an integrated ACI Simulator at this time anyway)
 - Modules to manage users and certificates
-
-## Free flow of ideas
 - Look into ACI notification handlers
   - *Maybe a generic module for waiting for some event to happen*
 - What is needed for ACI support in Tower ?
@@ -112,6 +110,7 @@
 - **aci_switch_leaf_policy_profile** (infra:NodeP) -- @brunocalogero
 - **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
 - **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
+- aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
 
 ### To do
 - aci_bd_dhcp_association
@@ -149,9 +148,6 @@
 - **aci_static_binding_to_epg** - Create static paths - fv:RsPathAtt
 ---
 - **aci_domain_to_vlan** (infra:RsVlanNs) -- @brunocalogero
----
-__========= LOW PRIORITY =========__
-- **aci_vmm_controller** (vmm:CtrlrP) -- @dagwieers
 ---
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
