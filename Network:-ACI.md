@@ -108,6 +108,7 @@
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
   [[#33942|https://github.com/ansible/ansible/pull/33942]]
 - **aci_switch_leaf_policy_profile** (infra:NodeP) -- @brunocalogero
+  [[#33955|https://github.com/ansible/ansible/pull/33955]]
 - **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
 - **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
