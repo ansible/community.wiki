@@ -105,22 +105,21 @@
 - aci_tenant_span_src_group_to_dst_group -- @jmcgill298
   ~[[#28645|https://github.com/ansible/ansible/pull/28645]]~
 
-### Waiting to upstream
-
 ### Needs review / changes
 - aci_aaa_login_domain -- @schunduri
+- aci_aep_to_domain (infra:RsDomP) -- @dagwieers
+  [[#33942|https://github.com/ansible/ansible/pull/33942]]
+- **aci_switch_leaf_policy_profile** (infra:NodeP) -- @brunocalogero
+- **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
+- **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
 
 ### To do
 - aci_bd_dhcp_association
 - **aci_fabric_inventory** -- @schunduri (*)
 - aci_l3out
 - aci_taboo_contract_subject
-- **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
-- **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
 
 ### Needed
-
-- **aci_switch_leaf_policy_profile** - Create switch policy profiles - infra:NodeP -- @brunocalogero
 - **aci_leaf_selector_to_switch_leaf_policy_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk	
     - _(**aci_switch_leaf_selector** (infra:LeafS))_
     - _(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_
@@ -139,9 +138,6 @@
     - Add interface policy group VPC/port-channel - infra:AccBndlGrp
     - Add interface policy group - infra:AccPortGrp
 ---
-- **aci_vlan_pool** - Add VLAN pools - fv:nsVlanInstP
-- **aci_encap_to_vlan_pool** - Add encaps to VLAN pools - fv:nsVlanInstP|fv:nsEncapBlk
----
 - **aci_external_routed_domain** - Add router domains - l3:extDomP
 - **aci_physical_domain** - Add physical domains - physDomP
     - _(**aci_physical_domain** (infra:DomP) -- @brunocalogero *-- not aci_domain_profile*) (physDomP != infra:DomP)_
@@ -149,7 +145,6 @@
 - **aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)
     - _(**aci_aep_infra** (infra:ProvAcc))_
     - _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
-- **aci_aep_to_domain** - Link AEPs to domains - infra:RsDomP
 ---
 - **aci_static_binding_to_epg** - Create static paths - fv:RsPathAtt
 ---
@@ -157,7 +152,6 @@
 ---
 __========= LOW PRIORITY =========__
 - **aci_vmm_controller** (vmm:CtrlrP) -- @dagwieers
-- **aci_vmm_domain** (vmm:DomP) -- @dagwieers / @brunocalogero
 ---
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
