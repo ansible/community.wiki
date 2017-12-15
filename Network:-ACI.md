@@ -10,8 +10,11 @@
 - [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill298)
 - [[Bruno Calogero|https://github.com/brunocalogero]] (@brunocalogero)
 
-## Main repository
-- https://github.com/datacenter/aci-ansible
+## Additional information
+- [[ACI Development documentation|https://github.com/ansible/community/wiki/Network:-ACI-Documentation]]
+- [[Original ACI repository|https://github.com/datacenter/aci-ansible]]
+- [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
+- [[APIC REST API Configuration Guide|https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html]]
 
 ## Action plan
 - Refactor existing [[Cisco's ACI modules|https://github.com/datacenter/aci-ansible]] one-by-one -- *See progress below*
@@ -158,7 +161,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 ## Proposal
 
 ### __Configuration - access policies__
-- Switch Profiles (COMMON) (__aci_switch_leaf_profile__)
+- Switch Profiles (COMMON) (__aci_switch_leaf_profile__)- aci_l3out
 - Interface Policy Groups (COMMON)
 - Interface Profiles (VERY COMMON, creating Leaf Interface Profiles)
 - Creating FEX profiles (NOT VERY COMMON)
@@ -244,7 +247,3 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - ~Fix proper short_description and description~
 - ~Set defaults as it was designed in the documentation -- *(@jmcgill298)*~
 - ~Test integer values are within range -- *(@jmcgill298)*~
-
-## Important development links
-- [[APIC Management Information Model reference|https://developer.cisco.com/media/mim-ref/]]
-- [[APIC REST API Configuration Guide|https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html]]
