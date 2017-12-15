@@ -3,7 +3,7 @@
 ## Developing ACI modules
 
 ## Testing ACI modules
-You can test your `construct_url` and `payload` arguments without accessing APIC hardware by using the following python script:
+You can test your `construct_url()` and `payload()` arguments without accessing APIC hardware by using the following python script:
 
 ```python
 #!/usr/bin/python
