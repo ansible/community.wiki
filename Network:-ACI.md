@@ -116,12 +116,13 @@
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
 
 ### To do
-- aci_bd_dhcp_association
-- **aci_fabric_inventory** -- @schunduri (*)
-- aci_l3out
-- aci_taboo_contract_subject
+- aci_domain or (aci_physical_domain and aci_vmm_domain and aci_external_routed_domain ?) -- @dagwieers
 
 ### Needed
+- aci_bd_dhcp_association
+- aci_fabric_inventory
+- aci_l3out
+- aci_taboo_contract_subject
 - **aci_leaf_selector_to_switch_leaf_policy_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk	
     - _(**aci_switch_leaf_selector** (infra:LeafS))_
     - _(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_
