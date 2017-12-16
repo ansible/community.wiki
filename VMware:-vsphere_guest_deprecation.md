@@ -8,8 +8,9 @@ The plan is to deprecate vsphere_guest (using pySphere) in-favour of vmware_gues
 - Multiple datastores for disk specified - [#33230](https://github.com/ansible/ansible/pull/33230)
 - ~Memory reservation - [#33080](https://github.com/ansible/ansible/pull/33080)~
 - ~Hot Add CPU and Memory~
-- Hot remove CPU 
+- Hot remove CPU - [#33962](https://github.com/ansible/ansible/pull/33962)
 - ~Nested Virtualization configuration - [#28149](https://github.com/ansible/ansible/pull/28149)~
 - Add additional disks into existing VM
 - 
+
 Please feel free to add features/bugs which are not available in vmware_guest as compared to vsphere_guest
