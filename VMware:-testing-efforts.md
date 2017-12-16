@@ -4,6 +4,10 @@
 
 Following section discusses about various limitations of VCSIM (VMware vCenter Simulator)
 
+* vmware_guest_snapshot - Failed to get snapshot 
+
+vmware/govmomi issue : [#968](https://github.com/vmware/govmomi/issues/968)
+
 * vmware_guest - Mark Template raises following error
 
   ```
