@@ -4,6 +4,10 @@
 
 Following section discusses about various limitations of VCSIM (VMware vCenter Simulator)
 
+* vmware_guest - unable to set bootOrder
+
+vmware/govmomi issue : [#970](https://github.com/vmware/govmomi/issues/970)
+
 * vmware_guest_snapshot - Failed to get snapshot 
 
 vmware/govmomi issue : [#968](https://github.com/vmware/govmomi/issues/968)
