@@ -117,7 +117,8 @@
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
 
 ### To do
-- aci_domain or (aci_physical_domain and aci_vmm_domain and aci_external_routed_domain ?) -- @dagwieers
+- **aci_domain** (*:DomP) -- @dagwieers
+- **aci_domain_to_vlan** (infra:RsVlanNs) -- @dagwieers
 
 ### Needed
 - aci_bd_dhcp_association
@@ -128,6 +129,13 @@
     - _(**aci_switch_leaf_selector** (infra:LeafS))_
     - _(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_
 - **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  - @brunocalogero
+---
+- **aci_domain** - Manage physical, virtual, l2ext/bridged and l3ext/routed domains (*:DomP) -- @dagwieers
+  - **aci_external_bridged_domain** - Add external bridged domains - l2ext:DomP
+  - **aci_external_routed_domain** - Add external routed domains - l3ext:DomP
+  - **aci_physical_domain** - Add physical domains - phys:DomP
+  - **aci_virtual_domain** - Add virtual domains - vmm:DomP
+  - **aci_fibrechannel_domain** - Add fibrechannel domains - fc:DomP
 ---
 - **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP
 ---
@@ -142,17 +150,11 @@
     - Add interface policy group VPC/port-channel - infra:AccBndlGrp
     - Add interface policy group - infra:AccPortGrp
 ---
-- **aci_external_routed_domain** - Add router domains - l3:extDomP
-- **aci_physical_domain** - Add physical domains - physDomP
-    - _(**aci_physical_domain** (infra:DomP) -- @brunocalogero *-- not aci_domain_profile*) (physDomP != infra:DomP)_
----
 - ~**aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)~
     - ~_(**aci_aep_infra** (infra:ProvAcc))_~   [[#33996|https://github.com/ansible/ansible/pull/33996]]
     - _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
 ---
 - **aci_static_binding_to_epg** - Create static paths - fv:RsPathAtt
----
-- **aci_domain_to_vlan** (infra:RsVlanNs) -- @brunocalogero
 ---
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
