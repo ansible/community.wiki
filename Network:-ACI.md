@@ -110,7 +110,7 @@
 - aci_aaa_login_domain -- @schunduri
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
   [[#33942|https://github.com/ansible/ansible/pull/33942]]
-- **aci_switch_leaf_policy_profile** (infra:NodeP) -- @brunocalogero
+- **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [[#33955|https://github.com/ansible/ansible/pull/33955]]
 - **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
 - **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
@@ -124,10 +124,10 @@
 - aci_fabric_inventory
 - aci_l3out
 - aci_taboo_contract_subject
-- **aci_leaf_selector_to_switch_leaf_policy_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk - @brunocalogero	
+- **aci_leaf_selector_to_switch_policy_leaf_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk - @brunocalogero	
     - _(**aci_switch_leaf_selector** (infra:LeafS))_
     - _(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_
-- **aci_interface_selector_to_switch_leaf_policy_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  - @brunocalogero
+- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  - @brunocalogero
 ---
 - **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP
 ---
