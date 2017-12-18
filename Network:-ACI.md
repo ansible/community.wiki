@@ -74,6 +74,7 @@
 ### Upstream without integration tests
 - aci_aep -- @schunduri
   ~[[#27987|https://github.com/ansible/ansible/pull/27987]]~
+  [[#33996|https://github.com/ansible/ansible/pull/33996]]
 - aci_bd_to_l3out -- @jmcgill298
   ~[[#28199|https://github.com/ansible/ansible/pull/28199]]~
 - aci_epg_monitoring_policy -- @dagwieers
@@ -145,8 +146,8 @@
 - **aci_physical_domain** - Add physical domains - physDomP
     - _(**aci_physical_domain** (infra:DomP) -- @brunocalogero *-- not aci_domain_profile*) (physDomP != infra:DomP)_
 ---
-- **aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)
-    - _(**aci_aep_infra** (infra:ProvAcc))_
+- ~**aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)~
+    - ~_(**aci_aep_infra** (infra:ProvAcc))_~   [[#33996|https://github.com/ansible/ansible/pull/33996]]
     - _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
 ---
 - **aci_static_binding_to_epg** - Create static paths - fv:RsPathAtt
