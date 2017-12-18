@@ -123,10 +123,10 @@
 - aci_fabric_inventory
 - aci_l3out
 - aci_taboo_contract_subject
-- **aci_leaf_selector_to_switch_leaf_policy_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk	
+- **aci_leaf_selector_to_switch_leaf_policy_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk - @brunocalogero	
     - _(**aci_switch_leaf_selector** (infra:LeafS))_
     - _(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_
-- **aci_interface_selector_to_switch_leaf_policy_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP
+- **aci_interface_selector_to_switch_leaf_policy_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  - @brunocalogero
 ---
 - **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP
 ---
