@@ -114,6 +114,10 @@
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [[#33955|https://github.com/ansible/ansible/pull/33955]]
+- **aci_switch_leaf_selector** (infra:LeafS) -- @brunocalogero
+ [[#34041|https://github.com/ansible/ansible/pull/34041]]
+- **aci_switch_leaf_selector_node_block** (infra:NodeBlk)-- @brunocalogero
+ [[#34042|https://github.com/ansible/ansible/pull/34042]]
 - **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
 - **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
