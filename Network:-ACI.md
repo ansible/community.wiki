@@ -110,6 +110,8 @@
 - aci_aaa_login_domain -- @schunduri
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
   [[#33942|https://github.com/ansible/ansible/pull/33942]]
+- **aci_domain** (*:DomP) -- @dagwieers
+  [[#34011|https://github.com/ansible/ansible/pull/34011]]
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [[#33955|https://github.com/ansible/ansible/pull/33955]]
 - **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
@@ -117,7 +119,6 @@
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
 
 ### To do
-- **aci_domain** (*:DomP) -- @dagwieers
 - **aci_domain_to_vlan** (infra:RsVlanNs) -- @dagwieers
 
 ### Needed
@@ -130,12 +131,13 @@
     - _(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_
 - **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  - @brunocalogero
 ---
-- **aci_domain** - Manage physical, virtual, l2ext/bridged and l3ext/routed domains (*:DomP) -- @dagwieers
-  - **aci_external_bridged_domain** - Add external bridged domains - l2ext:DomP
-  - **aci_external_routed_domain** - Add external routed domains - l3ext:DomP
-  - **aci_physical_domain** - Add physical domains - phys:DomP
-  - **aci_virtual_domain** - Add virtual domains - vmm:DomP
-  - **aci_fibrechannel_domain** - Add fibrechannel domains - fc:DomP
+- ~**aci_domain** - Manage physical, virtual, l2ext/bridged and l3ext/routed domains (*:DomP) -- @dagwieers~
+  [[#34011|https://github.com/ansible/ansible/pull/34011]]
+  - ~**aci_external_bridged_domain** - Add external bridged domains - l2ext:DomP~
+  - ~**aci_external_routed_domain** - Add external routed domains - l3ext:DomP~
+  - ~**aci_physical_domain** - Add physical domains - phys:DomP~
+  - ~**aci_virtual_domain** - Add virtual domains - vmm:DomP~
+  - ~**aci_fibrechannel_domain** - Add fibrechannel domains - fc:DomP~
 ---
 - **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP
 ---
