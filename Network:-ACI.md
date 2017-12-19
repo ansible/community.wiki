@@ -124,6 +124,7 @@
 
 ### To do
 - **aci_domain_to_vlan** (infra:RsVlanNs) -- @dagwieers
+- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  -- @brunocalogero
 
 ### Needed
 - aci_bd_dhcp_association
@@ -133,7 +134,7 @@
 - ~**aci_leaf_selector_to_switch_policy_leaf_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk - @brunocalogero~
     - ~_(**aci_switch_leaf_selector** (infra:LeafS))_~
     - ~_(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_~
-- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  - @brunocalogero
+- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP
 ---
 - ~**aci_domain** - Manage physical, virtual, l2ext/bridged and l3ext/routed domains (*:DomP) -- @dagwieers~
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
