@@ -116,15 +116,16 @@
   [[#33955|https://github.com/ansible/ansible/pull/33955]]
 - **aci_switch_leaf_selector** (infra:LeafS) -- @brunocalogero
  [[#34041|https://github.com/ansible/ansible/pull/34041]]
-- **aci_switch_leaf_selector_node_block** (infra:NodeBlk)-- @brunocalogero
+- **aci_switch_leaf_selector_node_block** (infra:NodeBlk)-- @brunocalogero 
  [[#34042|https://github.com/ansible/ansible/pull/34042]]
 - **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
 - **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
+- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  -- @brunocalogero
+[[#34098|https://github.com/ansible/ansible/pull/34098]]
 
 ### To do
 - **aci_domain_to_vlan** (infra:RsVlanNs) -- @dagwieers
-- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  -- @brunocalogero
 
 ### Needed
 - aci_bd_dhcp_association
@@ -134,7 +135,7 @@
 - ~**aci_leaf_selector_to_switch_policy_leaf_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk - @brunocalogero~
     - ~_(**aci_switch_leaf_selector** (infra:LeafS))_~
     - ~_(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_~
-- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP
+- ~**aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP~
 ---
 - ~**aci_domain** - Manage physical, virtual, l2ext/bridged and l3ext/routed domains (*:DomP) -- @dagwieers~
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
