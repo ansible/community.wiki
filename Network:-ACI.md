@@ -113,6 +113,7 @@
 - **aci_domain** (*:DomP) -- @dagwieers
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
 - **aci_domain_to_encap_pool** (infra:RsVlanNs) -- @dagwieers
+  [[#34123|https://github.com/ansible/ansible/pull/34123]]
 - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
 - **aci_switch_leaf_selector** (infra:LeafS) -- @brunocalogero
