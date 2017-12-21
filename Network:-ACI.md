@@ -280,7 +280,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - ~**aci_encap_pool_range**: Add Encaps to VLAN pools (fvns:VlanInstP|fvns:EncapBlk)~
 - ~**aci_domain**: Add physical/routed domain (infra:DomP)~
 - ~**aci_aep_to_domain**: Link AEPs to domain (infra:RsDomP)~
-- **aci_domain_to_vlan_pool**: Link domain to VLAN pool (infra:DomP|infra:RsNsVlan?)
+- ~**aci_domain_to_encap_pool**: Link domain to Encap pool (*:DomP|infra:RsVlanNs)~
 - Create static paths (fv:RsPathAtt)
 - Create Virtual Port Channels (fabric:ExplicitGEp|fabric:NodePEp)
 
