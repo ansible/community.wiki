@@ -233,6 +233,35 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Reload APIC --> We have a playbook for this (@dagwieers)
 
 ***
+### Task023: Register leaves and spines
+- Registering leaves and spines (fabric:NodeIdentP)
+
+### Task031: Load ACI software
+- Load software image (firmware:OSource)
+
+### Task041: Create NXOS ACI topology scenario 1
+- Create l3out (l3ext:Out)
+
+### Task073: SCVMM step03
+- Configure VLAN pool (fv:nsVlanInstP)
+- Configure a VMM domain
+  - (vmm:ProvP)
+    - (vmm:DomP)
+      - Bind to VLAN Namespace (infra:RsVlanNs)
+      - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
+- Configure switch profile
+  - Create a switch profile (infra:NodeP)
+  - Create a leaf selector (infra:LeafS)
+  - Create a leaf selector nodeblock (infra:NodeBlk)
+  - Bind switch profile with ?? (infra:RsAccPortP)
+- Create an interface policy group and selector
+  - (infra:AccPortP)
+    - (infra:HPortS)
+      - (infra:PortBlk)
+      - (infra:RsAccBaseGrp)
+    - (infra:RsAttEntP)
+- Add Admin SSL certificate
+  - (aaa:UserCert)
 
 ## DONE
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
