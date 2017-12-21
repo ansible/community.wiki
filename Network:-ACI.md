@@ -179,8 +179,8 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Interface Profiles (VERY COMMON, creating Leaf Interface Profiles)
 - Creating FEX profiles (NOT VERY COMMON)
 - Interface Selectors (VERY COMMON, related to interface profile) 
-- Domains - Physical / External Bridged / External Routed (VERY COMMON, creating + Adding physical domain - association / VMM domain association (under application EPGs)) (__aci_physical_domain__, __aci_vmm_domain__)
-- Vlan Pools (COMMON, adding new vlan to existing vlan pool) (__aci_domain_to_vlan__)
+- ~Domains - Physical / External Bridged / External Routed (VERY COMMON, creating + Adding physical domain - association / VMM domain association (under application EPGs)) (__aci_domain__)~
+- ~Vlan Pools (COMMON, adding new vlan to existing vlan pool) (__aci_domain_to_encap_pool__)~
 
 ### __Configuration - EPGs__
 - Static Bindings to EPGs ((path: tenant/application-profile/application_epgs/static-ports) (Deploy Static EPG on PC, VPC or interface), VERY COMMON)
