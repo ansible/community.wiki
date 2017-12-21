@@ -233,6 +233,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Reload APIC --> We have a playbook for this (@dagwieers)
 
 ***
+## ACI-Lab scenarios
 ### Task023: Register leaves and spines
 - Registering leaves and spines (fabric:NodeIdentP)
 
@@ -243,16 +244,16 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Create l3out (l3ext:Out)
 
 ### Task073: SCVMM step03
-- Configure VLAN pool (fv:nsVlanInstP)
+- ~Configure Encap pool (fvns:VlanInstP)~
 - Configure a VMM domain
   - (vmm:ProvP)
-    - (vmm:DomP)
-      - Bind to VLAN Namespace (infra:RsVlanNs)
+    - ~(vmm:DomP)~
+      - Bind to VLAN pool (infra:RsVlanNs)
       - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
 - Configure switch profile
-  - Create a switch profile (infra:NodeP)
-  - Create a leaf selector (infra:LeafS)
-  - Create a leaf selector nodeblock (infra:NodeBlk)
+  - ~Create a switch profile (infra:NodeP)~
+  - ~Create a leaf selector (infra:LeafS)~
+  - ~Create a leaf selector nodeblock (infra:NodeBlk)~
   - Bind switch profile with ?? (infra:RsAccPortP)
 - Create an interface policy group and selector
   - (infra:AccPortP)
@@ -262,6 +263,22 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
     - (infra:RsAttEntP)
 - Add Admin SSL certificate
   - (aaa:UserCert)
+***
+## aci-mode role
+- Create OSPFinterface policy profile (ospf:IfPol)
+- ~Create switch policy profile (infra:NodeP)~
+- ~Add leaf selectors to switch policy profile (infra:NodeP|infra:LeafS|infra:NodeBlk)~
+- Add interface policy profiles (infra:AccPortP)
+- Link interface selector profiles to switch policy profiles (infra:NodeP|infra:RsAccPortP)
+- Add interface selector to interface policy profiles (infra:AccPortP|infra:HPortS|infra:PortBlk|infra:RsAccBaseGrp)
+- Add interface policy group VPCs (infra:AccBndlGrp|infra:RsL2*|infra:RsHIfPol|...)
+- ~**aci_encap_pool**: Add Encap pools (fvns:VlanInstP)~
+- ~**aci_encap_pool_range**: Add Encaps to VLAN pools (fvns:VlanInstP|fvns:EncapBlk)~
+- ~**aci_domain**: Add physical/routed domain (infra:DomP)~
+- ~**aci_aep_to_domain**: Link AEPs to domain (infra:RsDomP)~
+- **aci_domain_to_vlan_pool**: Link domain to VLAN pool (infra:DomP|infra:RsNsVlan?)
+- Create static paths (fv:RsPathAtt)
+- Create Virtual Port Channels (fabric:ExplicitGEp|fabric:NodePEp)
 
 ## DONE
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
