@@ -35,7 +35,7 @@
 - What is needed for ACI support in Tower ?
 
 ## Progress
-### Upstream with integration tests
+### Added to Ansible v2.4 (with integration tests)
 - **aci_ap** -- @schunduri
   ~[[#27984|https://github.com/ansible/ansible/pull/27984]]~
 - **aci_bd** -- @jmcgill298 (*)
@@ -52,8 +52,6 @@
   ~[[#28620|https://github.com/ansible/ansible/pull/28620]]~
 - aci_contract_subject_to_filter -- @jmcgill298
   ~[[#28201|https://github.com/ansible/ansible/pull/28201]]~
-- **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
-- **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
 - **aci_epg** -- @schunduri (*)
   ~[[#28207|https://github.com/ansible/ansible/pull/28207]]~
 - aci_epg_to_contract -- @jmcgill298
@@ -73,7 +71,7 @@
 - **aci_vrf** -- @jmcgill298
   ~[[#28091|https://github.com/ansible/ansible/pull/28091]]~
 
-### Upstream without integration tests
+### Added to Ansible v2.4 (without integration tests)
 - aci_aep -- @schunduri
   ~[[#27987|https://github.com/ansible/ansible/pull/27987]]~
   [[#33996|https://github.com/ansible/ansible/pull/33996]]
@@ -107,6 +105,10 @@
   ~[[#28644|https://github.com/ansible/ansible/pull/28644]]~
 - aci_tenant_span_src_group_to_dst_group -- @jmcgill298
   ~[[#28645|https://github.com/ansible/ansible/pull/28645]]~
+
+### Added in v2.5 (with integration tests)
+- **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
+- **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
 
 ### Needs review / changes
 - aci_aaa_login_domain -- @schunduri
