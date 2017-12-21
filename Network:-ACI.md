@@ -251,8 +251,8 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - ~Configure Encap pool (fvns:VlanInstP)~
 - Configure a VMM domain
   - (vmm:ProvP)
-    - ~(vmm:DomP)~
-      - Bind to VLAN pool (infra:RsVlanNs)
+    - ~Create virtual domain (vmm:DomP)~
+      - ~Bind to VLAN pool (infra:RsVlanNs)~
       - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
 - Configure switch profile
   - ~Create a switch profile (infra:NodeP)~
