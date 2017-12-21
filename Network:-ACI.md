@@ -52,6 +52,8 @@
   ~[[#28620|https://github.com/ansible/ansible/pull/28620]]~
 - aci_contract_subject_to_filter -- @jmcgill298
   ~[[#28201|https://github.com/ansible/ansible/pull/28201]]~
+- **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
+- **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
 - **aci_epg** -- @schunduri (*)
   ~[[#28207|https://github.com/ansible/ansible/pull/28207]]~
 - aci_epg_to_contract -- @jmcgill298
@@ -114,8 +116,6 @@
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
 - **aci_domain_to_encap_pool** (infra:RsVlanNs) -- @dagwieers
   [[#34123|https://github.com/ansible/ansible/pull/34123]]
-- **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
-- **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
 - **aci_switch_leaf_selector** (infra:LeafS) -- @brunocalogero
  [[#34041|https://github.com/ansible/ansible/pull/34041]]
 - **aci_switch_leaf_selector_node_block** (infra:NodeBlk)-- @brunocalogero 
