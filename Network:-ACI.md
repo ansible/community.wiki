@@ -118,14 +118,14 @@
  [[#34041|https://github.com/ansible/ansible/pull/34041]]
 - **aci_switch_leaf_selector_node_block** (infra:NodeBlk)-- @brunocalogero 
  [[#34042|https://github.com/ansible/ansible/pull/34042]]
-- **aci_vlan** (fvns:VlanInstP) -- @jmcgill289
-- **aci_vlan_encap_block** (fvns:EncapBlk) -- @jmcgill298
+- **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
+- **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
 - **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  -- @brunocalogero
 [[#34098|https://github.com/ansible/ansible/pull/34098]]
 
 ### To do
-- **aci_domain_to_vlan** (infra:RsVlanNs) -- @dagwieers
+- **aci_domain_to_encap_pool** (infra:RsVlanNs) -- @dagwieers
 
 ### Needed
 - aci_bd_dhcp_association
