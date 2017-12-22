@@ -141,34 +141,23 @@
     - ~_(**aci_switch_leaf_selector** (infra:LeafS))_~
     - ~_(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_~
 - ~**aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP~
----
 - ~**aci_domain** - Manage physical, virtual, l2ext/bridged and l3ext/routed domains (*:DomP) -- @dagwieers~
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
-  - ~**aci_external_bridged_domain** - Add external bridged domains - l2ext:DomP~
-  - ~**aci_external_routed_domain** - Add external routed domains - l3ext:DomP~
-  - ~**aci_physical_domain** - Add physical domains - phys:DomP~
-  - ~**aci_virtual_domain** - Add virtual domains - vmm:DomP~
-  - ~**aci_fibrechannel_domain** - Add fibrechannel domains - fc:DomP~
----
 - **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP
----
 - **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk
     - _(**aci_accessport_block** (infra:PortBlk))_
     - _(**aci_accessport_selector** (infra:HPortS))_
     - _(**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp))_
     - _(**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP))_
     - _(**aci_leaf_interface** (infra:AccPortP))_
----
 - **aci_interface_policy_leaf_policy_group**
     - Add interface policy group VPC/port-channel - infra:AccBndlGrp
     - Add interface policy group - infra:AccPortGrp
----
 - ~**aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)~
     - ~_(**aci_aep_infra** (infra:ProvAcc))_~   [[#33996|https://github.com/ansible/ansible/pull/33996]]
     - _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
----
 - **aci_static_binding_to_epg** - Create static paths - fv:RsPathAtt
----
+
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
 If you feel up to it, you can implement your own ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
@@ -237,7 +226,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Reload switch
 - Reload APIC --> We have a playbook for this (@dagwieers)
 
-***
+
 ## ACI-Lab scenarios
 ### Task023: Register leaves and spines
 - Registering leaves and spines (fabric:NodeIdentP)
@@ -268,7 +257,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
     - (infra:RsAttEntP)
 - Add Admin SSL certificate
   - (aaa:UserCert)
-***
+
 ## aci-mode role
 - Create OSPFinterface policy profile (ospf:IfPol)
 - ~Create switch policy profile (infra:NodeP)~
