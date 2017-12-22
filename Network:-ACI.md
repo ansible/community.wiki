@@ -23,6 +23,7 @@
   - Centralize connection information (credentials, proxy, settings)
   - Add support for ports other than 80 and 443
 - Add facts module(s) related to ACI, APIC, etc.
+- **Create ACI Detailed Guide in upstream documentation**
 - **Add proper examples for all ACI modules** -- *@schunduri*
 - **Decide on result values and document them** -- *@dagwieers*
 - Integrate ACI Simulator into Shippable -- *@devarshishah3*
