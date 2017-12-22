@@ -9,6 +9,7 @@
 - [[Swetha Chunduri|https://github.com/schunduri]] (@schunduri)
 - [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill298)
 - [[Bruno Calogero|https://github.com/brunocalogero]] (@brunocalogero)
+- [[Ramses Smeyers|https://github.com/rsmeyers]] (@rsmeyers)
 
 ## Additional information
 - [[ACI Development documentation|https://github.com/ansible/community/wiki/Network:-ACI-Documentation]]
@@ -17,11 +18,12 @@
 - [[APIC REST API Configuration Guide|https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html]]
 
 ## Action plan
+- **Move development upstream** -- *@dagwieers*
 - **Persistent connection plugin for REST/ACI** -- *@dagwieers*
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
   - Centralize connection information (credentials, proxy, settings)
   - Add support for ports other than 80 and 443
-- Add facts module
+- Add facts module(s) related to ACI, APIC, etc.
 - **Add proper examples for all ACI modules** -- *@schunduri*
 - **Decide on result values and document them** -- *@dagwieers*
 - Integrate ACI Simulator into Shippable -- *@devarshishah3*
