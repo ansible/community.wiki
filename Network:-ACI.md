@@ -7,8 +7,8 @@
 - [[Dag Wieers|https://github.com/dagwieers]] (@dagwieers)
 - [[Swetha Chunduri|https://github.com/schunduri]] (@schunduri)
 - [[Jacob McGill|https://github.com/jmcgill]] (@jmcgill298)
-- [[Bruno Calogero|https://github.com/brunocalogero]] (@brunocalogero)
 - [[Ramses Smeyers|https://github.com/rsmeyers]] (@rsmeyers)
+- [[Bruno Calogero|https://github.com/brunocalogero]] (@brunocalogero)
 
 ## Additional information
 - [[ACI Development documentation|https://github.com/ansible/community/wiki/Network:-ACI-Documentation]]
