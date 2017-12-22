@@ -119,6 +119,9 @@
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
 - **aci_domain_to_encap_pool** (infra:RsVlanNs) -- @dagwieers
   [[#34123|https://github.com/ansible/ansible/pull/34123]]
+- **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
+- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile (infra:NodeP|infra:RsAccPortP)  -- @brunocalogero
+  [[#34098|https://github.com/ansible/ansible/pull/34098]]
 - **aci_switch_leaf_selector** (infra:LeafS) -- @brunocalogero
  [[#34041|https://github.com/ansible/ansible/pull/34041]]
 - **aci_switch_leaf_selector_node_block** (infra:NodeBlk)-- @brunocalogero 
@@ -126,10 +129,6 @@
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [[#33955|https://github.com/ansible/ansible/pull/33955]]
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
-- **aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP  -- @brunocalogero
-[[#34098|https://github.com/ansible/ansible/pull/34098]]
-
-### To do
 
 
 ### Needed
