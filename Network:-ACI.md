@@ -259,7 +259,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
   - ~Create a switch profile (infra:NodeP)~
   - ~Create a leaf selector (infra:LeafS)~
   - ~Create a leaf selector nodeblock (infra:NodeBlk)~
-  - Bind switch profile with ?? (infra:RsAccPortP)
+  - ~Bind switch profile with ?? (infra:RsAccPortP)~
 - Create an interface policy group and selector
   - (infra:AccPortP)
     - (infra:HPortS)
@@ -274,7 +274,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - ~Create switch policy profile (infra:NodeP)~
 - ~Add leaf selectors to switch policy profile (infra:NodeP|infra:LeafS|infra:NodeBlk)~
 - Add interface policy profiles (infra:AccPortP)
-- Link interface selector profiles to switch policy profiles (infra:NodeP|infra:RsAccPortP)
+- ~Link interface selector profiles to switch policy profiles (infra:NodeP|infra:RsAccPortP)~
 - Add interface selector to interface policy profiles (infra:AccPortP|infra:HPortS|infra:PortBlk|infra:RsAccBaseGrp)
 - Add interface policy group VPCs (infra:AccBndlGrp|infra:RsL2*|infra:RsHIfPol|...)
 - ~**aci_encap_pool**: Add Encap pools (fvns:VlanInstP)~
