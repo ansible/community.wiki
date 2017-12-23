@@ -16,7 +16,6 @@
 - [[APIC REST API Configuration Guide|https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html]]
 
 ## Action plan
-- **Move development upstream** -- *@dagwieers*
 - **Persistent connection plugin for REST/ACI** -- *@dagwieers*
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
   - Centralize connection information (credentials, proxy, settings)
@@ -299,3 +298,4 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - ~Fix proper short_description and description~
 - ~Set defaults as it was designed in the documentation -- *(@jmcgill298)*~
 - ~Test integer values are within range -- *(@jmcgill298)*~
+- ~Move development upstream -- *@dagwieers*~
