@@ -258,7 +258,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Add Admin SSL certificate
   - (aaa:UserCert)
 
-## aci-mode role
+## aci-model role
 - Create OSPFinterface policy profile (ospf:IfPol)
 - ~Create switch policy profile (infra:NodeP)~
 - ~Add leaf selectors to switch policy profile (infra:NodeP|infra:LeafS|infra:NodeBlk)~
