@@ -143,8 +143,8 @@
 - ~**aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP~
 - ~**aci_domain** - Manage physical, virtual, l2ext/bridged and l3ext/routed domains (*:DomP) -- @dagwieers~
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
-- **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP
-- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk
+- **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP -- @brunocalogero
+- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
     - _(**aci_accessport_block** (infra:PortBlk))_
     - _(**aci_accessport_selector** (infra:HPortS))_
     - _(**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp))_
