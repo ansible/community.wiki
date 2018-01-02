@@ -125,7 +125,7 @@
   [[#34098|https://github.com/ansible/ansible/pull/34098]]
 - **aci_switch_leaf_selector** (infra:LeafS) -- @brunocalogero
  [[#34041|https://github.com/ansible/ansible/pull/34041]]
-- **aci_switch_leaf_selector_node_block** (infra:NodeBlk) -- @brunocalogero 
+- **aci_switch_leaf_selector_node_block** (infra:NodeBlk) -- @brunocalogero (TO BE REMOVED --> merged with PR #34041)
  [[#34042|https://github.com/ansible/ansible/pull/34042]]
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [[#33955|https://github.com/ansible/ansible/pull/33955]]
