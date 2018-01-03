@@ -118,7 +118,7 @@
   [[#33942|https://github.com/ansible/ansible/pull/33942]]
 - **aci_domain** (*:DomP) -- @dagwieers
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
-- **aci_domain_to_encap_pool** (infra:RsVlanNs) -- @dagwieers
+- aci_domain_to_encap_pool (infra:RsVlanNs) -- @dagwieers
   [[#34123|https://github.com/ansible/ansible/pull/34123]]
 - **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
   [[#34402|https://github.com/ansible/ansible/pull/34402]]
