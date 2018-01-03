@@ -118,7 +118,7 @@
   [[#33942|https://github.com/ansible/ansible/pull/33942]]
 - **aci_domain** (*:DomP) -- @dagwieers
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
-- **aci_domain_to_vlan** (infra:RsVlanNs) -- @dagwieers
+- **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
   [[#34123|https://github.com/ansible/ansible/pull/34123]]
 - **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
