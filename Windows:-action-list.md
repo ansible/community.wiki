@@ -51,6 +51,7 @@
 - Implement a solution for updating facts from modules in a more granular fashion.
 
 ## Roadmap
+- **[Changelog devel](https://github.com/ansible/ansible/blob/devel/CHANGELOG.md#windows)**
 - **[Roadmap v2.5](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_5.rst#windows)**
 - [Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)
 - [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
