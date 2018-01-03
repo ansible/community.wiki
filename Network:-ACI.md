@@ -123,7 +123,7 @@
 - **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
   [[#34098|https://github.com/ansible/ansible/pull/34098]]
-- **aci_switch_leaf_selector** (infra:LeafS) -- @brunocalogero
+- **aci_switch_leaf_selector** (infra:LeafS, infra:NodeBlk, infra:RsAccNodePGrp) -- @brunocalogero
  [[#34041|https://github.com/ansible/ansible/pull/34041]]
 - ~**aci_switch_leaf_selector_node_block** (infra:NodeBlk) -- @brunocalogero (TO BE REMOVED --> merged with PR #34041)~
  [[#34042|https://github.com/ansible/ansible/pull/34042]]
