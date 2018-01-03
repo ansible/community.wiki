@@ -118,7 +118,7 @@
   [[#33942|https://github.com/ansible/ansible/pull/33942]]
 - **aci_domain** (*:DomP) -- @dagwieers
   [[#34011|https://github.com/ansible/ansible/pull/34011]]
-- **aci_domain_to_encap_pool** (infra:RsVlanNs) -- @dagwieers
+- **aci_domain_to_vlan** (infra:RsVlanNs) -- @dagwieers
   [[#34123|https://github.com/ansible/ansible/pull/34123]]
 - **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
@@ -142,8 +142,6 @@
     - ~_(**aci_switch_leaf_selector** (infra:LeafS))_~
     - ~_(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_~
 - ~**aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP~
-- ~**aci_domain** - Manage physical, virtual, l2ext/bridged and l3ext/routed domains (*:DomP) -- @dagwieers~
-  [[#34011|https://github.com/ansible/ansible/pull/34011]]
 - ~**aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP -- @brunocalogero~
 - **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
     - _(**aci_accessport_block** (infra:PortBlk))_
