@@ -158,6 +158,8 @@
     - ~_(**aci_aep_infra** (infra:ProvAcc))_~   [[#33996|https://github.com/ansible/ansible/pull/33996]]
     - _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
 - **aci_static_binding_to_epg** - Create static paths - fv:RsPathAtt
+- **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
+
 
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
@@ -273,7 +275,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - ~**aci_aep_to_domain**: Link AEPs to domain (infra:RsDomP)~
 - ~**aci_domain_to_encap_pool**: Link domain to Encap pool (*:DomP|infra:RsVlanNs)~
 - Create static paths (fv:RsPathAtt)
-- Create Virtual Port Channels (fabric:ExplicitGEp|fabric:NodePEp)
+- Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 
 ## DONE
 - ~Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
