@@ -1,6 +1,22 @@
 # ACI Documentation
 
+## Using the ACI modules
+*Examples for a simple ACI setup*
+
+## ACI authentication
+
+### Username/password authentication
+
+### Client certificate authentication
+*Explain how client certificate authentication works with ACI*
+*Explain the issues related to repeated logins and anti-DoS measures*
+
+## Using ACI REST with Ansible
+*Explain how to use aci_rest*
+*Include various examples from the official ACI REST documentation*
+
 ## Developing ACI modules
+*Include Jacob's documentation*
 
 ## Testing ACI modules
 You can test your `construct_url()` and `payload()` arguments without accessing APIC hardware by using the following python script:
