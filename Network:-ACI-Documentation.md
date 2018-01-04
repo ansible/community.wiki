@@ -15,6 +15,10 @@
 *Explain how to use aci_rest*
 *Include various examples from the official ACI REST documentation*
 
+## Operational examples
+*Show playbooks snippets for various common use-cases*
+*- How to wait for the cluster to become fully-fit*
+
 ## Developing ACI modules
 *Include Jacob's documentation*
 
