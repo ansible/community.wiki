@@ -28,8 +28,7 @@ You can test your `construct_url()` and `payload()` arguments without accessing 
 ```python
 #!/usr/bin/python
 import json
-from ansible.module_utils.network.aci.aci import ACIModule, aci_argument_spec
-from ansible.module_utils.basic import AnsibleModule
+from ansible.module_utils.network.aci.aci import ACIModule
 
 # Just another class mimicking a bare AnsibleModule class for construct_url and payload methods
 class AltModule():
