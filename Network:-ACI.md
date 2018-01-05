@@ -25,7 +25,7 @@
 - **Create ACI Detailed Guide in upstream documentation**
 - **Add proper examples for all ACI modules** -- @schunduri
 - **Decide on result values and document them** -- @dagwieers
-- Fix references in documentation to non)existing modules [[aci-ansible#178|https://github.com/datacenter/aci-ansible#178]]
+- Fix references in documentation to non-existing modules [[aci-ansible#178|https://github.com/datacenter/aci-ansible#178]]
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri [[aci-ansible#65|https://github.com/datacenter/aci-ansible#65]]
 - Integrate ACI Simulator into Shippable -- @devarshishah3
   - This is required if we want the modules to be tested automatically on every change
