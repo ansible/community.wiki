@@ -16,20 +16,21 @@
 - [[APIC REST API Configuration Guide|https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html]]
 
 ## Action plan
-- **Persistent connection plugin for REST/ACI** -- *@dagwieers*
+- ~**Certificate authentication** -- @dagwieers~
+- **Persistent connection plugin for REST/ACI** -- @dagwieers
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
   - Centralize connection information (credentials, proxy, settings)
   - Add support for ports other than 80 and 443
 - Add facts module(s) related to ACI, APIC, etc.
 - **Create ACI Detailed Guide in upstream documentation**
-- **Add proper examples for all ACI modules** -- *@schunduri*
-- **Decide on result values and document them** -- *@dagwieers*
+- **Add proper examples for all ACI modules** -- @schunduri
+- **Decide on result values and document them** -- @dagwieers
 - Fix references in documentation to non)existing modules [[aci-ansible#178|https://github.com/datacenter/aci-ansible#178]]
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri [[aci-ansible#65|https://github.com/datacenter/aci-ansible#65]]
-- Integrate ACI Simulator into Shippable -- *@devarshishah3*
+- Integrate ACI Simulator into Shippable -- @devarshishah3
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
-- Add proper integration tests for all ACI modules -- *See progress below* -- *@schunduri*
+- Add proper integration tests for all ACI modules -- *See progress below* -- @schunduri
   - Not having integration tests does *not* mean the modules have not been tested, they're not tested automatically through Ansible CI (and we don't have an integrated ACI Simulator at this time anyway)
 - Modules to manage users and certificates
 - Look into ACI notification handlers
@@ -122,44 +123,46 @@
   [[#34123|https://github.com/ansible/ansible/pull/34123]]
 - **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
   [[#34402|https://github.com/ansible/ansible/pull/34402]]
-- **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
+- **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP -- @brunocalogero
+  [[#34364|https://github.com/ansible/ansible/pull/34364]]
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
   [[#34098|https://github.com/ansible/ansible/pull/34098]]
 - **aci_switch_leaf_selector** (infra:LeafS, infra:NodeBlk, infra:RsAccNodePGrp) -- @brunocalogero
  [[#34041|https://github.com/ansible/ansible/pull/34041]]
-- ~**aci_switch_leaf_selector_node_block** (infra:NodeBlk) -- @brunocalogero (TO BE REMOVED --> merged with PR #34041)~
- [[#34042|https://github.com/ansible/ansible/pull/34042]]
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [[#33955|https://github.com/ansible/ansible/pull/33955]]
-- aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
-- **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP -- @brunocalogero
-  [[#34364|https://github.com/ansible/ansible/pull/34364]]
 
 ### Needed
-- aci_bd_dhcp_association
-- aci_fabric_inventory
-- aci_l3out
-- aci_taboo_contract_subject
-- ~**aci_leaf_selector_to_switch_policy_leaf_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk - @brunocalogero~
-    - ~_(**aci_switch_leaf_selector** (infra:LeafS))_~
-    - ~_(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_~
-- ~**aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP~
-- ~**aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP -- @brunocalogero~
+- **aci_aaa_user** -- @dagwieers
+- **aci_aaa_user_certificate** -- @dagwieers
+- **aci_aaa_user_security_domain** -- @dagwieers
 - **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
     - _(**aci_accessport_block** (infra:PortBlk))_
     - _(**aci_accessport_selector** (infra:HPortS))_
     - _(**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp))_
     - _(**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP))_
     - _(**aci_leaf_interface** (infra:AccPortP))_
-- **aci_interface_policy_leaf_policy_group**
-    - Add interface policy group VPC/port-channel - infra:AccBndlGrp
-    - Add interface policy group - infra:AccPortGrp
 - ~**aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)~
     - ~_(**aci_aep_infra** (infra:ProvAcc))_~   [[#33996|https://github.com/ansible/ansible/pull/33996]]
     - _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
-- **aci_static_binding_to_epg** - Create static paths - fv:RsPathAtt
+- aci_bd_dhcp_association
+- aci_fabric_inventory
+- **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
+- ~**aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP~
+- ~**aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP -- @brunocalogero~
+- **aci_interface_policy_leaf_policy_group**
+    - Add interface policy group VPC/port-channel - infra:AccBndlGrp
+    - Add interface policy group - infra:AccPortGrp
+- aci_l3out
+- ~**aci_leaf_selector_to_switch_policy_leaf_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk -- @brunocalogero~
+    - ~_(**aci_switch_leaf_selector** (infra:LeafS))_~
+    - ~_(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_~
+- **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
-
+- aci_taboo_contract_subject
+- **aci_vlan_pool** (fv:nsVlanInstP) - Add VLAN pools -- @dagwieers
+- **aci_vlan_pool_encap_block** (fv:nsEncapBlk) - Add VLAN pool encap blocks -- @dagwieers
+- aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
 
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
