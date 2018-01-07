@@ -5,11 +5,64 @@
 
 ## ACI authentication
 
-### Username/password authentication
+### Password-based authentication
+If you want to logon using a username and password, you can use the following parameters with your ACI modules:
 
-### Client certificate authentication
-*Explain how client certificate authentication works with ACI*
-*Explain the issues related to repeated logins and anti-DoS measures*
+```yaml
+username: admin
+password: my_password
+```
+
+### Signature-based authentication
+Password-based authentication is very simple to work with, but it is not the most efficient form of authentication from ACI's point-of-view as it requires a separate login-request and an open session to work. To avoid having your session time-out and requiring another login, you can use the more efficient Signature-based authentication.
+
+**NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling. As a result some of your connections may fail with 503 or login failures.
+
+Signature-based authentication requires a self-signed X.509 certificate with private key, and a configuration step for your AAA user in ACI. You need the following parameters with your ACI module(s) for it to work:
+
+```yaml
+username: admin
+cert_key: pki/admin.key
+cert_name: admin
+```
+
+**NOTE:** If you use a certificate name (cert_name) that matches the filename, you can leave out the **cert_name** parameter.
+
+To generate a working X.509 certificate and private key, use the following procedure:
+
+```bash
+$ openssl req -new -newkey rsa:1024 -days 36500 -nodes -x509 -keyout admin.key -out admin.crt -subj '/CN=Admin/O=Your Company/C=US'
+```
+
+Then add the X.509 certificate to your ACI AAA local user at **ADMIN > AAA**. Then click **AAA Authentication** and check that in the *Authentication** field the **Realm** field displays **Local**. Expand **Security Management > Local Users**
+
+Click the name of the user you want to add a certificate to, in the **User Certificates** area, click the **+** sign and in the **Create X509 Certificate** enter a certificate name in the **Name** field (If you use the basename of your private key here, you don't need t enter **cert_name** in Ansible) and copy&paste your X.509 certificate in the **Data** field.
+
+Obviously you can automate this by using the following Ansible task:
+```yaml
+  - name: Ensure we have a certificate installed
+    aci_rest:
+      hostname: '{{ apic_host }}'
+      password: '{{ apic_password }}'
+      use_proxy: no
+      validate_certs: no
+      path: /api/node/mo/uni/userext/user-{{ apic_user }}.json
+      method: post
+      content:
+        aaaUser:
+          attributes:
+            name: '{{ apic_user }}'
+          children:
+          - aaaUserCert:
+              attributes:
+                name: '{{ apic_user }}'
+                data: '{{ lookup('file', "pki/"~apic_user~".crt") }}'
+    delegate_to: localhost
+```
+
+**NOTE:** Signature-based authentication only works with local users.
+
+More information about Signature-based Authentication is available from [Cisco APIC Signature-Based Transactions](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/kb/b_KB_Signature_Based_Transactions.html)
 
 ## Using ACI REST with Ansible
 *Explain how to use aci_rest*
