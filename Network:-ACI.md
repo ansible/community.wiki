@@ -131,12 +131,14 @@
  [[#34041|https://github.com/ansible/ansible/pull/34041]]
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [[#33955|https://github.com/ansible/ansible/pull/33955]]
+- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
+  [[#34398 |https://github.com/ansible/ansible/pull/34398]]
 
 ### Needed
 - **aci_aaa_user** -- @dagwieers
 - **aci_aaa_user_certificate** -- @dagwieers
 - **aci_aaa_user_security_domain** -- @dagwieers
-- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
+- ~**aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero~
     - _(**aci_accessport_block** (infra:PortBlk))_
     - _(**aci_accessport_selector** (infra:HPortS))_
     - _(**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp))_
