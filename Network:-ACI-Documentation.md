@@ -62,6 +62,7 @@ Obviously you can automate this by using the following Ansible task:
 ```yaml
 username: admin
 cert_key: pki/admin.key
+cert_name: admin  # <-- This is not needed as it is the private key's basename
 ```
 
 **NOTE:** If you use a certificate name (cert_name) that matches the filename, you can leave out the **cert_name** parameter like the example above. Otherwise you will have to use this for a custom certificate name:
