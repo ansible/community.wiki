@@ -18,22 +18,7 @@ Password-based authentication is very simple to work with, but it is not the mos
 
 **NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling. As a result some of your connections may fail with 503 or login failures.
 
-Signature-based authentication requires a self-signed X.509 certificate with private key, and a configuration step for your AAA user in ACI. You need the following parameters with your ACI module(s) for it to work:
-
-```yaml
-username: admin
-cert_key: pki/admin.key
-```
-
-**NOTE:** If you use a certificate name (cert_name) that matches the filename, you can leave out the **cert_name** parameter like the example above. Otherwise you will have to use this for a custom certificate name:
-
-```yaml
-username: FooBar
-cert_key: pki/apic-user-foobar.key
-cert_name: Certificate name for FooBar
-```
-
-To generate a working X.509 certificate and private key, use the following procedure:
+Signature-based authentication requires a self-signed X.509 certificate with private key, and a configuration step for your AAA user in ACI. To generate a working X.509 certificate and private key, use the following procedure:
 
 ```bash
 $ openssl req -new -newkey rsa:1024 -days 36500 -nodes -x509 -keyout admin.key -out admin.crt -subj '/CN=Admin/O=Your Company/C=US'
@@ -69,6 +54,21 @@ Obviously you can automate this by using the following Ansible task:
 **NOTE:** Signature-based authentication only works with local users.
 
 More information about Signature-based Authentication is available from [Cisco APIC Signature-Based Transactions](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/kb/b_KB_Signature_Based_Transactions.html)
+
+ You need the following parameters with your ACI module(s) for it to work:
+
+```yaml
+username: admin
+cert_key: pki/admin.key
+```
+
+**NOTE:** If you use a certificate name (cert_name) that matches the filename, you can leave out the **cert_name** parameter like the example above. Otherwise you will have to use this for a custom certificate name:
+
+```yaml
+username: FooBar
+cert_key: pki/apic-user-foobar.key
+cert_name: Certificate name for FooBar
+```
 
 ## Using ACI REST with Ansible
 *Explain how to use aci_rest*
