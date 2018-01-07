@@ -48,7 +48,8 @@ Obviously you can automate this by using the following Ansible task:
   - name: Ensure we have a certificate installed
     aci_rest:
       hostname: '{{ apic_host }}'
-      password: '{{ apic_password }}'
+      username: '{{ apic_user }}'
+      password: '{{ apic_pass }}'
       use_proxy: no
       validate_certs: no
       path: /api/node/mo/uni/userext/user-{{ apic_user }}.json
