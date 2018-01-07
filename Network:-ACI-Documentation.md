@@ -23,10 +23,15 @@ Signature-based authentication requires a self-signed X.509 certificate with pri
 ```yaml
 username: admin
 cert_key: pki/admin.key
-cert_name: admin
 ```
 
-**NOTE:** If you use a certificate name (cert_name) that matches the filename, you can leave out the **cert_name** parameter.
+**NOTE:** If you use a certificate name (cert_name) that matches the filename, you can leave out the **cert_name** parameter like the example above. Otherwise you will have to use this for a custom certificate name:
+
+```yaml
+username: FooBar
+cert_key: pki/apic-user-foobar.key
+cert_name: Certificate name for FooBar
+```
 
 To generate a working X.509 certificate and private key, use the following procedure:
 
