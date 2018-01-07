@@ -1,4 +1,5 @@
 # ACI Detailed Guide (draft)
+*This documentation will end up in [the Detailed Guides section](http://docs.ansible.com/ansible/latest/guides.html) of the Ansible documentation.*
 
 ## Using the ACI modules
 *Examples for a simple ACI setup*
