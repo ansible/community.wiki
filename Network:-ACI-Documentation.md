@@ -19,8 +19,10 @@ password: my_password
 ```
 **NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling and results in HTTP 503 errors and login failures.
 
-### Signature-based authentication using certificates
 Password-based authentication is very simple to work with, but it is not the most efficient form of authentication from ACI's point-of-view as it requires a separate login-request and an open session to work. To avoid having your session time-out and requiring another login, you can use the more efficient Signature-based authentication.
+
+### Signature-based authentication using certificates
+Using signature-based authentication is more efficient and less error-prone than password-based authentications.
 
 #### Generate certificate and private key
 Signature-based authentication requires a (self-signed) X.509 certificate with private key, and a configuration step for your AAA user in ACI. To generate a working X.509 certificate and private key, use the following procedure:
