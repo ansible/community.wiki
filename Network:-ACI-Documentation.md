@@ -1,6 +1,10 @@
 # Cisco ACI Documentation (draft)
 *This documentation will end up in [the Detailed Guides section](http://docs.ansible.com/ansible/latest/guides.html) of the Ansible documentation.*
 
+## What is Cisco ACI ?
+*Short introduction to ACI*
+*Links to external documentation*
+
 ## Using the ACI modules
 *Examples for a simple ACI setup*
 
@@ -13,20 +17,19 @@ If you want to logon using a username and password, you can use the following pa
 username: admin
 password: my_password
 ```
+**NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling and results in HTTP 503 errors and login failures.
 
-### Signature-based authentication
+### Signature-based authentication using certificates
 Password-based authentication is very simple to work with, but it is not the most efficient form of authentication from ACI's point-of-view as it requires a separate login-request and an open session to work. To avoid having your session time-out and requiring another login, you can use the more efficient Signature-based authentication.
 
-**NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling. As a result some of your connections may fail with 503 or login failures.
-
 #### Generate certificate and private key
-Signature-based authentication requires a self-signed X.509 certificate with private key, and a configuration step for your AAA user in ACI. To generate a working X.509 certificate and private key, use the following procedure:
+Signature-based authentication requires a (self-signed) X.509 certificate with private key, and a configuration step for your AAA user in ACI. To generate a working X.509 certificate and private key, use the following procedure:
 
 ```bash
 $ openssl req -new -newkey rsa:1024 -days 36500 -nodes -x509 -keyout admin.key -out admin.crt -subj '/CN=Admin/O=Your Company/C=US'
 ```
 
-#### Configure your local user(s)
+#### Configure your local user
 Then add the X.509 certificate to your ACI AAA local user at **ADMIN > AAA**. Then click **AAA Authentication** and check that in the **Authentication** field the **Realm** field displays **Local**. Expand **Security Management > Local Users**
 
 Click the name of the user you want to add a certificate to, in the **User Certificates** area, click the **+** sign and in the **Create X509 Certificate** enter a certificate name in the **Name** field (If you use the basename of your private key here, you don't need t enter **cert_name** in Ansible) and copy&paste your X.509 certificate in the **Data** field.
@@ -81,7 +84,7 @@ More information about Signature-based Authentication is available from [Cisco A
 ## Developing ACI modules
 *Include Jacob's documentation*
 
-## Testing ACI modules
+### Testing ACI modules
 You can test your `construct_url()` and `payload()` arguments without accessing APIC hardware by using the following python script:
 
 ```python
@@ -151,7 +154,7 @@ This will result in:
 }
 ```
 
-## Testing for sanity checks
+### Testing for sanity checks
 You can run from your fork something like:
 
     $ test/runner/ansible-test sanity --python 2.7 lib/ansible/modules/network/aci/aci_aep.py
