@@ -71,7 +71,7 @@ Obviously you can automate this by using the following Ansible task:
         aaaUserCert:
           attributes:
             name: '{{ aaa_user }}'
-            data: '{{ lookup('file', "pki/" ~ aaa_user ~ ".crt") }}'
+            data: '{{ lookup("file", "pki/" ~ aaa_user ~ ".crt") }}'
     delegate_to: localhost
 ```
 
