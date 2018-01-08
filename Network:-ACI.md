@@ -143,9 +143,9 @@
   [#33955](https://github.com/ansible/ansible/pull/33955)
 
 ### Needed
-- **aci_aaa_user** -- @dagwieers
-- **aci_aaa_user_certificate** -- @dagwieers
-- **aci_aaa_user_security_domain** -- @dagwieers
+- **aci_aaa_user** (aaa:User) -- @dagwieers
+- **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
+- **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
 - ~**aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero~
     - _**aci_accessport_block** (infra:PortBlk)_
     - _**aci_accessport_selector** (infra:HPortS)_
