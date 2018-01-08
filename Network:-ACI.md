@@ -4,7 +4,7 @@
 
 ## News
 - **A basic set of ACI modules already ships with Ansible v2.4 !**
-- **More ACI modules are being prepared for Ansible v2.5, contributors and contributions are welcome.**
+- **More ACI modules will ship with Ansible v2.5, contributors and contributions are welcome.**
 
 ## Community
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
