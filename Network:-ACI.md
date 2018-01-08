@@ -2,6 +2,10 @@
 [![Github aci PRs](https://img.shields.io/github/issues-pr/ansible/ansible/aci.svg?label=aci+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:aci)
 # Ansible modules for managing Cisco ACI fabrics
 
+## News
+- **A basic set of ACI modules already ships with Ansible v2.4 !**
+- **More ACI modules are being prepared for Ansible v2.5, contributors and contributions are welcome.**
+
 ## Community
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
 - [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
@@ -23,11 +27,12 @@
   - Centralize connection information (credentials, proxy, settings)
   - Add support for ports other than 80 and 443
 - Add facts module(s) related to ACI, APIC, etc.
-- **Create ACI Detailed Guide in upstream documentation** [Network: ACI Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
+- **Create ACI Detailed Guide in upstream documentation**
+  [Wiki: ACI Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
 - **Add proper examples for all ACI modules** -- @schunduri
 - **Decide on result values and document them** -- @dagwieers
 - Fix references in documentation to non-existing modules
-  [[aci-ansible#178|https://github.com/datacenter/aci-ansible#178]]
+  [aci-ansible#178](https://github.com/datacenter/aci-ansible#178)
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
   [aci-ansible#65](https://github.com/datacenter/aci-ansible#65)
 - Integrate ACI Simulator into Shippable -- @devarshishah3
@@ -142,14 +147,14 @@
 - **aci_aaa_user_certificate** -- @dagwieers
 - **aci_aaa_user_security_domain** -- @dagwieers
 - ~**aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero~
-    - _(**aci_accessport_block** (infra:PortBlk))_
-    - _(**aci_accessport_selector** (infra:HPortS))_
-    - _(**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp))_
-    - _(**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP))_
-    - _(**aci_leaf_interface** (infra:AccPortP))_
+    - _**aci_accessport_block** (infra:PortBlk)_
+    - _**aci_accessport_selector** (infra:HPortS)_
+    - _**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp)_
+    - _**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP)_
+    - _**aci_leaf_interface** (infra:AccPortP)_
 - ~**aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)~
-    - ~_(**aci_aep_infra** (infra:ProvAcc))_~ [#33996](https://github.com/ansible/ansible/pull/33996)
-    - _(**aci_aep_to_policy_group** (infra:RsAttEntP))_
+    - ~_**aci_aep_infra** (infra:ProvAcc)_~ [#33996](https://github.com/ansible/ansible/pull/33996)
+    - _**aci_aep_to_policy_group** (infra:RsAttEntP)_
 - aci_bd_dhcp_association
 - aci_fabric_inventory
 - **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
@@ -160,8 +165,8 @@
     - Add interface policy group - infra:AccPortGrp
 - aci_l3out
 - ~**aci_leaf_selector_to_switch_policy_leaf_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk -- @brunocalogero~
-    - ~_(**aci_switch_leaf_selector** (infra:LeafS))_~
-    - ~_(**aci_switch_leaf_selector_node_block** (infra:NodeBlk) *-- not aci_node_block*)_~
+    - ~**aci_switch_leaf_selector** (infra:LeafS)~
+    - ~**aci_switch_leaf_selector_node_block** (infra:NodeBlk)~
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 - aci_taboo_contract_subject
@@ -249,7 +254,7 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - Create l3out (l3ext:Out)
 
 ### Task073: SCVMM step03
-- ~Configure Encap pool (fvns:VlanInstP)~
+- ~Configure VLAN pool (fvns:VlanInstP)~
 - Configure a VMM domain
   - (vmm:ProvP)
     - ~Create virtual domain (vmm:DomP)~
@@ -277,11 +282,11 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - ~Link interface selector profiles to switch policy profiles (infra:NodeP|infra:RsAccPortP)~
 - Add interface selector to interface policy profiles (infra:AccPortP|infra:HPortS|infra:PortBlk|infra:RsAccBaseGrp)
 - Add interface policy group VPCs (infra:AccBndlGrp|infra:RsL2*|infra:RsHIfPol|...)
-- ~**aci_encap_pool**: Add Encap pools (fvns:VlanInstP)~
-- ~**aci_encap_pool_range**: Add Encaps to VLAN pools (fvns:VlanInstP|fvns:EncapBlk)~
+- ~**aci_vlan_pool**: Add Encap pools (fvns:VlanInstP)~
+- ~**aci_vlan_pool_encap_block**: Add encap blocks to VLAN pools (fvns:VlanInstP|fvns:EncapBlk)~
 - ~**aci_domain**: Add physical/routed domain (infra:DomP)~
 - ~**aci_aep_to_domain**: Link AEPs to domain (infra:RsDomP)~
-- ~**aci_domain_to_encap_pool**: Link domain to Encap pool (*:DomP|infra:RsVlanNs)~
+- ~**aci_domain_to_vlan_pool**: Link domain to VLAN pool (*:DomP|infra:RsVlanNs)~
 - Create static paths (fv:RsPathAtt)
 - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 
