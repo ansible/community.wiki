@@ -2,11 +2,11 @@
 *This documentation will end up in [the Detailed Guides section](http://docs.ansible.com/ansible/latest/guides.html) of the Ansible documentation.*
 
 ## What is Cisco ACI ?
-*Short introduction to ACI*
-*Links to external documentation*
+- *Short introduction to ACI*
+- *Links to external documentation*
 
 ## Using the ACI modules
-*Examples for a simple ACI setup*
+- *Examples for a simple ACI setup*
 
 ## ACI authentication
 
@@ -76,15 +76,15 @@ certificate_name: admin  # This is not needed as it is the private key's basenam
 More information about Signature-based Authentication is available from [Cisco APIC Signature-Based Transactions](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/kb/b_KB_Signature_Based_Transactions.html)
 
 ## Using ACI REST with Ansible
-*Explain how to use aci_rest*
-*Include various examples from the official ACI REST documentation*
+- *Explain how to use aci_rest*
+- *Include various examples from the official ACI REST documentation*
 
 ## Operational examples
-*Show playbooks snippets for various common use-cases*
-*- How to wait for the cluster to become fully-fit*
+- *Show playbooks snippets for various common use-cases*
+- *How to wait for the cluster to become fully-fit*
 
 ## Developing ACI modules
-*Include Jacob's documentation*
+- *Include Jacob's documentation*
 
 ### Testing ACI modules
 You can test your `construct_url()` and `payload()` arguments without accessing APIC hardware by using the following python script:
