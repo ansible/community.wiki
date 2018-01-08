@@ -123,6 +123,8 @@
 
 ### Needs review / changes
 - aci_aaa_login_domain -- @schunduri
+- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
+  [#34398](https://github.com/ansible/ansible/pull/34398)
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
   [#33942](https://github.com/ansible/ansible/pull/33942)
 - **aci_domain** (*:DomP) -- @dagwieers
@@ -139,8 +141,6 @@
   [#34041](https://github.com/ansible/ansible/pull/34041)
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [#33955](https://github.com/ansible/ansible/pull/33955)
-- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
-  [#34398](https://github.com/ansible/ansible/pull/34398)
 
 ### Needed
 - **aci_aaa_user** -- @dagwieers
