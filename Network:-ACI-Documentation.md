@@ -63,17 +63,13 @@ Obviously you can automate this by using the following Ansible task:
       hostname: '{{ apic_host }}'
       username: '{{ apic_user }}'
       password: '{{ apic_pass }}'
-      path: /api/node/mo/uni/userext/user-{{ apic_user }}.json
+      path: /api/node/mo/uni/userext/user-{{ aaa_user }}/usercert-{{ aaa_user }}.json
       method: post
       content:
-        aaaUser:
+        aaaUserCert:
           attributes:
-            name: '{{ apic_user }}'
-          children:
-          - aaaUserCert:
-              attributes:
-                name: '{{ apic_user }}'
-                data: '{{ lookup('file', "pki/"~apic_user~".crt") }}'
+            name: '{{ aaa_user }}'
+            data: '{{ lookup('file', "pki/" ~ aaa_user ~ ".crt") }}'
     delegate_to: localhost
 ```
 
