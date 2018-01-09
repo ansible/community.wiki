@@ -216,7 +216,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 ### __Operational - Queries__
 - ~Query APIC Cluster health (COMMON)~ (@dagwieers)
   [Wiki Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#waiting-for-cluster-to-be-fully-fit)
-- find ip script (VERY COMMON --> used by IDO)
+- ~Find ip script (VERY COMMON --> used by IDO) -- (@brunocalogero @dagwieers)~
 - Find all endpoints in Fabric or specific switch (COMMON)
 - Contract Checker (identifies all contracts between any two endpoints, source/destination and handles response(if policy allows them to talk or not)) (COMMON)
 - Checking if VLAN is in use (COMMON)
@@ -235,7 +235,6 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - Enable port(s)
 - Reload switch
 - Reload APIC --> We have a playbook for this (@dagwieers)
-
 
 ## ACI-Lab scenarios
 ### Task023: Register leaves and spines
