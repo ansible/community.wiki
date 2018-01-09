@@ -95,6 +95,26 @@ More information about Signature-based Authentication is available from [Cisco A
 - *Show playbooks snippets for various common use-cases*
 - *How to wait for the cluster to become fully-fit*
 
+### Waiting for all controllers to be ready
+You can use the below task after you started to build your APICs and configured the cluster to wait until all the APICs have come online. It will wait until the number of controllers equals the number listed in the `apic` inventory group.
+
+```yaml
+  - name: Waiting for all controllers to be ready
+    aci_rest:
+      hostname: '{{ apic_ip }}'
+      username: '{{ apic_username }}'
+      private_key: pki/admin.key
+      validate_certs: no
+      method: get
+      path: /api/node/class/topSystem.json?query-target-filter=eq(topSystem.role,"controller")
+    changed_when: no
+    register: aci_ready
+    until: aci_ready|success and aci_ready.totalCount|int >= groups['apic']|count
+    retries: 20
+    delay: 30
+    delegate_to: localhost
+```
+
 ## Developing ACI modules
 - *Include Jacob's documentation*
 
