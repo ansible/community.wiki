@@ -36,8 +36,8 @@ The APIC is responsible for fabric activation, switch firmware management, netwo
 If you want to logon using a username and password, you can use the following parameters with your ACI modules:
 
 ```yaml
-username: admin
-password: my_password
+    username: admin
+    password: my_password
 ```
 **NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling and results in HTTP 503 errors and login failures.
 
