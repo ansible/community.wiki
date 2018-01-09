@@ -152,27 +152,15 @@
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
-- ~**aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero~
-    - ~_**aci_accessport_block** (infra:PortBlk)_~
-    - ~_**aci_accessport_selector** (infra:HPortS)_~
-    - ~_**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp)_~
-    - _**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP)_
-    - ~_**aci_leaf_interface** (infra:AccPortP)_~
-- ~**aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)~
-    - ~_**aci_aep_infra** (infra:ProvAcc)_~ [#33996](https://github.com/ansible/ansible/pull/33996)
-    - _**aci_aep_to_policy_group** (infra:RsAttEntP)_
+- _**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP)_
+- _**aci_aep_to_policy_group** (infra:RsAttEntP)_
 - aci_bd_dhcp_association
 - aci_fabric_inventory
 - **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
-- ~**aci_interface_selector_to_switch_policy_leaf_profile** - Add interface selector profiles to switch policy profile - infra:NodeP|infra:RsAccPortP~
-- ~**aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP -- @brunocalogero~
 - **aci_interface_policy_leaf_policy_group**
     - Add interface policy group VPC/port-channel - infra:AccBndlGrp
     - Add interface policy group - infra:AccPortGrp
 - aci_l3out
-- ~**aci_leaf_selector_to_switch_policy_leaf_profile** - Add leaf selectors to switch policy profiles - 	infra:NodeP|infra:LeafS|infra:NodeBlk -- @brunocalogero~
-    - ~**aci_switch_leaf_selector** (infra:LeafS)~
-    - ~**aci_switch_leaf_selector_node_block** (infra:NodeBlk)~
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 - aci_taboo_contract_subject
