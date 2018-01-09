@@ -153,11 +153,11 @@
 - **aci_aaa_user** (aaa:User) -- @dagwieers
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
 - ~**aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero~
-    - _**aci_accessport_block** (infra:PortBlk)_
-    - _**aci_accessport_selector** (infra:HPortS)_
-    - _**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp)_
+    - ~_**aci_accessport_block** (infra:PortBlk)_~
+    - ~_**aci_accessport_selector** (infra:HPortS)_~
+    - ~_**aci_accessport_selector_to_policy_group** (infra:RssAccBaseGrp)_~
     - _**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP)_
-    - _**aci_leaf_interface** (infra:AccPortP)_
+    - ~_**aci_leaf_interface** (infra:AccPortP)_~
 - ~**aci_aep** - Add AEP - infra:AttEntityP | infra:ProvAcc (_update existing_)~
     - ~_**aci_aep_infra** (infra:ProvAcc)_~ [#33996](https://github.com/ansible/ansible/pull/33996)
     - _**aci_aep_to_policy_group** (infra:RsAttEntP)_
