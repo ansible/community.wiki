@@ -145,6 +145,8 @@
   [#33955](https://github.com/ansible/ansible/pull/33955)
 - **aci_vlan_pool** - Add VLAN pools (fv:nsVlanInstP) -- @dagwieers
   [#34650](https://github.com/ansible/ansible/pull/34650)
+- **aci_vlan_pool_encap_block** - Add VLAN pool encap blocks (fv:nsEncapBlk) -- @dagwieers
+  [#34653](https://github.com/ansible/ansible/pull/34653)
 
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
@@ -173,7 +175,6 @@
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 - aci_taboo_contract_subject
-- **aci_vlan_pool_encap_block** (fv:nsEncapBlk) - Add VLAN pool encap blocks -- @dagwieers
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
 
 Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
