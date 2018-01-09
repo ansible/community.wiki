@@ -225,7 +225,8 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
 - DNS - Global Policies (NOT COMMON, one time fab setup)
 
 ### __Operational - Queries__
-- Query APIC Cluster health (COMMON) (@dagwieers)
+- ~Query APIC Cluster health (COMMON)~ (@dagwieers)
+  [Wiki Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#waiting-for-cluster-to-be-fully-fit)
 - find ip script (VERY COMMON --> used by IDO)
 - Find all endpoints in Fabric or specific switch (COMMON)
 - Contract Checker (identifies all contracts between any two endpoints, source/destination and handles response(if policy allows them to talk or not)) (COMMON)
