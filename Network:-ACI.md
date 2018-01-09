@@ -6,7 +6,7 @@
 - **A basic set of ACI modules already ships with Ansible v2.4 !**
 - **More ACI modules will ship with Ansible v2.5, contributors and contributions are welcome.**
 
-Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
+Any functionality that is missing from the existing modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
 
 However if you feel up to it, you can implement your own ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
 
