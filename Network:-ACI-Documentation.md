@@ -61,17 +61,13 @@ Click the name of the user you want to add a certificate to, in the **User Certi
 Obviously you can automate this by using the following Ansible task:
 ```yaml
   - name: Ensure we have a certificate installed
-    aci_rest:
+    aci_aaa_user_certificate:
       hostname: '{{ apic_host }}'
       username: '{{ apic_user }}'
       password: '{{ apic_pass }}'
-      path: /api/node/mo/uni/userext/user-{{ aaa_user }}/usercert-{{ aaa_user }}.json
-      method: post
-      content:
-        aaaUserCert:
-          attributes:
-            name: '{{ aaa_user }}'
-            data: '{{ lookup("file", "pki/" ~ aaa_user ~ ".crt") }}'
+      user: admin
+      certificate_name: admin
+      certificate: "{{ lookup('file', 'pki/admin.crt') }}"
     delegate_to: localhost
 ```
 
@@ -81,9 +77,9 @@ Obviously you can automate this by using the following Ansible task:
  You need the following parameters with your ACI module(s) for it to work:
 
 ```yaml
-username: admin
-private_key: pki/admin.key
-certificate_name: admin  # This is not needed as it is the private key's basename
+    username: admin
+    private_key: pki/admin.key
+    certificate_name: admin  # This is not needed as it is the private key's basename
 ```
 
 **NOTE:** If you use a certificate name in ACI that matches the private key's basename, you can leave out the `certificate_name` parameter like the example above.
