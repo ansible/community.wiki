@@ -242,7 +242,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - Registering leaves and spines (fabric:NodeIdentP)
 
 ### Task031: Load ACI software
-- Load software image (firmware:OSource)
+- ~Load software image (firmware:OSource)~
 
 ### Task041: Create NXOS ACI topology scenario 1
 - Create l3out (l3ext:Out)
