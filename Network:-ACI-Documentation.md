@@ -115,6 +115,33 @@ You can use the below task after you started to build your APICs and configured 
     delegate_to: localhost
 ```
 
+### Waiting for cluster to be fully-fit
+The below example waits until the cluster is fully-fit. In this example you know the number of APICs in the cluster and you verify each APIC reports a 'fully-fit' status.
+
+```yaml
+  - name: Waiting for cluster to be fully-fit
+    aci_rest:
+      hostname: '{{ apic_ip }}'
+      username: '{{ apic_username }}'
+      private_key: pki/admin.key
+      validate_certs: no
+      use_proxy: no
+      method: get
+      path: /api/node/class/infraWiNode.json?query-target-filter=wcard(infraWiNode.dn,"topology/pod-1/node-1/av")
+    changed_when: no
+    register: aci_fit
+    until: >
+      aci_fit|success and
+      aci_fit.totalCount|int >= groups['apic']|count >= 3 and
+      aci_fit.imdata[0].infraWiNode.attributes.health == 'fully-fit' and
+      aci_fit.imdata[1].infraWiNode.attributes.health == 'fully-fit' and
+      aci_fit.imdata[2].infraWiNode.attributes.health == 'fully-fit'
+#      all(apic.infraWiNode.attributes.health == 'fully-fit' for apic in aci_fit.imdata)
+    retries: 30
+    delay: 30
+    delegate_to: localhost
+```
+
 ## Developing ACI modules
 - *Include Jacob's documentation*
 
