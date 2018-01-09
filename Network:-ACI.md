@@ -260,10 +260,10 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   - ~Create a leaf selector nodeblock (infra:NodeBlk)~
   - ~Bind switch profile with ?? (infra:RsAccPortP)~
 - Create an interface policy group and selector
-  - (infra:AccPortP)
-    - (infra:HPortS)
-      - (infra:PortBlk)
-      - (infra:RsAccBaseGrp)
+  - ~(infra:AccPortP)~
+    - ~(infra:HPortS)~
+      - ~(infra:PortBlk)~
+      - ~(infra:RsAccBaseGrp)~
     - (infra:RsAttEntP)
 - ~Add Admin SSL certificate~
   - ~**aci_aaa_user_certificate** (aaa:UserCert)~
@@ -274,7 +274,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - ~Add leaf selectors to switch policy profile (infra:NodeP|infra:LeafS|infra:NodeBlk)~
 - Add interface policy profiles (infra:AccPortP)
 - ~Link interface selector profiles to switch policy profiles (infra:NodeP|infra:RsAccPortP)~
-- Add interface selector to interface policy profiles (infra:AccPortP|infra:HPortS|infra:PortBlk|infra:RsAccBaseGrp)
+- ~Add interface selector to interface policy profiles (infra:AccPortP|infra:HPortS|infra:PortBlk|infra:RsAccBaseGrp)~
 - Add interface policy group VPCs (infra:AccBndlGrp|infra:RsL2*|infra:RsHIfPol|...)
 - ~**aci_vlan_pool**: Add Encap pools (fvns:VlanInstP)~
 - ~**aci_vlan_pool_encap_block**: Add encap blocks to VLAN pools (fvns:VlanInstP|fvns:EncapBlk)~
