@@ -125,7 +125,7 @@
 - aci_aaa_login_domain -- @schunduri
 - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
-- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
+- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
   [#34398](https://github.com/ansible/ansible/pull/34398)
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
   [#33942](https://github.com/ansible/ansible/pull/33942)
@@ -135,7 +135,7 @@
   [#34123](https://github.com/ansible/ansible/pull/34123)
 - **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
   [#34402](https://github.com/ansible/ansible/pull/34402)
-- **aci_interface_policy_leaf_profile** - Add interface policy profile - infra:AccPortP -- @brunocalogero
+- **aci_interface_policy_leaf_profile** - Add interface policy profile (infra:AccPortP) -- @brunocalogero
   [#34364](https://github.com/ansible/ansible/pull/34364)
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
   [#34098](https://github.com/ansible/ansible/pull/34098)
@@ -143,6 +143,8 @@
   [#34041](https://github.com/ansible/ansible/pull/34041)
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [#33955](https://github.com/ansible/ansible/pull/33955)
+- **aci_vlan_pool** - Add VLAN pools (fv:nsVlanInstP) -- @dagwieers
+  [#34650](https://github.com/ansible/ansible/pull/34650)
 
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
@@ -171,7 +173,6 @@
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 - aci_taboo_contract_subject
-- **aci_vlan_pool** (fv:nsVlanInstP) - Add VLAN pools -- @dagwieers
 - **aci_vlan_pool_encap_block** (fv:nsEncapBlk) - Add VLAN pool encap blocks -- @dagwieers
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
 
