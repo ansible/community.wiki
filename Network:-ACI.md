@@ -135,6 +135,7 @@
   [#34123](https://github.com/ansible/ansible/pull/34123)
 - **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
   [#34402](https://github.com/ansible/ansible/pull/34402)
+- **aci_firmware_download** (firmware:oSource) -- @dagwieers
 - **aci_interface_policy_leaf_profile** - Add interface policy profile (infra:AccPortP) -- @brunocalogero
   [#34364](https://github.com/ansible/ansible/pull/34364)
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
