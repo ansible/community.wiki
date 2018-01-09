@@ -6,6 +6,10 @@
 - **A basic set of ACI modules already ships with Ansible v2.4 !**
 - **More ACI modules will ship with Ansible v2.5, contributors and contributions are welcome.**
 
+Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
+
+However if you feel up to it, you can implement your own ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
+
 ## Community
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
 - [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
@@ -166,10 +170,6 @@
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 - aci_taboo_contract_subject
 - aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
-
-Any functionality that is missing from the above modules can be implemented using the **aci_rest** module which gives access to anything available in ACI.
-
-If you feel up to it, you can implement your own ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
 
 ***
 ## Proposal
