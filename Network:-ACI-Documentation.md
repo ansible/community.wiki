@@ -93,7 +93,6 @@ More information about Signature-based Authentication is available from [Cisco A
 
 ## Operational examples
 - *Show playbooks snippets for various common use-cases*
-- *How to wait for the cluster to become fully-fit*
 
 ### Waiting for all controllers to be ready
 You can use the below task after you started to build your APICs and configured the cluster to wait until all the APICs have come online. It will wait until the number of controllers equals the number listed in the `apic` inventory group.
