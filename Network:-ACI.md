@@ -161,7 +161,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - aci_bd_dhcp_association
 - aci_fabric_inventory
 - **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
-- **aci_firmware_download** (firmware:oSource) -- @dagwieers
+- **aci_firmware_download** (firmware:OSource) -- @dagwieers
 - **aci_interface_policy_leaf_policy_group**
     - Add interface policy group VPC/port-channel - infra:AccBndlGrp
     - Add interface policy group - infra:AccPortGrp
