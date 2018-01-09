@@ -123,6 +123,8 @@
 
 ### Needs review / changes
 - aci_aaa_login_domain -- @schunduri
+- **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
+  [#34602](https://github.com/ansible/ansible/pull/34602)
 - **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero
   [#34398](https://github.com/ansible/ansible/pull/34398)
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
@@ -144,7 +146,6 @@
 
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
-- **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
 - ~**aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk -- @brunocalogero~
     - _**aci_accessport_block** (infra:PortBlk)_
