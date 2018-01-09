@@ -175,11 +175,11 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 ## Proposal
 
 ### __Configuration - access policies__
-- Switch Profiles (COMMON) (__aci_switch_leaf_profile__)- aci_l3out
+- ~Switch Profiles (COMMON) (__aci_switch_leaf_profile__)~
 - Interface Policy Groups (COMMON)
-- Interface Profiles (VERY COMMON, creating Leaf Interface Profiles)
+- ~Interface Profiles (VERY COMMON, creating Leaf Interface Profiles)~
 - Creating FEX profiles (NOT VERY COMMON)
-- Interface Selectors (VERY COMMON, related to interface profile) 
+- ~Interface Selectors (VERY COMMON, related to interface profile)~
 - ~Domains - Physical / External Bridged / External Routed (VERY COMMON, creating + Adding physical domain - association / VMM domain association (under application EPGs)) (__aci_domain__)~
 - ~Vlan Pools (COMMON, adding new vlan to existing vlan pool) (__aci_domain_to_encap_pool__)~
 
