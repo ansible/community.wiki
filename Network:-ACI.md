@@ -274,8 +274,8 @@ If you feel up to it, you can implement your own ACI modules by looking at the e
       - (infra:PortBlk)
       - (infra:RsAccBaseGrp)
     - (infra:RsAttEntP)
-- Add Admin SSL certificate
-  - (aaa:UserCert)
+- ~Add Admin SSL certificate~
+  - ~**aci_aaa_user_certificate** (aaa:UserCert)~
 
 ## aci-model role
 - Create OSPFinterface policy profile (ospf:IfPol)
