@@ -25,9 +25,10 @@ All the switch nodes contain a complete copy of the concrete model. When an admi
 The APIC is responsible for fabric activation, switch firmware management, network policy configuration, and instantiation. While the APIC acts as the centralized policy and network management engine for the fabric, it is completely removed from the data path, including the forwarding topology. Therefore, the fabric can still forward traffic even when communication with the APIC is lost.
 
 ### More information
-*Make a good mix, move technical stuff to separate section*
-- [APIC Management Information Model reference](https://developer.cisco.com/media/mim-ref/)
-- [APIC REST API Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html)
+*Add ACI for beginner documentation*
+- [Adam Raffe: Learning ACI](https://adamraffe.com/learning-aci/)
+- [Luca Relandini: ACI for dummies](http://lucarelandini.blogspot.be/2015/03/aci-for-dummies.html)
+
 
 ## Using the ACI modules
 - *Examples for a simple ACI setup*
@@ -93,6 +94,10 @@ More information about Signature-based Authentication is available from [Cisco A
 - *Explain how to use aci_rest*
 - *Include various examples from the official ACI REST documentation*
 
+### More information
+- [APIC REST API Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html)
+
+
 ## Operational examples
 - *Show playbooks snippets for various common use-cases*
 
@@ -145,8 +150,9 @@ The below example waits until the cluster is fully-fit. In this example you know
 
 ## Developing ACI modules
 - *Include Jacob's documentation*
+- [APIC Management Information Model reference](https://developer.cisco.com/media/mim-ref/)
 
-### Testing ACI modules
+### Testing ACI library functions
 You can test your `construct_url()` and `payload()` arguments without accessing APIC hardware by using the following python script:
 
 ```python
@@ -219,4 +225,15 @@ This will result in:
 ### Testing for sanity checks
 You can run from your fork something like:
 
-    $ test/runner/ansible-test sanity --python 2.7 lib/ansible/modules/network/aci/aci_aep.py
+    $ ./test/runner/ansible-test sanity --python 2.7 lib/ansible/modules/network/aci/aci_aep.py
+
+### Run integration tests
+You can run the following command for integration tests:
+
+    $ ./test/runner/ansible-test integration --python 2.7 aci_tenant
+
+### Testing for test coverage
+You can run this:
+
+    $ ./test/runner/ansible-test integration --python 2.7 --coverage aci_tenant
+    $ ./test/runner/ansible-test coverage --report
