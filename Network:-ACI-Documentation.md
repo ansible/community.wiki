@@ -26,7 +26,6 @@ The APIC is responsible for fabric activation, switch firmware management, netwo
 
 ### More information
 *Make a good mix, move technical stuff to separate section*
-- [Original ACI repository](https://github.com/datacenter/aci-ansible)
 - [APIC Management Information Model reference](https://developer.cisco.com/media/mim-ref/)
 - [APIC REST API Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html)
 
