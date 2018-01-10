@@ -125,10 +125,12 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
 
-### Needs review / changes
-- aci_aaa_login_domain -- @schunduri
+### Added in v2.5 (without integration tests/examples)
 - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
+
+### Needs review / changes
+- aci_aaa_login_domain -- @schunduri
 - **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
   [#34398](https://github.com/ansible/ansible/pull/34398)
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
