@@ -18,10 +18,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - [Bruno Calogero](https://github.com/brunocalogero) (@brunocalogero)
 
 ## Additional information
-- [ACI Development documentation](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
-- [Original ACI repository](https://github.com/datacenter/aci-ansible)
-- [APIC Management Information Model reference](https://developer.cisco.com/media/mim-ref/)
-- [APIC REST API Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html)
+- [Using ACI with Ansible detailed guide](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
 
 ## Action plan
 - ~**Signature-based authentication** -- @dagwieers~
@@ -32,6 +29,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [Wiki: ACI Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
 - **Add proper examples for all ACI modules** -- @schunduri
 - **Decide on result values (RETURNS) and document them** -- @dagwieers
+  - Make Ansible proposal
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
   - Centralize connection information (credentials, proxy, settings)
