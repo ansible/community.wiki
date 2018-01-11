@@ -126,6 +126,10 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34602](https://github.com/ansible/ansible/pull/34602)
 - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
+- **aci_vlan_pool** - Add VLAN pools (fv:nsVlanInstP) -- @dagwieers
+  [#34650](https://github.com/ansible/ansible/pull/34650)
+- **aci_vlan_pool_encap_block** - Add VLAN pool encap blocks (fv:nsEncapBlk) -- @dagwieers
+  [#34653](https://github.com/ansible/ansible/pull/34653)
 
 ### Needs review / changes
 - aci_aaa_login_domain -- @schunduri
@@ -149,10 +153,6 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34041](https://github.com/ansible/ansible/pull/34041)
 - **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
   [#33955](https://github.com/ansible/ansible/pull/33955)
-- **aci_vlan_pool** - Add VLAN pools (fv:nsVlanInstP) -- @dagwieers
-  [#34650](https://github.com/ansible/ansible/pull/34650)
-- **aci_vlan_pool_encap_block** - Add VLAN pool encap blocks (fv:nsEncapBlk) -- @dagwieers
-  [#34653](https://github.com/ansible/ansible/pull/34653)
 
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
