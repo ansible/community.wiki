@@ -122,12 +122,10 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   ~[#28645](https://github.com/ansible/ansible/pull/28645)~
 
 ### Added in v2.5 (with integration tests)
-- **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
-- **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
-
-### Added in v2.5 (without integration tests/examples)
 - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
+- **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
+- **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
 
 ### Needs review / changes
 - aci_aaa_login_domain -- @schunduri
