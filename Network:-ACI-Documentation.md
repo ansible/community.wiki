@@ -28,7 +28,7 @@ The APIC is responsible for fabric activation, switch firmware management, netwo
 *Add ACI for beginner documentation*
 - [Adam Raffe: Learning ACI](https://adamraffe.com/learning-aci/)
 - [Luca Relandini: ACI for dummies](http://lucarelandini.blogspot.be/2015/03/aci-for-dummies.html)
-
+- [Jacob McGill: Automating Cisco ACI with Ansible](https://blogs.cisco.com/developer/automating-cisco-aci-with-ansible-eliminates-repetitive-day-to-day-tasks)
 
 ## Using the ACI modules
 - *Examples for a simple ACI setup*
