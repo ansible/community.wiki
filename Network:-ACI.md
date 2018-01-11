@@ -159,12 +159,12 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
-- **aci_intf_profile_to_accessport_selector** (infra:RssAccPortP)
-- **aci_aep_to_policy_group** (infra:RsAttEntP)
+- **aci_intf_profile_to_accessport_selector** (infra:RssAccPortP) -- @brunocalogero
+- **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
 - aci_bd_dhcp_association
 - aci_fabric_inventory
 - **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
-- **aci_interface_policy_leaf_policy_group**
+- **aci_interface_policy_leaf_policy_group**  -- @brunocalogero
     - Add interface policy group VPC/port-channel - infra:AccBndlGrp
     - Add interface policy group - infra:AccPortGrp
 - aci_l3out
