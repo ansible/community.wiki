@@ -127,6 +127,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
   [#33219](https://github.com/ansible/ansible/pull/33219)
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
+  [#33758](https://github.com/ansible/ansible/pull/33758)
 - **aci_vlan_pool** - Add VLAN pools (fv:nsVlanInstP) -- @dagwieers
   [#34650](https://github.com/ansible/ansible/pull/34650)
 - **aci_vlan_pool_encap_block** - Add VLAN pool encap blocks (fv:nsEncapBlk) -- @dagwieers
