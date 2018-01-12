@@ -13,6 +13,14 @@ Azure Role assignment
 
 Azure App Service
 
-### Integration with Azure
-Azure dynamic inventory 
+Azure "Building Blocks" Modules
+* VPN Gateway
+* Express Route Gateway
+* Application Gateway
+* Virtual Network Peering
+* Route Tables (PR Submitted)
 
+
+### Integration with Azure
+Azure dynamic inventory
+(supporting private IP akin to vpc_dest_address)
