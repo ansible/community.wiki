@@ -148,15 +148,15 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34670](https://github.com/ansible/ansible/pull/34670)
 - **aci_interface_policy_leaf_profile** - Add interface policy profile (infra:AccPortP) -- @brunocalogero
   [#34364](https://github.com/ansible/ansible/pull/34364)
-
-### Needs review / changes
-- aci_aaa_login_domain -- @schunduri
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
   [#34098](https://github.com/ansible/ansible/pull/34098)
-- **aci_switch_leaf_selector** (infra:LeafS, infra:NodeBlk, infra:RsAccNodePGrp) -- @brunocalogero
-  [#34041](https://github.com/ansible/ansible/pull/34041)
 - **aci_switch_leaf_policy_profile** (infra:NodeP) -- @brunocalogero
   [#33955](https://github.com/ansible/ansible/pull/33955)
+- **aci_switch_leaf_selector** (infra:LeafS, infra:NodeBlk, infra:RsAccNodePGrp) -- @brunocalogero
+  [#34041](https://github.com/ansible/ansible/pull/34041)
+
+### Needs review / changes
+N/A
 
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
