@@ -124,6 +124,8 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 ### Added in v2.5 (with integration tests)
 - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
+- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
+  [#34398](https://github.com/ansible/ansible/pull/34398)
 - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
   [#33219](https://github.com/ansible/ansible/pull/33219)
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
@@ -144,18 +146,16 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34402](https://github.com/ansible/ansible/pull/34402)
 - aci_firmware_source (firmware:OSource) -- @dagwieers
   [#34670](https://github.com/ansible/ansible/pull/34670)
+- **aci_interface_policy_leaf_profile** - Add interface policy profile (infra:AccPortP) -- @brunocalogero
+  [#34364](https://github.com/ansible/ansible/pull/34364)
 
 ### Needs review / changes
 - aci_aaa_login_domain -- @schunduri
-- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
-  [#34398](https://github.com/ansible/ansible/pull/34398)
-- **aci_interface_policy_leaf_profile** - Add interface policy profile (infra:AccPortP) -- @brunocalogero
-  [#34364](https://github.com/ansible/ansible/pull/34364)
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
   [#34098](https://github.com/ansible/ansible/pull/34098)
 - **aci_switch_leaf_selector** (infra:LeafS, infra:NodeBlk, infra:RsAccNodePGrp) -- @brunocalogero
   [#34041](https://github.com/ansible/ansible/pull/34041)
-- **aci_switch_policy_leaf_profile** (infra:NodeP) -- @brunocalogero
+- **aci_switch_leaf_policy_profile** (infra:NodeP) -- @brunocalogero
   [#33955](https://github.com/ansible/ansible/pull/33955)
 
 ### Needed
