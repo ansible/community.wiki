@@ -237,3 +237,8 @@ You can run this:
 
     $ ./test/runner/ansible-test integration --python 2.7 --coverage aci_tenant
     $ ./test/runner/ansible-test coverage --report
+
+### Testing all ACI integration tests
+You can run this:
+
+    $ ./test/runner/ansible-test network-integration --continue-on-error --diff aci_.* -v
