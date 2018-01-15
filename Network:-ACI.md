@@ -161,7 +161,7 @@ N/A
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
-- **aci_intf_profile_to_accessport_selector** (infra:RssAccPortP) -- @brunocalogero
+- ~**aci_intf_profile_to_accessport_selector** (infra:RssAccPortP) -- @brunocalogero~
 - **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
 - aci_bd_dhcp_association
 - aci_fabric_inventory
