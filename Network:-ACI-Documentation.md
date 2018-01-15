@@ -31,6 +31,8 @@ The APIC is responsible for fabric activation, switch firmware management, netwo
 - [Jacob McGill: Automating Cisco ACI with Ansible](https://blogs.cisco.com/developer/automating-cisco-aci-with-ansible-eliminates-repetitive-day-to-day-tasks)
 
 ## Using the ACI modules
+The Ansible ACI development is taking place in the official Ansible repository and you can get at [list of modules of the latest stable](http://docs.ansible.com/ansible/latest/module_docs/list_of_network_modules.html#aci) and [latest development version](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci).
+
 - *Examples for a simple ACI setup*
 
 ## ACI authentication
