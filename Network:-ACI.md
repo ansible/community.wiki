@@ -158,7 +158,8 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34041](https://github.com/ansible/ansible/pull/34041)
 
 ### Needs review / changes
-N/A
+- **aci_interface_policy_leaf_policy_group** (infra:AccBndlGrp, infra:AccPortGrp)  -- @brunocalogero
+  [#34968](https://github.com/ansible/ansible/pull/34968)
 
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
@@ -167,9 +168,9 @@ N/A
 - aci_bd_dhcp_association
 - aci_fabric_inventory
 - **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
-- **aci_interface_policy_leaf_policy_group**  -- @brunocalogero
+- ~**aci_interface_policy_leaf_policy_group**  -- @brunocalogero
     - Add interface policy group VPC/port-channel - infra:AccBndlGrp
-    - Add interface policy group - infra:AccPortGrp
+    - Add interface policy group - infra:AccPortGrp~
 - aci_l3out
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
