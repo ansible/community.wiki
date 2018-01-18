@@ -182,7 +182,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 
 ### __Configuration - access policies__
 - ~Switch Profiles (COMMON) (__aci_switch_leaf_profile__)~
-- Interface Policy Groups (COMMON)
+- ~Interface Policy Groups (COMMON)~
 - ~Interface Profiles (VERY COMMON, creating Leaf Interface Profiles)~
 - Creating FEX profiles (NOT VERY COMMON)
 - ~Interface Selectors (VERY COMMON, related to interface profile)~
