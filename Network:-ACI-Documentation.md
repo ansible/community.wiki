@@ -9,7 +9,7 @@ The Cisco Application Centric Infrastructure (ACI) allows application requiremen
 ### Application Policy Infrastructure Controller (APIC)
 The Cisco Application Policy Infrastructure Controller (APIC) API enables applications to directly connect with a secure, shared, high-performance resource pool that includes network, compute, and storage capabilities.
 
-The APIC manages the scalable ACI multitenant fabric. The APIC provides a unified point of automation and management, policy programming, application deployment, and health monitoring for the fabric. The APIC, which is implemented as a replicated synchronized clustered controller, optimizes performance, supports any application anywhere, and provides unified operation of the physical and virtual infrastructure.
+The APIC manages the scalable ACI multi-tenant fabric. The APIC provides a unified point of automation and management, policy programming, application deployment, and health monitoring for the fabric. The APIC, which is implemented as a replicated synchronized clustered controller, optimizes performance, supports any application anywhere, and provides unified operation of the physical and virtual infrastructure.
 
 The APIC enables network administrators to easily define the optimal network for applications. Data center operators can clearly see how applications consume network resources, easily isolate and troubleshoot application and infrastructure problems, and monitor and profile resource usage patterns.
 
@@ -25,15 +25,30 @@ All the switch nodes contain a complete copy of the concrete model. When an admi
 The APIC is responsible for fabric activation, switch firmware management, network policy configuration, and instantiation. While the APIC acts as the centralized policy and network management engine for the fabric, it is completely removed from the data path, including the forwarding topology. Therefore, the fabric can still forward traffic even when communication with the APIC is lost.
 
 ### More information
-*Add ACI for beginner documentation*
+Various resources exist to start learning ACI, here is a list of interesting articles from the community.
+
 - [Adam Raffe: Learning ACI](https://adamraffe.com/learning-aci/)
 - [Luca Relandini: ACI for dummies](http://lucarelandini.blogspot.be/2015/03/aci-for-dummies.html)
 - [Jacob McGill: Automating Cisco ACI with Ansible](https://blogs.cisco.com/developer/automating-cisco-aci-with-ansible-eliminates-repetitive-day-to-day-tasks)
 
-## Using the ACI modules
-The Ansible ACI development is taking place in the official Ansible repository and you can get at [list of modules of the latest stable](http://docs.ansible.com/ansible/latest/module_docs/list_of_network_modules.html#aci) and [latest development version](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci).
 
-- *Examples for a simple ACI setup*
+## Using the ACI modules
+The Ansible ACI modules provide a user-friendly interface to managing your ACI environment using Ansible playbooks.
+
+For instance ensuring that a specific tenant exists, is done using the following Ansible task:
+```yaml
+  - aci_tenant:
+      hostname: my-apic-1
+      username: admin
+      password: my-password
+
+      tenant: customer-xyz
+      description: Customer XYZ
+      state: present
+```
+
+A complete list of existing ACI modules is available for [the latest stable release] (http://docs.ansible.com/ansible/latest/module_docs/list_of_network_modules.html#aci) as well as [the current development version](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci).
+
 
 ## ACI authentication
 
@@ -67,12 +82,12 @@ Obviously you can automate this by using the following Ansible task:
 ```yaml
   - name: Ensure we have a certificate installed
     aci_aaa_user_certificate:
-      hostname: '{{ apic_host }}'
-      username: '{{ apic_user }}'
-      password: '{{ apic_pass }}'
+      hostname: my-apic-1
+      username: admin
+      password: my-password
       user: admin
       certificate_name: admin
-      certificate: "{{ lookup('file', 'pki/admin.crt') }}"
+      certificate: "{{ lookup('file', 'pki/admin.crt') }}"  # This wil read the certificate data from a local file
     delegate_to: localhost
 ```
 
@@ -92,9 +107,64 @@ Obviously you can automate this by using the following Ansible task:
 #### More information
 More information about Signature-based Authentication is available from [Cisco APIC Signature-Based Transactions](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/kb/b_KB_Signature_Based_Transactions.html)
 
+
 ## Using ACI REST with Ansible
-- *Explain how to use aci_rest*
-- *Include various examples from the official ACI REST documentation*
+While already a lot of ACI modules exists in the Ansible distribution, and the most common actions can be performed with these existing modules, there's always something that may not be possible with off-the-shelf modules.
+
+The **aci_rest** module provides you with direct access to the APIC REST API and enables you to perform any task not already covered by the existing modules. This may seem like a complex undertaking, but you can generate the needed REST payload for any action performed in the ACI web interface effortless.
+
+### Using the aci-rest module
+The **aci_rest** module accepts the native XML and JSON payloads, but additionally accepts inline YAML payload (structured like JSON). The XML payload requires you to use a path ending with `.xml` whereas JSON or YAML require path to end with `.json`.
+
+When you're making modifications, you can use the POST or DELETE methods, whereas doing just queries require the GET method.
+
+For instance, if you would like to ensure a specific tenant exists on ACI, these three examples are identical:
+
+**XML**
+```yaml
+  - aci_rest:
+      hostname: my-apic-1
+      private_key: pki/admin.key
+
+      method: post
+      path: /api/mo/uni/tn-[customer-XYZ].xml
+      payload: |
+        <fvTenant name="customer-XYZ" descr="Customer XYZ"/>
+```
+
+**JSON**
+```yaml
+  - aci_rest:
+      hostname: my-apic-1
+      private_key: pki/admin.key
+
+      method: post
+      path: /api/mo/uni/tn-[customer-xyz].json
+      payload: |
+        {
+          "fvTenant": {
+            "attributes": {
+              "name": "customer-xyz",
+              "descr": "Customer XYZ"
+            }
+          }
+        }
+```
+
+**YAML**
+```yaml
+  - aci_rest:
+      hostname: my-apic-1
+      private_key: pki/admin.key
+
+      method: post
+      path: /api/mo/uni/tn-[customer-xyz].json
+      payload:
+        fvTenant:
+          attributes:
+            name: customer-xyz
+            descr: Customer XYZ
+```
 
 ### More information
 - [APIC REST API Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html)
@@ -124,7 +194,8 @@ More information from: [aci_rest: Using status="created" behaves differently tha
 
 
 ## Operational examples
-- *Show playbooks snippets for various common use-cases*
+Here is a small overview of useful operational tasks to reuse in your playbooks.
+Feel free to contribute more snippets that are useful for others.
 
 ### Waiting for all controllers to be ready
 You can use the below task after you started to build your APICs and configured the cluster to wait until all the APICs have come online. It will wait until the number of controllers equals the number listed in the `apic` inventory group.
