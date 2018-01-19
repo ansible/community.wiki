@@ -127,9 +127,9 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
       private_key: pki/admin.key
 
       method: post
-      path: /api/mo/uni/tn-[customer-XYZ].xml
+      path: /api/mo/uni/tn-[customer-xyz].xml
       payload: |
-        <fvTenant name="customer-XYZ" descr="Customer XYZ"/>
+        <fvTenant name="customer-xyz" descr="Customer XYZ"/>
 ```
 
 **JSON**
