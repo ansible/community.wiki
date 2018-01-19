@@ -99,6 +99,29 @@ More information about Signature-based Authentication is available from [Cisco A
 ### More information
 - [APIC REST API Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html)
 
+### Known issues
+The **aci_rest** module is a wrapper around the APIC REST API. As a result any issues related to the APIC will be reflected in the use of the **aci_rest** module.
+
+
+#### Specific requests may not reflects changes correctly
+There is a known issue where specific requests to the APIC do not properly reflect changed in the resulting output, even when we request those changes explicitly from the APIC. In one instance using the path `api/node/mo/uni/infra.xml` fails, where `api/node/mo/uni/infra/.xml` does work correctly.
+
+This issue has been reported to the vendor.
+
+**NOTE:** Fortunately the behaviour is consistent, so if you have a working example you can trust that it will keep on working.
+
+More information from: [aci_rest: change not detected #35041](https://github.com/ansible/ansible/issues/35041)
+
+
+#### Specific requests are known to not be idempotent
+The behaviour of the APIC is inconsistent to the use of `status="created"` and `status="deleted"`. The result is that when you use `status="created"` in your payload the resulting tasks are not idempotent and creation will fail when the object was already created. However this is not the case with `status="deleted"` where such call to an non-existing object does not cause any failure whatsoever.
+
+This issue has been reported to the vendor.
+
+**NOTE:** A workaround is to avoid using `status="created"` and instead use `status="modified"` when idempotency is essential to your workflow..
+
+More information from: [aci_rest: Using status="created" behaves differently than status="deleted" #35050](https://github.com/ansible/ansible/issues/35050)
+
 
 ## Operational examples
 - *Show playbooks snippets for various common use-cases*
