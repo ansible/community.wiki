@@ -148,6 +148,8 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34402](https://github.com/ansible/ansible/pull/34402)
 - aci_firmware_source (firmware:OSource) -- @dagwieers
   [#34670](https://github.com/ansible/ansible/pull/34670)
+- **aci_interface_policy_leaf_policy_group** (infra:AccBndlGrp, infra:AccPortGrp)  -- @brunocalogero
+  [#34968](https://github.com/ansible/ansible/pull/34968)
 - **aci_interface_policy_leaf_profile** - Add interface policy profile (infra:AccPortP) -- @brunocalogero
   [#34364](https://github.com/ansible/ansible/pull/34364)
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
@@ -158,8 +160,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34041](https://github.com/ansible/ansible/pull/34041)
 
 ### Needs review / changes
-- **aci_interface_policy_leaf_policy_group** (infra:AccBndlGrp, infra:AccPortGrp)  -- @brunocalogero
-  [#34968](https://github.com/ansible/ansible/pull/34968)
+N/A
 
 ### Needed
 - **aci_aaa_user** (aaa:User) -- @dagwieers
