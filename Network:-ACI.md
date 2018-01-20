@@ -277,10 +277,10 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - Create OSPFinterface policy profile (ospf:IfPol)
 - ~Create switch policy profile (infra:NodeP)~
 - ~Add leaf selectors to switch policy profile (infra:NodeP|infra:LeafS|infra:NodeBlk)~
-- Add interface policy profiles (infra:AccPortP)
+- ~Add interface policy profiles (infra:AccPortP)~
 - ~Link interface selector profiles to switch policy profiles (infra:NodeP|infra:RsAccPortP)~
 - ~Add interface selector to interface policy profiles (infra:AccPortP|infra:HPortS|infra:PortBlk|infra:RsAccBaseGrp)~
-- Add interface policy group VPCs (infra:AccBndlGrp|infra:RsL2*|infra:RsHIfPol|...)
+- Add interface policy group VPCs (~infra:AccBndlGrp~|infra:RsL2*|infra:RsHIfPol|...)
 - ~**aci_vlan_pool**: Add Encap pools (fvns:VlanInstP)~
 - ~**aci_vlan_pool_encap_block**: Add encap blocks to VLAN pools (fvns:VlanInstP|fvns:EncapBlk)~
 - ~**aci_domain**: Add physical/routed domain (infra:DomP)~
