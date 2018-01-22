@@ -55,7 +55,7 @@ Every Ansible ACI module accepts the following parameters that influence the mod
 - `host` -- Hostname or IP address of the APIC
 - `port` -- Port to use for communication *(defaults to `443` for HTTPS, and `80` for HTTP)
 - `username` -- User name used to log on to the APIC *(defaults to `admin`)*
-- `password` -- Password for `username` to log on to the APIC
+- `password` -- Password for `username` to log on to the APIC (using password-based authentication)
 - `private_key` -- Private key for `username` to log on to APIC (using signature-based authentication)
 - `certificate_name` -- The name of the certificate in the ACI Web GUI *(defaults to `private_key` basename)*
 - `validate_certs` -- Validate certificate when using HTTPS communication *(defaults to `yes`)*
