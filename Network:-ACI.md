@@ -170,12 +170,12 @@ N/A
 - **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
 - aci_bd_dhcp_association
 - aci_fabric_inventory
-- **aci_fabric_node** (fabric:NodeIdentP) -- @dagwieers
+- **aci_fabric_node** (fabric:NodeIdentP)
 - aci_l3out
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 - aci_taboo_contract_subject
-- aci_vmm_controller (vmm:CtrlrP) -- @dagwieers
+- aci_vmm_controller (vmm:CtrlrP)
 
 ***
 ## Proposal
