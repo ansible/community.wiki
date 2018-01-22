@@ -259,7 +259,7 @@ class AltModule():
     params = dict(
         host='dummy',
         protocol='https',
-        method='post', state='present',                                                                                                                     
+        state='present',                                                                                                                     
     )
 
 # A sub-class of ACIModule to overload __init__ (we don't need to log in)
