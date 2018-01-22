@@ -267,6 +267,7 @@ class AltACIModule(ACIModule):
     def __init__(self):
         self.result = dict(changed=False)
         self.module = AltModule()
+        self.params = self.module.params
 
 # Instantiate ACI module
 aci = AltACIModule()
