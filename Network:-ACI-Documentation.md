@@ -49,6 +49,19 @@ For instance ensuring that a specific tenant exists, is done using the following
 
 A complete list of existing ACI modules is available for [the latest stable release](http://docs.ansible.com/ansible/latest/list_of_network_modules.html#aci) as well as [the current development version](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci).
 
+### Standard module parameters
+Every Ansible ACI module accepts the following parameters that influence the module's communication with the APIC REST API:
+
+- `host` -- Hostname or IP address of the APIC
+- `port` -- Port to use for communication *(defaults to `443` for HTTPS, and `80` for HTTP)
+- `username` -- User name used to log on to the APIC *(defaults to `admin`)*
+- `password` -- Password for `username` to log on to the APIC
+- `private_key` -- Private key for `username` to log on to APIC (using signature-based authentication)
+- `certificate_name` -- The name of the certificate in the ACI Web GUI *(defaults to `private_key` basename)*
+- `validate_certs` -- Validate certificate when using HTTPS communication *(defaults to `yes`)*
+- `use_ssl` -- Use HTTPS or HTTP for APIC REST communication *(defaults to `yes`)*
+- `use_proxy` -- Use system proxy settings *(defaults to `yes`)*
+- `timeout` -- Timeout value for socket-level communication
 
 ## ACI authentication
 
