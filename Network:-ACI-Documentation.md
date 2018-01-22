@@ -132,7 +132,7 @@ The **aci_rest** module accepts the native XML and JSON payloads, but additional
 
 When you're making modifications, you can use the POST or DELETE methods, whereas doing just queries require the GET method.
 
-For instance, if you would like to ensure a specific tenant exists on ACI, these three examples are identical:
+For instance, if you would like to ensure a specific tenant exists on ACI, these below four examples are identical:
 
 **XML**
 ```yaml
