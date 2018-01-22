@@ -38,7 +38,7 @@ The Ansible ACI modules provide a user-friendly interface to managing your ACI e
 For instance ensuring that a specific tenant exists, is done using the following Ansible task:
 ```yaml
   - aci_tenant:
-      hostname: my-apic-1
+      host: my-apic-1
       username: admin
       password: my-password
 
@@ -57,7 +57,7 @@ If you want to logon using a username and password, you can use the following pa
 
 ```yaml
     username: admin
-    password: my_password
+    password: my-password
 ```
 **NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling and results in HTTP 503 errors and login failures.
 
@@ -82,7 +82,7 @@ Obviously you can automate this by using the following Ansible task:
 ```yaml
   - name: Ensure we have a certificate installed
     aci_aaa_user_certificate:
-      hostname: my-apic-1
+      host: my-apic-1
       username: admin
       password: my-password
       user: admin
@@ -123,7 +123,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 **XML**
 ```yaml
   - aci_rest:
-      hostname: my-apic-1
+      host: my-apic-1
       private_key: pki/admin.key
 
       method: post
@@ -135,7 +135,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 **JSON**
 ```yaml
   - aci_rest:
-      hostname: my-apic-1
+      host: my-apic-1
       private_key: pki/admin.key
 
       method: post
@@ -154,7 +154,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 **YAML**
 ```yaml
   - aci_rest:
-      hostname: my-apic-1
+      host: my-apic-1
       private_key: pki/admin.key
 
       method: post
@@ -203,7 +203,7 @@ You can use the below task after you started to build your APICs and configured 
 ```yaml
   - name: Waiting for all controllers to be ready
     aci_rest:
-      hostname: '{{ apic_ip }}'
+      host: '{{ apic_ip }}'
       username: '{{ apic_username }}'
       private_key: pki/admin.key
       validate_certs: no
@@ -223,7 +223,7 @@ The below example waits until the cluster is fully-fit. In this example you know
 ```yaml
   - name: Waiting for cluster to be fully-fit
     aci_rest:
-      hostname: '{{ apic_ip }}'
+      host: '{{ apic_ip }}'
       username: '{{ apic_username }}'
       private_key: pki/admin.key
       validate_certs: no
@@ -259,7 +259,7 @@ from ansible.module_utils.network.aci.aci import ACIModule
 # Just another class mimicking a bare AnsibleModule class for construct_url and payload methods
 class AltModule():
     params = dict(
-        hostname='dummy',
+        host='dummy',
         protocol='https',
         method='post', state='present',                                                                                                                     
     )
