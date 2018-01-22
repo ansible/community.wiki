@@ -85,6 +85,7 @@ Obviously you can automate this by using the following Ansible task:
       host: my-apic-1
       username: admin
       password: my-password
+
       user: admin
       certificate_name: admin
       certificate: "{{ lookup('file', 'pki/admin.crt') }}"  # This wil read the certificate data from a local file
@@ -206,7 +207,6 @@ You can use the below task after you started to build your APICs and configured 
       host: '{{ apic_ip }}'
       username: '{{ apic_username }}'
       private_key: pki/admin.key
-      validate_certs: no
       method: get
       path: /api/node/class/topSystem.json?query-target-filter=eq(topSystem.role,"controller")
     changed_when: no
@@ -226,8 +226,6 @@ The below example waits until the cluster is fully-fit. In this example you know
       host: '{{ apic_ip }}'
       username: '{{ apic_username }}'
       private_key: pki/admin.key
-      validate_certs: no
-      use_proxy: no
       method: get
       path: /api/node/class/infraWiNode.json?query-target-filter=wcard(infraWiNode.dn,"topology/pod-1/node-1/av")
     changed_when: no
