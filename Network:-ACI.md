@@ -29,6 +29,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - **Create ACI Detailed Guide in upstream documentation** -- @dagwieers
   [Wiki: ACI Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
 - **Add proper examples for all ACI modules** -- @schunduri
+- **Add proper integration tests for all ACI modules** -- @schunduri
 - **Decide on result values (RETURNS) and document them** -- @dagwieers
   [proposals#93](https://github.com/ansible/proposals/issues/93)
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
@@ -48,8 +49,6 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - Integrate ACI Simulator into Shippable -- @devarshishah3
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
-- Add proper integration tests for all ACI modules -- *See progress below* -- @schunduri
-  - Not having integration tests does *not* mean the modules have not been tested, they're not tested automatically through Ansible CI (and we don't have an integrated ACI Simulator at this time anyway)
 - Look into ACI notification handlers
   - *Maybe a generic module for waiting for some event to happen*
 - What is needed for ACI support in Tower ?
