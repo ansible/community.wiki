@@ -180,7 +180,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
             descr: Customer XYZ
 ```
 
-**Task-specific module (preferred)**
+**Dedicated aci_tenant module (easier)**
 ```yaml
   - aci_tenant:
       host: my-apic-1
