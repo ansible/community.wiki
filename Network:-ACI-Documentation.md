@@ -47,7 +47,7 @@ For instance ensuring that a specific tenant exists, is done using the following
       state: present
 ```
 
-A complete list of existing ACI modules is available for [the latest stable release](http://docs.ansible.com/ansible/latest/module_docs/list_of_network_modules.html#aci) as well as [the current development version](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci).
+A complete list of existing ACI modules is available for [the latest stable release](http://docs.ansible.com/ansible/latest/list_of_network_modules.html#aci) as well as [the current development version](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci).
 
 
 ## ACI authentication
