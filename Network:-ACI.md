@@ -98,17 +98,17 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   ~[#28199](https://github.com/ansible/ansible/pull/28199)~
 - aci_epg_monitoring_policy -- @dagwieers
   ~[#28140](https://github.com/ansible/ansible/pull/28140)~
-- aci_intf_policy_fc -- @dagwieers
+- aci_interface_policy_fc -- @dagwieers
   ~[#28095](https://github.com/ansible/ansible/pull/28095)~
-- aci_intf_policy_l2 -- @dagwieers
+- aci_interface_policy_l2 -- @dagwieers
   ~[#28205](https://github.com/ansible/ansible/pull/28205)~
-- aci_intf_policy_lldp -- @dagwieers
+- aci_interface_policy_lldp -- @dagwieers
   ~[#28099](https://github.com/ansible/ansible/pull/28099)~
-- aci_intf_policy_mcp -- @dagwieers
+- aci_interface_policy_mcp -- @dagwieers
   ~[#28206](https://github.com/ansible/ansible/pull/28206)~
-- aci_intf_policy_port_channel -- @dagwieers
+- aci_interface_policy_port_channel -- @dagwieers
   ~[#28141](https://github.com/ansible/ansible/pull/28141)~
-- aci_intf_policy_port_security -- @dagwieers
+- aci_interface_policy_port_security -- @dagwieers
   ~[#28142](https://github.com/ansible/ansible/pull/28142)~
 - aci_l3out_route_tag_policy -- @dagwieers
   ~[#28204](https://github.com/ansible/ansible/pull/28204)~
