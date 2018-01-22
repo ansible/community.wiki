@@ -34,9 +34,9 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   - Make Ansible proposal
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
-  - Centralize connection information (credentials, proxy, settings)
+  - Centralize connection information (credentials, proxy, settings) using provider ?
   - Add support for ports other than 80 and 443
-- Deprecate *user* and *hostname* parameters ?
+  - Deprecate *user* and *hostname* parameters ?
 - Rename the aci_intf_* modules into aci_interface_* instead
 - Add facts module(s) related to ACI, APIC, etc.
 - Fix references in documentation to non-existing modules
