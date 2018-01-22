@@ -180,6 +180,18 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
             descr: Customer XYZ
 ```
 
+**Task-specific module (preferred)**
+```yaml
+  - aci_tenant:
+      host: my-apic-1
+      username: admin
+      password: my-password
+
+      tenant: customer-xyz
+      description: Customer XYZ
+      state: present
+```
+
 ### More information
 - [APIC REST API Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html)
 
