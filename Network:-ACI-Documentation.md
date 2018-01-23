@@ -1,10 +1,12 @@
 # Cisco ACI Documentation (draft)
 *This documentation will end up in [the Detailed Guides section](http://docs.ansible.com/ansible/latest/guides.html) of the Ansible documentation.*
 
+
 ## What is Cisco ACI ?
 
 ### Application Centric Infrastructure (ACI)
 The Cisco Application Centric Infrastructure (ACI) allows application requirements to define the network. This architecture simplifies, optimizes, and accelerates the entire application deployment life cycle.
+
 
 ### Application Policy Infrastructure Controller (APIC)
 The Cisco Application Policy Infrastructure Controller (APIC) API enables applications to directly connect with a secure, shared, high-performance resource pool that includes network, compute, and storage capabilities.
@@ -57,11 +59,12 @@ Every Ansible ACI module accepts the following parameters that influence the mod
 - `username` -- User name used to log on to the APIC *(defaults to `admin`)*
 - `password` -- Password for `username` to log on to the APIC (using password-based authentication)
 - `private_key` -- Private key for `username` to log on to APIC (using signature-based authentication)
-- `certificate_name` -- Name of the certificate in the ACI Web GUI *(defaults to `private_key` basename)*
+- `certificate_name` -- Name of the certificate in the ACI Web GUI *(defaults to `private_key` file baseename)*
 - `validate_certs` -- Validate certificate when using HTTPS communication *(defaults to `yes`)*
 - `use_ssl` -- Use HTTPS or HTTP for APIC REST communication *(defaults to `yes`)*
 - `use_proxy` -- Use system proxy settings *(defaults to `yes`)*
 - `timeout` -- Timeout value for socket-level communication
+
 
 ## ACI authentication
 
@@ -72,12 +75,14 @@ If you want to logon using a username and password, you can use the following pa
     username: admin
     password: my-password
 ```
-**NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling and results in HTTP 503 errors and login failures.
 
 Password-based authentication is very simple to work with, but it is not the most efficient form of authentication from ACI's point-of-view as it requires a separate login-request and an open session to work. To avoid having your session time-out and requiring another login, you can use the more efficient Signature-based authentication.
 
+**NOTE:** Password-based authentication also may trigger anti-DoS measures in ACI v3.1+ that causes session throttling and results in HTTP 503 errors and login failures. 
+
+
 ### Signature-based authentication using certificates
-Using signature-based authentication is more efficient and less error-prone than password-based authentication.
+Using signature-based authentication is more efficient and more reliable than password-based authentication.
 
 #### Generate certificate and private key
 Signature-based authentication requires a (self-signed) X.509 certificate with private key, and a configuration step for your AAA user in ACI. To generate a working X.509 certificate and private key, use the following procedure:
@@ -99,7 +104,7 @@ Obviously you can automate this by using the following Ansible task:
       username: admin
       password: my-password
 
-      user: admin
+      aaa_user: admin
       certificate_name: admin
       certificate: "{{ lookup('file', 'pki/admin.crt') }}"  # This wil read the certificate data from a local file
     delegate_to: localhost
@@ -107,16 +112,18 @@ Obviously you can automate this by using the following Ansible task:
 
 **NOTE:** Signature-based authentication only works with local users.
 
+
 #### Use Signature-based Authentication with Ansible
  You need the following parameters with your ACI module(s) for it to work:
 
 ```yaml
     username: admin
     private_key: pki/admin.key
-    certificate_name: admin  # This is not needed as it is the private key's basename
+    certificate_name: admin  # This could be left out !
 ```
 
 **NOTE:** If you use a certificate name in ACI that matches the private key's basename, you can leave out the `certificate_name` parameter like the example above.
+
 
 #### More information
 More information about Signature-based Authentication is available from [Cisco APIC Signature-Based Transactions](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/kb/b_KB_Signature_Based_Transactions.html)
@@ -126,6 +133,7 @@ More information about Signature-based Authentication is available from [Cisco A
 While already a lot of ACI modules exists in the Ansible distribution, and the most common actions can be performed with these existing modules, there's always something that may not be possible with off-the-shelf modules.
 
 The **aci_rest** module provides you with direct access to the APIC REST API and enables you to perform any task not already covered by the existing modules. This may seem like a complex undertaking, but you can generate the needed REST payload for any action performed in the ACI web interface effortless.
+
 
 ### Using the aci-rest module
 The **aci_rest** module accepts the native XML and JSON payloads, but additionally accepts inline YAML payload (structured like JSON). The XML payload requires you to use a path ending with `.xml` whereas JSON or YAML require path to end with `.json`.
@@ -194,6 +202,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 
 ### More information
 - [APIC REST API Configuration Guide](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html)
+
 
 ### Known issues
 The **aci_rest** module is a wrapper around the APIC REST API. As a result any issues related to the APIC will be reflected in the use of the **aci_rest** module.
@@ -347,18 +356,35 @@ You can run from your fork something like:
 
     $ ./test/runner/ansible-test sanity --python 2.7 lib/ansible/modules/network/aci/aci_aep.py
 
+
 ### Run integration tests
 You can run the following command for integration tests:
 
     $ ./test/runner/ansible-test integration --python 2.7 aci_tenant
 
+
 ### Testing for test coverage
 You can run this:
 
     $ ./test/runner/ansible-test integration --python 2.7 --coverage aci_tenant
-    $ ./test/runner/ansible-test coverage --report
+    $ ./test/runner/ansible-test coverage report
+
 
 ### Testing all ACI integration tests
 You can run this:
 
     $ ./test/runner/ansible-test network-integration --continue-on-error --diff aci_.* -v
+
+You may want to edit the used inventory at *./test/integration/inventory.networking* and add something like:
+
+```ini
+[aci:vars]
+aci_hostname=your_apic
+aci_username=admin
+aci_password=your_password
+aci_use_ssl=yes
+aci_use_proxy=no
+
+[aci]
+localhost ansible_ssh_host=127.0.0.1 ansible_connection=local
+```
