@@ -366,9 +366,9 @@ You may want to edit the used inventory at *./test/integration/inventory.network
 
 ```ini
 [aci:vars]
-aci_hostname=your_apic
+aci_hostname=my-apic-1
 aci_username=admin
-aci_password=your_password
+aci_password=my-password
 aci_use_ssl=yes
 aci_use_proxy=no
 
