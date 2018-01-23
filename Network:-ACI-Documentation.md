@@ -354,26 +354,13 @@ This will result in:
 ### Testing for sanity checks
 You can run from your fork something like:
 
-    $ ./test/runner/ansible-test sanity --python 2.7 lib/ansible/modules/network/aci/aci_aep.py
+    $ ./test/runner/ansible-test sanity --python 2.7 lib/ansible/modules/network/aci/aci_tenant.py
 
 
-### Run integration tests
-You can run the following command for integration tests:
-
-    $ ./test/runner/ansible-test integration --python 2.7 aci_tenant
-
-
-### Testing for test coverage
+### Testing ACI integration tests
 You can run this:
 
-    $ ./test/runner/ansible-test integration --python 2.7 --coverage aci_tenant
-    $ ./test/runner/ansible-test coverage report
-
-
-### Testing all ACI integration tests
-You can run this:
-
-    $ ./test/runner/ansible-test network-integration --continue-on-error --diff aci_.* -v
+    $ ./test/runner/ansible-test network-integration --continue-on-error --diff -v aci_tenant
 
 You may want to edit the used inventory at *./test/integration/inventory.networking* and add something like:
 
@@ -388,3 +375,9 @@ aci_use_proxy=no
 [aci]
 localhost ansible_ssh_host=127.0.0.1 ansible_connection=local
 ```
+
+### Testing for test coverage
+You can run this:
+
+    $ ./test/runner/ansible-test integration --python 2.7 --coverage aci_tenant
+    $ ./test/runner/ansible-test coverage report
