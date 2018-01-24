@@ -31,7 +31,8 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - **Add proper examples for all ACI modules** -- @schunduri
 - **Add proper integration tests for all ACI modules** -- @schunduri
 - **Decide on result values (RETURNS) and document them** -- @dagwieers
-  [proposals#93](https://github.com/ansible/proposals/issues/93)
+  ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
+  [#35304](https://github.com/ansible/ansible/issues/35304)
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
   - Centralize connection information (credentials, proxy, settings) using provider ?
