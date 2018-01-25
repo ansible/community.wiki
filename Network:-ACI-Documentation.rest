@@ -2,10 +2,10 @@ Cisco ACI Documentation (draft)
 ===============================
 
 You can find the documentation currently here:
-<https://github.com/dagwieers/ansible/blob/aci-guide/docs/docsite/rst/guide_aci.rst>
+https://github.com/dagwieers/ansible/blob/aci-guide/docs/docsite/rst/guide_aci.rst
 
 The Pull Request for this documentation is here:
-<https://github.com/ansible/ansible/pull/35364>
+https://github.com/ansible/ansible/pull/35364
 
 Developing ACI modules
 ----------------------
