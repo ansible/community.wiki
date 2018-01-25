@@ -140,7 +140,7 @@ Use Signature-based Authentication with Ansible
 
 More information
 ,,,,,,,,,,,,,,,,
-More information about Signature-based Authentication is available from [Cisco APIC Signature-Based Transactions](https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/kb/b_KB_Signature_Based_Transactions.html)
+More information about Signature-based Authentication is available from `Cisco APIC Signature-Based Transactions <https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/kb/b_KB_Signature_Based_Transactions.html>`_.
 
 Using ACI REST with Ansible
 ---------------------------
@@ -219,7 +219,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 
 More information
 ................
-- `APIC REST API Configuration Guide <https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html>_
+- `APIC REST API Configuration Guide <https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/2-x/rest_cfg/2_1_x/b_Cisco_APIC_REST_API_Configuration_Guide.html>`_
 
 
 Known issues
@@ -294,7 +294,7 @@ The below example waits until the cluster is fully-fit. In this example you know
         aci_fit.imdata[0].infraWiNode.attributes.health == 'fully-fit' and
         aci_fit.imdata[1].infraWiNode.attributes.health == 'fully-fit' and
         aci_fit.imdata[2].infraWiNode.attributes.health == 'fully-fit'
-#        all(apic.infraWiNode.attributes.health == 'fully-fit' for apic in aci_fit.imdata)
+    #    all(apic.infraWiNode.attributes.health == 'fully-fit' for apic in aci_fit.imdata)
       retries: 30
       delay: 30
 
