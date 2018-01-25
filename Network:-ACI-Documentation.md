@@ -150,7 +150,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 
       method: post
       path: /api/mo/uni.xml
-      payload: |
+      content: |
         <fvTenant name="customer-xyz" descr="Customer XYZ"/>
 ```
 
@@ -162,7 +162,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 
       method: post
       path: /api/mo/uni.json
-      payload:
+      content:
         {
           "fvTenant": {
             "attributes": {
@@ -181,7 +181,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 
       method: post
       path: /api/mo/uni.json
-      payload:
+      content:
         fvTenant:
           attributes:
             name: customer-xyz
