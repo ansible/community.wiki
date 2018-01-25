@@ -20,6 +20,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 ## Additional information
 - [ACI Module Index](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci)
 - [Using ACI with Ansible detailed guide](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
+- [Adding additional ACI modules](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
 
 ## Action plan
 - ~**Signature-based authentication** -- @dagwieers~
@@ -27,7 +28,9 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 - **Modules to manage users and certificates** -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
 - **Create ACI Detailed Guide in upstream documentation** -- @dagwieers
-  [Wiki: ACI Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
+  [#35364](https://github.com/ansible/ansible/pull/35364) Wiki:
+  [User Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
+  [Devel Docs](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
 - **Add proper examples for all ACI modules** -- @schunduri
 - **Add proper integration tests for all ACI modules** -- @schunduri
 - **Decide on result values (RETURNS) and document them** -- @dagwieers
