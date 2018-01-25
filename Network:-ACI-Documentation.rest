@@ -27,9 +27,7 @@ You can test your `construct_url()` and `payload()` arguments without accessing 
         params = dict(
             host='dummy',
             protocol='https',
-            state='present',                                                                                                                     
-
-  
+            state='present',
         )
     
     # A sub-class of ACIModule to overload __init__ (we don't need to log in)
