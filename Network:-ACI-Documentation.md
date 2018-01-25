@@ -188,12 +188,11 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
             descr: Customer XYZ
 ```
 
-**Dedicated aci_tenant module (easier)**
+**Ansible task** (dedicated module)
 ```yaml
   - aci_tenant:
       host: my-apic-1
-      username: admin
-      password: my-password
+      private_key: pki/admin.key
 
       tenant: customer-xyz
       description: Customer XYZ
