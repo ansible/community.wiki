@@ -162,7 +162,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
 
       method: post
       path: /api/mo/uni.json
-      payload: |
+      payload:
         {
           "fvTenant": {
             "attributes": {
