@@ -142,7 +142,7 @@ When you're making modifications, you can use the POST or DELETE methods, wherea
 
 For instance, if you would like to ensure a specific tenant exists on ACI, these below four examples are identical:
 
-**XML**
+**XML** (native)
 ```yaml
   - aci_rest:
       host: my-apic-1
@@ -154,7 +154,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
         <fvTenant name="customer-xyz" descr="Customer XYZ"/>
 ```
 
-**JSON**
+**JSON** (native)
 ```yaml
   - aci_rest:
       host: my-apic-1
@@ -173,7 +173,7 @@ For instance, if you would like to ensure a specific tenant exists on ACI, these
         }
 ```
 
-**YAML**
+**YAML** (ansible)
 ```yaml
   - aci_rest:
       host: my-apic-1
