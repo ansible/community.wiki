@@ -27,7 +27,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34451](https://github.com/ansible/ansible/pull/34451)
 - **Modules to manage users and certificates** -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
-- **Create ACI Detailed Guide in upstream documentation** -- @jmcgill298 @dagwiees
+- **Create ACI Detailed Guide in upstream documentation** -- @jmcgill298 @dagwieers
   [#35364](https://github.com/ansible/ansible/pull/35364)
   - [Wiki: User Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
   - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
