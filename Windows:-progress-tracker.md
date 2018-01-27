@@ -17,7 +17,6 @@ Make all Windows modules idempotent and add check-mode !
   - See comment on [#21385 (comment)](https://github.com/ansible/ansible/pull/21385)
 - [ ] win_regmerge
 - [ ] win_robocopy
-- [ ] win_updates
 - [ ] win_uri
 - [ ] win_user
 - [ ] win_webipcmd
