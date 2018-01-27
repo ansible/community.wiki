@@ -42,7 +42,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] win_iis_webbinding -- [[@nwsparks]] working on tests
 - [ ] win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
-- [ ] win_nssm  --  [[@dagwieers]] currently working on this
+- [ ] win_nssm
 - [ ] win_reboot  --  *This one is tested by win_region, may be sufficient ?*
 - [ ] win_robocopy
 - [ ] win_updates (core)
