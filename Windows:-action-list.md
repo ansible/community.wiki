@@ -29,8 +29,6 @@
   [#24938](https://github.com/ansible/ansible/pull/24938)
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
-- Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become-- *nitzmahone* --
-  [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
 - Add Windows 2016, Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs (for testing win_get_url and win_uri) -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
@@ -147,3 +145,5 @@ https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/
   [#25278](https://github.com/ansible/ansible/issues/25278)~
 - ~Restructure Windows documentation, start with demo structure -- *jborean93*~
 - ~Merge the winrm connection plugin docs -- *nitzmahone*~
+- ~Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become-- *nitzmahone* --
+  [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)~
