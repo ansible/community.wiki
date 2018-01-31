@@ -171,6 +171,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 
 ### Needs review / changes
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths -- @brunocalogero
+    [#35581](https://github.com/ansible/ansible/pull/35581)
 
 ### Needed
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
