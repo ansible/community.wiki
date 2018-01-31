@@ -170,7 +170,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34670](https://github.com/ansible/ansible/pull/34670)
 
 ### Needs review / changes
-N/A
+- **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths -- @brunocalogero
 
 ### Needed
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
@@ -179,7 +179,6 @@ N/A
 - aci_fabric_inventory
 - **aci_fabric_node** (fabric:NodeIdentP) -- @brunocalogero
 - aci_l3out
-- **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths -- @brunocalogero
 - **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)-- @brunocalogero
 - aci_taboo_contract_subject
 - aci_vmm_controller (vmm:CtrlrP)
