@@ -27,6 +27,7 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   [#34451](https://github.com/ansible/ansible/pull/34451)
 - **Modules to manage users and certificates** -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
+  [#35543](https://github.com/ansible/ansible/pull/35543)
 - **Create ACI Detailed Guide in upstream documentation** -- @jmcgill298 @dagwieers
   [#35364](https://github.com/ansible/ansible/pull/35364)
   - [Wiki: User Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
@@ -131,6 +132,8 @@ However if you feel up to it, you can implement your own ACI modules by looking 
   ~[#28645](https://github.com/ansible/ansible/pull/28645)~
 
 ### Added in v2.5 (with integration tests)
+- **aci_aaa_user** (aaa:User) -- @dagwieers
+  [#35543](https://github.com/ansible/ansible/pull/35543)
 - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
 - **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
@@ -170,7 +173,6 @@ However if you feel up to it, you can implement your own ACI modules by looking 
 N/A
 
 ### Needed
-- **aci_aaa_user** (aaa:User) -- @dagwieers
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
 - **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
 - aci_bd_dhcp_association
