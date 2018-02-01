@@ -19,11 +19,9 @@ Ordered by approximate work, lowest to highest
 * network/netvisor [b]
 * network/aos [!][b]
 * network/vyos [i][b]
-* network/lenovo [b]
 * network/panos [!][b]
-* network/junos [i][b]
+* network/junos [i]
 * network/avi [b]
-* network/f5 [b]
 * packaging/os [*][i]
 * cloud/cloudstack [b]
 * contrib   [Not a priority: these will transition to inventory plugins over time]
@@ -33,9 +31,7 @@ Ordered by approximate work, lowest to highest
 * cloud/amazon [b] 
 * module_utils [b]
 
-### Currently in progress
-* wildcard imports network/f5: caphrim007
-  * get_exception fixes: f5
+
 ## What work needs doing
 
 ### boilerplate
