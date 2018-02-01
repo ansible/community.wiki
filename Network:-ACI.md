@@ -198,8 +198,8 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - ~Vlan Pools (COMMON, adding new vlan to existing vlan pool) (__aci_domain_to_encap_pool__)~
 
 ### __Configuration - EPGs__
-- Static Bindings to EPGs ((path: tenant/application-profile/application_epgs/static-ports) (Deploy Static EPG on PC, VPC or interface), VERY COMMON)
-- Removing Static Bindings to EPGs (COMMON)
+- ~Static Bindings to EPGs ((path: tenant/application-profile/application_epgs/static-ports) (Deploy Static EPG on PC, VPC or interface), VERY COMMON)~
+- ~Removing Static Bindings to EPGs (COMMON)~
 - Creating EPG Subnets(adding subnets to EPG on top, NOT COMMON)
 
 ### __Configuration - Networking__
@@ -294,7 +294,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - ~**aci_domain**: Add physical/routed domain (infra:DomP)~
 - ~**aci_aep_to_domain**: Link AEPs to domain (infra:RsDomP)~
 - ~**aci_domain_to_vlan_pool**: Link domain to VLAN pool (*:DomP|infra:RsVlanNs)~
-- Create static paths (fv:RsPathAtt)
+- ~**aci_static_binding_to_epg**: Create static paths (fv:RsPathAtt)~
 - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
 
 ## DONE
