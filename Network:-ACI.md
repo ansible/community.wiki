@@ -39,7 +39,8 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   [#35304](https://github.com/ansible/ansible/issues/35304)
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
-  - Centralize connection information (credentials, proxy, settings) using provider ?
+    [proposals#97](https://github.com/ansible/proposals/issues/97)
+  - Centralize connection information (credentials, proxy, settings) ?
   - ~Add support for ports other than 80 and 443~
     [#35168](https://github.com/ansible/ansible/pull/35168)
   - ~Deprecate *user* and *hostname* parameters ?~
