@@ -7,12 +7,11 @@ When you take one of these, please put your github and irc nick by the directory
 Ordered by approximate work, lowest to highest
 
 <b>Key:</b>
-* [*]: import * fixes
 * [!]: many get_exception fixes
 * [i]: a few get_exception fixes
 * [b]: Needs to have the boilerplate added and GPL header changed
 
-**Priorities:** import*, get_exception, then boilerplate-only
+**Priorities:** get_exception, then boilerplate-only
 
 * network/ios [b]
 * network/eos [i][b]
@@ -22,7 +21,6 @@ Ordered by approximate work, lowest to highest
 * network/panos [!][b]
 * network/junos [i]
 * network/avi [b]
-* packaging/os [*][i]
 * cloud/cloudstack [b]
 * contrib   [Not a priority: these will transition to inventory plugins over time]
 * cloud/ovirt [b]
