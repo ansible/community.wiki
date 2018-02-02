@@ -37,6 +37,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - **Decide on result values (RETURNS) and document them** -- @dagwieers
   ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
   [#35304](https://github.com/ansible/ansible/issues/35304)
+  [#35617](https://github.com/ansible/ansible/pull/35617)
 - **Implement ACI boolean handling for non-standard values** -- @dagwieers
   [#35610](https://github.com/ansible/ansible/pull/35610)
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
