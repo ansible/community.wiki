@@ -25,7 +25,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 ## Action plan
 - ~**Signature-based authentication** -- @dagwieers~
   [#34451](https://github.com/ansible/ansible/pull/34451)
-- **Modules to manage users and certificates** -- @dagwieers
+- ~**Modules to manage users and certificates**~ -- @dagwieers
   [#34602](https://github.com/ansible/ansible/pull/34602)
   [#35543](https://github.com/ansible/ansible/pull/35543)
 - **Create ACI Detailed Guide in upstream documentation** -- @jmcgill298 @dagwieers
