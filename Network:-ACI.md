@@ -34,7 +34,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
 - **Add proper examples for all ACI modules** -- @schunduri
 - **Add proper integration tests for all ACI modules** -- @schunduri
-- **Decide on RETURN values and document them** -- @dagwieers
+- ~**Decide on RETURN values and document them**~ -- @dagwieers
   ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
   [#35304](https://github.com/ansible/ansible/issues/35304)
   [#35617](https://github.com/ansible/ansible/pull/35617)
@@ -49,7 +49,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
     [#35207](https://github.com/ansible/ansible/pull/35207)
 - ~Rename the aci_intf_* modules into aci_interface_* instead~ -- @dagwieers
   [#35170](https://github.com/ansible/ansible/pull/35170)
-- Implement ACI boolean handling for non-standard values -- @dagwieers
+- ~Implement ACI boolean handling for non-standard values~ -- @dagwieers
   [#35610](https://github.com/ansible/ansible/pull/35610)
 - Handle HTTP errors more gracefully -- @dagwieers
 - Add facts module(s) related to ACI, APIC, etc.
