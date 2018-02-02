@@ -38,8 +38,6 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
   [#35304](https://github.com/ansible/ansible/issues/35304)
   [#35617](https://github.com/ansible/ansible/pull/35617)
-- **Implement ACI boolean handling for non-standard values** -- @dagwieers
-  [#35610](https://github.com/ansible/ansible/pull/35610)
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
     [proposals#97](https://github.com/ansible/proposals/issues/97)
@@ -51,6 +49,9 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
     [#35207](https://github.com/ansible/ansible/pull/35207)
 - ~Rename the aci_intf_* modules into aci_interface_* instead~ -- @dagwieers
   [#35170](https://github.com/ansible/ansible/pull/35170)
+- Implement ACI boolean handling for non-standard values -- @dagwieers
+  [#35610](https://github.com/ansible/ansible/pull/35610)
+- Handle HTTP errors more gracefully -- @dagwieers
 - Add facts module(s) related to ACI, APIC, etc.
 - Fix references in documentation to non-existing modules
   [aci-ansible#178](https://github.com/datacenter/aci-ansible#178)
