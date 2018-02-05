@@ -173,12 +173,14 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   [#34402](https://github.com/ansible/ansible/pull/34402)
 - aci_firmware_source (firmware:OSource) -- @dagwieers
   [#34670](https://github.com/ansible/ansible/pull/34670)
-
-### Needs review / changes
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths -- @brunocalogero
     [#35581](https://github.com/ansible/ansible/pull/35581)
 - **aci_fabric_node** (fabric:NodeIdentP) -- @brunocalogero
     [#35586](https://github.com/ansible/ansible/pull/35586)
+
+### Needs review / changes
+N/A
+
 ### Needed
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
 - **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
