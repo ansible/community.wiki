@@ -263,7 +263,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 
 ## ACI-Lab scenarios
 ### Task023: Register leaves and spines
-- Registering leaves and spines (fabric:NodeIdentP)
+- ~Registering leaves and spines (fabric:NodeIdentP)~
 
 ### Task031: Load ACI software
 - ~Load software image (firmware:OSource)~
@@ -306,7 +306,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - ~**aci_aep_to_domain**: Link AEPs to domain (infra:RsDomP)~
 - ~**aci_domain_to_vlan_pool**: Link domain to VLAN pool (*:DomP|infra:RsVlanNs)~
 - ~**aci_static_binding_to_epg**: Create static paths (fv:RsPathAtt)~
-- Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)
+- ~Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)~
 
 ## DONE
 - Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
