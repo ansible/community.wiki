@@ -36,6 +36,7 @@
 ## Roadmap
 
 - [Roadmap](https://github.com/ansible/ansible/blob/devel/ROADMAP.rst)
-  - No roadmap for v2.3 and v2.4
+  - [Roadmap v2.6](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_6.rst#vmware) - TBD
+  - No roadmap for v2.3, v2.4, v2.5
   - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#vmware)
   - [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#vmware)
