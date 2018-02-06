@@ -51,6 +51,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   [#35170](https://github.com/ansible/ansible/pull/35170)
 - ~Implement ACI boolean handling for non-standard values~ -- @dagwieers
   [#35610](https://github.com/ansible/ansible/pull/35610)
+- Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Handle HTTP errors more gracefully -- @dagwieers
 - Add facts module(s) related to ACI, APIC, etc.
 - Fix references in documentation to non-existing modules
