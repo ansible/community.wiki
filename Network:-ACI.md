@@ -53,7 +53,11 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   [#35610](https://github.com/ansible/ansible/pull/35610)
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Handle HTTP errors more gracefully -- @dagwieers
-- Add facts module(s) related to ACI, APIC, etc.
+- Discuss on how we want to provide facts to users
+  - Integrate standard facts into `gather_facts`
+  - Add specialized facts module(s) (related to ACI, APIC, etc.)
+    - Can we structure facts so it matches ACI object model ?
+    - Can we feed this back into ACI as well ?
 - Fix references in documentation to non-existing modules
   [aci-ansible#178](https://github.com/datacenter/aci-ansible#178)
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
