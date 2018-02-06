@@ -179,15 +179,14 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
     [#35586](https://github.com/ansible/ansible/pull/35586)
 
 ### Needs review / changes
-N/A
+- **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)-- @brunocalogero [#35769](https://github.com/ansible/ansible/pull/35769)
+- **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
 
 ### Needed
 - **aci_aaa_user_security_domain** (aaa:UserDomain) -- @dagwieers
-- **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
 - aci_bd_dhcp_association
 - aci_fabric_inventory
 - aci_l3out
-- **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)-- @brunocalogero
 - aci_taboo_contract_subject
 - aci_vmm_controller (vmm:CtrlrP)
 
