@@ -186,11 +186,12 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 
 ### Needs review / changes
 
-- **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
+
 
 ### Needed
 - aci_aaa_user_domain (aaa:UserDomain) -- @dagwieers
 - aci_aaa_user_role (aaa:UserRole) -- @dagwieers
+- ~**aci_aep_to_policy_group** (infra:RsAttEntP)~ --> Already part of **aci_interface_policy_leaf_policy_group**
 - aci_bd_dhcp_association
 - aci_fabric_inventory
 - aci_l3out
