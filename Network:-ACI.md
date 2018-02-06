@@ -32,8 +32,8 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   [#35364](https://github.com/ansible/ansible/pull/35364)
   - [Wiki: User Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
   - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
-- **Add proper examples for all ACI modules** -- @schunduri
-- **Add proper integration tests for all ACI modules** -- @schunduri
+- **Add proper examples and integration tests for all ACI modules** -- @schunduri
+  [#34173](https://github.com/ansible/ansible/issues/34173)
 - ~**Decide on RETURN values and document them**~ -- @dagwieers
   ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
   [#35304](https://github.com/ansible/ansible/issues/35304)
