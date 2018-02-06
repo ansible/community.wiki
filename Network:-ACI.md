@@ -172,15 +172,16 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   [#34123](https://github.com/ansible/ansible/pull/34123)
 - **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
   [#34402](https://github.com/ansible/ansible/pull/34402)
+- **aci_fabric_node** (fabric:NodeIdentP) -- @brunocalogero
+    [#35586](https://github.com/ansible/ansible/pull/35586)
 - aci_firmware_source (firmware:OSource) -- @dagwieers
   [#34670](https://github.com/ansible/ansible/pull/34670)
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths -- @brunocalogero
     [#35581](https://github.com/ansible/ansible/pull/35581)
-- **aci_fabric_node** (fabric:NodeIdentP) -- @brunocalogero
-    [#35586](https://github.com/ansible/ansible/pull/35586)
+- **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)-- @brunocalogero [#35769](https://github.com/ansible/ansible/pull/35769)
 
 ### Needs review / changes
-- **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)-- @brunocalogero [#35769](https://github.com/ansible/ansible/pull/35769)
+
 - **aci_aep_to_policy_group** (infra:RsAttEntP) -- @brunocalogero
 
 ### Needed
