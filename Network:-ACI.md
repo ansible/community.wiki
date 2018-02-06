@@ -3,8 +3,8 @@
 # Ansible modules for managing Cisco ACI fabrics
 
 ## News
-- **A basic set of ACI modules already ships with Ansible v2.4 !**
-- **More ACI modules will ship with Ansible v2.5, contributors and contributions are welcome.**
+- A basic set of 32 ACI modules already ship with Ansible v2.4
+- **A total of 52 ACI modules will ship with Ansible v2.5 !**
 
 Any functionality that is missing from the existing modules can be implemented using the **aci_rest** module which gives idempotent access to anything available within ACI.
 
@@ -300,7 +300,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - ~Add interface policy profiles (infra:AccPortP)~
 - ~Link interface selector profiles to switch policy profiles (infra:NodeP|infra:RsAccPortP)~
 - ~Add interface selector to interface policy profiles (infra:AccPortP|infra:HPortS|infra:PortBlk|infra:RsAccBaseGrp)~
-- Add interface policy group VPCs (~infra:AccBndlGrp~|infra:RsL2*|infra:RsHIfPol|...)
+- ~Add interface policy group VPCs (infra:AccBndlGrp|infra:RsL2*|infra:RsHIfPol|...)~
 - ~**aci_vlan_pool**: Add Encap pools (fvns:VlanInstP)~
 - ~**aci_vlan_pool_encap_block**: Add encap blocks to VLAN pools (fvns:VlanInstP|fvns:EncapBlk)~
 - ~**aci_domain**: Add physical/routed domain (infra:DomP)~
