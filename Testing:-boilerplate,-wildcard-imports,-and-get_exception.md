@@ -14,10 +14,10 @@ Ordered by approximate work, lowest to highest
 **Priorities:** get_exception, then boilerplate-only
 
 * network/ios [b]
-* network/eos [i][b]
+* network/eos [b]
 * network/netvisor [b]
-* network/aos [!][b]
-* network/vyos [i][b]
+* network/aos [b]
+* network/vyos [b]
 * network/panos [!][b]
 * network/junos [i]
 * network/avi [b]
