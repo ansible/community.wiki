@@ -290,7 +290,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
     - ~(infra:HPortS)~
       - ~(infra:PortBlk)~
       - ~(infra:RsAccBaseGrp)~
-    - (infra:RsAttEntP)
+    - ~(infra:RsAttEntP)~
 - ~Add Admin SSL certificate~
   - ~**aci_aaa_user_certificate** (aaa:UserCert)~
 
