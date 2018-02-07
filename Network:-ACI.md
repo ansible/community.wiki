@@ -19,7 +19,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 
 ## Additional information
 - [ACI Module Index](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci)
-- [Using ACI with Ansible detailed guide](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
+- [Using ACI with Ansible detailed guide](http://docs.ansible.com/ansible/devel/guide_aci.html)
 - [Adding additional ACI modules](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
 
 ## Action plan
