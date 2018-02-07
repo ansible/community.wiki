@@ -2,10 +2,8 @@ Cisco ACI Documentation (draft)
 ===============================
 
 You can find the latest documentation at:
-https://github.com/dagwieers/ansible/blob/aci-guide/docs/docsite/rst/guide_aci.rst
+http://docs.ansible.com/ansible/devel/guide_aci.html
 
-The Pull Request for this documentation is available at:
-https://github.com/ansible/ansible/pull/35364
 
 Developing ACI modules
 ----------------------
@@ -14,7 +12,7 @@ Developing ACI modules
 
 Testing ACI library functions
 .............................
-You can test your `construct_url()` and `payload()` arguments without accessing APIC hardware by using the following python script:
+You can test your ``construct_url()`` and ``payload()`` arguments without accessing APIC hardware by using the following python script:
 
 .. code-block:: python
 
