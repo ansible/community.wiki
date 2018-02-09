@@ -9,7 +9,7 @@
 - [[Sai Chintalapudi|https://github.com/saichint]] (saichint)
 
 ## Main repository
-- https://github.com/datacenter/nxos-ansible
+- https://github.com/datacenter/Ansible-NXOS
 
 ## Action plan
 - FIXME add details her
