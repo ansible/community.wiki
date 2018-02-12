@@ -16,7 +16,7 @@ Functionality missing from the existing modules can be implemented using the ide
 - [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
 
 ## Additional information
-- [Ansible Documentation: Using ACI](http://docs.ansible.com/ansible/devel/guide_aci.html)
+- [Ansible docs: Getting started with Cisco ACI](http://docs.ansible.com/ansible/devel/guide_aci.html)
 - [Developing ACI modules](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
 
 ## Action plan
