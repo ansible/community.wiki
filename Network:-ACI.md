@@ -8,7 +8,7 @@
 
 Any functionality that is missing from the existing modules can be implemented using the **[aci_rest](http://docs.ansible.com/ansible/devel/module_docs/aci_rest_module.html)** module which gives idempotent access to anything available within ACI.
 
-And if you feel up to it, you can implement your own dedicated ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
+And if you feel up to it, [we made it quite easy to create your own ACI modules](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules). Challenge accepted ?
 
 ## Community
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
