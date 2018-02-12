@@ -145,6 +145,9 @@ Functionality missing from the existing modules can be implemented using the ide
   ~[#34602](https://github.com/ansible/ansible/pull/34602)~
 - **aci_access_port_to_interface_policy_leaf_profile** (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
   ~[#34398](https://github.com/ansible/ansible/pull/34398)~
+- aci_aep_to_domain (infra:RsDomP) -- @dagwieers
+  ~[#33942](https://github.com/ansible/ansible/pull/33942)~
+  [#36071](https://github.com/ansible/ansible/pull/36071)
 - **aci_domain** (*:DomP) -- @dagwieers
   ~[#34011](https://github.com/ansible/ansible/pull/34011)~
   ~[#36051](https://github.com/ansible/ansible/pull/36051)~
@@ -168,8 +171,6 @@ Functionality missing from the existing modules can be implemented using the ide
   ~[#34041](https://github.com/ansible/ansible/pull/34041)~
 
 #### Without integration tests
-- aci_aep_to_domain (infra:RsDomP) -- @dagwieers
-  ~[#33942](https://github.com/ansible/ansible/pull/33942)~
 - aci_domain_to_encap_pool (infra:RsVlanNs) -- @dagwieers
   ~[#34123](https://github.com/ansible/ansible/pull/34123)~
 - **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
