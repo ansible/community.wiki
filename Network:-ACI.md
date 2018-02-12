@@ -69,7 +69,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - What is needed for ACI support in Tower ?
 
 ## Progress
-### Added to Ansible v2.4 (with integration tests)
+### Added to Ansible v2.4
 - **aci_ap** -- @schunduri
   ~[#27984](https://github.com/ansible/ansible/pull/27984)~
 - **aci_bd** -- @jmcgill298 (*)
@@ -105,7 +105,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - **aci_vrf** -- @jmcgill298
   ~[#28091](https://github.com/ansible/ansible/pull/28091)~
 
-### Added to Ansible v2.4 (without integration tests)
+#### without integration tests
 - aci_aep -- @schunduri
   ~[#27987](https://github.com/ansible/ansible/pull/27987)~
   ~[#33996](https://github.com/ansible/ansible/pull/33996)~
@@ -140,7 +140,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - aci_tenant_span_src_group_to_dst_group -- @jmcgill298
   ~[#28645](https://github.com/ansible/ansible/pull/28645)~
 
-### Added in v2.5 (with integration tests)
+### Added in v2.5
 - **aci_aaa_user** (aaa:User) -- @dagwieers
   ~[#35543](https://github.com/ansible/ansible/pull/35543)~
 - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
@@ -169,7 +169,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 - **aci_switch_leaf_selector** (infra:LeafS|infra:NodeBlk|infra:RsAccNodePGrp) -- @brunocalogero
   ~[#34041](https://github.com/ansible/ansible/pull/34041)~
 
-### Added in v2.5 (with missing integration tests)
+#### Without integration tests
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
   ~[#33942](https://github.com/ansible/ansible/pull/33942)~
 - aci_domain_to_encap_pool (infra:RsVlanNs) -- @dagwieers
@@ -186,8 +186,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   ~[#35769](https://github.com/ansible/ansible/pull/35769)~
 
 ### Needs review / changes
-
-
+- N/A
 
 ### Needed
 - aci_aaa_user_domain (aaa:UserDomain) -- @dagwieers
