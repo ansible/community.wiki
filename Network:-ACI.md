@@ -109,7 +109,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 ### Added to Ansible v2.4 (without integration tests)
 - aci_aep -- @schunduri
   ~[#27987](https://github.com/ansible/ansible/pull/27987)~
-  [#33996](https://github.com/ansible/ansible/pull/33996)
+  ~[#33996](https://github.com/ansible/ansible/pull/33996)~
 - aci_bd_to_l3out -- @jmcgill298
   ~[#28199](https://github.com/ansible/ansible/pull/28199)~
 - aci_epg_monitoring_policy -- @dagwieers
@@ -143,47 +143,49 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 
 ### Added in v2.5 (with integration tests)
 - **aci_aaa_user** (aaa:User) -- @dagwieers
-  [#35543](https://github.com/ansible/ansible/pull/35543)
+  ~[#35543](https://github.com/ansible/ansible/pull/35543)~
 - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
-  [#34602](https://github.com/ansible/ansible/pull/34602)
+  ~[#34602](https://github.com/ansible/ansible/pull/34602)~
 - **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
-  [#34398](https://github.com/ansible/ansible/pull/34398)
+  ~[#34398](https://github.com/ansible/ansible/pull/34398)~
 - **aci_domain** (*:DomP) -- @dagwieers
   ~[#34011](https://github.com/ansible/ansible/pull/34011)~
   [#36051](https://github.com/ansible/ansible/pull/36051)
 - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
-  [#33219](https://github.com/ansible/ansible/pull/33219)
+  ~[#33219](https://github.com/ansible/ansible/pull/33219)~
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
-  [#33758](https://github.com/ansible/ansible/pull/33758)
+  ~[#33758](https://github.com/ansible/ansible/pull/33758)~
 - **aci_vlan_pool** - Add VLAN pools (fv:nsVlanInstP) -- @dagwieers
-  [#34650](https://github.com/ansible/ansible/pull/34650)
+  ~[#34650](https://github.com/ansible/ansible/pull/34650)~
 - **aci_vlan_pool_encap_block** - Add VLAN pool encap blocks (fv:nsEncapBlk) -- @dagwieers
-  [#34653](https://github.com/ansible/ansible/pull/34653)
+  ~[#34653](https://github.com/ansible/ansible/pull/34653)~
 - **aci_interface_policy_leaf_policy_group** (infra:AccBndlGrp, infra:AccPortGrp)  -- @brunocalogero
-  [#34968](https://github.com/ansible/ansible/pull/34968)
+  ~[#34968](https://github.com/ansible/ansible/pull/34968)~
 - **aci_interface_policy_leaf_profile** - Add interface policy profile (infra:AccPortP) -- @brunocalogero
-  [#34364](https://github.com/ansible/ansible/pull/34364)
+  ~[#34364](https://github.com/ansible/ansible/pull/34364)~
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
-  [#34098](https://github.com/ansible/ansible/pull/34098)
+  ~[#34098](https://github.com/ansible/ansible/pull/34098)~
 - **aci_switch_leaf_policy_profile** (infra:NodeP) -- @brunocalogero
-  [#33955](https://github.com/ansible/ansible/pull/33955)
+  ~[#33955](https://github.com/ansible/ansible/pull/33955)~
 - **aci_switch_leaf_selector** (infra:LeafS, infra:NodeBlk, infra:RsAccNodePGrp) -- @brunocalogero
-  [#34041](https://github.com/ansible/ansible/pull/34041)
+  ~[#34041](https://github.com/ansible/ansible/pull/34041)~
 
 ### Added in v2.5 (with missing integration tests)
 - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
-  [#33942](https://github.com/ansible/ansible/pull/33942)
+  ~[#33942](https://github.com/ansible/ansible/pull/33942)~
 - aci_domain_to_encap_pool (infra:RsVlanNs) -- @dagwieers
-  [#34123](https://github.com/ansible/ansible/pull/34123)
+  ~[#34123](https://github.com/ansible/ansible/pull/34123)~
 - **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
-  [#34402](https://github.com/ansible/ansible/pull/34402)
+  ~[#34402](https://github.com/ansible/ansible/pull/34402)~
 - **aci_fabric_node** (fabric:NodeIdentP) -- @brunocalogero
-    [#35586](https://github.com/ansible/ansible/pull/35586)
+  ~[#35586](https://github.com/ansible/ansible/pull/35586)~
 - aci_firmware_source (firmware:OSource) -- @dagwieers
-  [#34670](https://github.com/ansible/ansible/pull/34670)
+  ~[#34670](https://github.com/ansible/ansible/pull/34670)~
 - **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths -- @brunocalogero
-    [#35581](https://github.com/ansible/ansible/pull/35581)
-- **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)-- @brunocalogero [#35769](https://github.com/ansible/ansible/pull/35769)
+  ~[#35581](https://github.com/ansible/ansible/pull/35581)~
+- **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp) --
+ @brunocalogero 
+  ~[#35769](https://github.com/ansible/ansible/pull/35769)~
 
 ### Needs review / changes
 
@@ -281,12 +283,12 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
     - ~Create virtual domain (vmm:DomP)~
       - ~Bind to VLAN pool (infra:RsVlanNs)~
       - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
-- Configure switch profile
+- ~Configure switch profile~
   - ~Create a switch profile (infra:NodeP)~
   - ~Create a leaf selector (infra:LeafS)~
   - ~Create a leaf selector nodeblock (infra:NodeBlk)~
   - ~Bind switch profile with ?? (infra:RsAccPortP)~
-- Create an interface policy group and selector
+- ~Create an interface policy group and selector~
   - ~(infra:AccPortP)~
     - ~(infra:HPortS)~
       - ~(infra:PortBlk)~
