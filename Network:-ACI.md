@@ -151,6 +151,9 @@ Functionality missing from the existing modules can be implemented using the ide
 - **aci_domain** (*:DomP) -- @dagwieers
   ~[#34011](https://github.com/ansible/ansible/pull/34011)~
   ~[#36051](https://github.com/ansible/ansible/pull/36051)~
+- **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
+  ~[#34402](https://github.com/ansible/ansible/pull/34402)~
+  [#36079](https://github.com/ansible/ansible/pull/36079)
 - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
   ~[#33219](https://github.com/ansible/ansible/pull/33219)~
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
@@ -173,8 +176,6 @@ Functionality missing from the existing modules can be implemented using the ide
 #### Without integration tests
 - aci_domain_to_encap_pool (infra:RsVlanNs) -- @dagwieers
   ~[#34123](https://github.com/ansible/ansible/pull/34123)~
-- **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
-  ~[#34402](https://github.com/ansible/ansible/pull/34402)~
 - **aci_fabric_node** (fabric:NodeIdentP) -- @brunocalogero
   ~[#35586](https://github.com/ansible/ansible/pull/35586)~
 - aci_firmware_source (firmware:OSource) -- @dagwieers
