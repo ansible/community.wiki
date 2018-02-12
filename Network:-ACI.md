@@ -8,7 +8,7 @@
 
 Any functionality that is missing from the existing modules can be implemented using the **aci_rest** module which gives idempotent access to anything available within ACI.
 
-However if you feel up to it, you can implement your own dedicated ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
+And if you feel up to it, you can implement your own dedicated ACI modules by looking at the existing ones. **We made it quite easy to create your own ACI modules.** Challenge accepted ?
 
 ## Community
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
