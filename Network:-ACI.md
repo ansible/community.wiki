@@ -12,15 +12,14 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
 
 ## Community
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
-- [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
 - [Jacob McGill](https://github.com/jmcgill) (@jmcgill298)
-- [Ramses Smeyers](https://github.com/rsmeyers) (@rsmeyers)
 - [Bruno Calogero](https://github.com/brunocalogero) (@brunocalogero)
+- [Ramses Smeyers](https://github.com/rsmeyers) (@rsmeyers)
+- [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
 
 ## Additional information
-- [ACI Module Index](http://docs.ansible.com/ansible/devel/module_docs/list_of_network_modules.html#aci)
-- [Using ACI with Ansible detailed guide](http://docs.ansible.com/ansible/devel/guide_aci.html)
-- [Adding additional ACI modules](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
+- [Ansible Documentation: Using ACI](http://docs.ansible.com/ansible/devel/guide_aci.html)
+- [Developing ACI modules](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
 
 ## Action plan
 - ~**Signature-based authentication** -- @dagwieers~
