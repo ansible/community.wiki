@@ -146,7 +146,7 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   ~[#35543](https://github.com/ansible/ansible/pull/35543)~
 - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
   ~[#34602](https://github.com/ansible/ansible/pull/34602)~
-- **aci_access_port_to_interface_policy_leaf_profile** - Add interface selector to interface policy profiles - (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
+- **aci_access_port_to_interface_policy_leaf_profile** (infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
   ~[#34398](https://github.com/ansible/ansible/pull/34398)~
 - **aci_domain** (*:DomP) -- @dagwieers
   ~[#34011](https://github.com/ansible/ansible/pull/34011)~
@@ -155,13 +155,13 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   ~[#33219](https://github.com/ansible/ansible/pull/33219)~
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
   ~[#33758](https://github.com/ansible/ansible/pull/33758)~
-- **aci_vlan_pool** - Add VLAN pools (fv:nsVlanInstP) -- @dagwieers
+- **aci_vlan_pool** (fv:nsVlanInstP) -- @dagwieers
   ~[#34650](https://github.com/ansible/ansible/pull/34650)~
-- **aci_vlan_pool_encap_block** - Add VLAN pool encap blocks (fv:nsEncapBlk) -- @dagwieers
+- **aci_vlan_pool_encap_block** (fv:nsEncapBlk) -- @dagwieers
   ~[#34653](https://github.com/ansible/ansible/pull/34653)~
 - **aci_interface_policy_leaf_policy_group** (infra:AccBndlGrp, infra:AccPortGrp)  -- @brunocalogero
   ~[#34968](https://github.com/ansible/ansible/pull/34968)~
-- **aci_interface_policy_leaf_profile** - Add interface policy profile (infra:AccPortP) -- @brunocalogero
+- **aci_interface_policy_leaf_profile** (infra:AccPortP) -- @brunocalogero
   ~[#34364](https://github.com/ansible/ansible/pull/34364)~
 - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
   ~[#34098](https://github.com/ansible/ansible/pull/34098)~
@@ -181,10 +181,9 @@ However if you feel up to it, you can implement your own dedicated ACI modules b
   ~[#35586](https://github.com/ansible/ansible/pull/35586)~
 - aci_firmware_source (firmware:OSource) -- @dagwieers
   ~[#34670](https://github.com/ansible/ansible/pull/34670)~
-- **aci_static_binding_to_epg** (fv:RsPathAtt) - Create static paths -- @brunocalogero
+- **aci_static_binding_to_epg** (fv:RsPathAtt) -- @brunocalogero
   ~[#35581](https://github.com/ansible/ansible/pull/35581)~
-- **aci_switch_policy_vpc_protection_group** - Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp) --
- @brunocalogero 
+- **aci_switch_policy_vpc_protection_group** (fabric:ExplicitGEp|fabric:NodePEp) -- @brunocalogero 
   ~[#35769](https://github.com/ansible/ansible/pull/35769)~
 
 ### Needs review / changes
