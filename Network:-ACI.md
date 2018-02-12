@@ -147,7 +147,7 @@ Functionality missing from the existing modules can be implemented using the ide
   ~[#34398](https://github.com/ansible/ansible/pull/34398)~
 - **aci_domain** (*:DomP) -- @dagwieers
   ~[#34011](https://github.com/ansible/ansible/pull/34011)~
-  [#36051](https://github.com/ansible/ansible/pull/36051)
+  ~[#36051](https://github.com/ansible/ansible/pull/36051)~
 - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
   ~[#33219](https://github.com/ansible/ansible/pull/33219)~
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
