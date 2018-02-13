@@ -36,6 +36,7 @@ Functionality missing from the existing modules can be implemented using the ide
   [#35304](https://github.com/ansible/ansible/issues/35304)
   [#35617](https://github.com/ansible/ansible/pull/35617)
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
+  [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
     [proposals#97](https://github.com/ansible/proposals/issues/97)
   - Centralize connection information (credentials, proxy, settings) ?
