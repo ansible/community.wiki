@@ -58,7 +58,9 @@ Functionality missing from the existing modules can be implemented using the ide
 - Fix references in documentation to non-existing modules
   [aci-ansible#178](https://github.com/datacenter/aci-ansible#178)
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
-  [aci-ansible#65](https://github.com/datacenter/aci-ansible#65)
+  [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
+- Clean up aci-ansible repository -- @dagwieers
+  [aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)
 - Integrate ACI Simulator into Shippable -- @devarshishah3
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
