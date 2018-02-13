@@ -21,20 +21,20 @@ Functionality missing from the existing modules can be implemented using the ide
 
 ## Action plan
 - ~**Signature-based authentication** -- @dagwieers~
-  [#34451](https://github.com/ansible/ansible/pull/34451)
+  ~[#34451](https://github.com/ansible/ansible/pull/34451)~
 - ~**Modules to manage users and certificates**~ -- @dagwieers
-  [#34602](https://github.com/ansible/ansible/pull/34602)
-  [#35543](https://github.com/ansible/ansible/pull/35543)
+  ~[#34602](https://github.com/ansible/ansible/pull/34602)~
+  ~[#35543](https://github.com/ansible/ansible/pull/35543)~
 - ~**Create ACI Detailed Guide in upstream documentation**~ -- @jmcgill298 @dagwieers
-  [#35364](https://github.com/ansible/ansible/pull/35364)
-  - [Wiki: User Docs](http://docs.ansible.com/ansible/devel/guide_aci.html)
+  ~[#35364](https://github.com/ansible/ansible/pull/35364)~
+  - ~[Ansible ACI docs](http://docs.ansible.com/ansible/devel/guide_aci.html)~
   - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
 - **Add proper examples and integration tests for all ACI modules** -- @schunduri
   [#34173](https://github.com/ansible/ansible/issues/34173)
 - ~**Decide on RETURN values and document them**~ -- @dagwieers
   ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
-  [#35304](https://github.com/ansible/ansible/issues/35304)
-  [#35617](https://github.com/ansible/ansible/pull/35617)
+  ~[#35304](https://github.com/ansible/ansible/issues/35304)~
+  ~[#35617](https://github.com/ansible/ansible/pull/35617)~
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
@@ -42,14 +42,14 @@ Functionality missing from the existing modules can be implemented using the ide
   - Centralize connection information (credentials, proxy, settings) ?
   - Handle HTTP errors more gracefully -- @dagwieers
   - ~Add support for ports other than 80 and 443~
-    [#35168](https://github.com/ansible/ansible/pull/35168)
+    ~[#35168](https://github.com/ansible/ansible/pull/35168)~
   - ~Deprecate *user* and *hostname* parameters ?~
-    [#35161](https://github.com/ansible/ansible/pull/35161)
-    [#35207](https://github.com/ansible/ansible/pull/35207)
+    ~[#35161](https://github.com/ansible/ansible/pull/35161)~
+    ~[#35207](https://github.com/ansible/ansible/pull/35207)~
 - ~Rename the aci_intf_* modules into aci_interface_* instead~ -- @dagwieers
-  [#35170](https://github.com/ansible/ansible/pull/35170)
+  ~[#35170](https://github.com/ansible/ansible/pull/35170)~
 - ~Implement ACI boolean handling for non-standard values~ -- @dagwieers
-  [#35610](https://github.com/ansible/ansible/pull/35610)
+  ~[#35610](https://github.com/ansible/ansible/pull/35610)~
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Discuss on how we want to provide facts to users
   - Integrate standard facts into `gather_facts`
