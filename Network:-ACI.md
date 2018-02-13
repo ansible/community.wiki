@@ -27,7 +27,7 @@ Functionality missing from the existing modules can be implemented using the ide
   [#35543](https://github.com/ansible/ansible/pull/35543)
 - ~**Create ACI Detailed Guide in upstream documentation**~ -- @jmcgill298 @dagwieers
   [#35364](https://github.com/ansible/ansible/pull/35364)
-  - [Wiki: User Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation)
+  - [Wiki: User Docs](http://docs.ansible.com/ansible/devel/guide_aci.html)
   - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
 - **Add proper examples and integration tests for all ACI modules** -- @schunduri
   [#34173](https://github.com/ansible/ansible/issues/34173)
