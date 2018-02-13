@@ -40,6 +40,7 @@ Functionality missing from the existing modules can be implemented using the ide
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
     [proposals#97](https://github.com/ansible/proposals/issues/97)
   - Centralize connection information (credentials, proxy, settings) ?
+  - Handle HTTP errors more gracefully -- @dagwieers
   - ~Add support for ports other than 80 and 443~
     [#35168](https://github.com/ansible/ansible/pull/35168)
   - ~Deprecate *user* and *hostname* parameters ?~
@@ -50,7 +51,6 @@ Functionality missing from the existing modules can be implemented using the ide
 - ~Implement ACI boolean handling for non-standard values~ -- @dagwieers
   [#35610](https://github.com/ansible/ansible/pull/35610)
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
-- Handle HTTP errors more gracefully -- @dagwieers
 - Discuss on how we want to provide facts to users
   - Integrate standard facts into `gather_facts`
   - Add specialized facts module(s) (related to ACI, APIC, etc.)
