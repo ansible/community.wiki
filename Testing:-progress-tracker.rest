@@ -2,6 +2,12 @@
 Testing Actions
 ***************
 
+This page aims to improve Ansible by:
+
+-  Fix existing issues identified by existing tests (listed in skip/ignore files)
+-  Add more test
+-  Improve test Stability
+
 .. contents:: Topics
 
 |GitHub test issues| |GitHub test PRs|
