@@ -6,7 +6,7 @@ https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html
 
 Developing ACI modules
 ----------------------
-- `Adding Additional ACI Modules <https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules>`_
+- `Adding Additional ACI Modules <https://github.com/ansible/community/wiki/Network:-ACI-Adding-Additional-Modules>`_
 - `APIC Management Information Model reference <https://developer.cisco.com/media/mim-ref/>`_
 
 Testing ACI library functions
