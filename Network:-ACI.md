@@ -17,7 +17,7 @@ Functionality missing from the existing modules can be implemented using the ide
 
 ## Additional information
 - [Ansible docs: Getting started with Cisco ACI](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)
-- [Developing ACI modules](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
+- [Developing ACI modules](https://github.com/ansible/community/wiki/Network:-ACI-Adding-Additional-Modules)
 
 ## Action plan
 - ~**Signature-based authentication** -- @dagwieers~
@@ -28,7 +28,7 @@ Functionality missing from the existing modules can be implemented using the ide
 - ~**Create ACI Detailed Guide in upstream documentation**~ -- @jmcgill298 @dagwieers
   ~[#35364](https://github.com/ansible/ansible/pull/35364)~
   - ~[Ansible ACI docs](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)~
-  - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Adding-Additional-ACI-Modules)
+  - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Adding-Additional-Modules)
 - **Add proper examples and integration tests for all ACI modules** -- @schunduri
   [#34173](https://github.com/ansible/ansible/issues/34173)
 - ~**Decide on RETURN values and document them**~ -- @dagwieers
