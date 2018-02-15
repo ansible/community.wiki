@@ -4,7 +4,7 @@ Testing Actions
 
 .. contents:: Topics
 
-|Github test issues| |Github test PRs|
+|GitHub test issues| |GitHub test PRs|
 
 *This document lists the progress of various ongoing cleanup actions*
 
@@ -42,7 +42,7 @@ How to fix
 
 FIXME
 
-Sanity; pylint
+Sanity: pylint
 --------------
 
 List: ``test/sanity/pylint/ignore.txt``
@@ -117,28 +117,83 @@ Increasing test coverage
 List of important modules that don't have integration tests
 -----------------------------------------------------------
 
-Generated using:
-``sqlite> select m.namespace || '/' || m.module from modules m join module_coverage mc on m.module = mc.module where m.supported_by == 'core' and m.namespace != 'windows' and mc.coverage == 0 and mc.lines > 4 order by m.module;``
+Generated using::
 
--  utilities/logic/async\_status
--  packaging/os/rhn\_channel -
-   `#26841 <https://github.com/ansible/ansible/pull/26841>`__ add unit
-   tests (merged)
--  packaging/os/rhn\_register -
-   `#26878 <https://github.com/ansible/ansible/pull/26878>`__ adds unit
-   tests (merged)
--  system/iptables -
-   `#30762 <https://github.com/ansible/ansible/pull/30762>`__ adds unit
-   tests (merged)
--  network/eos/eos\_facts - With Networking Team
--  network/eos/eos\_vlan - With Networking Team
--  network/eos/eos\_vrf - With Networking Team
--  network/ios/ios\_facts - With Networking Team
--  network/junos/junos\_interface - With Networking Team
--  network/junos/junos\_system - With Networking Team
--  network/junos/junos\_user - With Networking Team
--  network/junos/junos\_vlan - With Networking Team
--  network/nxos/nxos\_user - With Networking Team
+   ./hacking/report.py populate
+   ./hacking/report.py query
+   # Core modules excluding Windows with under 40% coverage
+   select m.namespace || '/' || m.module, c.coverage from modules m left join coverage c on m.path = c.path where m.supported_by == 'core' and m.namespace != 'windows' and ifnull(c.coverage, 0) <= 40 order by m.namespace, m.module;
+
+
+- utilities.logic/async_status
+- cloud.amazon/aws_s3
+- cloud.amazon/cloudformation
+- cloud.amazon/ec2
+- cloud.amazon/ec2_facts
+- cloud.amazon/ec2_group
+- cloud.amazon/ec2_metadata_facts
+- cloud.amazon/ec2_snapshot
+- cloud.amazon/ec2_vol
+- cloud.amazon/ec2_vpc_net
+- cloud.amazon/ec2_vpc_net_facts
+- cloud.amazon/ec2_vpc_subnet
+- cloud.amazon/ec2_vpc_subnet_facts
+- cloud.amazon/s3
+- cloud.amazon/s3_bucket
+- system/service
+- system/user
+
+To list all modules with coverage under ``20%`` use::
+
+   select m.namespace || '/' || m.module, c.coverage from modules m left join coverage c on m.path = c.path where m.namespace != 'windows' and ifnull(c.coverage, 0) <= 20 order by m.namespace, m.module;
+
+Some simple modules that have low/no coverage that do not require external services to test:
+
+If you wish to work on one of these please add your name next to it (or ask in ``#ansible-devel`` if you don't have permission) this will avoid overlap
+
+* files/replace|14.94253
+* files/xml|15.27778
+* packaging.language/bower|15.84158
+* packaging.language/bundler|14.28571
+* packaging.language/composer|20.0
+* packaging.language/cpanm|17.1875
+* packaging.language/easy_install|15.66265
+* packaging.language/maven_artifact|16.41221
+* packaging.language/pear|14.56311
+* packaging.os/apk|17.68707
+* packaging.os/homebrew_cask|18.26923
+* packaging.os/homebrew_tap|13.59223
+* packaging.os/macports|15.38462
+* packaging.os/openbsd_pkg|7.36842
+* packaging.os/opkg|19.35484
+* packaging.os/pacman|8.5
+* packaging.os/pkg5_publisher|15.18987
+* packaging.os/pkgin|14.28571
+* packaging.os/pkgutil|10.7438
+* packaging.os/portage|13.28671
+* packaging.os/portinstall|15.78947
+* packaging.os/pulp_repo|10.50584
+* packaging.os/redhat_subscription|17.01389
+* packaging.os/rhsm_repository|13.76147
+* packaging.os/slackpkg|17.14286
+* packaging.os/sorcery|9.09091
+* packaging.os/svr4pkg|14.73684
+* packaging.os/swdepot|14.44444
+* packaging.os/swupd|16.55172
+* packaging.os/xbps|14.03509
+* source_control/git_config
+* system/cron|12.75362
+* web_infrastructure/htpasswd
+
+Existing test PRs in flight
+---------------------------
+
+Look though `existing PRs <https://github.com/ansible/ansible/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Atest+-label%3Anew_module+-label%3Afeature_pull_request++-label%3Aneeds_revision>`_
+
+Excluding new modules
+
+List of things that need unit tests (e.g libraries under ``module_utils``)
+--------------------------------------------------------------------------
 
 Improve test stability
 ======================
@@ -157,8 +212,32 @@ Pythons' SimpleHTTPServer timeout
 
 It appears that this is occasionally timing out.
 
-Tests that use external dependencies, and therefore are occasionally unstable
------------------------------------------------------------------------------
+Package test instabilities
+--------------------------
+
+Retrying package installs to work around external instabilities
+
+We are often seeing "unstable" results due to external package repos being unavailable
+Once updated https://github.com/willthames/ansible-lint/pull/324/ could help us identify playbooks that need updating
+
+.. code-block::
+
+
+   - name: "Apt has retry test success"
+     apt:
+       pkg: foo
+     register: apt_retry_workaround
+     until: apt_retry_workaround|success
+     retries: 5
+     delay: 10
+
+
+We have a number of different package modules, though not sure which are the worse offenders
+
+http://docs.ansible.com/ansible/latest/playbooks_loops.html#do-until-loops
+
+Tests that use unstable external dependencies
+---------------------------------------------
 
 A number of pull data over http(s) (and other protocols) occasionally
 these fail due to unrelated issues. The integration test should setup
@@ -178,22 +257,21 @@ Files pulled from ``ansible-ci-files.s3.amazonaws.com/`` are OK.
 
 -  List of tests here, and what should be used instead
 
-List of things that need unit tests (e.g libraries under module\_utils)
------------------------------------------------------------------------
+List of things that need unit tests (e.g libraries under ``module_utils``)
+--------------------------------------------------------------------------
 
 Tracking and fixing instability issues
 --------------------------------------
 
-dev\_guide/testing
-------------------
+Docs: ``dev_guide/testing``
+---------------------------
 
--  [STRIKEOUT:Main pages done]
--  
+- [STRIKEOUT:Main pages done]
+- Codecover detail
+- Quickstart page
 
-   Codecover detail
-       Quickstart page
-
-.. |Github test issues| image:: https://img.shields.io/github/issues/ansible/ansible/test.svg
+.. |GitHub test issues| image:: https://img.shields.io/github/issues/ansible/ansible/test.svg
    :target: https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:test
-.. |Github test PRs| image:: https://img.shields.io/github/issues-pr/ansible/ansible/test.svg
+.. |GitHub test PRs| image:: https://img.shields.io/github/issues-pr/ansible/ansible/test.svg
    :target: https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:test
+
