@@ -212,25 +212,25 @@ Functionality missing from the existing modules can be implemented using the ide
 
 ## DONE
 - **v2.4 release**
-  - Create ACI module_utils library *(@dagwieers)*
+  - Create ACI module_utils library -- @dagwieers
     [#27070](https://github.com/ansible/ansible/pull/27070)
-    - Make ACI modules idempotent *(@dagwieers)*
-    - Make ACI modules declarative *(@dagwieers)*
-    - Add diff-mode support *(@dagwieers)*
-  - Improve ACI module_utils unit tests *(@dagwieers)*
-  - Add `use_proxy` and proxy support to ACI modules *(@dagwieers)*
+    - Make ACI modules idempotent -- @dagwieers
+    - Make ACI modules declarative -- @dagwieers
+    - Add diff-mode support -- @dagwieers
+  - Improve ACI module_utils unit tests -- @dagwieers
+  - Add `use_proxy` and proxy support to ACI modules -- @dagwieers
     [#27735](https://github.com/ansible/ansible/pull/27735)
   - Look into certificate-handling
-    - Parameters for authentication using certificates -- *(@dagwieers)*
+    - Parameters for authentication using certificates -- @dagwieers
       [#27738](https://github.com/ansible/ansible/pull/27738)
-  - Check-mode support and improved idempotency -- *(@jmcgill298)*
-  - Add Travis python syntax checking, analysis and PEP8 checks -- *(@dagwieers)*
-  - Dynamically construct payload (to avoid null-values) -- *(@jmcgill298)*
-  - Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(@dagwieers)*
-  - Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created *(jmcgill298)*
+  - Check-mode support and improved idempotency -- @jmcgill298
+  - Add Travis python syntax checking, analysis and PEP8 checks -- @dagwieers
+  - Dynamically construct payload (to avoid null-values) -- @jmcgill298
+  - Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- @dagwieers
+  - Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created -- jmcgill298
   - Fix proper short_description and description
-  - Set defaults as it was designed in the documentation -- *(@jmcgill298)*
-  - Test integer values are within range -- *(@jmcgill298)*
+  - Set defaults as it was designed in the documentation -- @jmcgill298
+  - Test integer values are within range -- @jmcgill298
   - New ACI modules:
     - **aci_ap** -- @schunduri
       ~[#27984](https://github.com/ansible/ansible/pull/27984)~
