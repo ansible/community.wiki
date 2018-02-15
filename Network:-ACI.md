@@ -21,7 +21,8 @@ Functionality missing from the existing modules can be implemented using the ide
 
 ## Action plan
 - **v2.5 release**
-  - ~**Signature-based authentication** -- @dagwieers~
+  - ~Move development upstream~ -- @dagwieers
+  - ~**Signature-based authentication**~ -- @dagwieers
     ~[#34451](https://github.com/ansible/ansible/pull/34451)~
   - ~**Modules to manage users and certificates**~ -- @dagwieers
     ~[#34602](https://github.com/ansible/ansible/pull/34602)~
@@ -323,27 +324,27 @@ Functionality missing from the existing modules can be implemented using the ide
 - ~Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)~
 
 ## DONE
-- Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
-  [#26029](https://github.com/ansible/ansible/pull/26029)
-- Create ACI module_utils library *(@dagwieers)*
-  [#27070](https://github.com/ansible/ansible/pull/27070)
-  - Make ACI modules idempotent *(@dagwieers)*
-  - Make ACI modules declarative *(@dagwieers)*
-  - Add diff-mode support *(@dagwieers)*
-- Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
-  [#26836](https://github.com/ansible/ansible/pull/26836)
-- Improve ACI module_utils unit tests *(@dagwieers)*
-- Add `use_proxy` and proxy support to ACI modules *(@dagwieers)*
-  [#27735](https://github.com/ansible/ansible/pull/27735)
-- Look into certificate-handling
-  - Parameters for authentication using certificates -- *(@dagwieers)*
-    [#27738](https://github.com/ansible/ansible/pull/27738)
-- Check-mode support and improved idempotency -- *(@jmcgill298)*
-- Add Travis python syntax checking, analysis and PEP8 checks -- *(@dagwieers)*
-- Dynamically construct payload (to avoid null-values) -- *(@jmcgill298)*
-- Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(@dagwieers)*
-- Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created *(jmcgill298)*
-- Fix proper short_description and description
-- Set defaults as it was designed in the documentation -- *(@jmcgill298)*
-- Test integer values are within range -- *(@jmcgill298)*
-- Move development upstream -- *(@dagwieers)*
+- **v2.4 release**
+  - Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
+    [#26029](https://github.com/ansible/ansible/pull/26029)
+  - Create ACI module_utils library *(@dagwieers)*
+    [#27070](https://github.com/ansible/ansible/pull/27070)
+    - Make ACI modules idempotent *(@dagwieers)*
+    - Make ACI modules declarative *(@dagwieers)*
+    - Add diff-mode support *(@dagwieers)*
+  - Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
+    [#26836](https://github.com/ansible/ansible/pull/26836)
+  - Improve ACI module_utils unit tests *(@dagwieers)*
+  - Add `use_proxy` and proxy support to ACI modules *(@dagwieers)*
+    [#27735](https://github.com/ansible/ansible/pull/27735)
+  - Look into certificate-handling
+    - Parameters for authentication using certificates -- *(@dagwieers)*
+      [#27738](https://github.com/ansible/ansible/pull/27738)
+  - Check-mode support and improved idempotency -- *(@jmcgill298)*
+  - Add Travis python syntax checking, analysis and PEP8 checks -- *(@dagwieers)*
+  - Dynamically construct payload (to avoid null-values) -- *(@jmcgill298)*
+  - Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- *(@dagwieers)*
+  - Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created *(jmcgill298)*
+  - Fix proper short_description and description
+  - Set defaults as it was designed in the documentation -- *(@jmcgill298)*
+  - Test integer values are within range -- *(@jmcgill298)*
