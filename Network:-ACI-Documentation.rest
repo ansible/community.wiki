@@ -2,8 +2,7 @@ Cisco ACI Documentation (draft)
 ===============================
 
 You can find the latest documentation at:
-http://docs.ansible.com/ansible/devel/guide_aci.html
-
+https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html
 
 Developing ACI modules
 ----------------------
