@@ -205,51 +205,18 @@ Functionality missing from the existing modules can be implemented using the ide
 - Reload APIC --> We have a playbook for this (@dagwieers)
 
 ## ACI-Lab scenarios
-### Task023: Register leaves and spines
-- ~Registering leaves and spines (fabric:NodeIdentP)~
-
-### Task031: Load ACI software
-- ~Load software image (firmware:OSource)~
-
 ### Task041: Create NXOS ACI topology scenario 1
 - Create l3out (l3ext:Out)
 
 ### Task073: SCVMM step03
-- ~Configure VLAN pool (fvns:VlanInstP)~
 - Configure a VMM domain
   - (vmm:ProvP)
     - ~Create virtual domain (vmm:DomP)~
       - ~Bind to VLAN pool (infra:RsVlanNs)~
       - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
-- ~Configure switch profile~
-  - ~Create a switch profile (infra:NodeP)~
-  - ~Create a leaf selector (infra:LeafS)~
-  - ~Create a leaf selector nodeblock (infra:NodeBlk)~
-  - ~Bind switch profile with ?? (infra:RsAccPortP)~
-- ~Create an interface policy group and selector~
-  - ~(infra:AccPortP)~
-    - ~(infra:HPortS)~
-      - ~(infra:PortBlk)~
-      - ~(infra:RsAccBaseGrp)~
-    - ~(infra:RsAttEntP)~
-- ~Add Admin SSL certificate~
-  - ~**aci_aaa_user_certificate** (aaa:UserCert)~
 
 ## aci-model role
 - Create OSPFinterface policy profile (ospf:IfPol)
-- ~Create switch policy profile (infra:NodeP)~
-- ~Add leaf selectors to switch policy profile (infra:NodeP|infra:LeafS|infra:NodeBlk)~
-- ~Add interface policy profiles (infra:AccPortP)~
-- ~Link interface selector profiles to switch policy profiles (infra:NodeP|infra:RsAccPortP)~
-- ~Add interface selector to interface policy profiles (infra:AccPortP|infra:HPortS|infra:PortBlk|infra:RsAccBaseGrp)~
-- ~Add interface policy group VPCs (infra:AccBndlGrp|infra:RsL2*|infra:RsHIfPol|...)~
-- ~**aci_vlan_pool**: Add Encap pools (fvns:VlanInstP)~
-- ~**aci_vlan_pool_encap_block**: Add encap blocks to VLAN pools (fvns:VlanInstP|fvns:EncapBlk)~
-- ~**aci_domain**: Add physical/routed domain (infra:DomP)~
-- ~**aci_aep_to_domain**: Link AEPs to domain (infra:RsDomP)~
-- ~**aci_domain_to_vlan_pool**: Link domain to VLAN pool (*:DomP|infra:RsVlanNs)~
-- ~**aci_static_binding_to_epg**: Create static paths (fv:RsPathAtt)~
-- ~Create VPC protection group (fabric:ExplicitGEp|fabric:NodePEp)~
 
 ## DONE
 - **v2.4 release**
