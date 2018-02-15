@@ -132,7 +132,6 @@ Functionality missing from the existing modules can be implemented using the ide
 ### Needed
 - aci_aaa_user_domain (aaa:UserDomain) -- @dagwieers
 - aci_aaa_user_role (aaa:UserRole) -- @dagwieers
-- ~**aci_aep_to_policy_group** (infra:RsAttEntP)~ --> Already part of **aci_interface_policy_leaf_policy_group**
 - aci_bd_dhcp_association
 - aci_fabric_inventory
 - aci_l3out
@@ -143,17 +142,9 @@ Functionality missing from the existing modules can be implemented using the ide
 ## Proposal
 
 ### __Configuration - access policies__
-- ~Switch Profiles (COMMON) (__aci_switch_leaf_profile__)~
-- ~Interface Policy Groups (COMMON)~
-- ~Interface Profiles (VERY COMMON, creating Leaf Interface Profiles)~
 - Creating FEX profiles (NOT VERY COMMON)
-- ~Interface Selectors (VERY COMMON, related to interface profile)~
-- ~Domains - Physical / External Bridged / External Routed (VERY COMMON, creating + Adding physical domain - association / VMM domain association (under application EPGs)) (__aci_domain__)~
-- ~Vlan Pools (COMMON, adding new vlan to existing vlan pool) (__aci_domain_to_encap_pool__)~
 
 ### __Configuration - EPGs__
-- ~Static Bindings to EPGs ((path: tenant/application-profile/application_epgs/static-ports) (Deploy Static EPG on PC, VPC or interface), VERY COMMON)~
-- ~Removing Static Bindings to EPGs (COMMON)~
 - Creating EPG Subnets(adding subnets to EPG on top, NOT COMMON)
 
 ### __Configuration - Networking__
