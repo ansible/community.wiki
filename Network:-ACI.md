@@ -210,15 +210,11 @@ Functionality missing from the existing modules can be implemented using the ide
 
 ## DONE
 - **v2.4 release**
-  - Upstream **aci_rest** to ship with Ansible v2.4 *(@dagwieers)*
-    [#26029](https://github.com/ansible/ansible/pull/26029)
   - Create ACI module_utils library *(@dagwieers)*
     [#27070](https://github.com/ansible/ansible/pull/27070)
     - Make ACI modules idempotent *(@dagwieers)*
     - Make ACI modules declarative *(@dagwieers)*
     - Add diff-mode support *(@dagwieers)*
-  - Upstream **aci_tenant** to ship with Ansible v2.4 *(schunduri)*
-    [#26836](https://github.com/ansible/ansible/pull/26836)
   - Improve ACI module_utils unit tests *(@dagwieers)*
   - Add `use_proxy` and proxy support to ACI modules *(@dagwieers)*
     [#27735](https://github.com/ansible/ansible/pull/27735)
@@ -262,6 +258,7 @@ Functionality missing from the existing modules can be implemented using the ide
     - aci_filter_entry -- @jmcgill298
       ~[#28200](https://github.com/ansible/ansible/pull/28200)~
     - **aci_rest** -- @dagwieers
+      ~[#26029](https://github.com/ansible/ansible/pull/26029)~
     - **aci_tenant** -- @jmcgill298
       ~[#26836](https://github.com/ansible/ansible/pull/26836)~
       ~[#28090](https://github.com/ansible/ansible/pull/28090)~
