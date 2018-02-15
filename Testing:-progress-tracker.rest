@@ -38,6 +38,8 @@ Remove entry from file, run:
 Review issue against `documenting
 modules <http://docs.ansible.com/ansible/devel/dev_guide/developing_modules_documenting.html>`__
 
+FIXME: Do we want to break this down a bit by error code?
+
 Sanity: Window's pslint
 -----------------------
 
