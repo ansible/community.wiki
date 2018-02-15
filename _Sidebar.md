@@ -19,9 +19,9 @@
     [[2.5|Network:Core roadmap 2.5]]
   <br>
   ACI:
-    [[ACI|Network: ACI Adding Additional Modules]]
-    [[ACI|Network: ACI Documentation]]
-    [[ACI|Network: Plan]]
+    [[Devel|Network: ACI Adding Additional Modules]]
+    [[Docs|Network: ACI Documentation]]
+    [[Plan|Network: ACI]]
   <br>
   More:
     [[AVI|Network: AVI]],
