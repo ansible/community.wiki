@@ -46,52 +46,51 @@ Functionality missing from the existing modules can be implemented using the ide
   - Clean up aci-ansible repository -- @dagwieers
     [aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)
   - New ACI modules:
-    - **aci_aaa_user** (aaa:User) -- @dagwieers
+    - **aci_aaa_user** -- @dagwieers
       ~[#35543](https://github.com/ansible/ansible/pull/35543)~
-    - **aci_aaa_user_certificate** (aaa:UserCert) -- @dagwieers
+    - **aci_aaa_user_certificate** -- @dagwieers
       ~[#34602](https://github.com/ansible/ansible/pull/34602)~
-    - **aci_access_port_to_interface_policy_leaf_profile** 
-(infra:AccPortP|infra:HPortS|infra:RsAccBaseGrp|infra:PortBlk) -- @brunocalogero
+    - **aci_access_port_to_interface_policy_leaf_profile** -- @brunocalogero
       ~[#34398](https://github.com/ansible/ansible/pull/34398)~
     - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
       ~[#33942](https://github.com/ansible/ansible/pull/33942)~
       [#36071](https://github.com/ansible/ansible/pull/36071)
-    - **aci_domain** (*:DomP) -- @dagwieers
+    - **aci_domain** -- @dagwieers
       ~[#34011](https://github.com/ansible/ansible/pull/34011)~
       ~[#36051](https://github.com/ansible/ansible/pull/36051)~
-    - **aci_domain_to_vlan_pool** (infra:RsVlanNs) -- @dagwieers
+    - **aci_domain_to_vlan_pool** -- @dagwieers
       ~[#34402](https://github.com/ansible/ansible/pull/34402)~
       [#36079](https://github.com/ansible/ansible/pull/36079)
-    - **aci_encap_pool** (fvns:VlanInstP) -- @jmcgill289
+    - **aci_encap_pool** -- @jmcgill289
       ~[#33219](https://github.com/ansible/ansible/pull/33219)~
-    - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
+    - **aci_encap_pool_range** -- @jmcgill298
       ~[#33758](https://github.com/ansible/ansible/pull/33758)~
-    - aci_firmware_source (firmware:OSource) -- @dagwieers
+    - aci_firmware_source -- @dagwieers
       ~[#34670](https://github.com/ansible/ansible/pull/34670)~
       [#36246](https://github.com/ansible/ansible/pull/36246)
-    - **aci_interface_policy_leaf_policy_group** (infra:AccBndlGrp|infra:AccPortGrp)  -- @brunocalogero
+    - **aci_interface_policy_leaf_policy_group** -- @brunocalogero
       ~[#34968](https://github.com/ansible/ansible/pull/34968)~
-    - **aci_interface_policy_leaf_profile** (infra:AccPortP) -- @brunocalogero
+    - **aci_interface_policy_leaf_profile** -- @brunocalogero
       ~[#34364](https://github.com/ansible/ansible/pull/34364)~
-    - **aci_interface_selector_to_switch_policy_leaf_profile** (infra:NodeP|infra:RsAccPortP) -- @brunocalogero
+    - **aci_interface_selector_to_switch_policy_leaf_profile** -- @brunocalogero
       ~[#34098](https://github.com/ansible/ansible/pull/34098)~
-    - **aci_switch_leaf_policy_profile** (infra:NodeP) -- @brunocalogero
+    - **aci_switch_leaf_policy_profile** -- @brunocalogero
       ~[#33955](https://github.com/ansible/ansible/pull/33955)~
-    - **aci_switch_leaf_selector** (infra:LeafS|infra:NodeBlk|infra:RsAccNodePGrp) -- @brunocalogero
+    - **aci_switch_leaf_selector** -- @brunocalogero
       ~[#34041](https://github.com/ansible/ansible/pull/34041)~
-    - **aci_vlan_pool** (fv:nsVlanInstP) -- @dagwieers
+    - **aci_vlan_pool** -- @dagwieers
       ~[#34650](https://github.com/ansible/ansible/pull/34650)~
-    - **aci_vlan_pool_encap_block** (fv:nsEncapBlk) -- @dagwieers
+    - **aci_vlan_pool_encap_block** -- @dagwieers
       ~[#34653](https://github.com/ansible/ansible/pull/34653)~
   - New ACI modules (lacking integration tests):
-    - aci_domain_to_encap_pool (infra:RsVlanNs) -- @dagwieers
+    - aci_domain_to_encap_pool -- @dagwieers
       ~[#34123](https://github.com/ansible/ansible/pull/34123)~
       [#36217](https://github.com/ansible/ansible/pull/36217)
-    - **aci_fabric_node** (fabric:NodeIdentP) -- @brunocalogero
+    - **aci_fabric_node** -- @brunocalogero
       ~[#35586](https://github.com/ansible/ansible/pull/35586)~
-    - **aci_static_binding_to_epg** (fv:RsPathAtt) -- @brunocalogero
+    - **aci_static_binding_to_epg** -- @brunocalogero
       ~[#35581](https://github.com/ansible/ansible/pull/35581)~
-    - **aci_switch_policy_vpc_protection_group** (fabric:ExplicitGEp|fabric:NodePEp) -- @brunocalogero 
+    - **aci_switch_policy_vpc_protection_group** -- @brunocalogero 
       ~[#35769](https://github.com/ansible/ansible/pull/35769)~
 - **v2.6 release** *(maintenance release)*
   - **Persistent connection plugin for REST/ACI** -- @dagwieers
@@ -126,8 +125,6 @@ Functionality missing from the existing modules can be implemented using the ide
   - Look into ACI notification handlers
     - **aci_wait_for** -- A generic module for waiting for some event to happen (e.g. fully-fit)
   - What is needed for ACI support in Tower ?
-
-### Added in v2.5
 
 ### Needs review / changes
 - N/A
