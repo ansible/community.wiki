@@ -204,18 +204,17 @@ Functionality missing from the existing modules can be implemented using the ide
 - Reload switch
 - Reload APIC --> We have a playbook for this (@dagwieers)
 
-## ACI-Lab scenarios
-### Task041: Create NXOS ACI topology scenario 1
+### ACI Lab Task041: Create NXOS ACI topology scenario 1
 - Create l3out (l3ext:Out)
 
-### Task073: SCVMM step03
+### ACI Lab Task073: SCVMM step03
 - Configure a VMM domain
   - (vmm:ProvP)
     - ~Create virtual domain (vmm:DomP)~
       - ~Bind to VLAN pool (infra:RsVlanNs)~
       - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
 
-## aci-model role
+### ACI Lab aci-model role
 - Create OSPFinterface policy profile (ospf:IfPol)
 
 ## DONE
