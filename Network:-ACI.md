@@ -171,10 +171,9 @@ Functionality missing from the existing modules can be implemented using the ide
   ~[#33219](https://github.com/ansible/ansible/pull/33219)~
 - **aci_encap_pool_range** (fvns:EncapBlk) -- @jmcgill298
   ~[#33758](https://github.com/ansible/ansible/pull/33758)~
-- **aci_vlan_pool** (fv:nsVlanInstP) -- @dagwieers
-  ~[#34650](https://github.com/ansible/ansible/pull/34650)~
-- **aci_vlan_pool_encap_block** (fv:nsEncapBlk) -- @dagwieers
-  ~[#34653](https://github.com/ansible/ansible/pull/34653)~
+- aci_firmware_source (firmware:OSource) -- @dagwieers
+  ~[#34670](https://github.com/ansible/ansible/pull/34670)~
+  [#36246](https://github.com/ansible/ansible/pull/36246)
 - **aci_interface_policy_leaf_policy_group** (infra:AccBndlGrp|infra:AccPortGrp)  -- @brunocalogero
   ~[#34968](https://github.com/ansible/ansible/pull/34968)~
 - **aci_interface_policy_leaf_profile** (infra:AccPortP) -- @brunocalogero
@@ -185,14 +184,17 @@ Functionality missing from the existing modules can be implemented using the ide
   ~[#33955](https://github.com/ansible/ansible/pull/33955)~
 - **aci_switch_leaf_selector** (infra:LeafS|infra:NodeBlk|infra:RsAccNodePGrp) -- @brunocalogero
   ~[#34041](https://github.com/ansible/ansible/pull/34041)~
+- **aci_vlan_pool** (fv:nsVlanInstP) -- @dagwieers
+  ~[#34650](https://github.com/ansible/ansible/pull/34650)~
+- **aci_vlan_pool_encap_block** (fv:nsEncapBlk) -- @dagwieers
+  ~[#34653](https://github.com/ansible/ansible/pull/34653)~
 
 #### Without integration tests
 - aci_domain_to_encap_pool (infra:RsVlanNs) -- @dagwieers
   ~[#34123](https://github.com/ansible/ansible/pull/34123)~
+  [#36217](https://github.com/ansible/ansible/pull/36217)
 - **aci_fabric_node** (fabric:NodeIdentP) -- @brunocalogero
   ~[#35586](https://github.com/ansible/ansible/pull/35586)~
-- aci_firmware_source (firmware:OSource) -- @dagwieers
-  ~[#34670](https://github.com/ansible/ansible/pull/34670)~
 - **aci_static_binding_to_epg** (fv:RsPathAtt) -- @brunocalogero
   ~[#35581](https://github.com/ansible/ansible/pull/35581)~
 - **aci_switch_policy_vpc_protection_group** (fabric:ExplicitGEp|fabric:NodePEp) -- @brunocalogero 
