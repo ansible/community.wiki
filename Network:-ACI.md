@@ -113,9 +113,11 @@ Functionality missing from the existing modules can be implemented using the ide
       - Can we feed this back into ACI as well ?
 - **v2.7 release**
   - **Provide an implementation for "squashing" (aggregating data)**
+    [proposals#71](https://github.com/ansible/proposals/issues/71)
     - This would speed up runs with thousands of items using a single module task
     - It would make use of the existing looping syntax, and requires core support
   - **Provide an implementation for "pure" state**
+    [proposals#71](https://github.com/ansible/proposals/issues/71)
     - This would make it possible to define all existing entries, rather than adding/removing items
     - Required for real declarative use of Ansible
 - **future**
