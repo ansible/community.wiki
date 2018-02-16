@@ -6,7 +6,7 @@
 - A basic set of 32 ACI modules already ship with Ansible v2.4
 - **A total of 52 ACI modules will ship with Ansible v2.5 !**
 
-Functionality missing from the existing modules can be implemented using the idempotent **[aci_rest](http://docs.ansible.com/ansible/devel/module_docs/aci_rest_module.html)** module. And if you feel up to it, [we made it quite easy to create your own ACI modules](https://github.com/ansible/community/wiki/Network:-ACI-Adding-Additional-Modules). Challenge accepted ?
+Functionality missing from the existing modules can be implemented using the idempotent **[aci_rest](http://docs.ansible.com/ansible/devel/modules/aci_rest_module.html)** module. And if you feel up to it, [we made it quite easy to create your own ACI modules](https://github.com/ansible/community/wiki/Network:-ACI-Adding-Additional-Modules). Challenge accepted ?
 
 ## Community
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
