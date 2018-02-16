@@ -227,20 +227,20 @@ Functionality missing from the existing modules can be implemented using the ide
   - Add Travis python syntax checking, analysis and PEP8 checks -- @dagwieers
   - Dynamically construct payload (to avoid null-values) -- @jmcgill298
   - Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- @dagwieers
-  - Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created -- jmcgill298
+  - Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created -- @jmcgill298
   - Fix proper short_description and description
   - Set defaults as it was designed in the documentation -- @jmcgill298
   - Test integer values are within range -- @jmcgill298
   - New ACI modules:
     - **aci_ap** -- @schunduri
       ~[#27984](https://github.com/ansible/ansible/pull/27984)~
-    - **aci_bd** -- @jmcgill298 (*)
+    - **aci_bd** -- @jmcgill298
       ~[#28196](https://github.com/ansible/ansible/pull/28196)~
-    - aci_bd_subnet -- @jmcgill
+    - aci_bd_subnet -- @jmcgill298
       ~[#28202](https://github.com/ansible/ansible/pull/28202)~
-    - aci_config_rollback -- @jmcgill
+    - aci_config_rollback -- @jmcgill298
       ~[#28784](https://github.com/ansible/ansible/pull/28784)~
-    - aci_config_snapshot -- @jmcgill
+    - aci_config_snapshot -- @jmcgill298
       ~[#28811](https://github.com/ansible/ansible/pull/28811)~
     - **aci_contract** -- @dagwieers
       ~[#28093](https://github.com/ansible/ansible/pull/28093)~
@@ -248,7 +248,7 @@ Functionality missing from the existing modules can be implemented using the ide
       ~[#28620](https://github.com/ansible/ansible/pull/28620)~
     - aci_contract_subject_to_filter -- @jmcgill298
       ~[#28201](https://github.com/ansible/ansible/pull/28201)~
-    - **aci_epg** -- @schunduri (*)
+    - **aci_epg** -- @schunduri
       ~[#28207](https://github.com/ansible/ansible/pull/28207)~
     - aci_epg_to_contract -- @jmcgill298
       ~[#28251](https://github.com/ansible/ansible/pull/28251)~
