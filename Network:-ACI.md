@@ -261,6 +261,9 @@ Functionality missing from the existing modules can be implemented using the ide
       ~[#28200](https://github.com/ansible/ansible/pull/28200)~
     - **aci_rest** -- @dagwieers
       ~[#26029](https://github.com/ansible/ansible/pull/26029)~
+    - aci_taboo_contract -- @dagwieers
+      ~[#28144](https://github.com/ansible/ansible/pull/28144)~
+      ~[#36276](https://github.com/ansible/ansible/pull/36276)~
     - **aci_tenant** -- @jmcgill298
       ~[#26836](https://github.com/ansible/ansible/pull/26836)~
       ~[#28090](https://github.com/ansible/ansible/pull/28090)~
@@ -289,8 +292,6 @@ Functionality missing from the existing modules can be implemented using the ide
       ~[#28142](https://github.com/ansible/ansible/pull/28142)~
     - aci_l3out_route_tag_policy -- @dagwieers
       ~[#28204](https://github.com/ansible/ansible/pull/28204)~
-    - aci_taboo_contract -- @dagwieers
-      ~[#28144](https://github.com/ansible/ansible/pull/28144)~
     - aci_tenant_action_rule_profile -- @dagwieers
       ~[#28139](https://github.com/ansible/ansible/pull/28139)~
     - aci_tenant_ep_retention_policy -- @schunduri
