@@ -8,7 +8,12 @@ Following section discusses about various limitations of VCSIM (VMware vCenter S
 
 * vmware_host - destroy hostsystem fails - [#1039](https://github.com/vmware/govmomi/issues/1039)
 
+* Unable to reboot/shutdown - [#1040](https://github.com/vmware/govmomi/issues/1040)
+
 * vmware_guest - DVPG fails on vcsim - [#979](https://github.com/vmware/govmomi/issues/979)
+
+* vmware_cfg_backup - Config backup fails - [#866](https://github.com/vmware/govmomi/issues/866)
+
 
 ## Resolved issues
 
