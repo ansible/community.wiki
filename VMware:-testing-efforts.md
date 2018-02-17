@@ -6,7 +6,9 @@ Following section discusses about various limitations of VCSIM (VMware vCenter S
 
 ## Unresolved issues
 
+* vmware_host - destroy hostsystem fails - [#1039](https://github.com/vmware/govmomi/issues/1039)
 
+* vmware_guest - DVPG fails on vcsim - [#979](https://github.com/vmware/govmomi/issues/979)
 
 ## Resolved issues
 
