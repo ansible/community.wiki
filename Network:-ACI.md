@@ -31,7 +31,7 @@ Functionality missing from the existing modules can be implemented using the ide
     ~[#35364](https://github.com/ansible/ansible/pull/35364)~
     - ~[Ansible ACI docs](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)~
     - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Adding-Additional-Modules)
-  - **Add proper examples and integration tests for all ACI modules** -- @schunduri
+  - **Add proper examples and integration tests for all ACI modules** -- @dagwieers @brunocalogero
     [#34173](https://github.com/ansible/ansible/issues/34173)
   - ~**Decide on RETURN values and document them**~ -- @dagwieers
     ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
