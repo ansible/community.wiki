@@ -232,6 +232,10 @@ Functionality missing from the existing modules can be implemented using the ide
   - Set defaults as it was designed in the documentation -- @jmcgill298
   - Test integer values are within range -- @jmcgill298
   - New ACI modules:
+    - aci_aep -- @schunduri
+      ~[#27987](https://github.com/ansible/ansible/pull/27987)~
+      ~[#33996](https://github.com/ansible/ansible/pull/33996)~
+      [#36414](https://github.com/ansible/ansible/pull/36414)
     - **aci_ap** -- @schunduri
       ~[#27984](https://github.com/ansible/ansible/pull/27984)~
     - **aci_bd** -- @jmcgill298
@@ -271,9 +275,6 @@ Functionality missing from the existing modules can be implemented using the ide
     - **aci_vrf** -- @jmcgill298
       ~[#28091](https://github.com/ansible/ansible/pull/28091)~
   - New ACI modules (lacking integration tests):
-    - aci_aep -- @schunduri
-      ~[#27987](https://github.com/ansible/ansible/pull/27987)~
-      ~[#33996](https://github.com/ansible/ansible/pull/33996)~
     - aci_bd_to_l3out -- @jmcgill298
       ~[#28199](https://github.com/ansible/ansible/pull/28199)~
     - aci_epg_monitoring_policy -- @dagwieers
