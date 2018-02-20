@@ -1,4 +1,4 @@
-We're working on enabling two new tests for ansible and upping the coverage on a third to 100%.  In order to get there, we have to make many files pass the tests first.  This page tracks the progress towards the tests passing.  We're using it to coordinate effort so that we don't duplicate effort.
+We're working on enabling two new tests for ansible.  In order to get there, we have to make many files pass the tests first.  This page tracks the progress towards the tests passing.  We're using it to coordinate effort so that we don't duplicate effort.
 
 ## The files needing changing
 
@@ -40,12 +40,6 @@ We're also changing the GPL header from the verbose, multiline format to a one0l
 
 The test for this lives in test/sanity/code-smell/boilerplate.sh
 
-### wildcard imports
-
-Wildcard imports like ```from ansible.module_utils.basic import *``` are bad style and cause problems for many static analysis tools.  To take full advantage of pylint, we want to remove wildcard imports from all files.  Due to limitations in our pylint test suite, we have to port all files to not use wildcard imports before we can enable this test.
-
-The test for this lives in test/sanity/code-smell/no-wildcard-import.sh
-
 ### remove get_exception
 
 get_exception is a compatibility function we maintain for compatibility with python-2.4 and python-2.5.  Since we now require python-2.6 and above, we want to get rid of get_exception() usage so that we can deprecate the function.
@@ -64,7 +58,7 @@ Ask abadger1999 for more information on irc.freenode.net (#ansible-devel is a go
 **Some things have changed since the ascii-cast  Read here for updates**
 
 ### 2017-08-03
-* There are now three test scripts, one for each of the cleanups.  Remove ported modules from all three.
+* There are now two test scripts, one for each of the cleanups.  Remove ported modules the scripts.
 
 ### 2017-08-02
 * Addition to the boilerplate changes:  If there's no existing copyright header, add 
