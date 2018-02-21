@@ -1,3 +1,5 @@
+[![Github aci issues](https://img.shields.io/github/issues/ansible/ansible/aci.svg?label=aci+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:aci)
+[![Github aci PRs](https://img.shields.io/github/issues-pr/ansible/ansible/aci.svg?label=aci+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:aci)
 # Community plan
 
 ## Needed modules
