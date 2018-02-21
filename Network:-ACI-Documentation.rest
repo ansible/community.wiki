@@ -252,10 +252,10 @@ To have the module exit, call the ACIModule method ``exit_json()``. This method 
 
 .. code-block:: python
 
-    aci.exit_json()
+        aci.exit_json()
 
-if __name__ == '__main__':
-    main()
+    if __name__ == '__main__':
+        main()
 
 
 Testing ACI library functions
