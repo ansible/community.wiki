@@ -20,7 +20,7 @@ The following imports are standard across modules:
 
 Argument Spec
 .............
-The first line adds the standard connection parameters to the module. After that, the next section will update the `argument_spec` dictionary with module specific parameters. The module specific parameters should include:
+The first line adds the standard connection parameters to the module. After that, the next section will update the ``argument_spec`` dictionary with module specific parameters. The module specific parameters should include:
 
 * the object_id (usually the name)
 * configurable properties of the object
@@ -32,7 +32,7 @@ The first line adds the standard connection parameters to the module. After that
 
   + `absent` to ensure object does not exist
 
-  + `query` to retrieve infromation about objects in the class
+  + `query` to retrieve information about objects in the class
 
 .. code-block:: python
 
@@ -225,7 +225,7 @@ The ``aci.payload()`` method takes two required arguments and 1 optional argumen
 Get the Config Diff and Make the POST Request
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 The ``get_diff()`` method is used to perform the diff, and takes only one required argument, ``aci_class``.
-Example: `aci.get_diff(aci_class='fvBD')``
+Example: ``aci.get_diff(aci_class='fvBD')``
 
 The ``post_config()`` method is used to make the POST request to the APIC if needed. This method doesn't take any arguments and handles check mode.
 Example: ``aci.post_config()``
