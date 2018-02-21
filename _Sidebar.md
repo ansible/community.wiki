@@ -21,6 +21,7 @@
   ACI:
     [[Devel|Network: ACI Adding Additional Modules]],
     [[Docs|Network: ACI Documentation]],
+    [[Ideas|Network: ACI Community plan]],
     [[Plan|Network: ACI]]
   <br>
   More:
