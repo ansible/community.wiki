@@ -1,0 +1,79 @@
+# Community plan
+
+## Needed modules
+- aci_aaa_user_domain (aaa:UserDomain) -- @dagwieers
+- aci_aaa_user_role (aaa:UserRole) -- @dagwieers
+- aci_bd_dhcp_association
+- aci_l3out
+- aci_taboo_contract_subject
+- aci_vmm_controller (vmm:CtrlrP)
+
+
+## Needed functionality
+
+### Configuration - access policies
+- Creating FEX profiles (NOT VERY COMMON)
+
+### Configuration - EPGs
+- Creating EPG Subnets(adding subnets to EPG on top, NOT COMMON)
+
+### Configuration - Networking
+* L3Out creation (not daily -> one time thing, not necessary to be automated, although contracts and networks are more frequent (relatively common), adding and removing would be the piece of L3out would be necessary)
+  - Logical Node Profiles (NOT COMMON)
+  - Logical Interface Profiles (NOT COMMON)
+  - Networks (COMMON)
+  - Contracts (COMMON)
+
+### Configuration - inventory management addresses (COMMON)
+(all these bullets are related when setting new switch up)
+- when putting new switch and setting inband and oob addresses (COMMON)
+- ip address Pools(COMMON)
+- node management addresses (COMMON)
+- managed mode connectivity groups (COMMON)
+- updating of management addresses (VERY COMMON)
+
+### Configuration - protocol policies *(Fabric policies)*
+- Date/Time (NTP) Policy (NOT COMMON, one time fab setup)
+- SNMP Policy (NOT COMMON, one time fab setup)
+- TACACS Policy (NOT COMMON, one time fab setup)
+- BGP route reflectors (NOT COMMON, one time fab setup)
+- Syslog / Monitoring Destinations (NOT COMMON, one time fab setup)
+- DHCP Protocol Policy creation (NOT COMMON, one time)
+- DHCP relay applied to bridge domain (COMMON) (__aci_bd_dhcp_association__)
+- DNS - Global Policies (NOT COMMON, one time fab setup)
+
+### Operational - Queries
+- ~Query APIC Cluster health (COMMON)~ (@dagwieers)
+  [Wiki Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#waiting-for-cluster-to-be-fully-fit)
+- ~Find ip script (VERY COMMON --> used by IDO) -- (@brunocalogero @dagwieers)~
+- Find all endpoints in Fabric or specific switch (COMMON)
+- Contract Checker (identifies all contracts between any two endpoints, source/destination and handles response(if policy allows them to talk or not)) (COMMON)
+- Checking if VLAN is in use (COMMON)
+- Query operations - DNQuery, ClassQuery (VERY COMMON)
+- Visore type queries/filters (VERY COMMON)
+- Endpoint lookups on leafs (COMMON)
+- Identification of stale tunnels (COMMON)
+- Interface CRC checks per switch(es) (COMMON)
+
+### Actions on Fabric
+(Avoided in prod., mainly used in LAB)
+- Decommission APIC
+- Decommission Switch
+- Recommission Switch (pre-provision switch)
+- Disable port(s)
+- Enable port(s)
+- Reload switch
+- Reload APIC --> We have a playbook for this (@dagwieers)
+
+### ACI Lab Task041: Create NXOS ACI topology scenario 1
+- Create l3out (l3ext:Out)
+
+### ACI Lab Task073: SCVMM step03
+- Configure a VMM domain
+  - (vmm:ProvP)
+    - ~Create virtual domain (vmm:DomP)~
+      - ~Bind to VLAN pool (infra:RsVlanNs)~
+      - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
+
+### ACI Lab aci-model role
+- Create OSPFinterface policy profile (ospf:IfPol)
