@@ -251,6 +251,7 @@ Module Exit
 To have the module exit, call the ACIModule method ``exit_json()``. This method automatically takes care of returning the common return values for you.
 
 .. code-block:: python
+
     aci.exit_json()
 
 if __name__ == '__main__':
