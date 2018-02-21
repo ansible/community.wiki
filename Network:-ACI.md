@@ -78,18 +78,16 @@
       ~[#33955](https://github.com/ansible/ansible/pull/33955)~
     - **aci_switch_leaf_selector** -- @brunocalogero
       ~[#34041](https://github.com/ansible/ansible/pull/34041)~
+    - **aci_switch_policy_vpc_protection_group** -- @brunocalogero 
+      ~[#35769](https://github.com/ansible/ansible/pull/35769)~
+      ~[#36448](https://github.com/ansible/ansible/pull/36448)~
     - **aci_vlan_pool** -- @dagwieers
       ~[#34650](https://github.com/ansible/ansible/pull/34650)~
     - **aci_vlan_pool_encap_block** -- @dagwieers
       ~[#34653](https://github.com/ansible/ansible/pull/34653)~
   - New ACI modules (lacking integration tests):
-    - aci_domain_to_encap_pool -- @dagwieers
-      ~[#34123](https://github.com/ansible/ansible/pull/34123)~
-      [#36217](https://github.com/ansible/ansible/pull/36217)
     - **aci_static_binding_to_epg** -- @brunocalogero
       ~[#35581](https://github.com/ansible/ansible/pull/35581)~
-    - **aci_switch_policy_vpc_protection_group** -- @brunocalogero 
-      ~[#35769](https://github.com/ansible/ansible/pull/35769)~
 - **v2.6 release** *(maintenance release)*
   - **Persistent connection plugin for REST/ACI** -- @dagwieers
     [#36100](https://github.com/ansible/ansible/pull/36100)
@@ -109,6 +107,10 @@
     - Add specialized facts module(s) (related to ACI, APIC, etc.)
       - Can we structure facts so it matches ACI object model ?
       - Can we feed this back into ACI as well ?
+  - New ACI modules:
+    - aci_domain_to_encap_pool -- @dagwieers
+      ~[#34123](https://github.com/ansible/ansible/pull/34123)~
+      [#36217](https://github.com/ansible/ansible/pull/36217)
 - **v2.7 release**
   - **Provide an implementation for "squashing" (aggregating data)**
     [proposals#71](https://github.com/ansible/proposals/issues/71)
