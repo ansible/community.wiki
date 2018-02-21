@@ -39,8 +39,8 @@
     ~[#35610](https://github.com/ansible/ansible/pull/35610)~
   - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
     [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
-  - Clean up aci-ansible repository -- @dagwieers
-    [aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)
+  - ~Clean up aci-ansible repository~ -- @dagwieers
+    ~[aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)~
   - New ACI modules:
     - **aci_aaa_user** -- @dagwieers
       ~[#35543](https://github.com/ansible/ansible/pull/35543)~
