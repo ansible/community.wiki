@@ -13,8 +13,10 @@ Imports
 The following imports are standard across modules:
 
 .. code-block:: python
+
     from ansible.module_utils.aci import ACIModule, aci_argument_spec
     from ansible.module_utils.basic import AnsibleModule
+
 
 Argument Spec
 .............
@@ -30,6 +32,7 @@ The first line adds the standard connection parameters to the module. After that
   - `query` to retrieve infromation about objects in the class
 
 .. code-block:: python
+
     def main():
         argument_spec = aci_argument_spec()
         argument_spec.update(
@@ -51,6 +54,7 @@ AnsibleModule
 The following section creates an AnsibleModule instance. The module should support check_mode, so we pass the ``argument_spec`` and  ``supports_check_mode`` arguments. Since these modules support querying the APIC for all objects of the module's class, the object/parent IDs should only be required if `state` is present or absent.
 
 .. code-block:: python
+
     module = AnsibleModule(
         argument_spec=argument_spec,
         supports_check_mode=True,
@@ -65,6 +69,7 @@ Variable Definition
 Once the AnsibleModule object has been initiated, the necessary parameter values should be extracted from ``params`` and any data validation should be done. Usually the only params that need to be extracted are those related to the ACI object configuration and it's child configuration. If you have integer objects that you would like to validate, then the validation should be done here, and the ``ACIModule.payload()`` method will handle the str conversion.
 
 .. code-block:: python
+
     object_id = object_id
     object_prop1 = module.params['object_prop1']
     object_prop2 = module.params['object_prop2']
@@ -81,6 +86,7 @@ ACIModule
 The ACIModule class handles most of the logic for the ACI modules. The ACIModule extends functionality to the AnsibleModule object, so the module instance must be passed into the class instantiation.
 
 .. code-block:: python
+
     aci = ACIModule(module)
 
 The ACIModule has six main methods that are used by the modules:
@@ -114,6 +120,7 @@ The ``construct_url()`` method takes 2 required arguments:
   - Example:
 
 .. code-block:: python
+
     aci.construct_url(
         root_class=dict(
             aci_class='fvTenant',
@@ -122,6 +129,7 @@ The ``construct_url()`` method takes 2 required arguments:
             module_object=tenant,
         ),
     )
+
 
   - Some modules, like ``aci_tenant``, are the root class and so they would not need to pass any additional arguments to the method.
 
@@ -150,6 +158,7 @@ Once the URL and filter string have been built, the module is ready to retrieve 
 * ``query`` uses this to perform the query for the task and report back the existing data.
 
 .. code-block:: python
+
     aci.get_existing()
 
 
@@ -173,6 +182,7 @@ The ``aci.payload()`` method takes two required arguments and 1 optional argumen
   - The configuration portion is built the same way that the object is done.
 
 .. code-block:: python
+
     aci.payload(
         aci_class=aci_class,
         class_config=dict(
@@ -198,6 +208,7 @@ Full Example
 ;;;;;;;;;;;;
 
 .. code-block:: python
+
     if state == 'present':
         aci.payload(
             aci_class='<object APIC class>',
@@ -229,8 +240,10 @@ State is Absent
 If the task sets the state to absent, then the ``delete_config()`` method is all that is needed. This method does not take any arguments, and handles check mode.
 
 .. code-block:: python
+
     elif state == 'absent':
         aci.delete_config()
+
 
 Module Exit
 ...........
