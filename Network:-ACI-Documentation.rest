@@ -47,7 +47,7 @@ The first line adds the standard connection parameters to the module. After that
         )
 
 
->It is important to point out that all configuration arguments should not have a default value, as that could cause unintended changes to the object.
+.. hint:: It is important to point out that all configuration arguments should not have a default value, as that could cause unintended changes to the object.
 
 AnsibleModule
 .............
@@ -63,6 +63,7 @@ The following section creates an AnsibleModule instance. The module should suppo
             ['state', 'present', ['object_id', 'parent_id']],
         ],
     )
+
 
 Variable Definition
 ...................
@@ -107,7 +108,7 @@ The ``construct_url()`` method is used to dynamically build the appropriate URL 
 * When the ``state`` is not ``query``, the URL is the base URL to access the APIC plus the distinguished name to access the object. The filter string will restrict the returned data to just the configuration data.
 * When ``state`` is ``query``, the URL and filter string used depends on what parameters are passed to the object. This method handles the complexity so that it is easier to add new modules and so that all modules are consistent in what type of data is returned.
 
->Our design goal is to take all ID parameters that have values, and return the most specific data possible. If no ID parameters are supplied by the task, then all objects of the class will be returned. If all ID parameters are passed, then the data for the specific object is returned. If a partial set of ID parameters are passed, then the module will use the IDs that are passed to build the URL and filter strings appropriately.
+.. note:: Our design goal is to take all ID parameters that have values, and return the most specific data possible. If no ID parameters are supplied by the task, then all objects of the class will be returned. If all ID parameters are passed, then the data for the specific object is returned. If a partial set of ID parameters are passed, then the module will use the IDs that are passed to build the URL and filter strings appropriately.
 
 The ``construct_url()`` method takes 2 required arguments:
 
@@ -147,7 +148,7 @@ The ``construct_url()`` method takes 4 optional arguments, the first three imita
   - These are used to limit the returned child_classes when possible
   - EX: ``child_classes=['fvRsBDSubnetToProfile', 'fvRsNdPfxPol']``
 
->Sometimes the APIC will require special characters ([, ], and -) or will use object metadata in the name ("vlanns" for VLAN pools); the module should handle adding special characters or joining of multiple parameters in order to keep expected inputs simple.
+.. note:: Sometimes the APIC will require special characters ([, ], and -) or will use object metadata in the name ("vlanns" for VLAN pools); the module should handle adding special characters or joining of multiple parameters in order to keep expected inputs simple.
 
 Get Existing
 ............
