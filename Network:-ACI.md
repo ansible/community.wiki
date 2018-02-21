@@ -74,6 +74,9 @@
       ~[#34364](https://github.com/ansible/ansible/pull/34364)~
     - **aci_interface_selector_to_switch_policy_leaf_profile** -- @brunocalogero
       ~[#34098](https://github.com/ansible/ansible/pull/34098)~
+    - **aci_static_binding_to_epg** -- @brunocalogero
+      ~[#35581](https://github.com/ansible/ansible/pull/35581)~
+      ~[#36542](https://github.com/ansible/ansible/pull/36542)~
     - **aci_switch_leaf_policy_profile** -- @brunocalogero
       ~[#33955](https://github.com/ansible/ansible/pull/33955)~
     - **aci_switch_leaf_selector** -- @brunocalogero
@@ -85,9 +88,6 @@
       ~[#34650](https://github.com/ansible/ansible/pull/34650)~
     - **aci_vlan_pool_encap_block** -- @dagwieers
       ~[#34653](https://github.com/ansible/ansible/pull/34653)~
-  - New ACI modules (lacking integration tests):
-    - **aci_static_binding_to_epg** -- @brunocalogero
-      ~[#35581](https://github.com/ansible/ansible/pull/35581)~
 - **v2.6 release** *(maintenance release)*
   - **Persistent connection plugin for REST/ACI** -- @dagwieers
     [#36100](https://github.com/ansible/ansible/pull/36100)
