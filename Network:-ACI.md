@@ -131,16 +131,16 @@
 ## DONE
 - **v2.4 release**
   - Create ACI module_utils library -- @dagwieers
-    [#27070](https://github.com/ansible/ansible/pull/27070)
+     ~[#27070](https://github.com/ansible/ansible/pull/27070)~
     - Make ACI modules idempotent -- @dagwieers
     - Make ACI modules declarative -- @dagwieers
     - Add diff-mode support -- @dagwieers
   - Improve ACI module_utils unit tests -- @dagwieers
   - Add `use_proxy` and proxy support to ACI modules -- @dagwieers
-    [#27735](https://github.com/ansible/ansible/pull/27735)
+    ~[#27735](https://github.com/ansible/ansible/pull/27735)~
   - Look into certificate-handling
     - Parameters for authentication using certificates -- @dagwieers
-      [#27738](https://github.com/ansible/ansible/pull/27738)
+      ~[#27738](https://github.com/ansible/ansible/pull/27738)~
   - Check-mode support and improved idempotency -- @jmcgill298
   - Add Travis python syntax checking, analysis and PEP8 checks -- @dagwieers
   - Dynamically construct payload (to avoid null-values) -- @jmcgill298
@@ -153,7 +153,7 @@
     - aci_aep -- @schunduri
       ~[#27987](https://github.com/ansible/ansible/pull/27987)~
       ~[#33996](https://github.com/ansible/ansible/pull/33996)~
-      [#36414](https://github.com/ansible/ansible/pull/36414)
+      ~[#36414](https://github.com/ansible/ansible/pull/36414)~
     - **aci_ap** -- @schunduri
       ~[#27984](https://github.com/ansible/ansible/pull/27984)~
     - **aci_bd** -- @jmcgill298
