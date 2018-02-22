@@ -20,6 +20,7 @@ Feel free to add ideas or help out where you can.*
   - Actually we prefer that this functionality gets deprecated altogether
 - The module only supports (compressed) archives, not compressed files
   - Historically it was designed only with archives in mind
+  - Most users have no clue what an archive is, or what the difference is with compressed files
   - This means that files that are only compressed such as `foo.bz2` and `bar.gz` are not currently supported since they are technically only compressed. 
 - The user interface allows to add options/flags to unzip/gtar directly
   - This is error-prone, combinations of flags interfere with other parts of the module and may fail
