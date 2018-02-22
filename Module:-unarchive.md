@@ -25,3 +25,10 @@ Feel free to add ideas or help out where you can.*
 - The user interface allows to add options/flags to unzip/gtar directly
   - This is error-prone, combinations of flags interfere with other parts of the module and may fail
   - This makes it impossible to have a pure-python drop-in replacement
+
+## Solution
+- A pure-python **uncompress** and **compress** module that supports archives and compressed files
+  - Now that Python 2.4 support has been dropped, this is actually achievable
+  - That supports most of the functionality of unzip and gtar natively
+  - That is fully idempotent and knows when changes have been made
+  - That can support selective compression/uncompression (either including or excluding files)
