@@ -26,7 +26,7 @@
   More:
     [[AVI|Network: AVI]],
     [[F5|Network: F5]],
-    [[Meraki:Network: Meraki]],
+    [[Meraki|Network: Meraki]],
     [[NXOS|Network: NXOS]]
 - **[[News|]]**
 - **[[Outreach]]:**
