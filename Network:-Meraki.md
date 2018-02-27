@@ -9,7 +9,9 @@
 ## API Issues
 - Using HTTP (no SSL) turns PUT/POST/DELETE in to GET requests (on purpose?)
 - API does not enforce Organizations to have unique names
-- Using PUT instead of POST fails with "HTTP Error 404: Not found" 
+- API idempotency issues
+  - Requires POST for creating and PUT (id) for updating
+  - DELETE is not idempotent, only works when exists
 
 ## Action Plan
 ### 2.6
