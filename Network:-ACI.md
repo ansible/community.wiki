@@ -17,207 +17,210 @@
 - [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
 
 ## Action plan
-- **v2.5 release**
-  - ~Move development upstream~ -- @dagwieers
-  - ~**Signature-based authentication**~ -- @dagwieers
-    ~[#34451](https://github.com/ansible/ansible/pull/34451)~
-  - ~**Modules to manage users and certificates**~ -- @dagwieers
-    ~[#34602](https://github.com/ansible/ansible/pull/34602)~
+### v2.5 release
+- ~Move development upstream~ -- @dagwieers
+- ~**Signature-based authentication**~ -- @dagwieers
+  ~[#34451](https://github.com/ansible/ansible/pull/34451)~
+- ~**Modules to manage users and certificates**~ -- @dagwieers
+  ~[#34602](https://github.com/ansible/ansible/pull/34602)~
+  ~[#35543](https://github.com/ansible/ansible/pull/35543)~
+- ~**Create ACI Detailed Guide in upstream documentation**~ -- @jmcgill298 @dagwieers
+  ~[#35364](https://github.com/ansible/ansible/pull/35364)~
+  - ~[Ansible ACI docs](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)~
+  - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#developing-aci-modules)
+- ~**Decide on RETURN values and document them**~ -- @dagwieers
+  ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
+  ~[#35304](https://github.com/ansible/ansible/issues/35304)~
+  ~[#35617](https://github.com/ansible/ansible/pull/35617)~
+- ~Add proper examples and integration tests for all ACI modules~ -- @dagwieers @brunocalogero
+  ~[#34173](https://github.com/ansible/ansible/issues/34173)~
+- ~Rename the aci_intf_* modules into aci_interface_* instead~ -- @dagwieers
+  ~[#35170](https://github.com/ansible/ansible/pull/35170)~
+- ~Implement ACI boolean handling for non-standard values~ -- @dagwieers
+  ~[#35610](https://github.com/ansible/ansible/pull/35610)~
+- Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
+  [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
+- ~Clean up aci-ansible repository~ -- @dagwieers
+  ~[aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)~
+- New ACI modules:
+  - **aci_aaa_user** -- @dagwieers
     ~[#35543](https://github.com/ansible/ansible/pull/35543)~
-  - ~**Create ACI Detailed Guide in upstream documentation**~ -- @jmcgill298 @dagwieers
-    ~[#35364](https://github.com/ansible/ansible/pull/35364)~
-    - ~[Ansible ACI docs](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)~
-    - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#developing-aci-modules)
-  - ~**Decide on RETURN values and document them**~ -- @dagwieers
-    ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
-    ~[#35304](https://github.com/ansible/ansible/issues/35304)~
-    ~[#35617](https://github.com/ansible/ansible/pull/35617)~
-  - ~Add proper examples and integration tests for all ACI modules~ -- @dagwieers @brunocalogero
-    ~[#34173](https://github.com/ansible/ansible/issues/34173)~
-  - ~Rename the aci_intf_* modules into aci_interface_* instead~ -- @dagwieers
-    ~[#35170](https://github.com/ansible/ansible/pull/35170)~
-  - ~Implement ACI boolean handling for non-standard values~ -- @dagwieers
-    ~[#35610](https://github.com/ansible/ansible/pull/35610)~
-  - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
-    [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
-  - ~Clean up aci-ansible repository~ -- @dagwieers
-    ~[aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)~
-  - New ACI modules:
-    - **aci_aaa_user** -- @dagwieers
-      ~[#35543](https://github.com/ansible/ansible/pull/35543)~
-    - **aci_aaa_user_certificate** -- @dagwieers
-      ~[#34602](https://github.com/ansible/ansible/pull/34602)~
-    - **aci_access_port_to_interface_policy_leaf_profile** -- @brunocalogero
-      ~[#34398](https://github.com/ansible/ansible/pull/34398)~
-    - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
-      ~[#33942](https://github.com/ansible/ansible/pull/33942)~
-      ~[#36071](https://github.com/ansible/ansible/pull/36071)~
-    - **aci_domain** -- @dagwieers
-      ~[#34011](https://github.com/ansible/ansible/pull/34011)~
-      ~[#36051](https://github.com/ansible/ansible/pull/36051)~
-    - **aci_domain_to_vlan_pool** -- @dagwieers
-      ~[#34402](https://github.com/ansible/ansible/pull/34402)~
-      ~[#36079](https://github.com/ansible/ansible/pull/36079)~
-    - **aci_encap_pool** -- @jmcgill289
-      ~[#33219](https://github.com/ansible/ansible/pull/33219)~
-    - **aci_encap_pool_range** -- @jmcgill298
-      ~[#33758](https://github.com/ansible/ansible/pull/33758)~
-    - **aci_fabric_node** -- @brunocalogero
-      ~[#35586](https://github.com/ansible/ansible/pull/35586)~
-      ~[#36422](https://github.com/ansible/ansible/pull/36422)~
-    - aci_firmware_source -- @dagwieers
-      ~[#34670](https://github.com/ansible/ansible/pull/34670)~
-      [#36246](https://github.com/ansible/ansible/pull/36246)
-    - **aci_interface_policy_leaf_policy_group** -- @brunocalogero
-      ~[#34968](https://github.com/ansible/ansible/pull/34968)~
-    - **aci_interface_policy_leaf_profile** -- @brunocalogero
-      ~[#34364](https://github.com/ansible/ansible/pull/34364)~
-    - **aci_interface_selector_to_switch_policy_leaf_profile** -- @brunocalogero
-      ~[#34098](https://github.com/ansible/ansible/pull/34098)~
-    - **aci_static_binding_to_epg** -- @brunocalogero
-      ~[#35581](https://github.com/ansible/ansible/pull/35581)~
-      ~[#36542](https://github.com/ansible/ansible/pull/36542)~
-    - **aci_switch_leaf_policy_profile** -- @brunocalogero
-      ~[#33955](https://github.com/ansible/ansible/pull/33955)~
-    - **aci_switch_leaf_selector** -- @brunocalogero
-      ~[#34041](https://github.com/ansible/ansible/pull/34041)~
-    - **aci_switch_policy_vpc_protection_group** -- @brunocalogero 
-      ~[#35769](https://github.com/ansible/ansible/pull/35769)~
-      ~[#36448](https://github.com/ansible/ansible/pull/36448)~
-    - **aci_vlan_pool** -- @dagwieers
-      ~[#34650](https://github.com/ansible/ansible/pull/34650)~
-    - **aci_vlan_pool_encap_block** -- @dagwieers
-      ~[#34653](https://github.com/ansible/ansible/pull/34653)~
-- **v2.6 release** *(maintenance release)*
-  - **Persistent connection plugin for REST/ACI** -- @dagwieers
-    [#36100](https://github.com/ansible/ansible/pull/36100)
-    - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
-      [proposals#97](https://github.com/ansible/proposals/issues/97)
-    - Centralize connection information (credentials, proxy, settings) ?
-    - Handle HTTP errors more gracefully -- @dagwieers
-    - ~Add support for ports other than 80 and 443~
-      ~[#35168](https://github.com/ansible/ansible/pull/35168)~
-    - ~Deprecate *user* and *hostname* parameters ?~
-      ~[#35161](https://github.com/ansible/ansible/pull/35161)~
-      ~[#35207](https://github.com/ansible/ansible/pull/35207)~
-  - Reinstating `--diff` support incl. check-mode -- @dagwieers
-  - Discuss on how we want to provide facts to users
-    - Make a list of all operational tasks and what facts are required
-    - Integrate standard facts into ACI `gather_facts`
-    - Add specialized facts module(s) (related to ACI, APIC, etc.)
-      - Can we structure facts so it matches ACI object model ?
-      - Can we feed this back into ACI as well ?
-  - New ACI modules:
-    - aci_domain_to_encap_pool -- @dagwieers
-      ~[#34123](https://github.com/ansible/ansible/pull/34123)~
-      [#36217](https://github.com/ansible/ansible/pull/36217)
-- **v2.7 release**
-  - **Provide an implementation for "squashing" (aggregating data)**
-    [proposals#71](https://github.com/ansible/proposals/issues/71)
-    - This would speed up runs with thousands of items using a single module task
-    - It would make use of the existing looping syntax, and requires core support
-  - **Provide an implementation for "pure" state**
-    [proposals#71](https://github.com/ansible/proposals/issues/71)
-    - This would make it possible to define all existing entries, rather than adding/removing items
-    - Required for real declarative use of Ansible
-- **future**
-  - Integrate ACI Simulator into Shippable -- @devarshishah3
-    - This is required if we want the modules to be tested automatically on every change
-    - This is mandatory to guarantee quality (fit-for-purpose)
-  - Look into ACI notification handlers
-    - **aci_wait_for** -- A generic module for waiting for some event to happen (e.g. fully-fit)
-  - What is needed for ACI support in Tower ?
+  - **aci_aaa_user_certificate** -- @dagwieers
+    ~[#34602](https://github.com/ansible/ansible/pull/34602)~
+  - **aci_access_port_to_interface_policy_leaf_profile** -- @brunocalogero
+    ~[#34398](https://github.com/ansible/ansible/pull/34398)~
+  - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
+    ~[#33942](https://github.com/ansible/ansible/pull/33942)~
+    ~[#36071](https://github.com/ansible/ansible/pull/36071)~
+  - **aci_domain** -- @dagwieers
+    ~[#34011](https://github.com/ansible/ansible/pull/34011)~
+    ~[#36051](https://github.com/ansible/ansible/pull/36051)~
+  - **aci_domain_to_vlan_pool** -- @dagwieers
+    ~[#34402](https://github.com/ansible/ansible/pull/34402)~
+    ~[#36079](https://github.com/ansible/ansible/pull/36079)~
+  - **aci_encap_pool** -- @jmcgill289
+    ~[#33219](https://github.com/ansible/ansible/pull/33219)~
+  - **aci_encap_pool_range** -- @jmcgill298
+    ~[#33758](https://github.com/ansible/ansible/pull/33758)~
+  - **aci_fabric_node** -- @brunocalogero
+    ~[#35586](https://github.com/ansible/ansible/pull/35586)~
+    ~[#36422](https://github.com/ansible/ansible/pull/36422)~
+  - aci_firmware_source -- @dagwieers
+    ~[#34670](https://github.com/ansible/ansible/pull/34670)~
+    [#36246](https://github.com/ansible/ansible/pull/36246)
+  - **aci_interface_policy_leaf_policy_group** -- @brunocalogero
+    ~[#34968](https://github.com/ansible/ansible/pull/34968)~
+  - **aci_interface_policy_leaf_profile** -- @brunocalogero
+    ~[#34364](https://github.com/ansible/ansible/pull/34364)~
+  - **aci_interface_selector_to_switch_policy_leaf_profile** -- @brunocalogero
+    ~[#34098](https://github.com/ansible/ansible/pull/34098)~
+  - **aci_static_binding_to_epg** -- @brunocalogero
+    ~[#35581](https://github.com/ansible/ansible/pull/35581)~
+    ~[#36542](https://github.com/ansible/ansible/pull/36542)~
+  - **aci_switch_leaf_policy_profile** -- @brunocalogero
+    ~[#33955](https://github.com/ansible/ansible/pull/33955)~
+  - **aci_switch_leaf_selector** -- @brunocalogero
+    ~[#34041](https://github.com/ansible/ansible/pull/34041)~
+  - **aci_switch_policy_vpc_protection_group** -- @brunocalogero 
+    ~[#35769](https://github.com/ansible/ansible/pull/35769)~
+    ~[#36448](https://github.com/ansible/ansible/pull/36448)~
+  - **aci_vlan_pool** -- @dagwieers
+    ~[#34650](https://github.com/ansible/ansible/pull/34650)~
+  - **aci_vlan_pool_encap_block** -- @dagwieers
+    ~[#34653](https://github.com/ansible/ansible/pull/34653)~
+
+### v2.6 release (maintenance release)
+- **Persistent connection plugin for REST/ACI** -- @dagwieers
+  [#36100](https://github.com/ansible/ansible/pull/36100)
+  - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
+    [proposals#97](https://github.com/ansible/proposals/issues/97)
+  - Centralize connection information (credentials, proxy, settings) ?
+  - Handle HTTP errors more gracefully -- @dagwieers
+  - ~Add support for ports other than 80 and 443~
+    ~[#35168](https://github.com/ansible/ansible/pull/35168)~
+  - ~Deprecate *user* and *hostname* parameters ?~
+    ~[#35161](https://github.com/ansible/ansible/pull/35161)~
+    ~[#35207](https://github.com/ansible/ansible/pull/35207)~
+- Reinstating `--diff` support incl. check-mode -- @dagwieers
+- Discuss on how we want to provide facts to users
+  - Make a list of all operational tasks and what facts are required
+  - Integrate standard facts into ACI `gather_facts`
+  - Add specialized facts module(s) (related to ACI, APIC, etc.)
+    - Can we structure facts so it matches ACI object model ?
+    - Can we feed this back into ACI as well ?
+- New ACI modules:
+  - aci_domain_to_encap_pool -- @dagwieers
+    ~[#34123](https://github.com/ansible/ansible/pull/34123)~
+    [#36217](https://github.com/ansible/ansible/pull/36217)
+
+### v2.7 release
+- **Provide an implementation for "squashing" (aggregating data)**
+  [proposals#71](https://github.com/ansible/proposals/issues/71)
+  - This would speed up runs with thousands of items using a single module task
+  - It would make use of the existing looping syntax, and requires core support
+- **Provide an implementation for "pure" state**
+  [proposals#71](https://github.com/ansible/proposals/issues/71)
+  - This would make it possible to define all existing entries, rather than adding/removing items
+  - Required for real declarative use of Ansible
+
+### future
+- Integrate ACI Simulator into Shippable -- @devarshishah3
+  - This is required if we want the modules to be tested automatically on every change
+  - This is mandatory to guarantee quality (fit-for-purpose)
+- Look into ACI notification handlers
+  - **aci_wait_for** -- A generic module for waiting for some event to happen (e.g. fully-fit)
+- What is needed for ACI support in Tower ?
 
 ## DONE
-- **v2.4 release**
-  - Create ACI module_utils library -- @dagwieers
-     ~[#27070](https://github.com/ansible/ansible/pull/27070)~
-    - Make ACI modules idempotent -- @dagwieers
-    - Make ACI modules declarative -- @dagwieers
-    - Add diff-mode support -- @dagwieers
-  - Improve ACI module_utils unit tests -- @dagwieers
-  - Add `use_proxy` and proxy support to ACI modules -- @dagwieers
-    ~[#27735](https://github.com/ansible/ansible/pull/27735)~
-  - Look into certificate-handling
-    - Parameters for authentication using certificates -- @dagwieers
-      ~[#27738](https://github.com/ansible/ansible/pull/27738)~
-  - Check-mode support and improved idempotency -- @jmcgill298
-  - Add Travis python syntax checking, analysis and PEP8 checks -- @dagwieers
-  - Dynamically construct payload (to avoid null-values) -- @jmcgill298
-  - Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- @dagwieers
-  - Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created -- @jmcgill298
-  - Fix proper short_description and description
-  - Set defaults as it was designed in the documentation -- @jmcgill298
-  - Test integer values are within range -- @jmcgill298
-  - New ACI modules:
-    - aci_aep -- @schunduri
-      ~[#27987](https://github.com/ansible/ansible/pull/27987)~
-      ~[#33996](https://github.com/ansible/ansible/pull/33996)~
-      ~[#36414](https://github.com/ansible/ansible/pull/36414)~
-    - **aci_ap** -- @schunduri
-      ~[#27984](https://github.com/ansible/ansible/pull/27984)~
-    - **aci_bd** -- @jmcgill298
-      ~[#28196](https://github.com/ansible/ansible/pull/28196)~
-    - aci_bd_subnet -- @jmcgill298
-      ~[#28202](https://github.com/ansible/ansible/pull/28202)~
-    - aci_config_rollback -- @jmcgill298
-      ~[#28784](https://github.com/ansible/ansible/pull/28784)~
-    - aci_config_snapshot -- @jmcgill298
-      ~[#28811](https://github.com/ansible/ansible/pull/28811)~
-    - **aci_contract** -- @dagwieers
-      ~[#28093](https://github.com/ansible/ansible/pull/28093)~
-    - **aci_contract_subject** -- @schunduri
-      ~[#28620](https://github.com/ansible/ansible/pull/28620)~
-    - aci_contract_subject_to_filter -- @jmcgill298
-      ~[#28201](https://github.com/ansible/ansible/pull/28201)~
-    - **aci_epg** -- @schunduri
-      ~[#28207](https://github.com/ansible/ansible/pull/28207)~
-    - aci_epg_to_contract -- @jmcgill298
-      ~[#28251](https://github.com/ansible/ansible/pull/28251)~
-    - aci_epg_to_domain -- @jmcgill298
-      ~[#28203](https://github.com/ansible/ansible/pull/28203)~
-    - **aci_filter** -- @dagwieers
-      ~[#28094](https://github.com/ansible/ansible/pull/28094)~
-      ~[#28256](https://github.com/ansible/ansible/pull/28256)~
-    - aci_filter_entry -- @jmcgill298
-      ~[#28200](https://github.com/ansible/ansible/pull/28200)~
-    - **aci_rest** -- @dagwieers
-      ~[#26029](https://github.com/ansible/ansible/pull/26029)~
-    - aci_taboo_contract -- @dagwieers
-      ~[#28144](https://github.com/ansible/ansible/pull/28144)~
-      ~[#36276](https://github.com/ansible/ansible/pull/36276)~
-    - **aci_tenant** -- @jmcgill298
-      ~[#26836](https://github.com/ansible/ansible/pull/26836)~
-      ~[#28090](https://github.com/ansible/ansible/pull/28090)~
-      ~[#28255](https://github.com/ansible/ansible/pull/28255)~
-    - **aci_vrf** -- @jmcgill298
-      ~[#28091](https://github.com/ansible/ansible/pull/28091)~
-  - New ACI modules (lacking integration tests):
-    - aci_bd_to_l3out -- @jmcgill298
-      ~[#28199](https://github.com/ansible/ansible/pull/28199)~
-    - aci_epg_monitoring_policy -- @dagwieers
-      ~[#28140](https://github.com/ansible/ansible/pull/28140)~
-    - aci_interface_policy_fc -- @dagwieers
-      ~[#28095](https://github.com/ansible/ansible/pull/28095)~
-    - aci_interface_policy_l2 -- @dagwieers
-      ~[#28205](https://github.com/ansible/ansible/pull/28205)~
-    - aci_interface_policy_lldp -- @dagwieers
-      ~[#28099](https://github.com/ansible/ansible/pull/28099)~
-    - aci_interface_policy_mcp -- @dagwieers
-      ~[#28206](https://github.com/ansible/ansible/pull/28206)~
-    - aci_interface_policy_port_channel -- @dagwieers
-      ~[#28141](https://github.com/ansible/ansible/pull/28141)~
-    - aci_interface_policy_port_security -- @dagwieers
-      ~[#28142](https://github.com/ansible/ansible/pull/28142)~
-    - aci_l3out_route_tag_policy -- @dagwieers
-      ~[#28204](https://github.com/ansible/ansible/pull/28204)~
-    - aci_tenant_action_rule_profile -- @dagwieers
-      ~[#28139](https://github.com/ansible/ansible/pull/28139)~
-    - aci_tenant_ep_retention_policy -- @schunduri
-      ~[#28642](https://github.com/ansible/ansible/pull/28642)~
-    - aci_tenant_span_dst_group -- @dagwieers
-      ~[#28143](https://github.com/ansible/ansible/pull/28143)~
-    - aci_tenant_span_src_group -- @jmcgill298
-      ~[#28644](https://github.com/ansible/ansible/pull/28644)~
-    - aci_tenant_span_src_group_to_dst_group -- @jmcgill298
-      ~[#28645](https://github.com/ansible/ansible/pull/28645)~
+### v2.4 release
+- Create ACI module_utils library -- @dagwieers
+   ~[#27070](https://github.com/ansible/ansible/pull/27070)~
+  - Make ACI modules idempotent -- @dagwieers
+  - Make ACI modules declarative -- @dagwieers
+  - Add diff-mode support -- @dagwieers
+- Improve ACI module_utils unit tests -- @dagwieers
+- Add `use_proxy` and proxy support to ACI modules -- @dagwieers
+  ~[#27735](https://github.com/ansible/ansible/pull/27735)~
+- Look into certificate-handling
+  - Parameters for authentication using certificates -- @dagwieers
+    ~[#27738](https://github.com/ansible/ansible/pull/27738)~
+- Check-mode support and improved idempotency -- @jmcgill298
+- Add Travis python syntax checking, analysis and PEP8 checks -- @dagwieers
+- Dynamically construct payload (to avoid null-values) -- @jmcgill298
+- Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- @dagwieers
+- Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created -- @jmcgill298
+- Fix proper short_description and description
+- Set defaults as it was designed in the documentation -- @jmcgill298
+- Test integer values are within range -- @jmcgill298
+- New ACI modules:
+  - aci_aep -- @schunduri
+    ~[#27987](https://github.com/ansible/ansible/pull/27987)~
+    ~[#33996](https://github.com/ansible/ansible/pull/33996)~
+    ~[#36414](https://github.com/ansible/ansible/pull/36414)~
+  - **aci_ap** -- @schunduri
+    ~[#27984](https://github.com/ansible/ansible/pull/27984)~
+  - **aci_bd** -- @jmcgill298
+    ~[#28196](https://github.com/ansible/ansible/pull/28196)~
+  - aci_bd_subnet -- @jmcgill298
+    ~[#28202](https://github.com/ansible/ansible/pull/28202)~
+  - aci_config_rollback -- @jmcgill298
+    ~[#28784](https://github.com/ansible/ansible/pull/28784)~
+  - aci_config_snapshot -- @jmcgill298
+    ~[#28811](https://github.com/ansible/ansible/pull/28811)~
+  - **aci_contract** -- @dagwieers
+    ~[#28093](https://github.com/ansible/ansible/pull/28093)~
+  - **aci_contract_subject** -- @schunduri
+    ~[#28620](https://github.com/ansible/ansible/pull/28620)~
+  - aci_contract_subject_to_filter -- @jmcgill298
+    ~[#28201](https://github.com/ansible/ansible/pull/28201)~
+  - **aci_epg** -- @schunduri
+    ~[#28207](https://github.com/ansible/ansible/pull/28207)~
+  - aci_epg_to_contract -- @jmcgill298
+    ~[#28251](https://github.com/ansible/ansible/pull/28251)~
+  - aci_epg_to_domain -- @jmcgill298
+    ~[#28203](https://github.com/ansible/ansible/pull/28203)~
+  - **aci_filter** -- @dagwieers
+    ~[#28094](https://github.com/ansible/ansible/pull/28094)~
+    ~[#28256](https://github.com/ansible/ansible/pull/28256)~
+  - aci_filter_entry -- @jmcgill298
+    ~[#28200](https://github.com/ansible/ansible/pull/28200)~
+  - **aci_rest** -- @dagwieers
+    ~[#26029](https://github.com/ansible/ansible/pull/26029)~
+  - aci_taboo_contract -- @dagwieers
+    ~[#28144](https://github.com/ansible/ansible/pull/28144)~
+    ~[#36276](https://github.com/ansible/ansible/pull/36276)~
+  - **aci_tenant** -- @jmcgill298
+    ~[#26836](https://github.com/ansible/ansible/pull/26836)~
+    ~[#28090](https://github.com/ansible/ansible/pull/28090)~
+    ~[#28255](https://github.com/ansible/ansible/pull/28255)~
+  - **aci_vrf** -- @jmcgill298
+    ~[#28091](https://github.com/ansible/ansible/pull/28091)~
+- New ACI modules (lacking integration tests):
+  - aci_bd_to_l3out -- @jmcgill298
+    ~[#28199](https://github.com/ansible/ansible/pull/28199)~
+  - aci_epg_monitoring_policy -- @dagwieers
+    ~[#28140](https://github.com/ansible/ansible/pull/28140)~
+  - aci_interface_policy_fc -- @dagwieers
+    ~[#28095](https://github.com/ansible/ansible/pull/28095)~
+  - aci_interface_policy_l2 -- @dagwieers
+    ~[#28205](https://github.com/ansible/ansible/pull/28205)~
+  - aci_interface_policy_lldp -- @dagwieers
+    ~[#28099](https://github.com/ansible/ansible/pull/28099)~
+  - aci_interface_policy_mcp -- @dagwieers
+    ~[#28206](https://github.com/ansible/ansible/pull/28206)~
+  - aci_interface_policy_port_channel -- @dagwieers
+    ~[#28141](https://github.com/ansible/ansible/pull/28141)~
+  - aci_interface_policy_port_security -- @dagwieers
+    ~[#28142](https://github.com/ansible/ansible/pull/28142)~
+  - aci_l3out_route_tag_policy -- @dagwieers
+    ~[#28204](https://github.com/ansible/ansible/pull/28204)~
+  - aci_tenant_action_rule_profile -- @dagwieers
+    ~[#28139](https://github.com/ansible/ansible/pull/28139)~
+  - aci_tenant_ep_retention_policy -- @schunduri
+    ~[#28642](https://github.com/ansible/ansible/pull/28642)~
+  - aci_tenant_span_dst_group -- @dagwieers
+    ~[#28143](https://github.com/ansible/ansible/pull/28143)~
+  - aci_tenant_span_src_group -- @jmcgill298
+    ~[#28644](https://github.com/ansible/ansible/pull/28644)~
+  - aci_tenant_span_src_group_to_dst_group -- @jmcgill298
+   ~[#28645](https://github.com/ansible/ansible/pull/28645)~
