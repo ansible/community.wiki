@@ -17,6 +17,7 @@
 ## Action Plan
 ### 2.6
 - Create basic **meraki_rest** module for flexibility in making RESTful calls to Meraki's Dashboard API
+  [#36701](https://github.com/ansible/ansible/pull/36701)
 - Create modules for the following categories:
   * Organizations
   * Networks (basic manipulation of networks)
