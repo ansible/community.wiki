@@ -31,14 +31,11 @@
   * Devices
   * Administrators
 
-### 2.7
+### Future
 * Create modules for the following categories:
   * Clients
   * Group policies
   * Configuration templates
-
-### 2.8
-* Create modules for the following categories:
   * MR L3 firewall
   * MX L3 firewall
   * MX VPN firewall
