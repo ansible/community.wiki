@@ -24,12 +24,12 @@
   [#36701](https://github.com/ansible/ansible/pull/36701)
   - Support YAML content
 - Develop Meraki module_utils functions
-- Develop Meraki connection plugin
 - Create modules for the following categories:
   * Organizations
   * Networks (basic manipulation of networks)
   * Devices
   * Administrators
+- Develop Meraki connection plugin (unsure)
 
 ### Future
 * Create modules for the following categories:
