@@ -2,6 +2,10 @@
 [![Github meraki PRs](https://img.shields.io/github/issues-pr/ansible/ansible/meraki.svg?label=meraki+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:meraki)
 # Ansible modules for managing Meraki equipment
 
+## Community
+- [Kevin Breit](https://github.com/kbreit/) (@kbreit)
+- [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
+
 ## Open Issues
 - Decide whether to use official Python API libraries or develop custom ones
 - Fix redirect handling of HTTP 308 in urllib (py2 and py3) in Ansible's `fetch_url`
@@ -39,8 +43,3 @@
   * MX L3 firewall
   * MX VPN firewall
   * Network VPN settings
-
-
-## Community
-- [Kevin Breit](https://github.com/kbreit/) (@kbreit)
-- [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
