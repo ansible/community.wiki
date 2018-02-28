@@ -5,6 +5,7 @@
 ## Open Issues
 - Decide whether to use official Python API libraries or develop custom ones
 - Fix redirect handling of HTTP 308 in urllib (py2 and py3) in Ansible's `fetch_url`
+  [#36809](https://github.com/ansible/ansible/pull/36809)
 
 ## API Issues
 - Using HTTP (no SSL) turns PUT/POST/DELETE in to GET requests (on purpose?)
