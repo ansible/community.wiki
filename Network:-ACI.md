@@ -133,94 +133,94 @@
 
 ## DONE
 ### v2.4 release
-- Create ACI module_utils library -- @dagwieers
+- Create ACI module_utils library
    ~[#27070](https://github.com/ansible/ansible/pull/27070)~
-  - Make ACI modules idempotent -- @dagwieers
-  - Make ACI modules declarative -- @dagwieers
-  - Add diff-mode support -- @dagwieers
-- Improve ACI module_utils unit tests -- @dagwieers
-- Add `use_proxy` and proxy support to ACI modules -- @dagwieers
+  - Make ACI modules idempotent
+  - Make ACI modules declarative
+  - Add diff-mode support
+- Improve ACI module_utils unit tests
+- Add `use_proxy` and proxy support to ACI modules
   ~[#27735](https://github.com/ansible/ansible/pull/27735)~
 - Look into certificate-handling
-  - Parameters for authentication using certificates -- @dagwieers
+  - Parameters for authentication using certificates
     ~[#27738](https://github.com/ansible/ansible/pull/27738)~
-- Check-mode support and improved idempotency -- @jmcgill298
-- Add Travis python syntax checking, analysis and PEP8 checks -- @dagwieers
-- Dynamically construct payload (to avoid null-values) -- @jmcgill298
-- Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible) -- @dagwieers
-- Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created -- @jmcgill298
+- Check-mode support and improved idempotency
+- Add Travis python syntax checking, analysis and PEP8 checks
+- Dynamically construct payload (to avoid null-values)
+- Generate module documentation on [aci-ansible](https://github.com/datacenter/aci-ansible)
+- Subnet to BD mappings are not 1-to-1, so in order to properly manage Subnets, a separate aci_subnet module should be created
 - Fix proper short_description and description
-- Set defaults as it was designed in the documentation -- @jmcgill298
-- Test integer values are within range -- @jmcgill298
+- Set defaults as it was designed in the documentation
+- Test integer values are within range
 - New ACI modules:
-  - aci_aep -- @schunduri
+  - aci_aep
     ~[#27987](https://github.com/ansible/ansible/pull/27987)~
     ~[#33996](https://github.com/ansible/ansible/pull/33996)~
     ~[#36414](https://github.com/ansible/ansible/pull/36414)~
-  - **aci_ap** -- @schunduri
+  - **aci_ap**
     ~[#27984](https://github.com/ansible/ansible/pull/27984)~
-  - **aci_bd** -- @jmcgill298
+  - **aci_bd**
     ~[#28196](https://github.com/ansible/ansible/pull/28196)~
-  - aci_bd_subnet -- @jmcgill298
+  - aci_bd_subnet
     ~[#28202](https://github.com/ansible/ansible/pull/28202)~
-  - aci_config_rollback -- @jmcgill298
+  - aci_config_rollback
     ~[#28784](https://github.com/ansible/ansible/pull/28784)~
-  - aci_config_snapshot -- @jmcgill298
+  - aci_config_snapshot
     ~[#28811](https://github.com/ansible/ansible/pull/28811)~
-  - **aci_contract** -- @dagwieers
+  - **aci_contract**
     ~[#28093](https://github.com/ansible/ansible/pull/28093)~
-  - **aci_contract_subject** -- @schunduri
+  - **aci_contract_subject**
     ~[#28620](https://github.com/ansible/ansible/pull/28620)~
-  - aci_contract_subject_to_filter -- @jmcgill298
+  - aci_contract_subject_to_filter
     ~[#28201](https://github.com/ansible/ansible/pull/28201)~
-  - **aci_epg** -- @schunduri
+  - **aci_epg**
     ~[#28207](https://github.com/ansible/ansible/pull/28207)~
-  - aci_epg_to_contract -- @jmcgill298
+  - aci_epg_to_contract
     ~[#28251](https://github.com/ansible/ansible/pull/28251)~
-  - aci_epg_to_domain -- @jmcgill298
+  - aci_epg_to_domain
     ~[#28203](https://github.com/ansible/ansible/pull/28203)~
-  - **aci_filter** -- @dagwieers
+  - **aci_filter**
     ~[#28094](https://github.com/ansible/ansible/pull/28094)~
     ~[#28256](https://github.com/ansible/ansible/pull/28256)~
-  - aci_filter_entry -- @jmcgill298
+  - aci_filter_entry
     ~[#28200](https://github.com/ansible/ansible/pull/28200)~
-  - **aci_rest** -- @dagwieers
+  - **aci_rest**
     ~[#26029](https://github.com/ansible/ansible/pull/26029)~
-  - aci_taboo_contract -- @dagwieers
+  - aci_taboo_contract
     ~[#28144](https://github.com/ansible/ansible/pull/28144)~
     ~[#36276](https://github.com/ansible/ansible/pull/36276)~
-  - **aci_tenant** -- @jmcgill298
+  - **aci_tenant**
     ~[#26836](https://github.com/ansible/ansible/pull/26836)~
     ~[#28090](https://github.com/ansible/ansible/pull/28090)~
     ~[#28255](https://github.com/ansible/ansible/pull/28255)~
-  - **aci_vrf** -- @jmcgill298
+  - **aci_vrf**
     ~[#28091](https://github.com/ansible/ansible/pull/28091)~
 - New ACI modules (lacking integration tests):
-  - aci_bd_to_l3out -- @jmcgill298
+  - aci_bd_to_l3out
     ~[#28199](https://github.com/ansible/ansible/pull/28199)~
-  - aci_epg_monitoring_policy -- @dagwieers
+  - aci_epg_monitoring_policy
     ~[#28140](https://github.com/ansible/ansible/pull/28140)~
-  - aci_interface_policy_fc -- @dagwieers
+  - aci_interface_policy_fc
     ~[#28095](https://github.com/ansible/ansible/pull/28095)~
-  - aci_interface_policy_l2 -- @dagwieers
+  - aci_interface_policy_l2
     ~[#28205](https://github.com/ansible/ansible/pull/28205)~
-  - aci_interface_policy_lldp -- @dagwieers
+  - aci_interface_policy_lldp
     ~[#28099](https://github.com/ansible/ansible/pull/28099)~
-  - aci_interface_policy_mcp -- @dagwieers
+  - aci_interface_policy_mcp
     ~[#28206](https://github.com/ansible/ansible/pull/28206)~
-  - aci_interface_policy_port_channel -- @dagwieers
+  - aci_interface_policy_port_channel
     ~[#28141](https://github.com/ansible/ansible/pull/28141)~
-  - aci_interface_policy_port_security -- @dagwieers
+  - aci_interface_policy_port_security
     ~[#28142](https://github.com/ansible/ansible/pull/28142)~
-  - aci_l3out_route_tag_policy -- @dagwieers
+  - aci_l3out_route_tag_policy
     ~[#28204](https://github.com/ansible/ansible/pull/28204)~
-  - aci_tenant_action_rule_profile -- @dagwieers
+  - aci_tenant_action_rule_profile
     ~[#28139](https://github.com/ansible/ansible/pull/28139)~
-  - aci_tenant_ep_retention_policy -- @schunduri
+  - aci_tenant_ep_retention_policy
     ~[#28642](https://github.com/ansible/ansible/pull/28642)~
-  - aci_tenant_span_dst_group -- @dagwieers
+  - aci_tenant_span_dst_group
     ~[#28143](https://github.com/ansible/ansible/pull/28143)~
-  - aci_tenant_span_src_group -- @jmcgill298
+  - aci_tenant_span_src_group
     ~[#28644](https://github.com/ansible/ansible/pull/28644)~
-  - aci_tenant_span_src_group_to_dst_group -- @jmcgill298
+  - aci_tenant_span_src_group_to_dst_group
    ~[#28645](https://github.com/ansible/ansible/pull/28645)~
