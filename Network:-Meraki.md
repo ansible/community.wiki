@@ -18,6 +18,7 @@
 ### 2.6
 - Create **meraki_rest** module for making RESTful calls to Meraki's Dashboard API
   [#36701](https://github.com/ansible/ansible/pull/36701)
+  - Support YAML content
 - Create modules for the following categories:
   * Organizations
   * Networks (basic manipulation of networks)
