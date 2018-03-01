@@ -42,6 +42,8 @@
   [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
 - ~Clean up aci-ansible repository~ -- @dagwieers
   ~[aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)~
+- Write platform_aci documentation -- @dagwieers
+- Update aci-model role using v2.5 branch -- @dagwieers
 - New ACI modules:
   - **aci_aaa_user** -- @dagwieers
     ~[#35543](https://github.com/ansible/ansible/pull/35543)~
@@ -101,6 +103,7 @@
   - ~Deprecate *user* and *hostname* parameters ?~
     ~[#35161](https://github.com/ansible/ansible/pull/35161)~
     ~[#35207](https://github.com/ansible/ansible/pull/35207)~
+- An aci_rest action plugin for templating ACI payload -- @dagwieers
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Discuss on how we want to provide facts to users
   - Make a list of all operational tasks and what facts are required
