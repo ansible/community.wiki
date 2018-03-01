@@ -127,7 +127,8 @@
   - Required for real declarative use of Ansible
 
 ### future
-- Integrate ACI Simulator into Shippable -- @devarshishah3
+- Run ACI integration tests through [Distributed CI](https://github.com/ansible/dci-partner-ansible) -- @devarshishah3 @nilloBE
+  - Testing multiple Ansible version and ACI versions
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
 - Look into ACI notification handlers
