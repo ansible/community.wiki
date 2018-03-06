@@ -42,7 +42,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] win_nssm
 - [ ] win_reboot  --  *This one is tested by win_region, may be sufficient ?*
 - [ ] win_robocopy
-- [ ] win_uri
+- [x] win_uri
 - [ ] win_webipcmd
 
 ## Feature parity with python modules
