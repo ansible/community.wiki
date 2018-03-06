@@ -16,16 +16,35 @@ If you don't have any members who are ready to give a particular talk, the next 
 
 Here's a recommended list of topics that can be useful for this purpose:
 
-* An Introduction to Ansible
-* An Introduction to Ansible Galaxy
-* Ansible and Docker
-* Ansible and LXC
-* Ansible and Vagrant
-* Ansible and Jenkins
-* Module deep-dive: pick a module and start dissecting
-* Role deep-dive: pick a role and start dissecting
-* How to write a new module/role (or, how to modify someone else's module/role for your own use)
+* Introduction
+  * An Introduction to Ansible
+  * An Introduction to Ansible Galaxy
+  * Ansible and Docker
+  * Ansible and LXC
+  * Ansible and Vagrant
+  * Ansible and Jenkins
+  * Ansible and Network automation
+  * Ansible Tower & AWX
+* Roles
+  * Role deep-dive: pick a role and start dissecting
+  * How to write a new module/role (or, how to modify someone else's module/role for your own use)
+  * Roles structure - What did your roles look like when you started compared to now?
+* Ansible Features
+  * Jinja2 Templates
+  * Groups & inventory management
+* Use case/Real world
+  * Ansible & Secrets (Vault, etc)
+  * What I wish I knew when I started
+  * Best practices, real life use cases
+  * Running at scale - tips for speeding up executions - e.g. parallelisation, tagging subsets of actions
+  * CI/CD pipeline
+  * Testing playbooks - staging, ansible-lint, yamllint
+* Development
+  * Module deep-dive: pick a module and start dissecting, how to create a module
+  * Developing a dynamic inventory script
+  * Creating integration tests for your favorite modules
 * ...add your topic idea here!
+
 
 ## Remote Speakers
 
