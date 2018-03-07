@@ -3,7 +3,7 @@
 # Ansible modules for managing Cisco ACI fabrics
 
 ## News
-- **A total of 51 ACI modules will ship with Ansible v2.5 !**
+- **A total of 51 [ACI modules](http://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#aci) will ship with Ansible v2.5 !**
 - Official documentation in the [Cisco ACI Guide](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)
 - New ideas and brainstorming goes in the [community plan](https://github.com/ansible/community/wiki/Network%3A-ACI-Community-plan)
 
