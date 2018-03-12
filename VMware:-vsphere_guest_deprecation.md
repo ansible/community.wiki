@@ -10,7 +10,7 @@ The plan is to deprecate vsphere_guest (using pySphere) in-favour of vmware_gues
 - ~Hot remove CPU - [#33962](https://github.com/ansible/ansible/pull/33962)~
 - ~Nested Virtualization configuration - [#28149](https://github.com/ansible/ansible/pull/28149)~
 - Add additional disks into existing VM
-- Floopy Support
+- Floppy Support - [#37318](https://github.com/ansible/ansible/pull/37318)
 - More than 15 disks - [#33338](https://github.com/ansible/ansible/pull/33338)
 - Multiple datastores for disk specified - [#33230](https://github.com/ansible/ansible/pull/33230)
 
