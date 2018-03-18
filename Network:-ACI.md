@@ -115,6 +115,8 @@
   - aci_domain_to_encap_pool -- @dagwieers
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
+  - aci_l3out -- @rost-d
+    [#37570](https://github.com/ansible/ansible/pull/#7570)
 
 ### v2.7 release
 - **Provide an implementation for "squashing" (aggregating data)**
