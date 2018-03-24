@@ -30,9 +30,9 @@
   * Networks (basic manipulation of networks)
   * Devices
   * Administrators
-- Develop Meraki connection plugin (uncertain)
 
 ### Future
+* Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
   * Clients
   * Group policies
