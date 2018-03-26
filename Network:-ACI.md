@@ -3,8 +3,8 @@
 # Ansible modules for managing Cisco ACI fabrics
 
 ## News
-- **A total of [51 ACI modules](http://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#aci) will ship with Ansible v2.5 !**
-- Official documentation in the [Cisco ACI Guide](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)
+- **A total of [51 ACI modules](http://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#aci) ship with Ansible v2.5 !**
+- End-user documentation in the [Cisco ACI Guide](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)
 - New ideas and brainstorming goes in the [community plan](https://github.com/ansible/community/wiki/Network%3A-ACI-Community-plan)
 
 **HINT:** Functionality missing from the existing modules can be implemented using the idempotent **[aci_rest](http://docs.ansible.com/ansible/devel/modules/aci_rest_module.html)** module. And if you feel up to it, we made it quite easy to [create and contribute your own dedicated ACI modules](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#developing-aci-modules). Challenge accepted ?
@@ -17,33 +17,81 @@
 - [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
 
 ## Action plan
+### v2.6 release (maintenance release)
+- **Persistent connection plugin for REST/ACI** -- @dagwieers
+  [#36100](https://github.com/ansible/ansible/pull/36100)
+  - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
+    [proposals#97](https://github.com/ansible/proposals/issues/97)
+  - Centralize connection information (credentials, proxy, settings) ?
+  - Handle HTTP errors more gracefully -- @dagwieers
+- Create a separate ACI development guide -- @jmcgill298
+  [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#developing-aci-modules)
+- Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
+  [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
+- Write platform_aci documentation -- @dagwieers
+- Update aci-model role using v2.5 branch -- @dagwieers
+- An aci_rest action plugin for templating ACI payload -- @dagwieers
+- Reinstating `--diff` support incl. check-mode -- @dagwieers
+- Discuss on how we want to provide facts to users
+  - Make a list of all operational tasks and what facts are required
+  - Integrate standard facts into ACI `gather_facts`
+  - Add specialized facts module(s) (related to ACI, APIC, etc.)
+    - Can we structure facts so it matches ACI object model ?
+    - Can we feed this back into ACI as well ?
+- New ACI modules:
+  - aci_domain_to_encap_pool -- @dagwieers
+    ~[#34123](https://github.com/ansible/ansible/pull/34123)~
+    [#36217](https://github.com/ansible/ansible/pull/36217)
+  - aci_l3out -- @rost-d
+    [#37570](https://github.com/ansible/ansible/pull/#7570)
+
+### v2.7 release
+- **Provide an implementation for "squashing" (aggregating data)**
+  [proposals#71](https://github.com/ansible/proposals/issues/71)
+  - This would speed up runs with thousands of items using a single module task
+  - It would make use of the existing looping syntax, and requires core support
+- **Provide an implementation for "pure" state**
+  [proposals#71](https://github.com/ansible/proposals/issues/71)
+  - This would make it possible to define all existing entries, rather than adding/removing items
+  - Required for real declarative use of Ansible
+
+### future
+- Run ACI integration tests through [Distributed CI](https://github.com/ansible/dci-partner-ansible) -- @devarshishah3 @nilloBE
+  - Testing multiple Ansible version and ACI versions
+  - This is required if we want the modules to be tested automatically on every change
+  - This is mandatory to guarantee quality (fit-for-purpose)
+- Look into ACI notification handlers
+  - **aci_wait_for** -- A generic module for waiting for some event to happen (e.g. fully-fit)
+- What is needed for ACI support in Tower ?
+
+## DONE
 ### v2.5 release
-- ~Move development upstream~ -- @dagwieers
-- ~**Signature-based authentication**~ -- @dagwieers
+- **Signature-based authentication** -- @dagwieers
   ~[#34451](https://github.com/ansible/ansible/pull/34451)~
-- ~**Modules to manage users and certificates**~ -- @dagwieers
+- **Modules to manage users and certificates** -- @dagwieers
   ~[#34602](https://github.com/ansible/ansible/pull/34602)~
   ~[#35543](https://github.com/ansible/ansible/pull/35543)~
-- ~**Create ACI Detailed Guide in upstream documentation**~ -- @jmcgill298 @dagwieers
+- **Create ACI Detailed Guide in upstream documentation** -- @jmcgill298 @dagwieers
   ~[#35364](https://github.com/ansible/ansible/pull/35364)~
-  - ~[Ansible ACI docs](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)~
-  - [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#developing-aci-modules)
-- ~**Decide on RETURN values and document them**~ -- @dagwieers
+  - [Ansible ACI docs](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)
+- **Decide on RETURN values and document them** -- @dagwieers
   ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
   ~[#35304](https://github.com/ansible/ansible/issues/35304)~
   ~[#35617](https://github.com/ansible/ansible/pull/35617)~
-- ~Add proper examples and integration tests for all ACI modules~ -- @dagwieers @brunocalogero
+- Move development upstream -- @dagwieers
+- Add support for ports other than 80 and 443
+  ~[#35168](https://github.com/ansible/ansible/pull/35168)~
+- Deprecate *user* and *hostname* parameters ?
+  ~[#35161](https://github.com/ansible/ansible/pull/35161)~
+  ~[#35207](https://github.com/ansible/ansible/pull/35207)~
+- Add proper examples and integration tests for all ACI modules -- @dagwieers @brunocalogero
   ~[#34173](https://github.com/ansible/ansible/issues/34173)~
-- ~Rename the aci_intf_* modules into aci_interface_* instead~ -- @dagwieers
+- Rename the aci_intf_* modules into aci_interface_* instead -- @dagwieers
   ~[#35170](https://github.com/ansible/ansible/pull/35170)~
-- ~Implement ACI boolean handling for non-standard values~ -- @dagwieers
+- Implement ACI boolean handling for non-standard values -- @dagwieers
   ~[#35610](https://github.com/ansible/ansible/pull/35610)~
-- Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
-  [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
-- ~Clean up aci-ansible repository~ -- @dagwieers
+- Clean up aci-ansible repository -- @dagwieers
   ~[aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)~
-- Write platform_aci documentation -- @dagwieers
-- Update aci-model role using v2.5 branch -- @dagwieers
 - New ACI modules:
   - **aci_aaa_user** -- @dagwieers
     ~[#35543](https://github.com/ansible/ansible/pull/35543)~
@@ -91,53 +139,6 @@
   - **aci_vlan_pool_encap_block** -- @dagwieers
     ~[#34653](https://github.com/ansible/ansible/pull/34653)~
 
-### v2.6 release (maintenance release)
-- **Persistent connection plugin for REST/ACI** -- @dagwieers
-  [#36100](https://github.com/ansible/ansible/pull/36100)
-  - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
-    [proposals#97](https://github.com/ansible/proposals/issues/97)
-  - Centralize connection information (credentials, proxy, settings) ?
-  - Handle HTTP errors more gracefully -- @dagwieers
-  - ~Add support for ports other than 80 and 443~
-    ~[#35168](https://github.com/ansible/ansible/pull/35168)~
-  - ~Deprecate *user* and *hostname* parameters ?~
-    ~[#35161](https://github.com/ansible/ansible/pull/35161)~
-    ~[#35207](https://github.com/ansible/ansible/pull/35207)~
-- An aci_rest action plugin for templating ACI payload -- @dagwieers
-- Reinstating `--diff` support incl. check-mode -- @dagwieers
-- Discuss on how we want to provide facts to users
-  - Make a list of all operational tasks and what facts are required
-  - Integrate standard facts into ACI `gather_facts`
-  - Add specialized facts module(s) (related to ACI, APIC, etc.)
-    - Can we structure facts so it matches ACI object model ?
-    - Can we feed this back into ACI as well ?
-- New ACI modules:
-  - aci_domain_to_encap_pool -- @dagwieers
-    ~[#34123](https://github.com/ansible/ansible/pull/34123)~
-    [#36217](https://github.com/ansible/ansible/pull/36217)
-  - aci_l3out -- @rost-d
-    [#37570](https://github.com/ansible/ansible/pull/#7570)
-
-### v2.7 release
-- **Provide an implementation for "squashing" (aggregating data)**
-  [proposals#71](https://github.com/ansible/proposals/issues/71)
-  - This would speed up runs with thousands of items using a single module task
-  - It would make use of the existing looping syntax, and requires core support
-- **Provide an implementation for "pure" state**
-  [proposals#71](https://github.com/ansible/proposals/issues/71)
-  - This would make it possible to define all existing entries, rather than adding/removing items
-  - Required for real declarative use of Ansible
-
-### future
-- Run ACI integration tests through [Distributed CI](https://github.com/ansible/dci-partner-ansible) -- @devarshishah3 @nilloBE
-  - Testing multiple Ansible version and ACI versions
-  - This is required if we want the modules to be tested automatically on every change
-  - This is mandatory to guarantee quality (fit-for-purpose)
-- Look into ACI notification handlers
-  - **aci_wait_for** -- A generic module for waiting for some event to happen (e.g. fully-fit)
-- What is needed for ACI support in Tower ?
-
-## DONE
 ### v2.4 release
 - Create ACI module_utils library
    ~[#27070](https://github.com/ansible/ansible/pull/27070)~
