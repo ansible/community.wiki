@@ -32,6 +32,7 @@
 - Update aci-model role using v2.5 branch -- @dagwieers
 - An aci_rest action plugin for templating ACI payload -- @dagwieers
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
+- Upstream aci_listify as a generic Jinja plugin -- @dagwieers
 - Discuss on how we want to provide facts to users
   - Make a list of all operational tasks and what facts are required
   - Integrate standard facts into ACI `gather_facts`
