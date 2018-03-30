@@ -30,7 +30,7 @@
   [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
 - Write platform_aci documentation -- @dagwieers
 - Update aci-model role using v2.5 branch -- @dagwieers
-- An aci_rest action plugin for templating ACI payload -- @dagwieers
+- An aci_rest action plugin for templating ACI payload -- @rost-d
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Upstream aci_listify as a generic Jinja plugin -- @dagwieers
 - Discuss on how we want to provide facts to users
