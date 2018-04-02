@@ -13,6 +13,42 @@ You can go through already developed Ansible VMware test playbooks [here](https:
 govcsim (vCenter Server Simulator) is an open source vCenter Server and ESXi API based simulator written in go language using govmomi library.
 govcsim simulates vCenter Server model by creating various vCenter related objects e.g., datacenter, hosts, clusters, resource pools, networks and datastores etc.
 
+### Easy way - Using Dockerfile
+
+Build Docker image using [Dockerfile](https://github.com/ansible/ansible/tree/devel/test/utils/docker/vcenter-simulator/Dockerfile)
+
+* Get Dockerfile
+
+```
+$ mkdir vcenter-simulator
+$ cd vcenter-simulator
+$ wget https://raw.githubusercontent.com/ansible/ansible/devel/test/utils/docker/vcenter-simulator/Dockerfile -O Dockerfile
+```
+* Build Container image using docker compose
+
+```
+$ cat docker-compose.yml
+version: '2'
+services:
+    vcsim:
+      build:
+         context: .
+         dockerfile: Dockerfile
+      image: vcsim
+      container_name: vcsim
+      Ports:
+        - 5000:5000
+        - 443:443
+```
+* Start Container in detached mode 
+
+```
+$ docker-compose up -d 
+Starting vcsim ... done
+```
+
+## Other way - Installing everything on virtual machine 
+
 ### Install Golang
 
 Refer detailed steps from [Official Golang Page](https://golang.org/doc/install)
@@ -42,6 +78,11 @@ Ansible VMware module communicates with govcsim through a [Flask controller app]
 ```
 
 This will start a Flask instance which will serve on localhost with port 5000 by-default.
+
+
+***
+
+Once you have vcsim installation on your local machine 
 
 You can test this using,
 
