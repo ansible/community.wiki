@@ -7,9 +7,9 @@ Feel free to add your ideas, concerns, solutions to this list.
 - We lack experienced VMware people with a deep understanding of VMware internals
   - Although we seem to have a very large/interested community, only 3 people are active
   - We need help in reviewing code and help with design decisions and implementation
-  - As a result the breaking folder-changes may not actually the best way forward, but it will ship in v2.4...
+  - ~As a result the breaking folder-changes may not actually the best way forward, but it will ship in v2.4...~
 - Quality of VMware modules is lacking
-  - We have no real infrastructure for testing (no ESXi, no vCenter...)
+  - ~We have no real infrastructure for testing (no ESXi, no vCenter...)~
     - vcsim has a lot of limitations --
       [details](https://github.com/ansible/community/wiki/VMware%3A-testing-efforts#limitations-of-vcsim)
   - A lot of VMware modules are not idempotent or do not support check-mode --
@@ -18,10 +18,10 @@ Feel free to add your ideas, concerns, solutions to this list.
     [details](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker#missing-integration-tests)
 - There is no holistic view to VMware support
   - How do we expect users to manage their VMware and vCenter infrastructure (What are we working towards ?)
-  - What modules do we lack to cover thise ?
+  - What modules do we lack to cover this ?
   - How are modules supposed to work together (common functionality, standard interfaces, parameters, result values)
 
-## Ansible v2.4 freeze
+## Ansible v2.4 freeze - Done
 - ~Adding support for configuring a CD-rom iso image [[#28155|https://github.com/ansible/ansible/pull/28155]]~
 - ~Added folder and datacenter to the examples [[#25221|https://github.com/ansible/ansible/pull/25221]]~
 
@@ -31,7 +31,7 @@ Feel free to add your ideas, concerns, solutions to this list.
 - What to do with the Chaperone Ansible modules from VMware at https://github.com/vmware/ansible-modules-extras-gpl3 *(dagwieers)*
 
 ## Documentation
-- A separate VMware related section for users, and one for developers would be useful
+- A separate VMware related section for users, and one for developers would be useful.
 
 ## Clean up actions
 - Start tracking which modules do no have integration tests yet - [Tracker](https://github.com/ansible/community/wiki/VMware%3A-progress-tracker)
