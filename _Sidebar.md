@@ -16,7 +16,8 @@
     [[Docs|Network:Core documentation]],
     [[Ideas|Network:Core community plan]],
     [[Plan|Network:Core action list]],
-    [[2.5|Network:Core roadmap 2.5]]
+    [[2.5|Network:Core roadmap 2.5]],
+    [[2.6|Network:Core roadmap 2.6]]
   <br>
   ACI:
     [[Docs|Network: ACI Documentation]],
