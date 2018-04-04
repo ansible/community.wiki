@@ -8,7 +8,7 @@ Feedback welcome in `#ansible-network`
 
 [GitHub Project](https://github.com/ansible/ansible/projects/10)
 
-Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [NET_CONN].
+Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [NET_CONF].
 
 ## Connection plugins: eos & nxapi [[OES_NXAPI_PLUG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BOES_NXAPI_PLUG%5D)
 
