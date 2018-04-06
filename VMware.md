@@ -17,6 +17,7 @@ This wiki consists of:
 - [[Installing and configuring govcsim|VMware: govcsim]]
 - [[How to write a sample testcase for an Ansible module for VMware| VMware: sample_testcase_playbook]]
 - [[vsphere_guest deprecation plan| VMware: vsphere_guest_deprecation]]
+- [[User Stories| VMware:userstories]]
 - [[FAQs| VMware: faqs]]
 
 More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-vmware
