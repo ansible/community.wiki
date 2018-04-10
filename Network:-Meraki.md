@@ -31,12 +31,11 @@
       * Create a new organization - In development
       * Create a new organization by cloning the addressed organization - Planned
       * Claim device, license key, or order into an organization - Planned
-      * Return lciense state for an organization - Planned
+      * Return license state for an organization - Planned
       * Return the inventory for an organization - Planned
       * Return the SNMP settings for an organization - Planned
       * Update the SNMP settings for an organization - Planned
-      * Return the third party VPN peers for an organization - Planned
-      * Update the third party VPN peers for an organization - Planned
+
   * Networks (basic manipulation of networks)
       * List networks in an organization - Planned
       * Return a network - Planned
@@ -45,11 +44,6 @@
       * Delete a network - Planned
       * Bind a network to a template - Planned
       * Unbind a network from a template - Planned
-      * Return the site-to-site VPN settings of a network. Only valid for MX networks. - Planned
-      * Update the site-to-site VPN settings of a network. Only valid for MX networks in NAT mode. - Planned
-      * List the access policies for this network. Only valid for MS networks.  - Planned
-      * Return the Bluetooth settings for a network. Bluetooth settings must be enabled on the network. - Planned
-      * Update the Bluetooth settings for a network. See the docs page for Bluetooth settings. - Planned
 
   * Devices
   * Administrators
