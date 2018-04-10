@@ -8,8 +8,6 @@
 
 ## Open Issues
 - Decide whether to use official Python API libraries or develop custom ones
-- Fix redirect handling of HTTP 308 in urllib (py2 and py3) in Ansible's `fetch_url`
-  [#36809](https://github.com/ansible/ansible/pull/36809)
 - Modules do not respect Meraki’s rate limiting of 4 requests per second, per organization 
 
 ## API Issues
@@ -26,7 +24,19 @@
   - Support YAML content
 - Develop Meraki module_utils functions [#37801](https://github.com/ansible/ansible/pull/37801)
 - Create modules for the following categories:
-  * Organizations
+* Organizations
+    * List organizations the user has privileges on - In development
+    * Return an organization - In development
+    * Update an organization - In development
+    * Create a new organization - In development
+    * Create a new organization by cloning the addressed organization - Planned
+    * Claim device, license key, or order into an organization - Planned
+    * Return lciense state for an organization - Planned
+    * Return the inventory for an organization - Planned
+    * Return the SNMP settings for an organization - Planned
+    * Update the SNMP settings for an organization - Planned
+    * Return the third party VPN peers for an organization - Planned
+    * Update the third party VPN peers for an organization - Planned
   * Networks (basic manipulation of networks)
   * Devices
   * Administrators
