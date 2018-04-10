@@ -46,7 +46,19 @@
       * Unbind a network from a template - Planned
 
   * Devices
+      * List devices in a network - Planned
+      * Return a single device - Planned
+      * Return an array containing the uplink information for a device - Planned
+      * Update the attributes of a device - Planned
+      * Claim a device into a network - Planned
+      * Remove a single device - Planned
+      * List LLDP and CDP information for a device - Planned
+
   * Administrators
+      * List the dashboard administrators in an organization - Planned
+      * Create a new dashboard administrator - Planned
+      * Update an administrator - Planned
+      * Revoke all access for an administrator within an organization - Planned
 
 ### Future
 * Develop Meraki connection plugin (uncertain)
