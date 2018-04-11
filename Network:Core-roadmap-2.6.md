@@ -18,6 +18,10 @@ For more information see https://github.com/ansible/proposals/issues/103
 Add `grpc` connection plugin to that enables connecting to grpc enabled remote host.
 
 ## netconf modules:  netconf_rpc, netconf_get, netconf_config [[NET_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONF%5D)
+Add generic Netconf modules to talk to the Netconf enabled remote host. 
+* netconf_get: Fetch configuration and operational state data from remote Netconf enabled device.
+* netconf_rpc: Execute generic Netconf RPC that is defined by Netconf standard as well as propriety RPC based on the Netconf capabilities supported by the remote host. 
+* netconf_config: Edit configuration using Netconf based on RPC defined in Netconf standard on remote Netconf enabled device.
 
 ## cli modules: cli_command, cli_config [[CLI_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_MOD%5D)
 
