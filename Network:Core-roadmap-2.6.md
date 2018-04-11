@@ -10,7 +10,9 @@ Feedback welcome in `#ansible-network`
 
 Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [NET_CONF].
 
-## Connection plugins: eos & nxapi [[EOS_NXAPI_PLUG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEOS_NXAPI_PLUG%5D)
+## Connection plugins: eos & nxapi [[EOS_NXAPI_PLUG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BOES_NXAPI_PLUG%5D)
+
+For more information see https://github.com/ansible/proposals/issues/103
 
 ## Grpc connection plugin [[GRPC_PLUG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BGRPC_PLUG%5D)
 
