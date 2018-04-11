@@ -23,6 +23,8 @@ Add generic Netconf modules to talk to the Netconf enabled remote host.
 * netconf_rpc: Execute generic Netconf RPC that is defined by Netconf standard as well as propriety RPC based on the Netconf capabilities supported by the remote host. 
 * netconf_config: Edit configuration using Netconf based on RPC defined in Netconf standard on remote Netconf enabled device.
 
+For more details refer https://github.com/ansible/proposals/issues/104
+
 ## cli modules: cli_command, cli_config [[CLI_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_MOD%5D)
 
 ## refactor persistent connections to handle using config manager and options instead of play_context [[PER_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BPER_CONN%5D)
