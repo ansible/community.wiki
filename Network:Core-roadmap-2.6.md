@@ -15,6 +15,7 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 For more information see https://github.com/ansible/proposals/issues/103
 
 ## Grpc connection plugin [[GRPC_PLUG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BGRPC_PLUG%5D)
+Add `grpc` connection plugin to that enables connecting to grpc enabled remote host.
 
 ## netconf modules:  netconf_rpc, netconf_get, netconf_config [[NET_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONF%5D)
 
