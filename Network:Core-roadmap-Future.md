@@ -11,7 +11,8 @@ Feedback welcome in `#ansible-network`
 Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [CNI].
 
 ## Cloud Network Interconnect [[CNI]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BECNI%5D)
-
+Create an application role that parses a cloud model defining resources and services
+which generates a playbook with tasks to meet the model desired state.
 
 ## Continuous Test and Release [[TEST_RELEASE]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BTEST_RELEASE%5D)
 
