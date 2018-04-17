@@ -27,10 +27,10 @@ For more details refer https://github.com/ansible/proposals/issues/104
 
 ## cli modules: cli_command, cli_config [[CLI_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_MOD%5D)
 
-## refactor persistent connections to handle using config manager and options instead of play_context [[PER_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BPER_CONN%5D)
+## Refactor persistent connections to handle using config manager and options instead of play_context [[PER_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BPER_CONN%5D)
 
 ## File fetch and put modules for network [[FILE_FETCH]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BFILE_FETCH%5D)
 
-## configuration caching [[CONF_CACHE]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCONF_CACHE%5D)
+## Configuration caching [[CONF_CACHE]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCONF_CACHE%5D)
 
 ## Documentation [[DOCS]](https://github.com/ansible/ansible/projects/24)
