@@ -21,5 +21,6 @@ which generates a playbook with tasks to meet the model desired state.
 
 
 ## Security Solutions [[SECURITY]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BSECURITY%5D)
+Application roles to secure devices and applications (more detailed description soon...)
 
 ## Network Engine Templates and Parsers [[NET_ENG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_ENG%5D)
