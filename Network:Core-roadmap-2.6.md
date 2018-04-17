@@ -26,6 +26,7 @@ Add generic Netconf modules to talk to the Netconf enabled remote host.
 For more details refer https://github.com/ansible/proposals/issues/104
 
 ## cli modules: cli_command, cli_config [[CLI_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_MOD%5D)
+Add generic modules that allow to send arbitrary configs and commands to devices by using network_cli connection.
 
 ## Refactor persistent connections to handle using config manager and options instead of play_context [[PER_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BPER_CONN%5D)
 Refactor persistent connections to handle options by using config manager instead of pulling from play_context.
