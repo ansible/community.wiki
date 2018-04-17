@@ -1,0 +1,24 @@
+Status: **DRAFT**
+
+*This is an uncommitted roadmap for future work* 
+
+Feedback welcome in `#ansible-network`
+
+## Follow the our progress
+
+[GitHub Project](https://github.com/ansible/ansible/projects/10)
+
+Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [CNI].
+
+## Cloud Network Interconnect [[CNI]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BECNI%5D)
+
+
+## Continuous Test and Release [[TEST_RELEASE]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BTEST_RELEASE%5D)
+
+
+## Open Config Support [[OPEN_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BOPEN_CONF%5D)
+
+
+## Security Solutions [[SECURITY]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BSECURITY%5D)
+
+## Network Engine Templates and Parsers [[NET_ENG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_ENG%5D)
