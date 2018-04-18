@@ -17,7 +17,7 @@ Create an application role that parses a cloud model defining internetwork links
 
 
 ## Open Config Support [[OPEN_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BOPEN_CONF%5D)
-
+Application role that enables users to specify network device configuration in vendor-neutral openconfig model. It enables user to operate network devices from different vendor with same configuration file. If a network device does not support openconfig, a mapping layer will be provided to transform configuration to device native model.   
 
 ## Security Solutions [[SECURITY]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BSECURITY%5D)
 Application roles to secure devices and applications (more detailed description soon...)
