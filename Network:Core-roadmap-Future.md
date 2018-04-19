@@ -17,6 +17,9 @@ Create an application role that parses a cloud model defining internetwork links
 
 ## Continuous Test and Release [[TEST_RELEASE]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BTEST_RELEASE%5D)
 
+As the Ansible Network team will be producing roles that live in their own Git repositories (such as [GitHub/ansible-network/network-engine](https://github.com/ansible-network/network-engine) we need the ability test these outside of the normal ansible/ansible CI pipeline, so a new test framework will be created to allow this. As the Application roles will need to support running a variety of different platforms so this solution will allow distributed testing within Network Partners Lab via Zuul. Zuul allows pre-commit testing, where as Distributed CI (DCI) which we were previously using is post-commit.
+
+The new Application Roles will also include documentation for usage, modules, and plugins that will need rendering to HTML.
 
 ## Open Config Support [[OPEN_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BOPEN_CONF%5D)
 Application role that enables users to specify network device configuration in vendor-neutral openconfig model. It enables user to operate network devices from different vendor with same configuration file. If a network device does not support openconfig, a mapping layer will be provided to transform configuration to device native model.   
