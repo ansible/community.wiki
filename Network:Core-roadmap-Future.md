@@ -2,7 +2,9 @@ Status: **DRAFT**
 
 *This is an uncommitted roadmap for future work* 
 
-Feedback welcome in `#ansible-network`
+Feedback welcome in `#ansible-network` on Freenode
+
+For other work in the ansible/ansible repo please see [[Network:Core-roadmap-2.6]]
 
 ## Follow the our progress
 
