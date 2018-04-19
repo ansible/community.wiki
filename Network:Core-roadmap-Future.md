@@ -25,5 +25,5 @@ Application role that enables users to specify network device configuration in v
 Application roles to secure devices and applications (more detailed description soon...)
 
 ## Network Engine Templates and Parsers [[NET_ENG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_ENG%5D)
-This Application role provides the foundation for building network roles by providing modules and plugins that are common to all Ansible Network roles. All of the artifacts in this role can be used independent of the platform that is being managed.
+This Application role provides the foundation for building network roles by providing modules and plugins that are common to all Ansible Network roles. All of the artifacts in this role can be used independent of the platform that is being managed. The role has modules which iterate over rules and parses ASCII text to JSON data structure and returns as ansible facts.
 
