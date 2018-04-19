@@ -13,38 +13,46 @@ You can go through already developed Ansible VMware test playbooks [here](https:
 govcsim (vCenter Server Simulator) is an open source vCenter Server and ESXi API based simulator written in go language using govmomi library.
 govcsim simulates vCenter Server model by creating various vCenter related objects e.g., datacenter, hosts, clusters, resource pools, networks and datastores etc.
 
-### Easy way - Using Dockerfile
+### Easy way - 
+There is a prebuild image available - https://quay.io/repository/ansible/vcenter-test-container 
 
-Build Docker image using [Dockerfile](https://github.com/ansible/ansible/tree/devel/test/utils/docker/vcenter-simulator/Dockerfile)
-
-* Get Dockerfile
-
-```
-$ mkdir vcenter-simulator
-$ cd vcenter-simulator
-$ wget https://raw.githubusercontent.com/ansible/ansible/devel/test/utils/docker/vcenter-simulator/Dockerfile -O Dockerfile
-```
-* Build Container image using docker compose
+You can download this image using `docker pull`
 
 ```
-$ cat docker-compose.yml
-version: '2'
-services:
-    vcsim:
-      build:
-         context: .
-         dockerfile: Dockerfile
-      image: vcsim
-      container_name: vcsim
-      Ports:
-        - 5000:5000
-        - 443:443
+# systemctl start docker
+# docker pull quay.io/ansible/vcenter-test-container
+Using default tag: latest
+Trying to pull repository quay.io/ansible/vcenter-test-container ...
+sha256:14662ffcb0adaa2e7004454ab27c3d104dba14488cfe5b289e9e8e363c96b05f: Pulling from quay.io/ansible/vcenter-test-container
+
+ff3a5c916c92: Pull complete
+f32d2ea73378: Pull complete
+c6678747892c: Pull complete
+16b5f22d8b23: Pull complete
+8c65927af47b: Pull complete
+e9febdafba6b: Pull complete
+6356452f2069: Pull complete
+Digest: sha256:14662ffcb0adaa2e7004454ab27c3d104dba14488cfe5b289e9e8e363c96b05f
+Status: Downloaded newer image for quay.io/ansible/vcenter-test-container:latest
 ```
-* Start Container in detached mode 
+
+Start container using
 
 ```
-$ docker-compose up -d 
-Starting vcsim ... done
+# docker run -i quay.io/ansible/vcenter-test-container:latest
+ * Running on http://0.0.0.0:5000/ (Press CTRL+C to quit)
+```
+
+From another terminal, you get IP address of newly built container 
+
+```
+# docker ps -a
+CONTAINER ID        IMAGE                                           COMMAND                  CREATED             STATUS                    PORTS                                           NAMES
+67638dd8bfeb        quay.io/ansible/vcenter-test-container:latest   "/root/flask_control."   23 seconds ago      Up 22 seconds             80/tcp, 443/tcp, 5000/tcp, 8080/tcp, 8989/tcp   infallible_leakey
+# docker inspect 67638dd8bfeb  | jq -r '.[0].NetworkSettings.IPAddress'
+172.17.0.2
+# curl 'http://172.17.0.2:5000' ; echo ''
+vcsim controller
 ```
 
 ## Other way - Installing everything on virtual machine 
