@@ -29,10 +29,14 @@
       * Return an organization - In development
       * Update an organization - In development
       * Create a new organization - In development
-      * Create a new organization by cloning the addressed organization - In development 
+      * Create a new organization by cloning the addressed organization - In development
+
+  * Devices
       * Claim device, license key, or order into an organization - Planned
       * Return license state for an organization - Planned
       * Return the inventory for an organization - Planned
+
+  * SNMP
       * Return the SNMP settings for an organization - Planned
       * Update the SNMP settings for an organization - Planned
 
