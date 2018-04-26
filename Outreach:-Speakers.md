@@ -62,5 +62,7 @@ There are a lot of experienced Ansible speakers all over the world -- and with t
 
 * Jonathan Lozada De La Matta (jlozadad at redhat dot com) -- Ansible Essentials, My first experience using ansible.
 
+* David Moreau-Simard (dmsimard at redhat dot com) -- [ARA Records Ansible](https://github.com/openstack/ara), extending Ansible with custom modules, plugins, callbacks.
+
 * Add your name here!
 
