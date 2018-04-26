@@ -57,8 +57,8 @@
   * Administrators
       * List the dashboard administrators in an organization - In development
       * Create a new dashboard administrator - In development
-      * Update an administrator - Planned
-      * Revoke all access for an administrator within an organization - Planned
+      * Update an administrator - In development
+      * Revoke all access for an administrator within an organization - In development
 
 ### Future
 * Develop Meraki connection plugin (uncertain)
