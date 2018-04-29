@@ -41,10 +41,10 @@
       * Update the SNMP settings for an organization - Planned
 
   * Networks (basic manipulation of networks)
-      * List networks in an organization - Planned
-      * Return a network - Planned
-      * Update a network - Planned
-      * Create a network - Planned
+      * List networks in an organization - In development
+      * Return a network -  In development
+      * Update a network -  In development
+      * Create a network -  In development
       * Delete a network - Planned
       * Bind a network to a template - Planned
       * Unbind a network from a template - Planned
