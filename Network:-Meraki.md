@@ -21,7 +21,7 @@
 ### 2.6
 - Create modules for the following categories:
 
-  * Meraki module_utils  [#37801](https://github.com/ansible/ansible/pull/37801)
+  * Meraki module_utils  [#38773](https://github.com/ansible/ansible/pull/38773)
   * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
   * Organizations
       * List organizations the user has privileges on - In development [#38773](https://github.com/ansible/ansible/pull/38773)
