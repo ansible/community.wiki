@@ -19,17 +19,16 @@
 
 ## Action Plan
 ### 2.6
-- Create **meraki_rest** module for making RESTful calls to Meraki's Dashboard API
-  [#36701](https://github.com/ansible/ansible/pull/36701)
-  - Support YAML content
-- Develop Meraki module_utils functions [#37801](https://github.com/ansible/ansible/pull/37801)
 - Create modules for the following categories:
+
+  * Meraki module_utils  [#37801](https://github.com/ansible/ansible/pull/37801)
+  * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
   * Organizations
-      * List organizations the user has privileges on - In development
-      * Return an organization - In development
-      * Update an organization - In development
-      * Create a new organization - In development
-      * Create a new organization by cloning the addressed organization - In development
+      * List organizations the user has privileges on - In development [#38773](https://github.com/ansible/ansible/pull/38773)
+      * Return an organization - In development [#38773](https://github.com/ansible/ansible/pull/38773)
+      * Update an organization - In development [#38773](https://github.com/ansible/ansible/pull/38773)
+      * Create a new organization - In development [#38773](https://github.com/ansible/ansible/pull/38773)
+      * Create a new organization by cloning the addressed organization - In development [#38773](https://github.com/ansible/ansible/pull/38773)
 
   * Devices
       * Claim device, license key, or order into an organization - Planned
