@@ -139,8 +139,7 @@ The ``construct_url()`` method takes 2 required arguments:
         ),
     )
 
-  + Some modules, like ``aci_tenant``, are the root class and so they would not need to pass any additional arguments to the method.
-
+Some modules, like ``aci_tenant``, are the root class and so they would not need to pass any additional arguments to the method.
 
 The ``construct_url()`` method takes 4 optional arguments, the first three imitate the root class as described above, but are for child objects:
 
