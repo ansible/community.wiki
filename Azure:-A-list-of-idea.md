@@ -1,17 +1,17 @@
 ### Modules
-Azure Container Registry (PR submitted)
+Azure Container Registry （In 2.5)
 
-Azure Container Instance (PR submitted)
+Azure Container Instance (In 2.5)
 
-Azure Kubernetes Service 
+Azure Kubernetes Service (PR submitted) 
 
-Azure SQL - Zim 
+Azure SQL (In 2.5)
 
-Azure Key Vault - Ian is working on it
+Azure Key Vault (In 2.5)
 
 Azure Role assignment 
 
-Azure App Service
+Azure App Service (WIP)
 
 Azure "Building Blocks" Modules
 * VPN Gateway
