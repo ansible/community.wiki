@@ -23,12 +23,12 @@
 
   * Meraki module_utils  [#38773](https://github.com/ansible/ansible/pull/38773)
   * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
-  * Organizations
-      * List organizations the user has privileges on - In development [#38773](https://github.com/ansible/ansible/pull/38773)
-      * Return an organization - In development [#38773](https://github.com/ansible/ansible/pull/38773)
-      * Update an organization - In development [#38773](https://github.com/ansible/ansible/pull/38773)
-      * Create a new organization - In development [#38773](https://github.com/ansible/ansible/pull/38773)
-      * Create a new organization by cloning the addressed organization - In development [#38773](https://github.com/ansible/ansible/pull/38773)
+  * Organizations - Merged [#38773](https://github.com/ansible/ansible/pull/38773)
+      * List organizations the user has privileges on
+      * Return an organization
+      * Update an organization
+      * Create a new organization
+      * Create a new organization by cloning the addressed organization
 
   * Devices
       * Claim device, license key, or order into an organization - Planned
@@ -36,7 +36,7 @@
       * Return the inventory for an organization - Planned
 
   * SNMP
-      * Return the SNMP settings for an organization - Planned
+      * Return the SNMP settings for an organization - In development
       * Update the SNMP settings for an organization - Planned
 
   * Networks (basic manipulation of networks)
