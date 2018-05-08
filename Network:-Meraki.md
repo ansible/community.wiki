@@ -7,8 +7,7 @@
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
 
 ## Open Issues
-- Decide whether to use official Python API libraries or develop custom ones
-- Modules do not respect Meraki’s rate limiting of 4 requests per second, per organization 
+- Modules do not respect Meraki’s rate limiting of 5 requests per second, per organization 
 
 ## API Issues
 - Using HTTP (no SSL) turns PUT/POST/DELETE in to GET requests (on purpose?)
@@ -19,32 +18,33 @@
 
 ## Action Plan
 ### 2.6
-- Create modules for the following categories:
-
+- Merged
   * Meraki module_utils  [#38773](https://github.com/ansible/ansible/pull/38773)
-  * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
-  * Organizations - Merged [#38773](https://github.com/ansible/ansible/pull/38773)
+  * Organizations [#38773](https://github.com/ansible/ansible/pull/38773)
       * List organizations the user has privileges on
       * Return an organization
       * Update an organization
       * Create a new organization
       * Create a new organization by cloning the addressed organization
 
+- Create modules for the following categories:
+  * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
+
   * Devices
       * Claim device, license key, or order into an organization - Planned
       * Return license state for an organization - Planned
       * Return the inventory for an organization - Planned
 
-  * SNMP
+  * SNMP 
       * Return the SNMP settings for an organization - In development
       * Update the SNMP settings for an organization - Planned
 
-  * Networks (basic manipulation of networks)
+  * Networks (basic manipulation of networks) [#39782](https://github.com/ansible/ansible/pull/39782)
       * List networks in an organization - In development
       * Return a network -  In development
       * Update a network -  In development
       * Create a network -  In development
-      * Delete a network - Planned
+      * Delete a network - In development
       * Bind a network to a template - Planned
       * Unbind a network from a template - Planned
 
@@ -57,7 +57,7 @@
       * Remove a single device - Planned
       * List LLDP and CDP information for a device - Planned
 
-  * Administrators
+  * Administrators [39837](https://github.com/ansible/ansible/pull/39837)
       * List the dashboard administrators in an organization - In development
       * Create a new dashboard administrator - In development
       * Update an administrator - In development
