@@ -18,6 +18,11 @@
 
 ## Action plan
 ### v2.6 release (maintenance release)
+- New ACI modules:
+  - aci_l3out -- @rost-d
+    [#37570](https://github.com/ansible/ansible/pull/#7570)
+
+### v2.7 release
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
@@ -43,10 +48,8 @@
   - aci_domain_to_encap_pool -- @dagwieers
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
-  - aci_l3out -- @rost-d
-    [#37570](https://github.com/ansible/ansible/pull/#7570)
 
-### v2.7 release
+### v2.8 release
 - **Provide an implementation for "squashing" (aggregating data)**
   [proposals#71](https://github.com/ansible/proposals/issues/71)
   - This would speed up runs with thousands of items using a single module task
