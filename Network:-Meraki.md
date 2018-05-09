@@ -35,9 +35,9 @@
       * Return license state for an organization - Planned
       * Return the inventory for an organization - Planned
 
-  * SNMP 
+  * SNMP [#39882](https://github.com/ansible/ansible/pull/39882)
       * Return the SNMP settings for an organization - In development
-      * Update the SNMP settings for an organization - Planned
+      * Update the SNMP settings for an organization - In development
 
   * Networks (basic manipulation of networks) [#39782](https://github.com/ansible/ansible/pull/39782)
       * List networks in an organization - In development
