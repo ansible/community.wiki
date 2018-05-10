@@ -20,7 +20,7 @@
 ### v2.6 release (maintenance release)
 - New ACI modules:
   - aci_l3out -- @rost-d
-    [#37570](https://github.com/ansible/ansible/pull/#7570)
+    ~[#37570](https://github.com/ansible/ansible/pull/#7570)~
 
 ### v2.7 release
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
