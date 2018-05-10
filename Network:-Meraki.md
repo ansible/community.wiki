@@ -45,7 +45,7 @@
 
   * Devices
       * List devices in a network - In development
-      * Return a single device - Planned
+      * Return a single device - In development
       * Return an array containing the uplink information for a device - Planned
       * Update the attributes of a device - Planned
       * Claim a device into a network - Planned
