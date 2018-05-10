@@ -30,11 +30,6 @@
 - Create modules for the following categories:
   * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
 
-  * Devices
-      * Claim device, license key, or order into an organization - Planned
-      * Return license state for an organization - Planned
-      * Return the inventory for an organization - Planned
-
   * SNMP [#39882](https://github.com/ansible/ansible/pull/39882)
       * Return the SNMP settings for an organization - In development
       * Update the SNMP settings for an organization - In development
@@ -49,7 +44,7 @@
       * Unbind a network from a template - Planned
 
   * Devices
-      * List devices in a network - Planned
+      * List devices in a network - In development
       * Return a single device - Planned
       * Return an array containing the uplink information for a device - Planned
       * Update the attributes of a device - Planned
