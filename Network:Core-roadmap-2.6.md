@@ -16,7 +16,7 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 For more information see https://github.com/ansible/proposals/issues/103
 
-## cli modules: cli_command, cli_config [[CLI_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_MOD%5D)
+## cli modules: network_command, network_config [[CLI_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_MOD%5D)
 Add generic modules that allow to send arbitrary configs and commands to devices by using network_cli connection.
 
 ## Refactor persistent connections to handle using config manager and options instead of play_context [[PER_CONN]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BPER_CONN%5D)
