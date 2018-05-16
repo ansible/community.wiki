@@ -23,8 +23,7 @@ Refactor persistent connections to handle options by using config manager instea
 
 Generic module to copy configuration files between network device and ansible controller node using scp/sftp over network_cli connection. Config file can be kept at ansible searchable path and can have ansible vars as per jinja2 template. 
  
-## Netconf get module to fetch configuration and state information [NET_CONF]
-(https://github.com/ansible/ansible/projects/10?card_filter_query=%5BFNET_CONF%5D)
+## Netconf get module to fetch configuration and state information [[NET_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONF%5D)
 For more information see https://github.com/ansible/proposals/issues/104
 
 ## Configuration caching [[CONF_CACHE]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCONF_CACHE%5D)
