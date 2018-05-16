@@ -15,3 +15,6 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 ## Connection plugins: (placeholder)
 
 ## Modules: (placeholder)
+
+## cli modules: network_command, network_config [[CLI_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_MOD%5D)
+Add generic modules that allow to send arbitrary configs and commands to devices by using network_cli connection.
