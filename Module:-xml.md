@@ -55,5 +55,10 @@ Feel free to add ideas or help out where you can.*
 - Implement different XML output rules
   [[#28920|https://github.com/ansible/ansible/issues/28920]]
 - There is a new [XML filter plugin](https://github.com/ansible/ansible/pull/31948)
+- The xml module can be used for adding, removing or querying nodes
+  - Currently the module implicitly adds nodes if they're not found
+  - We only have a absent/present state, not a query state so this can be dangerous !
+  - Should we split the querying functionality to an explicit state=query ?
+
 
 The original repository for this module was located at: https://github.com/cmprescott/ansible-xml
