@@ -27,9 +27,6 @@
       * Create a new organization
       * Create a new organization by cloning the addressed organization
 
-- Create modules for the following categories:
-  * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
-
   * SNMP [#39882](https://github.com/ansible/ansible/pull/39882)
       * Return the SNMP settings for an organization - In development
       * Update the SNMP settings for an organization - In development
@@ -40,8 +37,23 @@
       * Update a network -  In development
       * Create a network -  In development
       * Delete a network - In development
+
+  * Administrators [39837](https://github.com/ansible/ansible/pull/39837)
+      * List the dashboard administrators in an organization - In development
+      * Create a new dashboard administrator - In development
+      * Update an administrator - In development
+      * Revoke all access for an administrator within an organization - In development
+
+### 2.7
+  * Configuration templates
+     * Query configuration templates
+     * Remove configuration template
+
+  * Networks
       * Bind a network to a template - Planned
       * Unbind a network from a template - Planned
+
+  * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
 
   * Devices
       * List devices in a network - In development
@@ -52,18 +64,11 @@
       * Remove a single device - Planned
       * List LLDP and CDP information for a device - Planned
 
-  * Administrators [39837](https://github.com/ansible/ansible/pull/39837)
-      * List the dashboard administrators in an organization - In development
-      * Create a new dashboard administrator - In development
-      * Update an administrator - In development
-      * Revoke all access for an administrator within an organization - In development
-
 ### Future
 * Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
   * Clients
   * Group policies
-  * Configuration templates
   * MR L3 firewall
   * MX L3 firewall
   * MX VPN firewall
