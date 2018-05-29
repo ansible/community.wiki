@@ -46,12 +46,12 @@
 
 ### 2.7
   * Configuration templates
-     * Query configuration templates
-     * Remove configuration template
+     * Query configuration templates - In development
+     * Remove configuration template - In development
 
   * Networks
-      * Bind a network to a template - Planned
-      * Unbind a network from a template - Planned
+      * Bind a network to a template - In development
+      * Unbind a network from a template - In development
 
   * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
 
