@@ -71,7 +71,6 @@
 * Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
   * Clients
-  * Group policies
   * MR L3 firewall
   * MX L3 firewall
   * MX VPN firewall
