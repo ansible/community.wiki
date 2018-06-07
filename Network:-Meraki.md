@@ -56,7 +56,7 @@
   * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
 
   * Group policies
-      * Query group policies for a network
+      * Query group policies for a network - In development
 
   * Devices
       * List devices in a network - In development
