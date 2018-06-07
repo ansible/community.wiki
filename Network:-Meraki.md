@@ -55,14 +55,17 @@
 
   * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
 
+  * Group policies
+      * Query group policies for a network
+
   * Devices
       * List devices in a network - In development
       * Return a single device - In development
-      * Return an array containing the uplink information for a device - Planned
+      * Return an array containing the uplink information for a device - In development
       * Update the attributes of a device - Planned
       * Claim a device into a network - Planned
       * Remove a single device - Planned
-      * List LLDP and CDP information for a device - Planned
+      * List LLDP and CDP information for a device - In development
 
 ### Future
 * Develop Meraki connection plugin (uncertain)
