@@ -75,3 +75,7 @@
   * MX L3 firewall
   * MX VPN firewall
   * Network VPN settings
+  * VLAN
+  * Switchport
+  * Static routes
+  * SSID
