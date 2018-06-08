@@ -62,9 +62,9 @@
       * List devices in a network - In development
       * Return a single device - In development
       * Return an array containing the uplink information for a device - In development
-      * Update the attributes of a device - Planned
-      * Claim a device into a network - Planned
-      * Remove a single device - Planned
+      * Update the attributes of a device - In development
+      * Claim a device into a network - In development
+      * Remove a single device - In development
       * List LLDP and CDP information for a device - In development
 
 ### Future
