@@ -8,9 +8,6 @@
 - Help with [Azure issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:azure) -- *reproduce, interact, fix/close*
 - Review [Azure pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:azure) -- *review, feedback, test*
 
-## Easy fixes
-Things we think are easy to fix and are good for new people to start looking at
-
 ## Roadmap
 Some higher level goals for Azure and Ansible
 
@@ -23,6 +20,9 @@ Critical bug fixes for azure networking and VMSS (Virtual Machine Scale Set).
 Dynamic inventory for VMSS
 New modules for Web App scenario (Web App, CDN)
 New module for Route Table
+
+## Easy fixes
+Things we think are easy to fix and are good for new people to start looking at
 
 ## Individual actions
 Current issues/PRs that people are looking at, please include a link and who is working on it
