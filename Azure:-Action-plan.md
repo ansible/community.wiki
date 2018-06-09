@@ -17,10 +17,12 @@ Some higher level goals for Azure and Ansible
 #### Ansible 2.6
 azure_rm_resource:Create, update or delete any Azure resource using Azure REST API.
 azure_rm_aks: Create, update and delete a managed Azure Container Service (AKS) Instance.
+Critical bug fixes for azure networking and VMSS (Virtual Machine Scale Set). 
 
 #### Ansible 2.7
 Dynamic inventory for VMSS
-New module for Web App
+New modules for Web App scenario (Web App, CDN)
+New module for Route Table
 
 ## Individual actions
 Current issues/PRs that people are looking at, please include a link and who is working on it
