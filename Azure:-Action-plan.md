@@ -16,10 +16,17 @@ azure_rm_resource:Create, update or delete any Azure resource using Azure REST A
 azure_rm_aks: Create, update and delete a managed Azure Container Service (AKS) Instance.
 Critical bug fixes for azure networking and VMSS (Virtual Machine Scale Set). 
 
-#### Ansible 2.7
+#### Ansible 2.7 Planning
 Dynamic inventory for VMSS
+
+Enhance existing module for Azure Key Vault
+
 New modules for Web App scenario (Web App, CDN)
+
+New modules for Big Data scenario (HDInsight)
+
 New module for Route Table
+
 
 ## Easy fixes
 Things we think are easy to fix and are good for new people to start looking at
