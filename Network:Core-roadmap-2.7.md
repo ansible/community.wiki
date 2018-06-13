@@ -14,11 +14,18 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 ## Connection plugins: (placeholder)
 
-## Modules: (placeholder)
+## Plugins : cliconf, netconf plugins refactor [NETCONF](https://github.com/ansible/ansible/projects/10?card_filter_query=%5CLICONF%5D)
+
+Refactor api’s in cliconf and netconf plugins such that it has uniform signature across supported network platforms
+
+## Modules: 
 
 ## network modules: net_config [[NET_CONFIG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONFIG%5D)
 
 <Add more information here>
+
+## network modules: cli_config [[CLI_CONFIG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_CONFIG%5D)
+
 
 ## Netconf modules: netconf_config, netconf_rpc  [[NET_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONF%5D)
 For more information see https://github.com/ansible/proposals/issues/104
