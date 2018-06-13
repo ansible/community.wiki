@@ -32,4 +32,4 @@ For more information see https://github.com/ansible/proposals/issues/104
 
 ## Pre-commit Network Testing:
 
-Zuul for most (if not all) major platforms [ZUUL]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BZUUL%5D)
+Zuul for most (if not all) major platforms [[ZUUL]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BZUUL%5D)
