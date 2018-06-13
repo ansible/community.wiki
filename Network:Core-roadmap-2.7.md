@@ -16,8 +16,9 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 ## Modules: (placeholder)
 
-## network modules: net_command, net_config [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
-Add generic modules that allow to send arbitrary configs and commands to devices by using network_cli, nectonf connection.
+## network modules: net_config [[NET_CONFIG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONFIG%5D)
+
+<Add more information here>
 
 ## Netconf modules: netconf_config, netconf_rpc  [[NET_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONF%5D)
 For more information see https://github.com/ansible/proposals/issues/104
