@@ -25,7 +25,7 @@ Refactor api’s in cliconf and netconf plugins such that it has uniform signatu
 <Add more information here>
 
 ## network modules: cli_config [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
-
+Platform agnostic module to send arbitrary commands to network devices over network_cli connection plugin.
 
 ## Netconf modules: netconf_config, netconf_rpc  [[NET_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_CONF%5D)
 For more information see https://github.com/ansible/proposals/issues/104
