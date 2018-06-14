@@ -67,6 +67,13 @@
       * Remove a single device - In development
       * List LLDP and CDP information for a device - In development
 
+  * VLAN
+     * List VLANs in network - In development
+     * Return a single VLAN - In development
+     * Create a new VLAN - In development
+     * Update a VLAN - In development
+     * Delete a VLAN - In development
+
 ### Future
 * Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
@@ -75,7 +82,6 @@
   * MX L3 firewall
   * MX VPN firewall
   * Network VPN settings
-  * VLAN
   * Switchport
   * Static routes
   * SSID
