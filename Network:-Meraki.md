@@ -28,21 +28,21 @@
       * Create a new organization by cloning the addressed organization
 
   * SNMP [#39882](https://github.com/ansible/ansible/pull/39882)
-      * Return the SNMP settings for an organization - In development
-      * Update the SNMP settings for an organization - In development
+      * Return the SNMP settings for an organization
+      * Update the SNMP settings for an organization
 
   * Networks (basic manipulation of networks) [#39782](https://github.com/ansible/ansible/pull/39782)
-      * List networks in an organization - In development
-      * Return a network -  In development
-      * Update a network -  In development
-      * Create a network -  In development
-      * Delete a network - In development
+      * List networks in an organization
+      * Return a network
+      * Update a network
+      * Create a network
+      * Delete a network
 
   * Administrators [39837](https://github.com/ansible/ansible/pull/39837)
-      * List the dashboard administrators in an organization - In development
-      * Create a new dashboard administrator - In development
-      * Update an administrator - In development
-      * Revoke all access for an administrator within an organization - In development
+      * List the dashboard administrators in an organization
+      * Create a new dashboard administrator
+      * Update an administrator
+      * Revoke all access for an administrator within an organization
 
 ### 2.7
   * Configuration templates
