@@ -19,6 +19,7 @@ This wiki consists of:
 - [[vsphere_guest deprecation plan| VMware: vsphere_guest_deprecation]]
 - [[User Stories| VMware:userstories]]
 - [[Code review guidelines| VMware:codereviewguidelines]]
+- [[Weekly issue triage| VMware:weekly_issue_triage]]
 - [[FAQs| VMware: faqs]]
 
 More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-vmware
