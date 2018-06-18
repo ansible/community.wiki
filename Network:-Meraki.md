@@ -74,6 +74,11 @@
      * Update a VLAN - In development
      * Delete a VLAN - In development
 
+  * Switchport
+     * List all switchports on a switch - In development
+     * List one switchport on a switch - In development
+     * Update a switchport configuration - In development
+
 ### Future
 * Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
@@ -82,6 +87,5 @@
   * MX L3 firewall
   * MX VPN firewall
   * Network VPN settings
-  * Switchport
   * Static routes
   * SSID
