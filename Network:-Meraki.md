@@ -89,3 +89,15 @@
   * Network VPN settings
   * Static routes
   * SSID
+
+## Integration Tests
+Each Meraki module includes a suite of integration tests which help validate module functionality. Running the test is easy once you do a couple of setup steps.
+
+1. Setup your development environment as described at the [Ansible Module Development](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_general.html) web page. If you've already done this, run `$ . venv/bin/activate && . hacking/env-setup` from the root directory of the Ansible code base.
+2. Rename the template file located at `/test/integration/inventory.networking.template` to `/test/integration/inventory.networking`.
+3. Edit the `inventory.networking` file with the following variables:
+  * `auth_key` - Authentication key as provided by the Meraki Dashboard. Required for all modules.
+  * `test_org_name` - Name of organization which your tests will be conducted in. Required for most modules.
+  * `test_org_id` - ID number of the organization which your tests will be conducted in. Required for some modules. Use the meraki_organization module to find the ID for the organization as this information isn't available in the dashboard.
+  * `test_net_name` - Name of the network which your tests will be conducted in. Required for most modules.
+  * `test_net_id` - ID number of the network which your tests will be conducted in. Required for some modules. Use the meraki_network module to find the ID of the network as this information isn't available in the dashboard.
