@@ -1,0 +1,1 @@
+### 1. [Week 06-11 to 06-18 - Issues](https://github.com/ansible/ansible/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+created%3A%3E2018-06-11+label%3Avmware+)
