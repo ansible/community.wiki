@@ -15,6 +15,7 @@
 - API idempotency issues
   - Requires POST for creating and PUT (id) for updating
   - DELETE is not idempotent, only works when exists
+- VLANs are not enabled by default on a network and there is no way to enable them via the API. A network must have VLANs enabled via the Dashboard web interface.
 
 ## Action Plan
 ### 2.6
