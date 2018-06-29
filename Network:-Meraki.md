@@ -79,6 +79,18 @@
      * List one switchport on a switch - In development
      * Update a switchport configuration - In development
 
+  * SSID
+     * List all SSIDs - In development
+     * List single SSID - In development
+     * Update SSID - In development
+
+  * Static Route
+     * List all static routes - In development
+     * List one static route - In development
+     * Create static route - In development
+     * Update static route - In development
+     * Delete static route - In development
+
 ### Future
 * Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
@@ -87,8 +99,6 @@
   * MX L3 firewall
   * MX VPN firewall
   * Network VPN settings
-  * Static routes
-  * SSID
 
 ## Integration Tests
 Each Meraki module includes a suite of integration tests which help validate module functionality. Running the test is easy once you do a couple of setup steps.
