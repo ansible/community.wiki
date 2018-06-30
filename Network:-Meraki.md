@@ -17,34 +17,13 @@
   - DELETE is not idempotent, only works when exists
 - VLANs are not enabled by default on a network and there is no way to enable them via the API. A network must have VLANs enabled via the Dashboard web interface.
 
+## Public Modules
+- [meraki_organization](https://docs.ansible.com/ansible/latest/modules/meraki_organization_module.html#meraki-organization-module)
+- [meraki_network](https://docs.ansible.com/ansible/latest/modules/meraki_network_module.html#meraki-network-module)
+- [meraki_admin](https://docs.ansible.com/ansible/latest/modules/meraki_admin_module.html#meraki-admin-module)
+- [meraki_snmp](https://docs.ansible.com/ansible/latest/modules/meraki_snmp_module.html#meraki-snmp-module)
+
 ## Action Plan
-### 2.6
-- Merged
-  * Meraki module_utils  [#38773](https://github.com/ansible/ansible/pull/38773)
-  * Organizations [#38773](https://github.com/ansible/ansible/pull/38773)
-      * List organizations the user has privileges on
-      * Return an organization
-      * Update an organization
-      * Create a new organization
-      * Create a new organization by cloning the addressed organization
-
-  * SNMP [#39882](https://github.com/ansible/ansible/pull/39882)
-      * Return the SNMP settings for an organization
-      * Update the SNMP settings for an organization
-
-  * Networks (basic manipulation of networks) [#39782](https://github.com/ansible/ansible/pull/39782)
-      * List networks in an organization
-      * Return a network
-      * Update a network
-      * Create a network
-      * Delete a network
-
-  * Administrators [39837](https://github.com/ansible/ansible/pull/39837)
-      * List the dashboard administrators in an organization
-      * Create a new dashboard administrator
-      * Update an administrator
-      * Revoke all access for an administrator within an organization
-
 ### 2.7
   * Configuration templates
      * Query configuration templates - In development
