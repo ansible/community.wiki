@@ -6,7 +6,6 @@
 - aci_aaa_user_domain (aaa:UserDomain) -- @dagwieers
 - aci_aaa_user_role (aaa:UserRole) -- @dagwieers
 - aci_bd_dhcp_association
-- aci_l3out
 - aci_taboo_contract_subject
 - aci_vmm_controller (vmm:CtrlrP)
 
@@ -68,7 +67,7 @@
 - Reload APIC --> We have a playbook for this (@dagwieers)
 
 ### ACI Lab Task041: Create NXOS ACI topology scenario 1
-- Create l3out (l3ext:Out)
+- Create complex l3out (l3ext:Out)
 
 ### ACI Lab Task073: SCVMM step03
 - Configure a VMM domain
