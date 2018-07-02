@@ -77,4 +77,4 @@
       - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
 
 ### ACI Lab aci-model role
-- Create OSPFinterface policy profile (ospf:IfPol)
+- ~Create OSPFinterface policy profile (ospf:IfPol)~
