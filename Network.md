@@ -10,7 +10,6 @@ More information at: https://github.com/ansible/community/tree/master/group-netw
 The Ansible Network Working group provides a number of subgroups focus on specific technologies and/or platforms.  Please visit the subgroups for more information.  If you would like to organize a subgroup, please come visit us in the weekly IRC meeting and we will be happy to discuss it with you.
 
 - **Network Core**
-  - [[documentation work|Network:Core-documentation]]
   - [[a list of ideas|Network:Core-community plan]]
   - [[an action plan|Network:Core-action-list]]
   - [[a future roadmap|Network:Core-roadmap-2.5]]
