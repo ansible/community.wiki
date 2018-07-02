@@ -13,7 +13,6 @@
 - **[[Network|]]:**
   <br>
   Core:
-    [[Docs|Network:Core documentation]],
     [[Ideas|Network:Core community plan]],
     [[Plan|Network:Core action list]],
     [[2.5|Network:Core roadmap 2.5]],
