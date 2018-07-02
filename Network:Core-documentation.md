@@ -2,7 +2,7 @@
 
 ## Useful Links
 
-[User facing Ansible Network Guide](https://docs.ansible.com/ansible/devel/network)
+[User facing Ansible Network Guide (devel)](https://docs.ansible.com/ansible/devel/network)
 
 [Developing modules in groups](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_in_groups.html)
 
