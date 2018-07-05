@@ -6,6 +6,9 @@
 - [Kevin Breit](https://github.com/kbreit/) (@kbreit)
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
 
+## Feedback
+I am *very* much looking for feedback on how you use, or would use, these modules. Please submit issues on the [Ansible New Issues page](https://github.com/ansible/ansible/issues/new/choose) if you would like to see functionality changed or enhanced.
+
 ## Open Issues
 - Modules do not respect Meraki’s rate limiting of 5 requests per second, per organization 
 
@@ -71,12 +74,17 @@
      * Update static route - In development
      * Delete static route - In development
 
+  * MR L3 Firewall
+     * List all firewall rules - In development
+     * Set firewall rules - In development
+
+  * MX L3 Firewall
+     * List all firewall rules - In development
+     * Set firewall rules - In development
 ### Future
 * Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
   * Clients
-  * MR L3 firewall
-  * MX L3 firewall
   * MX VPN firewall
   * Network VPN settings
 
