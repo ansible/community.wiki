@@ -5,13 +5,14 @@ The #ansible-azure IRC channel is a common place to collaborate. The weekly work
 
 Links to Azure documentation
 
-[a list of ideas](https://github.com/ansible/community/wiki/Azure:-A-list-of-idea)
+1. [a list of ideas](https://github.com/ansible/community/wiki/Azure:-A-list-of-idea)
 
-[an action plan](https://github.com/ansible/community/wiki/Azure:-Action-plan) -- *list of things todo or are in progress for this space*
+2. [an action plan](https://github.com/ansible/community/wiki/Azure:-Action-plan) -- *list of things todo or are in progress for this space*
 
-The [Broken Azure Tests project](https://github.com/ansible/ansible/projects/22) -- tests and/or modules requiring attention due to CI failures are tracked here
+3. The [Broken Azure Tests project](https://github.com/ansible/ansible/projects/22) -- tests and/or modules requiring attention due to CI failures are tracked here
 
-a progress tracker
+4. a progress tracker
 
-sprint information
+5. sprint information
 
+6. [FAQ](https://github.com/ansible/community/wiki/Azure:-faq)
