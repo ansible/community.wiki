@@ -45,7 +45,7 @@
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
   - aci_interface_policy_ospf -- @dagwieers
-    [#42184](https://github.com/ansible/ansible/pull/42184)
+    ~[#42184](https://github.com/ansible/ansible/pull/42184)~
 
 ### v2.8 release
 - **Provide an implementation for "squashing" (aggregating data)**
