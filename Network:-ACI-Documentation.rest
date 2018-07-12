@@ -370,7 +370,9 @@ You can run this:
 
 .. code-block:: bash
 
-    $ ./test/runner/ansible-test network-integration --continue-on-error --diff -v aci_tenant
+    $ ./test/runner/ansible-test network-integration --continue-on-error --allow-unsupported --diff -v aci_tenant
+
+.. note:: You may need to add ``--python 2.7`` or ``--python 3.6`` in order to use the correct python version for performing tests.
 
 You may want to edit the used inventory at *./test/integration/inventory.networking* and add something like:
 
