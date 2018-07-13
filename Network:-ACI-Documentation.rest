@@ -337,14 +337,14 @@ You can test your ``construct_url()`` and ``payload()`` arguments without access
     )
 
     # Print the URL and proposed payload
-    print "URL:", json.dumps(aci.url, indent=4)
-    print "PAYLOAD:", json.dumps(aci.proposed, indent=4)
+    print 'URL:', json.dumps(aci.url, indent=4)
+    print 'PAYLOAD:', json.dumps(aci.proposed, indent=4)
 
 This will result in:
 
 .. code-block:: json
 
-    URL: https://dummy/api/mo/uni/infra/attentp-AEP/rsdomP-[phys-DOMAIN].json
+    URL: "https://dummy/api/mo/uni/infra/attentp-AEP/rsdomP-[phys-DOMAIN].json"
     PAYLOAD: {
         "infraRsDomP": {
             "attributes": {
