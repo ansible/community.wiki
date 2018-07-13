@@ -296,8 +296,10 @@ You can test your ``construct_url()`` and ``payload()`` arguments without access
     class AltModule():
         params = dict(
             host='dummy',
+            port=123,
             protocol='https',
             state='present',
+            output_level='debug',
         )
     
     # A sub-class of ACIModule to overload __init__ (we don't need to log in)
@@ -335,8 +337,9 @@ You can test your ``construct_url()`` and ``payload()`` arguments without access
         aci_class='infraRsDomP',
         class_config=dict(tDn=aep_domain),
     )
-    
-    print json.dumps(aci.result, indent=4)
+  
+    print json.dumps(aci.url, indent=4)
+    print json.dumps(aci.proposed, indent=4)
 
 This will result in:
 
