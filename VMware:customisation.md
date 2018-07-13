@@ -3,4 +3,4 @@
 | OS | Version | Status | VMware vCenter Version | Open VM tools issue | By | Ansible Issue | 
 | ----- | -------------- | ------ | ----------------- | ----------------- | -- |  -- | 
 | Ubuntu | 16.04 | Works | 6.5 | None | akasurde | NA |
-| RHEL | 7.4 | Works | 6.5 | None | akasurde | https://github.com/ansible/ansible/pull/42678 | 
+| RHEL | 7.4 | Works | 6.5 | None | akasurde | [#42678](https://github.com/ansible/ansible/pull/42678) | 
