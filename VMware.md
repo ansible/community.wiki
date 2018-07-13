@@ -20,6 +20,7 @@ This wiki consists of:
 - [[User Stories| VMware:userstories]]
 - [[Code review guidelines| VMware:codereviewguidelines]]
 - [[Weekly issue triage| VMware:weekly_issue_triage]]
+- [[Customisation support | VMware:customisation]]
 - [[FAQs| VMware: faqs]]
 
 More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-vmware
