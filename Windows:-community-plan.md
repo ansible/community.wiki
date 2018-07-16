@@ -64,6 +64,7 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
 
 ## The future
 - Decide what to do wrt. group policies (on standalone systems, driving AD ?) *(dagwieers)*
+  - Found something to maybe build on, https://github.com/dlwyatt/PolicyFileEditor, use a c# implementation for reading and writing the pol file (dabondi)
 - Decide what to do with functional lists of registry keys *(dagwieers)*
   - i.e. some have been proposed as modules 
     [#20992 (comment)](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)
