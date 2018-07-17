@@ -14,6 +14,7 @@ Feel free to add ideas or help out where you can.*
   - Module parameters do not always offer the same functionality to both tools
   - Very sensitive with UTF-8 and other charsets, sensitive to languages (so we baiscally force en_US.UTF8)
   - Idempotency is a huge problem as we are depending on the tool's output
+  - Permission/ownership changes are post-processed, outside of gtar/unzip's reach
 - The module offers download functionality
   - But everyone has different needs for downloading stuff (proxy, authentication, headers, ...)
   - Ansible has specialized functionality for downloading files (**get_url**, **uri**), we don't want unarchive to become a specialized download module of its own
@@ -32,3 +33,4 @@ Feel free to add ideas or help out where you can.*
   - That supports most of the functionality of unzip and gtar natively
   - That is fully idempotent and knows when changes have been made
   - That can support selective compression/uncompression (either including or excluding files)
+  - It would be able to handle ownership/permission changes much better
