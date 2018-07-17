@@ -46,7 +46,6 @@
   [[Plan|VMware: action list]],
   [[Progress|VMware: progress tracker]]
 - **[[Windows|]]:**
-  [[Docs|Windows: documentation]],
   [[Ideas|Windows: community plan]],
   [[Plan|Windows: action list]],
   [[Progress|Windows: progress tracker]],
