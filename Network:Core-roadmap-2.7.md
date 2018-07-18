@@ -20,7 +20,7 @@ Refactor api’s in cliconf and netconf plugins such that it has uniform signatu
 
 ## Modules: 
 
-## network modules: net_config [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
+## network modules: cli_config [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
 
 <Add more information here>
 
