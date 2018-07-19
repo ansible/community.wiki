@@ -9,7 +9,7 @@ Make all Windows modules idempotent and add check-mode !
 - [ ] win_chocolatey
 - [ ] win_dotnet_ngen
 - [ ] win_iis_virtualdirectory
-- [ ] win_iis_website  --
+- [ ] win_iis_website
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
 - [ ] win_nssm
 - [ ] win_owner
@@ -49,7 +49,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] copy and win_copy
 - [ ] file and win_file
 - [ ] find and win_find
-- [ ] get_url and win_get_url --
+- [ ] get_url and win_get_url
   - [#39587](https://github.com/ansible/ansible/issues/39587)
   - ~[#26464](https://github.com/ansible/ansible/issues/26464)~ +
     ~[#26612](https://github.com/ansible/ansible/issues/26612)~
@@ -59,7 +59,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] lineinfile and win_lineinfile
 - [ ] stat and win_stat
 - [ ] template and win_template
-- [ ] uri and win_uri --
+- [ ] uri and win_uri
   - See [#36760](https://github.com/ansible/ansible/36760)
 - [ ] user and win_user
 - [ ] xml and win_xml
