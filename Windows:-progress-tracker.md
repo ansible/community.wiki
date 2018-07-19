@@ -40,27 +40,24 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
 - [ ] win_nssm
-- [ ] win_reboot  --  *This one is tested by win_region, may be sufficient ?*
 - [ ] win_robocopy
-- [x] win_uri
 - [ ] win_webipcmd
 
 ## Feature parity with python modules
-- [ ] copy and win_copy
-- [ ] file and win_file
-- [ ] find and win_find
-- [ ] get_url and win_get_url
+- [ ] win_copy vs copy
+- [ ] win_file vs file
+- [ ] win_find vs find
+- [ ] win_get_url vs get_url
   - [#39587](https://github.com/ansible/ansible/issues/39587)
   - ~[#26464](https://github.com/ansible/ansible/issues/26464)~ +
     ~[#26612](https://github.com/ansible/ansible/issues/26612)~
   - See ~[#19573](https://github.com/ansible/ansible/issues/19573)~ + 
     [#19817](https://github.com/ansible/ansible/issues/19817)
-- [ ] group and win_group
-- [ ] lineinfile and win_lineinfile
-- [ ] stat and win_stat
-- [ ] template and win_template
-- [ ] uri and win_uri
+- [ ] win_group vs group
+- [ ] win_lineinfile vs lineinfile
+- [ ] win_stat vs stat
+- [ ] win_template vs template
+- [ ] win_uri vs uri
   - See ~[#36760](https://github.com/ansible/ansible/36760)~ +
     ~[#37104](https://github.com/ansible/ansible/pull/37104)~
-- [ ] user and win_user
-- [ ] xml and win_xml
+- [ ] win_user vs user
