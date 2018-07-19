@@ -60,6 +60,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] stat and win_stat
 - [ ] template and win_template
 - [ ] uri and win_uri
-  - See [#36760](https://github.com/ansible/ansible/36760)
+  - See ~[#36760](https://github.com/ansible/ansible/36760)~ +
+    ~[#37104](https://github.com/ansible/ansible/pull/37104)~
 - [ ] user and win_user
 - [ ] xml and win_xml
