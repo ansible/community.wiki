@@ -30,6 +30,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 
 - [ ] win_acl (core)  --  jborean93 currently working on tests
   - Waiting on [#22969](https://github.com/ansible/ansible/pull/22969) to be merged before creating tests
+  - See [#43054](https://github.com/ansible/ansible/pull/43054)
 - [ ] win_diskimage
 - [ ] win_dns_client
 - [ ] win_domain
