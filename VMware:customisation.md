@@ -4,3 +4,4 @@
 | ----- | -------------- | ------ | ----------------- | ----------------- | -- |  -- | 
 | Ubuntu | 16.04 | Works | 6.5 | None | akasurde | NA |
 | RHEL | 7.4 | Works | 6.5 | None | akasurde | [#42678](https://github.com/ansible/ansible/pull/42678) | 
+| CentOS | 7.6 | Works | 6.5 | None | akasurde | NA | 
