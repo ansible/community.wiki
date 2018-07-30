@@ -19,18 +19,23 @@
 ## Action plan
 
 ### v2.7 release
+- Create a separate ACI development guide -- @jmcgill298
+  [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#developing-aci-modules)
+- Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
+  [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
+- Update aci-model role using v2.5 branch -- @dagwieers
+- New ACI modules:
+  - aci_interface_policy_ospf -- @dagwieers
+    ~[#42184](https://github.com/ansible/ansible/pull/42184)~
+
+### v2.8 release
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
     [proposals#97](https://github.com/ansible/proposals/issues/97)
   - Centralize connection information (credentials, proxy, settings) ?
   - Handle HTTP errors more gracefully -- @dagwieers
-- Create a separate ACI development guide -- @jmcgill298
-  [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#developing-aci-modules)
-- Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
-  [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
 - Write platform_aci documentation -- @dagwieers
-- Update aci-model role using v2.5 branch -- @dagwieers
 - An aci_rest action plugin for templating ACI payload -- @rost-d
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Upstream aci_listify as a generic Jinja plugin -- @dagwieers
@@ -44,10 +49,8 @@
   - aci_domain_to_encap_pool -- @dagwieers
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
-  - aci_interface_policy_ospf -- @dagwieers
-    ~[#42184](https://github.com/ansible/ansible/pull/42184)~
 
-### v2.8 release
+### v2.9 release ?
 - **Provide an implementation for "squashing" (aggregating data)**
   [proposals#71](https://github.com/ansible/proposals/issues/71)
   - This would speed up runs with thousands of items using a single module task
