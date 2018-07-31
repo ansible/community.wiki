@@ -136,7 +136,7 @@ git commit -m "New release vX.Y.Z"
 git push
 ```
 
-#### Builds
+### Builds
 * Wait for the Shippable build of the stable branch to pass before continuing.
 * Set up Build Ansible TAR Jenkins job
   * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_TAR/build
@@ -182,60 +182,54 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
   set __version__ to 'X.Y.Z.post0' (stable release)
   set __version__ to 'X.Y.Z[a/b/rc]N.post0' (a/b/rc release)
   ```
-________________
-Notifications
-Google Groups (mailing lists)
-Beta and beyond: https://groups.google.com/forum/#!forum/ansible-devel
+
+***
+
+### Notifications
+#### Google Groups (mailing lists)
+* Beta and beyond: https://groups.google.com/forum/#!forum/ansible-devel
+    * Example for 2.6.0rc4: https://groups.google.com/forum/#!topic/ansible-devel/0GnZtONvVr4
+
+* Final + servicing: https://groups.google.com/forum/#!forum/ansible-project
+* Final + servicing: https://groups.google.com/forum/#!forum/ansible-announce
 
 
-Example for 2.6.0rc4: https://groups.google.com/forum/#!topic/ansible-devel/0GnZtONvVr4
+#### Freenode
+* Beta and beyond: #ansible, #ansible-devel
+  * Example: Release Candidate 3 of Ansible 2.6.0 is now available: https://groups.google.com/forum/#!topic/ansible-devel/dfElEFySWOY
+
+* If the release is a stable release, update the topic on the #ansible channel.
+  * Example: https://docs.ansible.com * latest releases: 2.6.0 / 2.5.5 / 2.4.5.0
 
 
-Final + servicing: https://groups.google.com/forum/#!forum/ansible-project
-Final + servicing: https://groups.google.com/forum/#!forum/ansible-announce
+#### Ansible Slack
+* All: #core_internal
+* Beta and beyond: #core_network
+* Final + servicing: #ship_it
 
 
-Freenode
-Beta and beyond: #ansible, #ansible-devel
-
-
-Example: Release Candidate 3 of Ansible 2.6.0 is now available: https://groups.google.com/forum/#!topic/ansible-devel/dfElEFySWOY
-
-
-If the release is a stable release, update the topic on the #ansible channel.
-
-
-Example: https://docs.ansible.com * latest releases: 2.6.0 / 2.5.5 / 2.4.5.0
-
-
-Ansible Slack
-All: #core_internal
-Beta and beyond: #core_network
-Final + servicing: #ship_it
-
-
-Twitter
-RC and beyond (mention @ansible for marketing RT)
-
-
-Example: @ansible 2.6.0 Release Candidate 4 is now available! Get it on PyPI: `pip install ansible==2.6.0rc4`, https://releases.ansible.com/ansible/ or GitHub. Happy testing!
-
-
-Example: @ansible 2.6.2 has been released! Get it on PyPI: `pip install ansible==2.6.2`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
-
+#### Twitter
+* RC and beyond (mention @ansible for marketing ReTweet)
+  * Example: @ansible 2.6.0 Release Candidate 4 is now available! Get it on PyPI: `pip install ansible==2.6.0rc4`, https://releases.ansible.com/ansible/ or GitHub. Happy testing!
+  * Example: @ansible 2.6.2 has been released! Get it on PyPI: `pip install ansible==2.6.2`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
 
 NOTE: Copying a tweet such as the one above from the Twitter UI may result in additional space(s) being added after the URL.
 
 
-Internal email
-Beta and beyond: ansible-releases@redhat.com (specify that it's an upstream/community release, include changelog link)
-________________
-Notification Sample Content
-Short form (Twitter, IRC, etc)
-Ansible 2.5.3 has been released! Get it on PyPI: `pip install ansible==2.5.3`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
-Long form (email, ML, Google Groups, etc)
+#### Internal email
+* Beta and beyond: ansible-releases@redhat.com (specify that it's an upstream/community release, include changelog link)
 
 
+***
+
+### Notification Sample Content
+#### Short form (Twitter, IRC, etc)
+
+> Ansible 2.5.3 has been released! Get it on PyPI: `pip install ansible==2.5.3`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
+
+#### Long form (email, ML, Google Groups, etc)
+
+```
 Hi all- we're happy to announce that the general release of Ansible 2.5.3 is now available! 
 
 
@@ -288,3 +282,4 @@ Thanks!
 
 Matt Davis (@nitzmahone)
 Ansible Core Engineering / 2.5 release manager
+```
