@@ -12,6 +12,7 @@
 * #core_internal (private channel)
 * #core_network
 * #ship_it
+* #testing
 
 
 ### Access to post to the following Red Hat distribution lists:
@@ -59,12 +60,12 @@
 
 * in devel: Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml.
 
-
 * in devel: Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
 
+* in Launchpad under the "ansible" account create a new PPA 'ansible-X.Y'  (Consult your secret credentials for account credentials)
 
-in Launchpad under the "ansible" account (jenkins@ansible.com):
-create a new PPA 'ansible-X.Y'
+* Alert @qe in #testing that the stable-X.Y branch needs to be added to jenkins for tower testing.
+
 
 ### Protecting the stable branches
 
@@ -74,19 +75,14 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 
 * Protect this branch - Disables force-pushes to this branch and prevents it from being deleted.
 * Include administrators - Enforce all configured restrictions for administrators.
-
-
+* There's a github group that needs to be given access to all branches @mattclay to fill out what this is.
 
 ## Release procedure
-Check status of http://jenkins.ansible.eng.rdu2.redhat.com/job/Test_Tower_Install/# for target branch for "green" (talk w/ jladd if not)
-
-
-Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success"
-
-
-Ensure no open issues/PRs tagged `tower_blocker`, or coordinate with @jladd and others on Tower
-
-
+* Several days before release (Monday is good for a release on a Thursday), review and merge backport PRs
+  * The github search for prs against a branch is: https://github.com/ansible/ansible/issues?q=is%3Aopen+base%3Astable-X.Y
+* Once all Check status of http://jenkins.ansible.eng.rdu2.redhat.com/job/Test_Tower_Install/# for target branch for "green" (talk w/ jladd if not)
+* Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success"
+* Ensure no open issues/PRs tagged `tower_blocker`, or coordinate with @jladd and others on Tower
 
 
 from stable-X.Y checkout root: 
