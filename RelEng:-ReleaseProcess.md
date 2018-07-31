@@ -84,7 +84,7 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 
 ## Release procedure
 
-* Check status of http://jenkins.ansible.eng.rdu2.redhat.com/job/Test_Tower_Install/# for target branch for "green" (talk w/ jladd if not)
+* Check status of [Jenkins Tower Test (VPN)](https://url.corp.redhat.com/eb2e06c) for target branch for "green" (talk w/ jladd if not)
 * Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success"
 * Ensure no open issues/PRs tagged `tower_blocker`, or coordinate with @jladd and others on Tower
 * from stable-X.Y checkout root: 
@@ -139,7 +139,7 @@ git push
 ### Builds
 * Wait for the Shippable build of the stable branch to pass before continuing.
 * Set up Build Ansible TAR Jenkins job
-  * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_TAR/build
+  * [Jenkins: Build Tarball (VPN)](https://url.corp.redhat.com/ea10fec)
     - GIT_BRANCH == release SHA
     - official YES
     - IS_FINAL checked
@@ -147,12 +147,12 @@ git push
     - SYMLINK_TO_LATEST checked if X.Y is the current major release, else not
   * Hit Build
 * Set up Build Ansible Public RPM Branch job
-  * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_Public_RPM_Branch/build
+  * [Jenkins: Build RPMS (VPN)](https://url.corp.redhat.com/d39241b)
     - GIT_BRANCH == release SHA
     - PUBLISH release (or preview if it’s a preview)
   * Hit Build
 * Set up Build Ansible DEB job
-  * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_DEB/build
+  * [Jenkins: Build DEBs (VPN)](https://url.corp.redhat.com/289de61)
     - GIT BRANCH == release SHA
     - official YES
     - DEB_PPA to ppa:ansible/ansible-X.Y
@@ -163,7 +163,7 @@ git push
   * Once all Launchpad package builds have green checkboxes (can take anywhere from 15m to several hours), click "Copy packages" in upper right corner, select current X.Y.Z packages, select Destination PPA as ansible, Destination series as "The same series", Copy options as "Copy existing binaries", then hit "Copy Packages"
 
 * Set up Build Ansible Docs job
-  * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_Docs/build
+  * [Jenkins: Build docs (VPN)](https://url.corp.redhat.com/3334208)
     - OFFICIAL == yes
     - CLEAN unchecked
     - GIT_BRANCH == release SHA
