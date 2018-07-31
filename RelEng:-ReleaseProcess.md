@@ -77,31 +77,32 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 * Include administrators - Enforce all configured restrictions for administrators.
 * There's a github group that needs to be given access to all branches @mattclay to fill out what this is.
 
-## Release procedure
-* Several days before release (Monday is good for a release on a Thursday), review and merge backport PRs
+## Ongoing lead up to release
+* Review and merge backport PRs against the stable-X.Y branch
   * The github search for prs against a branch is: https://github.com/ansible/ansible/issues?q=is%3Aopen+base%3Astable-X.Y
-* Once all Check status of http://jenkins.ansible.eng.rdu2.redhat.com/job/Test_Tower_Install/# for target branch for "green" (talk w/ jladd if not)
+* If this is an rc-less release (minor releases as opposed to major releases), stop merging backport PRs several days before release (Monday is good last merge day for a release on a Thursday), so that Tower has a chance to test. 
+
+## Release procedure
+
+* Check status of http://jenkins.ansible.eng.rdu2.redhat.com/job/Test_Tower_Install/# for target branch for "green" (talk w/ jladd if not)
 * Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success"
 * Ensure no open issues/PRs tagged `tower_blocker`, or coordinate with @jladd and others on Tower
-
-
-from stable-X.Y checkout root: 
-checkout stable-X.Y from ansible/ansible remote
-
-
-edit lib/ansible/release.py to current version
-
-
-(only needed for stable-2.5 for reno) create changelogs/fragments/vX.Y.Z_catchup.yaml, scan commits for missing changelog entries, add them
-
-
-create changelogs/fragments/vX.Y.Z_summary.yaml, include porting guide, release date, any other notes
-Sample release summary
+* from stable-X.Y checkout root: 
+  ```checkout stable-X.Y from ansible/ansible remote```
+* edit lib/ansible/release.py to current version
+* changelogs
+  * (only needed for stable-2.5 for reno) create changelogs/fragments/vX.Y.Z_catchup.yaml, scan commits for missing changelog entries, add them
+  * create changelogs/fragments/vX.Y.Z_summary.yaml, include porting guide, release date, any other notes.  Sample release summary:
+```
 release_summary: |
    | Release Date: 2018-05-17
    | `Porting Guide <https://docs.ansible.com/ansible/devel/porting_guides.html>`_
-Changelogs for 2.5
-# stage all release changes
+```
+
+#### Changelogs for 2.5
+
+```
+# stage all release changes:
 git commit -m "temp release vX.Y.Z commit"
 git tag vX.Y.Z
 make changelog_reno
@@ -111,71 +112,76 @@ git tag -d vX.Y.Z
 git add changelogs/CHANGELOG-vX.Y.rst
 git commit --amend -m "New release vX.Y.Z"
 push release to stable-X.Y
-Changelogs for 2.6+
+```
+#### Changelogs for 2.6+
+```
 # make sure you’re using the checked out version of ansible
 source hacking/env-setup
-
 
 # capture the release changes and generate the changelog
 make changelog
 
-
 # sanity test the changelog changes
 ansible-test sanity changelogs/
-
 
 # validate changelogs/CHANGELOG-vX.Y.rst in Github
 # create new file", call it "bla.rst", paste in rst, sanity-check in preview
 # this step can probably be skipped in the future once we trust the linting a bit more
 
-
 # changes expected in changelogs directory: .changes.yaml, CHANGELOG-vX.Y.rst, summary
 git add changelogs/ lib/ansible/release.py
-
 
 # commit and push release 
 git commit -m "New release vX.Y.Z"
 git push
-Builds
-Wait for the Shippable build of the stable branch to pass before continuing.
-Set up Build Ansible TAR Jenkins job
-http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_TAR/build
-- GIT_BRANCH == release SHA
-- official YES
-- IS_FINAL checked
-- UPLOAD_TO_RELEASES checked
-- SYMLINK_TO_LATEST checked if X.Y is the current major release, else not
-Hit Build
-Set up Build Ansible Public RPM Branch job http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_Public_RPM_Branch/build
-- GIT_BRANCH == release SHA
-- PUBLISH release (or preview if it’s a preview)
-Hit Build
-Set up Build Ansible DEB job
-http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_DEB/build
-- GIT BRANCH == release SHA
-- official YES
-- DEB_PPA to ppa:ansible/ansible-X.Y
-Hit Build
-If X.Y is current major release:
-Once DEB build has finished, visit https://launchpad.net/~ansible/+archive/ubuntu/ansible-X.Y/+packages (logged in as jenkins@ansible.com), poll for completed build status
- Once all Launchpad package builds have green checkboxes (can take anywhere from 15m to several hours), click "Copy packages" in upper right corner, select current X.Y.Z packages, select Destination PPA as ansible, Destination series as "The same series", Copy options as "Copy existing binaries", then hit "Copy Packages"
-Set up Build Ansible Docs job
-http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_Docs/build
-- OFFICIAL == yes
-- CLEAN unchecked
-- GIT_BRANCH == release SHA
-- OLD_VERSION no if X.Y is the current major release, else yes
-Hit Build
+```
 
+#### Builds
+* Wait for the Shippable build of the stable branch to pass before continuing.
+* Set up Build Ansible TAR Jenkins job
+  * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_TAR/build
+    - GIT_BRANCH == release SHA
+    - official YES
+    - IS_FINAL checked
+    - UPLOAD_TO_RELEASES checked
+    - SYMLINK_TO_LATEST checked if X.Y is the current major release, else not
+  * Hit Build
+* Set up Build Ansible Public RPM Branch job
+  * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_Public_RPM_Branch/build
+    - GIT_BRANCH == release SHA
+    - PUBLISH release (or preview if it’s a preview)
+  * Hit Build
+* Set up Build Ansible DEB job
+  * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_DEB/build
+    - GIT BRANCH == release SHA
+    - official YES
+    - DEB_PPA to ppa:ansible/ansible-X.Y
+  * Hit Build
+
+* **If X.Y is current major release:**
+  * Once DEB build has finished, visit https://launchpad.net/~ansible/+archive/ubuntu/ansible-X.Y/+packages (logged in as jenkins@ansible.com), poll for completed build status
+  * Once all Launchpad package builds have green checkboxes (can take anywhere from 15m to several hours), click "Copy packages" in upper right corner, select current X.Y.Z packages, select Destination PPA as ansible, Destination series as "The same series", Copy options as "Copy existing binaries", then hit "Copy Packages"
+
+* Set up Build Ansible Docs job
+  * http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_Docs/build
+    - OFFICIAL == yes
+    - CLEAN unchecked
+    - GIT_BRANCH == release SHA
+    - OLD_VERSION no if X.Y is the current major release, else yes
+  * Hit Build
 
 NOTE: You don’t need to wait for the docs to be published unless they will be referenced in the release announcements and are new or have changed since the last release. For a new X.Y.0 release you will likely want to wait, but probably not for a X.Y.1+ release.
-Once packaged releases are verified working
-  git tag -a vX.Y.Z -m "New release vX.Y.Z"
-  git push --tags
-Once released switch the version back so we can differentiate a dev release from a normal release:
-in stable-X.Y lib/ansible/release.py:
-set __version__ to 'X.Y.Z.post0' (stable release)
-set __version__ to 'X.Y.Z[a/b/rc]N.post0' (a/b/rc release)
+
+* Once packaged releases are verified working
+  ``` git tag -a vX.Y.Z -m "New release vX.Y.Z"
+      git push --tags
+  ```
+* Once released switch the version back so we can differentiate a dev release from a normal release:
+  ```
+  in stable-X.Y lib/ansible/release.py:
+  set __version__ to 'X.Y.Z.post0' (stable release)
+  set __version__ to 'X.Y.Z[a/b/rc]N.post0' (a/b/rc release)
+  ```
 ________________
 Notifications
 Google Groups (mailing lists)
