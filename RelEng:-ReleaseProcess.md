@@ -1,1 +1,283 @@
-Test
+## Permissions and Accounts Required
+
+### Access to post to the following Google groups:
+
+* https://groups.google.com/forum/#!forum/ansible-devel
+* https://groups.google.com/forum/#!forum/ansible-project
+* https://groups.google.com/forum/#!forum/ansible-announce
+
+
+### Access to post to the following Ansible Slack channels:
+
+* #core_internal (private channel)
+* #core_network
+* #ship_it
+
+
+### Access to post to the following Red Hat distribution lists:
+
+* ansible-releases (are there even any restrictions on this?)
+
+
+### Access to change the channel topic on freenode channels:
+
+* #ansible
+
+
+### Accounts on:
+
+* Twitter
+* freenode
+
+
+### Credentials for:
+
+* ansible user on Launchpad: https://launchpad.net/~ansible/
+
+
+## During the Development Stage
+
+* Add links to all of the items on the roadmap for the release.
+  * This lets others see the status of each feature
+  * Can link to proposal, PR, issue, project board depending on the feature
+
+## Starting a new release branch
+
+* Usually around beta 1
+* Create branch stable-X.Y from devel
+* in new branch lib/ansible/release.py: 
+  * verify __version__ is set to 'X.Y.0.dev0'
+  * verify __codename__ is set to the selected codename for the release
+* in new branch docs/docsite/_themes/sphinx_rtd_theme/layout.html:
+  * update DocSiteProduct-CurrentVersion to X.Y
+
+After pushing the stable-X.Y branch add branch protections in GitHub to match the existing stable-* branches. The protections are:
+
+* Protect this branch - Disables force-pushes to this branch and prevents it from being deleted.
+* Include administrators - Enforce all configured restrictions for administrators.
+
+
+in devel lib/ansible/release.py:
+set __version__ to 'X.Y+1.0.dev0'
+set __codename__ to the selected codename for the next release
+
+
+in devel: Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml.
+
+
+in devel: Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
+
+
+in Launchpad under the "ansible" account (jenkins@ansible.com):
+create a new PPA 'ansible-X.Y'
+
+
+Release procedure
+Check status of http://jenkins.ansible.eng.rdu2.redhat.com/job/Test_Tower_Install/# for target branch for "green" (talk w/ jladd if not)
+
+
+Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success"
+
+
+Ensure no open issues/PRs tagged `tower_blocker`, or coordinate with @jladd and others on Tower
+
+
+
+
+from stable-X.Y checkout root: 
+checkout stable-X.Y from ansible/ansible remote
+
+
+edit lib/ansible/release.py to current version
+
+
+(only needed for stable-2.5 for reno) create changelogs/fragments/vX.Y.Z_catchup.yaml, scan commits for missing changelog entries, add them
+
+
+create changelogs/fragments/vX.Y.Z_summary.yaml, include porting guide, release date, any other notes
+Sample release summary
+release_summary: |
+   | Release Date: 2018-05-17
+   | `Porting Guide <https://docs.ansible.com/ansible/devel/porting_guides.html>`_
+Changelogs for 2.5
+# stage all release changes
+git commit -m "temp release vX.Y.Z commit"
+git tag vX.Y.Z
+make changelog_reno
+# Tweak any changelog fragments causing formatting/parsing issues in the RST, amend release commit if necessary. Make sure to delete and recreate the tag after making changes and then run reno again.
+# validate changelogs/CHANGELOG-vX.Y.rst in Github ("create new file", call it "bla.rst", paste in rst, sanity-check in preview)
+git tag -d vX.Y.Z
+git add changelogs/CHANGELOG-vX.Y.rst
+git commit --amend -m "New release vX.Y.Z"
+push release to stable-X.Y
+Changelogs for 2.6+
+# make sure you’re using the checked out version of ansible
+source hacking/env-setup
+
+
+# capture the release changes and generate the changelog
+make changelog
+
+
+# sanity test the changelog changes
+ansible-test sanity changelogs/
+
+
+# validate changelogs/CHANGELOG-vX.Y.rst in Github
+# create new file", call it "bla.rst", paste in rst, sanity-check in preview
+# this step can probably be skipped in the future once we trust the linting a bit more
+
+
+# changes expected in changelogs directory: .changes.yaml, CHANGELOG-vX.Y.rst, summary
+git add changelogs/ lib/ansible/release.py
+
+
+# commit and push release 
+git commit -m "New release vX.Y.Z"
+git push
+Builds
+Wait for the Shippable build of the stable branch to pass before continuing.
+Set up Build Ansible TAR Jenkins job
+http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_TAR/build
+- GIT_BRANCH == release SHA
+- official YES
+- IS_FINAL checked
+- UPLOAD_TO_RELEASES checked
+- SYMLINK_TO_LATEST checked if X.Y is the current major release, else not
+Hit Build
+Set up Build Ansible Public RPM Branch job http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_Public_RPM_Branch/build
+- GIT_BRANCH == release SHA
+- PUBLISH release (or preview if it’s a preview)
+Hit Build
+Set up Build Ansible DEB job
+http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_DEB/build
+- GIT BRANCH == release SHA
+- official YES
+- DEB_PPA to ppa:ansible/ansible-X.Y
+Hit Build
+If X.Y is current major release:
+Once DEB build has finished, visit https://launchpad.net/~ansible/+archive/ubuntu/ansible-X.Y/+packages (logged in as jenkins@ansible.com), poll for completed build status
+ Once all Launchpad package builds have green checkboxes (can take anywhere from 15m to several hours), click "Copy packages" in upper right corner, select current X.Y.Z packages, select Destination PPA as ansible, Destination series as "The same series", Copy options as "Copy existing binaries", then hit "Copy Packages"
+Set up Build Ansible Docs job
+http://jenkins.ansible.eng.rdu2.redhat.com/job/Build_Ansible_Docs/build
+- OFFICIAL == yes
+- CLEAN unchecked
+- GIT_BRANCH == release SHA
+- OLD_VERSION no if X.Y is the current major release, else yes
+Hit Build
+
+
+NOTE: You don’t need to wait for the docs to be published unless they will be referenced in the release announcements and are new or have changed since the last release. For a new X.Y.0 release you will likely want to wait, but probably not for a X.Y.1+ release.
+Once packaged releases are verified working
+  git tag -a vX.Y.Z -m "New release vX.Y.Z"
+  git push --tags
+Once released switch the version back so we can differentiate a dev release from a normal release:
+in stable-X.Y lib/ansible/release.py:
+set __version__ to 'X.Y.Z.post0' (stable release)
+set __version__ to 'X.Y.Z[a/b/rc]N.post0' (a/b/rc release)
+________________
+Notifications
+Google Groups (mailing lists)
+Beta and beyond: https://groups.google.com/forum/#!forum/ansible-devel
+
+
+Example for 2.6.0rc4: https://groups.google.com/forum/#!topic/ansible-devel/0GnZtONvVr4
+
+
+Final + servicing: https://groups.google.com/forum/#!forum/ansible-project
+Final + servicing: https://groups.google.com/forum/#!forum/ansible-announce
+
+
+Freenode
+Beta and beyond: #ansible, #ansible-devel
+
+
+Example: Release Candidate 3 of Ansible 2.6.0 is now available: https://groups.google.com/forum/#!topic/ansible-devel/dfElEFySWOY
+
+
+If the release is a stable release, update the topic on the #ansible channel.
+
+
+Example: https://docs.ansible.com * latest releases: 2.6.0 / 2.5.5 / 2.4.5.0
+
+
+Ansible Slack
+All: #core_internal
+Beta and beyond: #core_network
+Final + servicing: #ship_it
+
+
+Twitter
+RC and beyond (mention @ansible for marketing RT)
+
+
+Example: @ansible 2.6.0 Release Candidate 4 is now available! Get it on PyPI: `pip install ansible==2.6.0rc4`, https://releases.ansible.com/ansible/ or GitHub. Happy testing!
+
+
+Example: @ansible 2.6.2 has been released! Get it on PyPI: `pip install ansible==2.6.2`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
+
+
+NOTE: Copying a tweet such as the one above from the Twitter UI may result in additional space(s) being added after the URL.
+
+
+Internal email
+Beta and beyond: ansible-releases@redhat.com (specify that it's an upstream/community release, include changelog link)
+________________
+Notification Sample Content
+Short form (Twitter, IRC, etc)
+Ansible 2.5.3 has been released! Get it on PyPI: `pip install ansible==2.5.3`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
+Long form (email, ML, Google Groups, etc)
+
+
+Hi all- we're happy to announce that the general release of Ansible 2.5.3 is now available! 
+
+
+
+
+How do you get it?
+----------------------------------------------------------------------
+
+
+$ pip install ansible==2.5.3 --user
+
+
+The tar.gz of the release can be found here:
+
+
+https://releases.ansible.com/ansible/ansible-2.5.3.tar.gz
+SHA256: 0b34126dad0a77fce220d264ba5179221bbff82af5fda5de197dffb96171749c
+
+
+
+
+What's new in 2.5.3?
+----------------------------------------------------------------------
+
+
+The 2.5.3 release is a maintenance release containing numerous bugfixes. The full changelog is at:
+
+
+https://github.com/ansible/ansible/blob/stable-2.5/changelogs/CHANGELOG-v2.5.rst
+
+
+
+
+What's the schedule for future 2.5 maintenance releases?
+----------------------------------------------------------------------
+
+
+Future 2.5 maintenance releases will occur approximately every 2 weeks.
+
+
+
+
+We've published a porting guide at https://docs.ansible.com/ansible/2.5/porting_guides/porting_guide_2.5.html to help migrate your content to 2.5. If you discover any errors, or if you see any regressions from playbooks which work on 2.4.x and prior, please open a Github issue, and be sure to mention you're using 2.5.3.
+
+
+
+
+Thanks!
+
+
+Matt Davis (@nitzmahone)
+Ansible Core Engineering / 2.5 release manager
