@@ -46,10 +46,29 @@
 * Usually around beta 1
 * Create branch stable-X.Y from devel
 * in new branch lib/ansible/release.py: 
-  * verify __version__ is set to 'X.Y.0.dev0'
-  * verify __codename__ is set to the selected codename for the release
+  * verify ```__version__``` is set to 'X.Y.0.dev0'
+  * verify ```__codename__``` is set to the selected codename for the release
 * in new branch docs/docsite/_themes/sphinx_rtd_theme/layout.html:
   * update DocSiteProduct-CurrentVersion to X.Y
+
+* After pushing the stable-X.Y branch, Ping a github admin (@mattclay, @jctanner, @jimi-c, @jmckerr) to [protect the stable branches](https://github.com/ansible/community/wiki/RelEng%3A-ReleaseProcess#protecting-the-stable-branches).
+
+* in devel lib/ansible/release.py:
+  * set ```__version__``` to ```X.$(Y+1).0.dev0```   (If  we're releasing 2.6, ```__version__``` in devel should be ```'2.7.0.dev0'```
+  * set ```__codename__``` to the selected codename for the next release
+
+* in devel: Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml.
+
+
+* in devel: Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
+
+
+in Launchpad under the "ansible" account (jenkins@ansible.com):
+create a new PPA 'ansible-X.Y'
+
+### Protecting the stable branches
+
+Note: This is a github admin job.
 
 After pushing the stable-X.Y branch add branch protections in GitHub to match the existing stable-* branches. The protections are:
 
@@ -57,22 +76,8 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 * Include administrators - Enforce all configured restrictions for administrators.
 
 
-in devel lib/ansible/release.py:
-set __version__ to 'X.Y+1.0.dev0'
-set __codename__ to the selected codename for the next release
 
-
-in devel: Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml.
-
-
-in devel: Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
-
-
-in Launchpad under the "ansible" account (jenkins@ansible.com):
-create a new PPA 'ansible-X.Y'
-
-
-Release procedure
+## Release procedure
 Check status of http://jenkins.ansible.eng.rdu2.redhat.com/job/Test_Tower_Install/# for target branch for "green" (talk w/ jladd if not)
 
 
