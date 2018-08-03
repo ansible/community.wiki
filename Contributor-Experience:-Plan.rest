@@ -60,11 +60,13 @@ Share any best practices
 
 The various groups have found things that work for them, we should review, document and roll out for other groups what works. If something doesn't work then analyse why not
 
-* "AWS: Monthly status"
+* AWS: Monthly status
+
   * Simple to do
   * Shows progress
   * Motivates
-* "Network: track actions on agenda"
+
+* Network: track actions on agenda
 * `Network First Gamification Exercise - Earn Ansible Swag! <https://github.com/ansible/community/issues/311>`_
 
 Ensure each group has some way of showing what it's achieved
