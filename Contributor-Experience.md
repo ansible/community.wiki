@@ -6,3 +6,7 @@
 ## Aim
 
 To improve the experience that existing and future Ansible contributors experience
+
+See our [[Plan|Contributor Experience: Plan]]
+
+Discussion welcome in `#ansible-community`
