@@ -21,6 +21,9 @@ Feel free to add your ideas, concerns, solutions to this list.
   - What modules do we lack to cover this ?
   - How are modules supposed to work together (common functionality, standard interfaces, parameters, result values)
 
+## Other problems and limitations
+- There is no module to generate content of a virtual floppy or virtual cd image, to provide files to the guest in a very early state (e. g. VMXNet3 or the Para virtual driver while bein in the os setup screen)
+
 ## Ansible v2.4 freeze - Done
 - ~Adding support for configuring a CD-rom iso image [[#28155|https://github.com/ansible/ansible/pull/28155]]~
 - ~Added folder and datacenter to the examples [[#25221|https://github.com/ansible/ansible/pull/25221]]~
