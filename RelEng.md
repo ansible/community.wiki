@@ -10,3 +10,5 @@ Release Managers:
 * 2.4 @abadger
 * 2.5 @nitzmahone
 * 2.6 @mattclay
+* 2.7 @abagder
+* 2.8 @ryansb
