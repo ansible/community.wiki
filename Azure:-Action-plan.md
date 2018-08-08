@@ -23,12 +23,13 @@ Enhance existing module for Azure Key Vault
 
 New modules for Web App scenario (Web App, App service plan, CDN)
 
-New modules for Big Data scenario (HDInsight)
-
 New module for Route Table
 
 New module for Application Gateway
 
+### Future
+
+New modules for Big Data scenario (HDInsight)
 
 
 
