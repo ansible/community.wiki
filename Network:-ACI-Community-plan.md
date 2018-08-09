@@ -8,6 +8,7 @@
 - aci_bd_dhcp_association
 - aci_taboo_contract_subject
 - aci_vmm_controller (vmm:CtrlrP)
+- *your module here ?*
 
 
 ## Needed functionality
