@@ -24,6 +24,10 @@
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
   [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
 - Update aci-model role using v2.5 branch -- @dagwieers
+- Rewrite of construct_url framework -- @dagwieers
+  [#43441](https://github.com/ansible/ansible/pull/43441)
+- Clarify special feature of ACI modules running locally -- @dagwieers
+  [#43903](https://github.com/ansible/ansible/pull/43903)
 - New ACI modules:
   - aci_interface_policy_ospf -- @dagwieers
     ~[#42184](https://github.com/ansible/ansible/pull/42184)~
