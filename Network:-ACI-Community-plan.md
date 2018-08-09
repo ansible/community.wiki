@@ -75,6 +75,3 @@
     - ~Create virtual domain (vmm:DomP)~
       - ~Bind to VLAN pool (infra:RsVlanNs)~
       - Adding VMM controller, e.g. SCVMM (vmm:CtrlrP)
-
-### ACI Lab aci-model role
-- ~Create OSPFinterface policy profile (ospf:IfPol)~
