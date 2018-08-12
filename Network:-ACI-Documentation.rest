@@ -116,13 +116,13 @@ The ``construct_url()`` method is used to dynamically build the appropriate URL 
 The ``construct_url()`` method takes 2 required arguments:
 
 * **self** - passed automatically with the class instance
-* **root_class** - A dictionary consisting of ``aci_class``, ``aci_rn``, ``filter_target``, and ``module_object`` keys
+* **root_class** - A dictionary consisting of ``aci_class``, ``aci_rn``, ``target_filter``, and ``module_object`` keys
 
   + **aci_class**: The name of the class used by the APIC, e.g. ``fvTenant``
 
   + **aci_rn**: The relative name of the object, e.g. ``tn-ACME``
 
-  + **filter_target**: A dictionary with key-value pairs that make up the query string for selecting a subset of entries, e.g. ``{'name': 'ACME'}``
+  + **target_filter**: A dictionary with key-value pairs that make up the query string for selecting a subset of entries, e.g. ``{'name': 'ACME'}``
 
   + **module_object**: The particular object for this class, e.g. ``ACME``
 
@@ -134,7 +134,7 @@ Example:
         root_class=dict(
             aci_class='fvTenant',
             aci_rn='tn-{0}'.format(tenant),
-            filter_target={'name': tenant},
+            target_filter={'name': tenant},
             module_object=tenant,
         ),
     )
@@ -143,15 +143,15 @@ Some modules, like ``aci_tenant``, are the root class and so they would not need
 
 The ``construct_url()`` method takes 4 optional arguments, the first three imitate the root class as described above, but are for child objects:
 
-* subclass_1 - A dictionary consisting of ``aci_class``, ``aci_rn``, ``filter_target``, and ``module_object`` keys
+* subclass_1 - A dictionary consisting of ``aci_class``, ``aci_rn``, ``target_filter``, and ``module_object`` keys
 
   + Example: Application Profile Class (AP)
 
-* subclass_2 - A dictionary consisting of ``aci_class``, ``aci_rn``, ``filter_target``, and ``module_object`` keys
+* subclass_2 - A dictionary consisting of ``aci_class``, ``aci_rn``, ``target_filter``, and ``module_object`` keys
 
   + Example: End Point Group (EPG)
 
-* subclass_3 - A dictionary consisting of ``aci_class``, ``aci_rn``, ``filter_target``, and ``module_object`` keys
+* subclass_3 - A dictionary consisting of ``aci_class``, ``aci_rn``, ``target_filter``, and ``module_object`` keys
 
   + Example: Binding a Contract to an EPG
 
