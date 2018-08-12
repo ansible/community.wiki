@@ -122,7 +122,7 @@ The ``construct_url()`` method takes 2 required arguments:
 
   + **aci_rn**: The relative name of the object, e.g. ``tn-ACME``
 
-  + **filter_target**: The filter string to use for queries that need to query several objects and select a subset of entries, e.g. ``eq(fvTenant.name, "ACME")``
+  + **filter_target**: A dictionary with key-value pairs that make up the query string for selecting a subset of entries, e.g. ``{'name': 'ACME'}``
 
   + **module_object**: The particular object for this class, e.g. ``ACME``
 
@@ -134,7 +134,7 @@ Example:
         root_class=dict(
             aci_class='fvTenant',
             aci_rn='tn-{0}'.format(tenant),
-            filter_target='eq(fvTenant.name, "{0}")'.format(tenant),
+            filter_target={'name': tenant},
             module_object=tenant,
         ),
     )
@@ -319,13 +319,13 @@ You can test your ``construct_url()`` and ``payload()`` arguments without access
         root_class=dict(
             aci_class='infraAttEntityP',
             aci_rn='infra/attentp-{}'.format(aep),
-            filter_target='eq(infraAttEntityP.name, "{}")'.format(aep),
+            target_filter={'name': aep},
             module_object=aep,
         ),
         subclass_1=dict(
             aci_class='infraRsDomP',
             aci_rn='rsdomP-[{}]'.format(aep_domain),
-            filter_target='eq(infraRsDomP.tDn, "{}")'.format(aep_domain),
+            target_filter={'tDn': aep_domain},
             module_object=aep_domain,
         ),
     )
