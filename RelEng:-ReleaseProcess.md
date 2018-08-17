@@ -173,8 +173,9 @@ git push
 NOTE: You don’t need to wait for the docs to be published unless they will be referenced in the release announcements and are new or have changed since the last release. For a new X.Y.0 release you will likely want to wait, but probably not for a X.Y.1+ release.
 
 * Once packaged releases are verified working
-  ``` git tag -a vX.Y.Z -m "New release vX.Y.Z"
-      git push --tags
+  ``` 
+  git tag -a vX.Y.Z -m "New release vX.Y.Z"
+  git push --tags
   ```
 * Once released switch the version back so we can differentiate a dev release from a normal release:
   ```
