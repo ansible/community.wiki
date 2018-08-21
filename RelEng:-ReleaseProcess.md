@@ -42,6 +42,10 @@
   * This lets others see the status of each feature
   * Can link to proposal, PR, issue, project board depending on the feature
 
+## Alpha 1
+* Check in with developers whether features are merged
+* Remove features that are going to be punted from the roadmap for the release.
+
 ## Starting a new release branch
 
 * Usually around beta 1
