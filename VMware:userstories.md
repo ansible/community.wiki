@@ -12,3 +12,8 @@
 
 #### Delete
 * Delete a virtual machine
+
+#### Manage
+* Start/Stop a VM
+* Start/Stop a set of VMs in a specific order
+* Restart a VM under a condition (service not accessible)
