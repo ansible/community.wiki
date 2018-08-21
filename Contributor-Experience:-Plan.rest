@@ -145,6 +145,12 @@ Analyzing ``new_contributor``'s gives us a good insight into how clear our docs,
 
 * Spot trends, do RCA, fix at source
 
+Maintainers
+-----------
+
+Via `BOTMETA <https://github.com/ansible/ansible/blob/devel/.github/BOTMETA.yml>`_ and a Module's ``author:`` we have a reasonable idea of who to notify when an Issue or PR.
+
+Before we add more maintainers we need to ensure that the existing process is work, ie that "pings" are being responded to.
 
 
 Timeline
