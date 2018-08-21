@@ -14,11 +14,11 @@ Contributor Experience Plan
 
 The *Contributor Experience* had a wide remit, though is currently focusing on the following:
 
-* Theme 1: Build up working groups
+* Theme 1: Build up Working Groups
 * Theme 2: Make it clearer how to develop modules
 * Theme 3: Reduce issue/PR backlog
 
-Discussion welcome in ``#ansible-community``
+Discussion welcome in ``#ansible-community`` or in `Contributor Experience Etherpad <https://etherpad.openstack.org/p/ansible-contributor-experience>`_
 
 Theme 1: Build up working groups
 ================================
@@ -28,7 +28,7 @@ Theme 1: Build up working groups
 A well functioning group should be able to:
 
 * Welcome new members into the group
-* Provide a variety of items for people to get involved with
+* Provide a variety of items (not just coding) for people to get involved with
 * Keep on top of their backlog
 * Set direction
 
@@ -43,8 +43,13 @@ aka If we don't measure, how do we know if we are improving
 Possible Metrics
 ~~~~~~~~~~~~~~~~
 
-* Unique people active in IRC meetings
+Interested in *participation* not just people idling
+
+* Unique people *active* in IRC meetings
 * Number of people active on agenda issues
+* How do people find out about the groups
+* Why do people stay
+* Why do people leave
 
 Blockers & pain points: Identify & document
 -------------------------------------------
@@ -116,10 +121,35 @@ Theme 2: How to develop modules
 Theme 3: PR(/issue) backlog
 ============================
 
-(Will partly be addressed by theme 1)
-Discussions regarding moving content out of ansible/ansible, that's out of scope
+(Will partly be addressed by Theme 1)
 
-* break PR workflow into a flowchart, stats on where on the workflow PRs are
+Where ever modules live (ansible/(ansible, modules-core, ...) there will always be issues and PRs raised. Understanding how the backlog builds up and empowering people to reduce it is key.
+
+
+* Break PR workflow into a flowchart, stats on where on the workflow PRs are
 * Attack these areas as individual items
 
-Merging 
+Focus on new_contributors
+--------------------------
+
+Thanks to Ansibullbot we know if a PR is from a `new_contributor <https://github.com/ansible/ansible/labels/new_contributor>`_
+
+Analyzing ``new_contributor``'s gives us a good insight into how clear our docs, process and tests are. This is important as we often get sidetracked by regular contributors that have been through these issues before and overcome.
+
+* New contributors that receive feedback on their first PR sooner are more likely to contribute again `Mozilla research <https://docs.google.com/presentation/d/1hsJLv1ieSqtXBzd5YZusY-mB8e1VJzaeOmh8Q4VeMio/edit#slide=id.g43d857af8_0177>`_
+* CI Issues
+
+  * Are issues found valid
+  * Are the error messages obvious
+  * GitHub Checks API should help this - Waiting on Shippable and Zuul
+
+* Spot trends, do RCA, fix at source
+
+
+
+Timeline
+========
+
+* docsite_pr links
+* 2018-07-23 Theme 1: `Ansibullbot to promote IRC Working groups #820 <https://github.com/ansible/ansibullbot/issues/820>`_ 
+* 2018-08-22 Theme 3: `Simplify issue templates <https://github.com/ansible/ansible/pull/44455>`_
