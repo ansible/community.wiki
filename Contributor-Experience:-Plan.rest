@@ -152,10 +152,15 @@ Via `BOTMETA <https://github.com/ansible/ansible/blob/devel/.github/BOTMETA.yml>
 
 Before we add more maintainers we need to ensure that the existing process is work, ie that "pings" are being responded to.
 
+Issues to review
+----------------
+
+* Review `label:deprecated: >https://github.com/ansible/ansible/labels/deprecated`>_ Check Bot logic (auto close feature PRs)?
 
 Timeline
 ========
 
-* docsite_pr links
+* ``label:docsite_pr`` links
+* ``label:docs`` Review group - acozine is keeping stats
 * 2018-07-23 Theme 1: `Ansibullbot to promote IRC Working groups #820 <https://github.com/ansible/ansibullbot/issues/820>`_ 
 * 2018-08-22 Theme 3: `Simplify issue templates <https://github.com/ansible/ansible/pull/44455>`_
