@@ -89,9 +89,9 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 
 ## Release procedure
 
-* Check status of [Jenkins Tower Test (VPN)](https://url.corp.redhat.com/eb2e06c) for target branch for "green" (talk w/ jladd if not)
+* Check status of [Jenkins Tower Test (VPN)](https://url.corp.redhat.com/eb2e06c) for target branch for "green" (talk w/ tower QE point person if not)
 * Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success"
-* Ensure no open issues/PRs tagged `tower_blocker`, or coordinate with @jladd and others on Tower
+* Ensure no open issues/PRs tagged `tower_blocker`, or coordinate with tower QE point person and others on Tower
 * from stable-X.Y checkout root: 
   ```checkout stable-X.Y from ansible/ansible remote```
 * edit lib/ansible/release.py to current version
