@@ -11,3 +11,6 @@
 
 ## Pre-branch
 * I think we want to go back to having a tracker project pre-branch but remove it once we get to post-branch.  The reason is that post-branch we can use the github query to tell what backport PRs exist against the stable-X.Y branch.  But pre-branch, we just have to remember what things people have asked to be included.
+
+## Branches
+* Should we use long pre-release version tags or short ones? "alpha vs a", "beta vs b".  2.4 and previous used alpha/beta.  2.5 and 2.6 use a and b.  alpha and beta are easier for users to read.  We may have to check that we're using packaging.versioning everywhere we need to compare versions in our releng scripts?
