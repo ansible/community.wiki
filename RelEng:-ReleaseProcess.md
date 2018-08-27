@@ -69,6 +69,7 @@
 * in Launchpad under the "ansible" account create a new PPA 'ansible-X.Y'  (Consult your secret credentials for account credentials)
 
 * Alert @qe in #testing that the stable-X.Y branch needs to be added to jenkins for tower testing.
+  * There is also a point person for tower<=>ansible core integration per release.  These are listed in #testing's topic.
 
 
 ### Protecting the stable branches
