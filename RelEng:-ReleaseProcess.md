@@ -90,6 +90,7 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 ## Release procedure
 
 * Check status of [Jenkins Tower Test (VPN)](https://url.corp.redhat.com/eb2e06c) for target branch for "green" (talk w/ tower QE point person if not)
+  * This doesn't block the alpha and beta releases but will block rc1.  Check it at alpha and beta time and let the Tower QE team know that something is failing so that it can be fixed before rc1.
 * Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success"
 * Ensure no open issues/PRs tagged `tower_blocker`, https://github.com/ansible/ansible/labels/tower_blocker , or coordinate with tower QE point person and others on Tower
 * from stable-X.Y checkout root: 
