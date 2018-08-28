@@ -224,10 +224,6 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 
 ***
 
-### Cleanup
-* Append .post0 to the __version__ in lib/ansible/release.py
-  * This is the PEP-440 method of making sure that anything someone cuts from here will sort after the release.  We use it to show when a user is running from source.
-
 ### Notifications
 #### Google Groups (mailing lists)
 * Beta and beyond: https://groups.google.com/forum/#!forum/ansible-devel
