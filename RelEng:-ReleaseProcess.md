@@ -189,7 +189,7 @@ git push
     - GIT_BRANCH == release SHA
     - PUBLISH release (or preview if it’s a preview)
   * Hit Build
-* Set up Build Ansible DEB job
+* Set up Build Ansible DEB job (**Only for final**)
   * [Jenkins: Build DEBs (VPN)](https://url.corp.redhat.com/289de61)
     - GIT BRANCH == release SHA
     - official YES
