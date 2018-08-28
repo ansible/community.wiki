@@ -11,7 +11,8 @@ Make all Windows modules idempotent and add check-mode !
 - [ ] win_iis_virtualdirectory
 - [ ] win_iis_website
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
-- [ ] win_nssm
+- [x] win_nssm
+  [#44755](https://github.com/ansible/ansible/pull/44755) (ksubileau)
 - [ ] win_owner
   - See comment on [#21385 (comment)](https://github.com/ansible/ansible/pull/21385)
 - [ ] win_regmerge
@@ -40,7 +41,8 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] win_iis_webapplication
 - [ ] win_iis_website  --
   [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
-- [ ] win_nssm
+- [x] win_nssm
+  [#44755](https://github.com/ansible/ansible/pull/44755) (ksubileau)
 - [ ] win_robocopy
 - [ ] win_webipcmd
 
