@@ -124,9 +124,9 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 * from stable-X.Y (devel for alpha release) checkout root: 
   ```checkout stable-X.Y from ansible/ansible remote```
 * edit lib/ansible/release.py to current version
-  * Alpha releases: X.Y.0.a1
-  * Beta releases: X.Y.0.b1
-  * Release candidates: X.Y.0.rc1
+  * Alpha releases: X.Y.0a1
+  * Beta releases: X.Y.0b1
+  * Release candidates: X.Y.0rc1
   * Final: X.Y.0
 * changelogs
   * (only needed for stable-2.5 for reno) create changelogs/fragments/vX.Y.Z_catchup.yaml, scan commits for missing changelog entries, add them
