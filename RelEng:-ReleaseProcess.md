@@ -175,7 +175,7 @@ git push
 ```
 
 ### Builds
-* Wait for the Shippable build of the stable branch to pass before continuing.
+* Wait for the Shippable build of the stable branch to pass before continuing: https://app.shippable.com/github/ansible/ansible/dashboard
 * Set up Build Ansible TAR Jenkins job
   * [Jenkins: Build Tarball (VPN)](https://url.corp.redhat.com/ea10fec)
     - GIT_BRANCH == release SHA
