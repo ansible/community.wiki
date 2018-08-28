@@ -92,11 +92,15 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 * Check status of [Jenkins Tower Test (VPN)](https://url.corp.redhat.com/eb2e06c) for target branch for "green" (talk w/ tower QE point person if not)
   * This doesn't block the alpha and beta releases because we're working off devel which is a moving target but will block rcs.  Check it at alpha and beta and let the Tower QE team know that something is failing so that it can be fixed before rc.
   * If the Test hasn't run since the last commit, you will need to run the [Jenkins Stable Ansible Test (VPN)](https://url.corp.redhat.com/fd79de6) manually.  The test takes about 1.5 hours to complete.
-* Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success"
+* Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success" (devel for the alpha release)
 * Ensure no open issues/PRs tagged `tower_blocker`, https://github.com/ansible/ansible/labels/tower_blocker , or coordinate with tower QE point person and others on Tower
-* from stable-X.Y checkout root: 
+* from stable-X.Y (devel for alpha release) checkout root: 
   ```checkout stable-X.Y from ansible/ansible remote```
 * edit lib/ansible/release.py to current version
+  * Alpha releases: X.Y.0.a1
+  * Beta releases: X.Y.0.b1
+  * Release candidates: X.Y.0.rc1
+  * Final: X.Y.0
 * changelogs
   * (only needed for stable-2.5 for reno) create changelogs/fragments/vX.Y.Z_catchup.yaml, scan commits for missing changelog entries, add them
   * create changelogs/fragments/vX.Y.Z_summary.yaml, include porting guide, release date, any other notes.  Sample release summary:
