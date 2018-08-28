@@ -93,7 +93,7 @@
 
 * in devel: Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
 
-* in Launchpad under the "ansible" account create a new PPA 'ansible-X.Y'  (Consult your secret credentials for account credentials)
+* in Launchpad under the ["ansible" account](https://launchpad.net/~ansible) Click "Create a new PPA" and add one for 'ansible-X.Y'  (Consult your secret credentials for account credentials)
 
 * Alert @qe in #testing that the stable-X.Y branch needs to be added to jenkins for tower testing.
   * There is also a point person for tower<=>ansible core integration per release.  These are listed in #testing's topic.
