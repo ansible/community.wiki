@@ -29,13 +29,13 @@
   [#24938](https://github.com/ansible/ansible/pull/24938)
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
-- Add Windows 2016, Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
+- Add ~Windows 2016,~ Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs (for testing win_get_url and win_uri) -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
-- Create a diagnostic script for common WinRM configuration issues -- *jborean93*
-  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
+- ~Create a diagnostic script for common WinRM configuration issues -- *jborean93*
+  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)~
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
@@ -50,7 +50,9 @@
 
 ## Roadmap
 - **[Changelog devel](https://github.com/ansible/ansible/blob/devel/CHANGELOG.md#windows)**
-- **[Roadmap v2.5](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_5.rst#windows)**
+- **[Roadmap v2.7](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_7.rst#windows)**
+- [Roadmap v2.6](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_6.rst#windows)
+- [Roadmap v2.5](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_5.rst#windows)
 - [Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)
 - [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
 - [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
