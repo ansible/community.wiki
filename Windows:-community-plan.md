@@ -5,14 +5,14 @@
 - ~Document how to debug now that KEEP_REMOTE_FILES no longer works (or Matt might be working on fixing this?) *(trondhindenes)*~
 - Consider moving the ConfigureRemotingForAnsible.ps1 into a proper PS module which we could publish on the Powershell Gallery? That would allow us to break it down into manageable chunks and would also ease setup for nodes on PSv5 and higher (with access to the gallery). We'd need a very simple CI pipeline for this. *(trondhindenes)*
   - `Install-module AnsibleSystemPrep -force;invoke-ansiblesystemprep`
-- CI testing on Windows 10 and Windows 2016 ! *(dagwieers)*
+- CI testing on Windows 10 ~and Windows 2016~ ! *(dagwieers)*
 - ~Improve [module development checklist for Windows](http://docs.ansible.com/ansible/dev_guide/developing_modules_checklist.html#windows-modules-checklist) *(dagwieers)*~
-- Thoughts on good practices for module writing (e.g. coding standard) *(jborean93)*
-  [#63](https://github.com/ansible/proposals/issues/63)
+- ~Thoughts on good practices for module writing (e.g. coding standard) *(jborean93)*
+  [#63](https://github.com/ansible/proposals/issues/63)~
   - ~Select a Windows reference module (win_environment)
     [#20505](https://github.com/ansible/ansible/issues/20505) *(dagwieers)*~
-- Powershell coding style and CI testing *(jborean93)*
-  [#63](https://github.com/ansible/proposals/issues/63)
+- ~Powershell coding style and CI testing *(jborean93)*
+  [#63](https://github.com/ansible/proposals/issues/63)~
     - Implement in Shippable
     - Discuss configuration/rules
 - Windows coverage support *(mattclay)*
