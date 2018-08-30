@@ -105,7 +105,7 @@ This command will return plain string `vcsim controller` on stdout. This means y
 In order to start govcsim using Flask controller use following command,
 
 ```
-% curl -k http://0.0.0.0:5000/spawn?username=user&password=pass&hostname=localhost&cluster=2&port=443
+% curl -k 'http://0.0.0.0:5000/spawn?username=user&password=pass&hostname=localhost&cluster=2&port=443'
 ```
 
 This will start a govcsim server with `user` as username, `pass` as password, `localhost` as hostname and `443` as port. The newly created govcsim will have by-default values of all VMware objects and cluster values as `2`. You can configure these values as per your requirement.
