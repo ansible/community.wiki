@@ -131,7 +131,7 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
   * Final: X.Y.0
 * changelogs
   * create changelogs/fragments/vX.Y.Z_catchup.yaml, scan commits for missing changelog entries, add them (**only needed for stable-2.5 for reno**)
-  * create changelogs/fragments/vX.Y.Z_summary.yaml, include porting guide, release date, any other notes.  Sample release summary:
+  * create changelogs/fragments/vX.Y.Z(pre-release identifier)_summary.yaml, include porting guide, release date, any other notes.  Sample release summary:
 ```
 release_summary: |
    | Release Date: 2018-05-17
