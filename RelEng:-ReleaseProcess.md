@@ -84,15 +84,13 @@
   * update DocSiteProduct-CurrentVersion to X.Y
 
 * After pushing the stable-X.Y branch, Ping a github admin (@mattclay, @jctanner, @jimi-c, @jmckerr) to [protect the stable branches](https://github.com/ansible/community/wiki/RelEng%3A-ReleaseProcess#protecting-the-stable-branches).
-
-* in devel lib/ansible/release.py:
-  * set ```__version__``` to ```X.$(Y+1).0.dev0```   (If  we're releasing 2.6, ```__version__``` in devel should be ```'2.7.0.dev0'```
-  * set ```__codename__``` to the selected codename for the next release
-
-* in devel: Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml with just an empty dict (```{}```)
-
-* in devel: Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
-* in devel: Delete changelogs/.changes.yaml which keeps state information for the changelog tool to know what releases a fragment was added for. 
+* Open a PR against **devel** with the following changes:
+  * lib/ansible/release.py:
+    * set ```__version__``` to ```X.$(Y+1).0.dev0```   (If  we're releasing 2.6, ```__version__``` in devel should be ```'2.7.0.dev0'```
+    * set ```__codename__``` to the selected codename for the next release
+  * Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml with just an empty dict (```{}```)
+  * Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
+  * Delete changelogs/.changes.yaml which keeps state information for the changelog tool to know what releases a fragment was added for. 
 
 * in Launchpad under the ["ansible" account](https://launchpad.net/~ansible) Click "Create a new PPA" and add one for 'ansible-X.Y'  (Consult your secret credentials for account credentials)
 
