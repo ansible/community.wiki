@@ -135,7 +135,7 @@ release_summary: |
    | Release Date: 2018-05-17
    | `Porting Guide <https://docs.ansible.com/ansible/devel/porting_guides.html>`__
 ```
-    * If you ever have to rename a changelog fragment, be sure that you also modify it in changelogs/.changes.yaml
+  * If you ever have to rename a changelog fragment, be sure that you also modify it in changelogs/.changes.yaml
 
 #### Changelogs for 2.5
 
