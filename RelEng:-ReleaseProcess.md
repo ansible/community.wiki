@@ -92,6 +92,7 @@
 * in devel: Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml with just an empty dict (```{}```)
 
 * in devel: Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
+* in devel: Delete changelogs/.changes.yaml which keeps state information for the changelog tool to know what releases a fragment was added for. 
 
 * in Launchpad under the ["ansible" account](https://launchpad.net/~ansible) Click "Create a new PPA" and add one for 'ansible-X.Y'  (Consult your secret credentials for account credentials)
 
@@ -136,6 +137,7 @@ release_summary: |
    | Release Date: 2018-05-17
    | `Porting Guide <https://docs.ansible.com/ansible/devel/porting_guides.html>`__
 ```
+    * If you ever have to rename a changelog fragment, be sure that you also modify it in changelogs/.changes.yaml
 
 #### Changelogs for 2.5
 
