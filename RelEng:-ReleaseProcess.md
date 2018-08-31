@@ -134,7 +134,7 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 ```
 release_summary: |
    | Release Date: 2018-05-17
-   | `Porting Guide <https://docs.ansible.com/ansible/devel/porting_guides.html>`_
+   | `Porting Guide <https://docs.ansible.com/ansible/devel/porting_guides.html>`__
 ```
 
 #### Changelogs for 2.5
