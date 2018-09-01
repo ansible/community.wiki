@@ -3,7 +3,8 @@
 # Ansible modules for managing Meraki equipment
 
 ## News
-- Ansible v2.7 now ships with [11 Meraki modules](https://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#meraki) !
+- **Ansible v2.7 now ships with [11 Meraki modules](https://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#meraki) !**
+- Feedback is very much appreciated.
 
 ## Community
 - [Kevin Breit](https://github.com/kbreit/) (@kbreit)
