@@ -1,6 +1,3 @@
-Cisco ACI Documentation (draft)
-===============================
-
 You can find the latest end-user documentation at:
 https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html
 
