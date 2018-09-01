@@ -33,8 +33,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
     - ~[issue #20505](https://github.com/ansible/ansible/issues/20505) by @dagwieers --
       fixed by [#30588](https://github.com/ansible/ansible/pull/30588)~
   - **[win_user](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+win_user) -- 2**
-    - [issue #24884](https://github.com/ansible/ansible/issues/24884) by @garymcwilliams --
-      *needs_info, cannot reproduce*
+    - ~[issue #24884](https://github.com/ansible/ansible/issues/24884) by @garymcwilliams --
+      *needs_info, cannot reproduce*~
     - ~[issue #20369](https://github.com/ansible/ansible/issues/20369) by @dagwieers --
       resolved_by [#28402](https://github.com/ansible/ansible/issues/28402)~
   - **[win_chocolatey](https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:windows+-label:needs_info+-label:feature_idea+win_chocolatey) -- 6**
@@ -44,8 +44,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       fixed by [#31085](https://github.com/ansible/ansible/pull/31085)~
     - ~[issue #26385](https://github.com/ansible/ansible/issues/26385) by @CFSworks --
       fixed by [#31085](https://github.com/ansible/ansible/pull/31085)~
-    - [issue #23863](https://github.com/ansible/ansible/issues/23863) by @yop190 --
-      *needs_info*
+    - ~[issue #23863](https://github.com/ansible/ansible/issues/23863) by @yop190 --
+      *needs_info*~
     - ~[issue #22660](https://github.com/ansible/ansible/issues/22660) by @johnboy2 --
       fixed by [#30783](https://github.com/ansible/ansible/pull/30783)~
     - ~[issue #22272](https://github.com/ansible/ansible/issues/22272) by @basictheprogram --
@@ -90,8 +90,8 @@ On the #ansible-windows IRC channel, but we plan to use BlueJeans !
       fixed by [#26416](https://github.com/ansible/ansible/pull/26416)~
     - ~[issue #15018](https://github.com/ansible/ansible/issues/25018) by @basictheprogram --
       fixed by [#26417](https://github.com/ansible/ansible/pull/26417)~
-    - [issue #24569](https://github.com/ansible/ansible/issues/24569) by @ferventcoder --
-      *needs_contributor*
+    - ~[issue #24569](https://github.com/ansible/ansible/issues/24569) by @ferventcoder --
+      *needs_contributor*~
     - ~[issue #24333](https://github.com/ansible/ansible/issues/24333) by @chrisvire --~
     - ~[issue #22892](https://github.com/ansible/ansible/issues/22892) by @basictheprogram --
       *closed*~
