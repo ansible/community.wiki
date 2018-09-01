@@ -233,8 +233,7 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 ### Notifications
 #### Google Groups (mailing lists)
 * Beta and beyond: https://groups.google.com/forum/#!forum/ansible-devel
-    * Example for 2.6.0rc4: https://groups.google.com/forum/#!topic/ansible-devel/0GnZtONvVr4
-
+    * [Example email announcemnt](https://github.com/ansible/community/wiki/RelEng%3A-ReleaseProcess#long-form-email-ml-google-groups-etc)
 * Final + servicing: https://groups.google.com/forum/#!forum/ansible-project
 * Final + servicing: https://groups.google.com/forum/#!forum/ansible-announce
 
