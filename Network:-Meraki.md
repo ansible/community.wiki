@@ -2,6 +2,9 @@
 [![Github meraki PRs](https://img.shields.io/github/issues-pr/ansible/ansible/meraki.svg?label=meraki+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:meraki)
 # Ansible modules for managing Meraki equipment
 
+## News
+- Ansible v2.7 now ships with [11 Meraki modules](https://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#meraki) !
+
 ## Community
 - [Kevin Breit](https://github.com/kbreit/) (@kbreit)
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
