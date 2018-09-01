@@ -27,7 +27,7 @@ Add diff support
 ## Missing integration tests
 Review all integration tests for Windows modules, add missing tests, also see the meeting agenda at [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-306452743)
 
-- [w] win_acl (core)
+- [x] win_acl (core)
   ~[#43054](https://github.com/ansible/ansible/pull/43054)~ (jborean93)
 - [ ] win_diskimage
 - [ ] win_dns_client
