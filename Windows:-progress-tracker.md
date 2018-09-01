@@ -6,7 +6,6 @@
 ## Missing idempotency
 Make all Windows modules idempotent and add check-mode !
 - [ ] win_acl
-- [ ] win_chocolatey
 - [ ] win_dotnet_ngen
 - [ ] win_iis_virtualdirectory
 - [ ] win_iis_website
@@ -17,7 +16,6 @@ Make all Windows modules idempotent and add check-mode !
   - See comment on [#21385 (comment)](https://github.com/ansible/ansible/pull/21385)
 - [ ] win_regmerge
 - [ ] win_robocopy
-- [ ] win_uri
 - [ ] win_user
 - [ ] win_webipcmd
 
@@ -29,9 +27,8 @@ Add diff support
 ## Missing integration tests
 Review all integration tests for Windows modules, add missing tests, also see the meeting agenda at [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-306452743)
 
-- [ ] win_acl (core)  --  jborean93 currently working on tests
-  - Waiting on [#22969](https://github.com/ansible/ansible/pull/22969) to be merged before creating tests
-  - See [#43054](https://github.com/ansible/ansible/pull/43054)
+- [w] win_acl (core)
+  ~[#43054](https://github.com/ansible/ansible/pull/43054)~ (jborean93)
 - [ ] win_diskimage
 - [ ] win_dns_client
 - [ ] win_domain
