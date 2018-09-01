@@ -211,6 +211,11 @@ git push
 
 NOTE: You don’t need to wait for the docs to be published unless they will be referenced in the release announcements and are new or have changed since the last release. For a new X.Y.0 release you will likely want to wait, but probably not for a X.Y.1+ release.
 
+* Check that packaged versions made it to:
+  * https://pypi.org/project/ansible/#history
+  * https://releases.ansible.com/ansible/
+  * https://releases.ansible.com/ansible/rpm/
+  * https://launchpad.net/~ansible/+archive/ubuntu/ansible-X.Y
 * Once packaged releases are verified working
   ``` 
   git tag -a vX.Y.Z -m "New release vX.Y.Z"
