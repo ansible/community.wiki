@@ -33,7 +33,7 @@
 
 ### v2.8 release
 - Create a separate ACI development guide -- @jmcgill298
-  [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Documentation#developing-aci-modules)
+  [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Development-Guide#developing-aci-modules)
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
