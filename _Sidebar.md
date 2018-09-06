@@ -2,7 +2,8 @@
 
 - **[[AWS]]**
 - **[[Azure]]:**
-  [[Plan|Azure: Action-plan| Contribution Guidelines]]
+  [[Plan|Azure: Action-plan]]
+  [[Contribution Guidelines|]]
 - **[[CloudStack|]]**
 - **[[Community|]]:**
   [[Metrics|Community: Metrics]]
