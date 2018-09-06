@@ -8,6 +8,20 @@
 - aci_bd_dhcp_association
 - aci_taboo_contract_subject
 - aci_vmm_controller (vmm:CtrlrP)
+- msc_label *-- Manage labels*
+- msc_rest
+- msc_role *-- Manage roles*
+- msc_schema *-- Manage schemas*
+- msc_site *-- Manage sites*
+- msc_site_domain_facts *-- Get domain facts for a site*
+- msc_site_fabric_facts *-- Get fabric connectivity facts for a site*
+- msc_tenant *-- Manage tenants*
+- msc_tenant_l3out_facts *-- Get l3out facts for a tenant*
+- msc_tenant_schema *-- Associate a schema to a tenant*
+- msc_tenant_site *-- Associate a site to a tenant*
+- msc_tenant_user *-- Associate a user to a tenant*
+- msc_user *-- Manage users*
+- msc_user_role *-- Associate roles to a user*
 - *your module here ?*
 
 
