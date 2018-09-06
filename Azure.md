@@ -9,7 +9,7 @@ Links to Azure documentation
 
 2. [an action plan](https://github.com/ansible/community/wiki/Azure:-Action-plan) -- *list of things todo or are in progress for this space*
 
-3. The [Broken Azure Tests project](https://github.com/ansible/ansible/projects/22) -- tests and/or modules requiring attention due to CI failures are tracked here
+3. The [Broken Azure Tests project](https://github.com/ansible/ansible/projects/22) -- tests and/or modules requiring attention due to CI failures are tracked here 
 
 4. a progress tracker
 
