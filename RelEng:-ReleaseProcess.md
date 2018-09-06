@@ -117,9 +117,9 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 
 ## Release procedure
 
-* Check status of [Jenkins Tower Test (VPN)](https://url.corp.redhat.com/eb2e06c) for target branch for "green" (talk w/ tower QE point person if not)
+* Check status of [Jenkins Tower Install Test (VPN)](https://url.corp.redhat.com/eb2e06c) for target branch for "green" (talk w/ tower QE point person if not)
   * This doesn't block the alpha and beta releases because we're working off devel which is a moving target but will block rcs.  Check it at alpha and beta and let the Tower QE team know that something is failing so that it can be fixed before rc.
-  * If the Test hasn't run since the last commit, you will need to run the [Jenkins Nightly Ansible Test (VPN)](https://url.corp.redhat.com/5b5fcfe) manually.  The test takes about 1.5 hours to complete.
+  * If the Test hasn't run since the last commit, you will need to run the [Jenkins Nightly Ansible Test (VPN)](https://url.corp.redhat.com/5b5fcfe) with GIT_BRANCH origin/stable-X.Y to build the Ansible RPMS that the Tower Install Test uses.  Once that completes, run [Jenkins Tower Install Test (VPN)](https://url.corp.redhat.com/6353137)  The test takes about 1.5 hours to complete.
 * Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success" (devel for the alpha release)
 * Ensure no open issues/PRs tagged `tower_blocker`, https://github.com/ansible/ansible/labels/tower_blocker , or coordinate with tower QE point person and others on Tower
 * from stable-X.Y (devel for alpha release) checkout root: 
