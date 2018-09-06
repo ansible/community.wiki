@@ -33,6 +33,7 @@
     ~[#42184](https://github.com/ansible/ansible/pull/42184)~
 
 ### v2.8 release
+- Add ACI MultiSite modules
 - Create a separate ACI development guide -- @jmcgill298
   [Wiki: Devel Docs](https://github.com/ansible/community/wiki/Network:-ACI-Development-Guide#developing-aci-modules)
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
