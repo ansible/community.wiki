@@ -125,25 +125,12 @@ Theme 3: PR(/issue) backlog
 
 Where ever modules live (ansible/(ansible, modules-core, ...) there will always be issues and PRs raised. Understanding how the backlog builds up and empowering people to reduce it is key.
 
+The strategy for for this is:
 
-* Break PR workflow into a flowchart, stats on where on the workflow PRs are
-* Attack these areas as individual items
-
-Focus on new_contributors
---------------------------
-
-Thanks to Ansibullbot we know if a PR is from a `new_contributor <https://github.com/ansible/ansible/labels/new_contributor>`_
-
-Analyzing ``new_contributor``'s gives us a good insight into how clear our docs, process and tests are. This is important as we often get sidetracked by regular contributors that have been through these issues before and overcome.
-
-* New contributors that receive feedback on their first PR sooner are more likely to contribute again `Mozilla research <https://docs.google.com/presentation/d/1hsJLv1ieSqtXBzd5YZusY-mB8e1VJzaeOmh8Q4VeMio/edit#slide=id.g43d857af8_0177>`_
-* CI Issues
-
-  * Are issues found valid
-  * Are the error messages obvious
-  * GitHub Checks API should help this - Waiting on Shippable and Zuul
-
-* Spot trends, do RCA, fix at source
+* Use `Plan-Do-Check-Adjust <https://en.wikipedia.org/wiki/PDCA>`_
+* Use quantitative measurements where possible to drive Plan-Do-Check-Adjust
+* Make continual gradual improvements
+* Break the PR workflow into individual stages and attack the individual stages
 
 Ansible GitHub workflow
 ------------------------
@@ -151,18 +138,30 @@ Ansible GitHub workflow
 High level workflow
 ~~~~~~~~~~~~~~~~~~~
 
+* PR Created
+* ansibullbot A adds need_triage
+* ansibullbot notifies maintainer(s)
+* CI is run, PR status updated
+* Member of Core does initial triage
+* Main workflow
 
-FIXME: High level
-* ansibullbot
-* Use of labels - Mention main ones, link to ansibullbot page
+  * The following may happen multiple times and in any order
+  * PR updated so CI is green
+  * Maintainers (or others) add review comments that need addressing
+  * Maintainers (or others) add ``shipit``
+  * ansibullbot adds ``label:shipit`` and 
 
-Ansibullbot
-~~~~~~~~~~~
-
-
+* ansibullbot potentially automerges based on rule set
+* Person with Commit powers merges PR
 
 GitHub labels
 ~~~~~~~~~~~~~
+
+Given the size of the Issue and PR backlog we use `GitHub Labels <https://github.com/ansible/ansible/labels>`_ to represent:
+
+* What the issue/PR represents: ``bug``, ``feature``
+* Code affected ``new_module``, ``plugin/{action,callback,lookup,...}``, etc
+* 
 
 Some of the key labels are:
 
@@ -185,7 +184,27 @@ See the almost full `list of labels <https://github.com/ansible/ansibullbot/blob
 New Contributor experience
 --------------------------
 
+Focus on new_contributors
+--------------------------
+
+* New contributors that receive feedback on their first PR sooner are more likely to contribute again `Mozilla research <https://docs.google.com/presentation/d/1hsJLv1ieSqtXBzd5YZusY-mB8e1VJzaeOmh8Q4VeMio/edit#slide=id.g43d857af8_0177>`_
+* CI Issues
+
+  * Are issues found valid
+  * Are the error messages obvious
+  * GitHub Checks API should help this - Waiting on Shippable and Zuul
+
+* Spot trends, do RCA, fix at source
+
+
+
+Thanks to Ansibullbot we know if a PR is from a `new_contributor <https://github.com/ansible/ansible/labels/new_contributor>`_
+
+Analyzing ``new_contributor``'s gives us a good insight into how clear our docs, process and tests are. This is important as we often get sidetracked by regular contributors that have been through these issues before and overcome.
+
+
 We can count/track many things, though we need to ensure that:
+
 * Can we influence what we track, if not is this useful - Without 
 * Some metrics as just "general trends"
 
@@ -228,6 +247,9 @@ To identify the bottlenecks we need to define the workflow and track the progres
 
 * repeat contributions
 
+Specific Trends
+~~~~~~~~~~~~~~~
+
 All of the above multiplied by:
 
 We expect (FIXME WHY) that different types of PRs would have different patterns/duration to progress through the workflow. Therefore we should track these individually as:
@@ -237,10 +259,22 @@ We expect (FIXME WHY) that different types of PRs would have different patterns/
 
 The rough matrix would be:
 
-* Type: new_plugin, feature, bugfix
+* Type: bugfix, feature
 * Code type: Module, plugin_type (callback, lookup, inventory, etc)
 * Support: Core, Network, Community
 * SIG: If the PR has been tagged with a specific working group `list of working groups (SIGs) <https://github.com/ansible/community#groups-we-help>`_ - lower priority
+
+**Possible results and resolutions**
+
+We may find some trends that depend on the above matrix, such as:
+
+* Features are merged quicker than bugfixes
+
+  * Is this because the features are net-new and couldn't cause regressions
+  * Are people naturally more interested by features than bug fixes
+
+* Are their groups of bug fixes that need reviewing and merging as a group
+* Are maintainers not being notified for all changes (ie non-module PRs are not being notified)
 
 
 
