@@ -1,1 +1,0 @@
-Content superseded by the windows guides in official documentation here: https://docs.ansible.com/ansible/devel/windows.html
