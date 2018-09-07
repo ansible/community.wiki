@@ -12,6 +12,5 @@ This wiki consists of:
 - [[an action plan|Windows: action list]]
 - [[a progress tracker|Windows: progress tracker]]
 - [[sprint information|Windows: sprints]]
-- [[documentation work|Windows: documentation]]
 
 More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-windows
