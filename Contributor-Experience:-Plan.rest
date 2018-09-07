@@ -145,6 +145,53 @@ Analyzing ``new_contributor``'s gives us a good insight into how clear our docs,
 
 * Spot trends, do RCA, fix at source
 
+New Contributor experience
+--------------------------
+
+We can count/track many things, though we need to ensure that:
+* Can we influence what we track, if not is this useful - Without 
+* Some metrics as just "general trends"
+
+**Aim**
+
+* How can measure the new contributor experience in a quantitative manor to allow us to identify bottlenecks in the process
+
+**Definitions**
+
+* ``new contributors:`` GitHub users that haven't had any PRs merged into ansible/ansible
+* ``experience:`` The workflow process that the contributor goes though from PR creation to PR being merged
+
+**Possible Metrics**
+
+"Number of days from PR being open to merged/closed" - Gives us an overall number, though no idea what the bottlenecks are
+
+To identify the bottlenecks we need to define the workflow and track the progression though
+
+* PR open to close (not merged) - a PR being closed at triage means the PR is invalid. This may indicate bad PRs (duplicate, already fixed, not an applicable fix/feature)
+
+
+
+* repeat contributions
+* Time to fix CI issues 
+
+All of the above multiplied by:
+* Type (feature, bugfix_
+* Module, plugin_type (callback, lookup, inventory, etc)
+* Support: Core, Network, Community
+* SIG: If the PR has been tagged with a specific working group `list of working groups (SIGs) <https://github.com/ansible/community#groups-we-help>`_
+
+
+**Foo**
+
+
+**Example results**
+
+
+* Example "what this tells us"
+
+**How can we influence this**
+
+
 Maintainers
 -----------
 
