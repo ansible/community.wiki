@@ -145,6 +145,43 @@ Analyzing ``new_contributor``'s gives us a good insight into how clear our docs,
 
 * Spot trends, do RCA, fix at source
 
+Ansible GitHub workflow
+------------------------
+
+High level workflow
+~~~~~~~~~~~~~~~~~~~
+
+
+FIXME: High level
+* ansibullbot
+* Use of labels - Mention main ones, link to ansibullbot page
+
+Ansibullbot
+~~~~~~~~~~~
+
+
+
+GitHub labels
+~~~~~~~~~~~~~
+
+Some of the key labels are:
+
+
+* ``needs_triage`` Issue or PR has just been created and a member of the Core Team hasn't reviewed it yet. Triage is a very quick process
+* ``bug`` - Bug fix (PR) or report (issue)
+* ``ci_verified`` Identify pull requests for which CI failed
+* ``feature`` adds feature (PR) or feature request (issue)
+* ``new_module`` Identify pull requests adding new module
+* ``support:core``
+* ``support:network``
+* ``support:certified``
+* ``support:community``
+
+
+We also use labels for Working Groups (``aws``, ``azure``, ``network``, ``windows``, etc)
+See the almost full `list of labels <https://github.com/ansible/ansibullbot/blob/master/ISSUE_HELP.md#labels>`_ for more details
+
+
 New Contributor experience
 --------------------------
 
@@ -154,43 +191,65 @@ We can count/track many things, though we need to ensure that:
 
 **Aim**
 
-* How can measure the new contributor experience in a quantitative manor to allow us to identify bottlenecks in the process
+* How can measure the "new contributor experience" in a quantitative manor to allow us to identify bottlenecks in the process. We can then change part of the workflow and see the effect that has had.
 
 **Definitions**
 
 * ``new contributors:`` GitHub users that haven't had any PRs merged into ansible/ansible
 * ``experience:`` The workflow process that the contributor goes though from PR creation to PR being merged
 
+We need to be able to track the change (positive or negative) that's occurred since the workflow was updated. There will not be one change in workflow, though a steady stream of improvements and tests. This means that the results need to be linked to a date (i.e. horizontal axis is date). FIXME What's the correct way of phrasing this?
+
 **Possible Metrics**
 
 "Number of days from PR being open to merged/closed" - Gives us an overall number, though no idea what the bottlenecks are
 
-To identify the bottlenecks we need to define the workflow and track the progression though
+To identify the bottlenecks we need to define the workflow and track the progression though:
 
-* PR open to close (not merged) - a PR being closed at triage means the PR is invalid. This may indicate bad PRs (duplicate, already fixed, not an applicable fix/feature)
+* **PR open to close (not merged)**
 
+  * A PR being closed at triage means the PR is invalid. This may indicate bad PRs (duplicate, already fixed, not an applicable fix/feature)
 
+* **Days to first clean CI run**
+
+  * Indicates how understandable the CI failures are, as well as how easy to fix they are.
+  * Improvements to the CI error messages (and move to GitHub Checks API) should make the errors easier to understand and therefore we'd expect a reduction in time
+  * Would improving the wording for the link to failing tests reduce the duration
+  * Would improved documentation for certain CI failures help this?
+  * Looking at ``label:new_contributor`` and PRs that are failed CI for longest could indicate the types of CI failures that are harder to a contributor to understand. Addressing these could help reduce the longtail
+  * Need to be mindful that the PR may never go CI green - Need someway of representing that differently days of red = days PR has been open.
+
+* **Days to first review**
+
+  * How long till a human has reviewed the PR
+  * Does a human review within a few days (rather than a few weeks/month) keep the contributor engaged/motivated
+
+    * This maybe more complex to analyse as we need to use this bit of data (days-to-first-review) along with others, such as days-to-merge.
 
 * repeat contributions
-* Time to fix CI issues 
 
 All of the above multiplied by:
-* Type (feature, bugfix_
-* Module, plugin_type (callback, lookup, inventory, etc)
+
+We expect (FIXME WHY) that different types of PRs would have different patterns/duration to progress through the workflow. Therefore we should track these individually as:
+
+* The bottlenecks maybe specific to a certain type of PR
+* The workflow fixes maybe specific to a certain type of PR
+
+The rough matrix would be:
+
+* Type: new_plugin, feature, bugfix
+* Code type: Module, plugin_type (callback, lookup, inventory, etc)
 * Support: Core, Network, Community
-* SIG: If the PR has been tagged with a specific working group `list of working groups (SIGs) <https://github.com/ansible/community#groups-we-help>`_
+* SIG: If the PR has been tagged with a specific working group `list of working groups (SIGs) <https://github.com/ansible/community#groups-we-help>`_ - lower priority
 
 
-**Foo**
 
+Other metrics
+-------------
 
-**Example results**
+Dumping ground of other thoughts not directly related to another section:
 
-
-* Example "what this tells us"
-
-**How can we influence this**
-
+* Number of `label:needs_triage` over time - Is Core keeping up with Triage
 
 Maintainers
 -----------
