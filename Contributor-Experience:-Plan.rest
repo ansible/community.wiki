@@ -187,7 +187,23 @@ New Contributor experience
 Focus on new_contributors
 --------------------------
 
-* New contributors that receive feedback on their first PR sooner are more likely to contribute again `Mozilla research <https://docs.google.com/presentation/d/1hsJLv1ieSqtXBzd5YZusY-mB8e1VJzaeOmh8Q4VeMio/edit#slide=id.g43d857af8_0177>`_
+**Why focus on new contributors?**
+
+`Mozilla research <https://docs.google.com/presentation/d/1hsJLv1ieSqtXBzd5YZusY-mB8e1VJzaeOmh8Q4VeMio/edit#slide=id.g43d857af8_0177>`_ tells us that:
+
+  Peer reviewed work and Mozilla data (via Mike Hoye) shows that:
+  
+  * Contributors who received code reviews within 48 hours on their first bug have an exceptionally high rate of returning and contributing. 
+  * Contributors who wait longer than 7 days for code review on their first bug have virtually zero percent likelihood of returning. 
+  * Showing a contributor the next bug they can work on dramatically improves the odds of contributing.
+
+In addition:
+
+* New contributors could become future maintainers or core contributors
+* It's easy to test out new ideas on people with no prior knowledge
+* We get ~40 new contributor PRs per week, which is enough to draw conclusions from 
+
+
 * CI Issues
 
   * Are issues found valid
