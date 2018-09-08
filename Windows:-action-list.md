@@ -34,8 +34,7 @@
   [#25420](https://github.com/ansible/ansible/issues/25420)
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
   [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
-- ~Create a diagnostic script for common WinRM configuration issues -- *jborean93*
-  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)~
+
 
 ## TODO
 - Implement WinRM connection parameters (and general Windows options) to Ansible config --
@@ -119,33 +118,35 @@ https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
 
 https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
 
-## Look what we have done already
-- ~Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*~
-- ~Improve the speed of win_copy for multiple files -- *jborean93*~
-- ~[issue #19725](https://github.com/ansible/ansible/issues/19725): Use environment variable to find/use executable~
-- ~Mutually reference Windows and non-Windows modules in documentation -- *dagwieers*
-  [#25482](https://github.com/ansible/ansible/pull/25482)~
-- ~Fix inconsistent parameters cfr. [#20160](https://github.com/ansible/ansible/issues/20160) -- *dagwieers*
+## DONE
+- Create a diagnostic script for common WinRM configuration issues -- *jborean93*
+  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
+- Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
+- Improve the speed of win_copy for multiple files -- *jborean93*
+- [issue #19725](https://github.com/ansible/ansible/issues/19725): Use environment variable to find/use executable
+- Mutually reference Windows and non-Windows modules in documentation -- *dagwieers*
+  [#25482](https://github.com/ansible/ansible/pull/25482)
+- Fix inconsistent parameters cfr. [#20160](https://github.com/ansible/ansible/issues/20160) -- *dagwieers*
   [#25398](https://github.com/ansible/ansible/pull/25398)
   [#26464](https://github.com/ansible/ansible/pull/26464)
-  [#26466](https://github.com/ansible/ansible/pull/26466)~
-- ~Re-enable non-pipeline mode for Powershell -- *nitzmahone* --
-  [#25012](https://github.com/ansible/ansible/pull/25012)~
-- ~Reimplementation of win_regedit module -- *jborean93*
-  [#26468](https://github.com/ansible/ansible/pull/26468)~
-- ~Implement absolute src= path for win_shortcut -- *dagwieers*
-  [#24494](https://github.com/ansible/ansible/issues/24494)~
-- ~Ensure service accounts don't need `NT AUTHORITY\` prepended for convenience~ (use module_utils to pick this up). -- *jborean93*
+  [#26466](https://github.com/ansible/ansible/pull/26466)
+- Re-enable non-pipeline mode for Powershell -- *nitzmahone* --
+  [#25012](https://github.com/ansible/ansible/pull/25012)
+- Reimplementation of win_regedit module -- *jborean93*
+  [#26468](https://github.com/ansible/ansible/pull/26468)
+- Implement absolute src= path for win_shortcut -- *dagwieers*
+  [#24494](https://github.com/ansible/ansible/issues/24494)
+- Ensure service accounts don't need `NT AUTHORITY\` prepended for convenience~ (use module_utils to pick this up). -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314325343)
-- ~Powershell module_utils loader -- *nitzmahone*
-  [#26932](https://github.com/ansible/ansible/pull/26932)~
-- ~Add GitHub badges for PRs by-label for our Wiki -- *dagwieers* --
-  [badges/shields#1020](https://github.com/badges/shields/pull/1020)~
-- ~Document the old/new syntax for specifying a path (with backslashes) -- *jhawkesworth*
+- Powershell module_utils loader -- *nitzmahone*
+  [#26932](https://github.com/ansible/ansible/pull/26932)
+- Add GitHub badges for PRs by-label for our Wiki -- *dagwieers* --
+  [badges/shields#1020](https://github.com/badges/shields/pull/1020)
+- Document the old/new syntax for specifying a path (with backslashes) -- *jhawkesworth*
   [docs](https://github.com/ansible/community/wiki/Windows:-documentation#windows-paths)
   [#15787](https://github.com/ansible/ansible/issues/15787)
-  [#25278](https://github.com/ansible/ansible/issues/25278)~
-- ~Restructure Windows documentation, start with demo structure -- *jborean93*~
-- ~Merge the winrm connection plugin docs -- *nitzmahone*~
-- ~Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become-- *nitzmahone* --
-  [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)~
+  [#25278](https://github.com/ansible/ansible/issues/25278)
+- Restructure Windows documentation, start with demo structure -- *jborean93*
+- Merge the winrm connection plugin docs -- *nitzmahone*
+- Implement #AnsibleRequires functionality (for requirements other than module utils eg OS Version, become--*nitzmahone* --
+  [meeting notes](https://meetbot.fedoraproject.org/ansible-windows/2017-06-21/windows_breakout.2017-06-21-13.36.html)
