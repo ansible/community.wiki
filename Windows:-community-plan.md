@@ -48,4 +48,4 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
     - add no_log option
 
 - Clean up Windows roles:
-  - [Roles by popularity](https://galaxy.ansible.com/list#/roles?tags=windows&autocomplete=Windows&order=-download_count,name)
+  - [Roles by popularity](https://galaxy.ansible.com/search?tags=windows&order_by=-repository__download_count&page_size=100)
