@@ -299,7 +299,7 @@ Other metrics
 
 Dumping ground of other thoughts not directly related to another section:
 
-* Number of `label:needs_triage` over time - Is Core keeping up with Triage
+* Number of ``label:needs_triage`` over time - Is Core keeping up with Triage
 
 Maintainers
 -----------
