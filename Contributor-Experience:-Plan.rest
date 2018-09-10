@@ -311,7 +311,7 @@ Before we add more maintainers we need to ensure that the existing process is wo
 Issues to review
 ----------------
 
-* Review `label:deprecated: >https://github.com/ansible/ansible/labels/deprecated`>_ Check Bot logic (auto close feature PRs)?
+* Review `label:deprecated <https://github.com/ansible/ansible/labels/deprecated`>_ Check Bot logic (auto close feature PRs)?
 
 Timeline
 ========
