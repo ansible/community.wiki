@@ -29,11 +29,11 @@ Return values should include only minimal information:
 ### How to implement idempotence?
 
 The most robust approach is as follows:
-(1) query **current_resource_state** structure/dictionary
-(2) construct **new_resource_state** from input parameters
-(3) compare **new_resource_state** with **current_resource_state**
-(4) update **current_resource_state** with **new_resource_state**
-(5) use updated **current_resource_state** to call **create** or **create_or_update** function
+1. query **current_resource_state** structure/dictionary
+2. construct **new_resource_state** from input parameters
+3. compare **new_resource_state** with **current_resource_state**
+4. update **current_resource_state** with **new_resource_state**
+5. use updated **current_resource_state** to call **create** or **create_or_update** function
 
 Please note that currently no module is entirely using this approach.
 Points (4) and (5) are important in order to preserve properties of resource that was not created by Ansible module and may have some properties that are not supported by current version of the module.
