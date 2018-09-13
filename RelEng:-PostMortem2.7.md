@@ -18,3 +18,6 @@
 ## Schedule
 * Two weeks between beta and rc is good because we release the last beta on Thursday or Friday and also stop merging for rcs on Monday so that tower has a chance to test before Thursday.  With only one week in between, fixes that need to make it into rc1 would have to be written over the weekend and merged on Monday.... not really enough time.
 * We need to be ready for downstream releases by the time we reach the first upstream RC to maximize the time available for downstream testing.
+
+## Communication
+* After at least one RC is available, the incoming RM (2.8 RM in this case) needs to prep a list of support-impacting features and changes for the Support Readiness Meeting with CEE
