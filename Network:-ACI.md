@@ -12,7 +12,7 @@
 
 ## Community
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
-- [Jacob McGill](https://github.com/jmcgill) (@jmcgill298)
+- [Jacob McGill](https://github.com/jmcgill298) (@jmcgill298)
 - [Bruno Calogero](https://github.com/brunocalogero) (@brunocalogero)
 - [Ramses Smeyers](https://github.com/rsmeyers) (@rsmeyers)
 - [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
