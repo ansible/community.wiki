@@ -34,6 +34,20 @@
 
 ### v2.8 release
 - Add ACI MultiSite modules
+  - msc_label *-- Manage labels*
+  - msc_rest
+  - msc_role *-- Manage roles*
+  - msc_schema *-- Manage schemas*
+  - msc_site *-- Manage sites*
+  - msc_site_domain_facts *-- Get domain facts for a site*
+  - msc_site_fabric_facts *-- Get fabric connectivity facts for a site*
+  - msc_tenant *-- Manage tenants*
+  - msc_tenant_l3out_facts *-- Get l3out facts for a tenant*
+  - msc_tenant_schema *-- Associate a schema to a tenant*
+  - msc_tenant_site *-- Associate a site to a tenant*
+  - msc_tenant_user *-- Associate a user to a tenant*
+  - msc_user *-- Manage users*
+  - msc_user_role *-- Associate roles to a user*
 - Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298
   ~[#45588](https://github.com/ansible/ansible/pull/45588)~
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
