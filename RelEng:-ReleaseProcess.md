@@ -240,6 +240,14 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 * Final + servicing: https://groups.google.com/forum/#!forum/ansible-announce
 
 
+#### Twitter
+* RC and beyond (mention @ansible for marketing ReTweet)
+  * Example: @ansible 2.6.0 Release Candidate 4 is now available! Get it on PyPI: `pip install ansible==2.6.0rc4`, https://releases.ansible.com/ansible/ or GitHub. Happy testing!
+  * Example: @ansible 2.6.2 has been released! Get it on PyPI: `pip install ansible==2.6.2`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
+
+NOTE: Copying a tweet such as the one above from the Twitter UI may result in additional space(s) being added after the URL.
+
+
 #### Freenode
 * Beta and beyond: #ansible, #ansible-devel
   * Example: Release Candidate 3 of Ansible 2.6.0 is now available: https://groups.google.com/forum/#!topic/ansible-devel/dfElEFySWOY
@@ -251,15 +259,8 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 #### Ansible Slack
 * All: #core_internal
 * Beta and beyond: #core_network
+* rc and beyond: @kaete in #marketing  Include the link to the tweet
 * Final + servicing: #ship_it
-
-
-#### Twitter
-* RC and beyond (mention @ansible for marketing ReTweet)
-  * Example: @ansible 2.6.0 Release Candidate 4 is now available! Get it on PyPI: `pip install ansible==2.6.0rc4`, https://releases.ansible.com/ansible/ or GitHub. Happy testing!
-  * Example: @ansible 2.6.2 has been released! Get it on PyPI: `pip install ansible==2.6.2`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
-
-NOTE: Copying a tweet such as the one above from the Twitter UI may result in additional space(s) being added after the URL.
 
 
 #### Internal email
