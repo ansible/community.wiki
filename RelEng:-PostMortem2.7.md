@@ -21,3 +21,6 @@
 
 ## Communication
 * After at least one RC is available, the incoming RM (2.8 RM in this case) needs to prep a list of support-impacting features and changes for the Support Readiness Meeting with CEE
+* Appears that marketing would like to know about RCs and that wasn't on the process doc.
+  * That's been fixed
+  * Reach out to all teams (marketing, tower, support, other?) to have them review the notification section?
