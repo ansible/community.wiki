@@ -26,6 +26,7 @@
 - Rewrite of construct_url framework -- @dagwieers
   ~[#43441](https://github.com/ansible/ansible/pull/43441)~
 - Support for filtering by object property -- @dagwieers
+  ~[#45088](https://github.com/ansible/ansible/pull/45088)~
 - Clarify special feature of ACI modules running locally -- @dagwieers
   ~[#43903](https://github.com/ansible/ansible/pull/43903)~
 - New ACI modules:
