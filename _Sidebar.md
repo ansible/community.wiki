@@ -24,7 +24,6 @@
     [[Future|Network:Core roadmap future]]
   <br>
   ACI:
-    [[DevGuide|Network: ACI Development Guide]],
     [[Ideas|Network: ACI Community plan]],
     [[Plan|Network: ACI]]
   <br>
