@@ -34,21 +34,25 @@
     ~[#42184](https://github.com/ansible/ansible/pull/42184)~
 
 ### v2.8 release
+- New ACI modules:
+  - aci_access_port_block_to_access_port -- @smnmtzgr
+  - aci_domain_to_encap_pool -- @dagwieers
+    ~[#34123](https://github.com/ansible/ansible/pull/34123)~
+    [#36217](https://github.com/ansible/ansible/pull/36217)
 - Add ACI MultiSite modules
-  - msc_label *-- Manage labels*
-  - msc_rest
-  - msc_role *-- Manage roles*
-  - msc_schema *-- Manage schemas*
-  - msc_site *-- Manage sites*
-  - msc_site_domain_facts *-- Get domain facts for a site*
-  - msc_site_fabric_facts *-- Get fabric connectivity facts for a site*
-  - msc_tenant *-- Manage tenants*
-  - msc_tenant_l3out_facts *-- Get l3out facts for a tenant*
-  - msc_tenant_schema *-- Associate a schema to a tenant*
-  - msc_tenant_site *-- Associate a site to a tenant*
-  - msc_tenant_user *-- Associate a user to a tenant*
-  - msc_user *-- Manage users*
-  - msc_user_role *-- Associate roles to a user*
+  - msc_label -- @dagwieers
+  - msc_role -- @dagwieers
+  - msc_schema -- @dagwieers
+  - msc_site -- @dagwieers
+  - msc_site_domain_facts -- @dagwieers
+  - msc_site_fabric_facts -- @dagwieers
+  - msc_tenant -- @dagwieers
+  - msc_tenant_l3out_facts -- @dagwieers
+  - msc_tenant_schema -- @dagwieers
+  - msc_tenant_site -- @dagwieers
+  - msc_tenant_user -- @dagwieers
+  - msc_user -- @dagwieers
+  - msc_user_role -- @dagwieers
 - Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298
   ~[#45588](https://github.com/ansible/ansible/pull/45588)~
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
@@ -67,10 +71,6 @@
   - Add specialized facts module(s) (related to ACI, APIC, etc.)
     - Can we structure facts so it matches ACI object model ?
     - Can we feed this back into ACI as well ?
-- New ACI modules:
-  - aci_domain_to_encap_pool -- @dagwieers
-    ~[#34123](https://github.com/ansible/ansible/pull/34123)~
-    [#36217](https://github.com/ansible/ansible/pull/36217)
 
 ### v2.9 release ?
 - **Provide an implementation for "squashing" (aggregating data)**
