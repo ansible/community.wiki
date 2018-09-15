@@ -35,23 +35,23 @@
 
 ### v2.8 release
 - New ACI modules:
-  - aci_access_port_block_to_access_port -- @smnmtzgr
+  - **aci_access_port_block_to_access_port** -- @smnmtzgr
   - aci_domain_to_encap_pool -- @dagwieers
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
 - Add ACI MultiSite modules
-  - msc_label -- @dagwieers
-  - msc_role -- @dagwieers
+  - **msc_label** -- @dagwieers
+  - **msc_role** -- @dagwieers
   - msc_schema -- @dagwieers
-  - msc_site -- @dagwieers
+  - **msc_site** -- @dagwieers
   - msc_site_domain_facts -- @dagwieers
   - msc_site_fabric_facts -- @dagwieers
-  - msc_tenant -- @dagwieers
+  - **msc_tenant** -- @dagwieers
   - msc_tenant_l3out_facts -- @dagwieers
   - msc_tenant_schema -- @dagwieers
   - msc_tenant_site -- @dagwieers
   - msc_tenant_user -- @dagwieers
-  - msc_user -- @dagwieers
+  - **msc_user** -- @dagwieers
   - msc_user_role -- @dagwieers
 - Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298
   ~[#45588](https://github.com/ansible/ansible/pull/45588)~
