@@ -1,8 +1,12 @@
 [![Github aci issues](https://img.shields.io/github/issues/ansible/ansible/aci.svg?label=aci+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:aci)
 [![Github aci PRs](https://img.shields.io/github/issues-pr/ansible/ansible/aci.svg?label=aci+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:aci)
-# Community plan
+## Bare facts for the connection plugin
+*What basic facts do we need to add as part of the initial connection ?*
+*What hierarchical structure would best fit its use ?*
+- Facts related to version information
 
 ## Needed modules
+*What ACI functionality would you prefer to see added as modules ?*
 - aci_aaa_user_domain (aaa:UserDomain) -- @dagwieers
 - aci_aaa_user_role (aaa:UserRole) -- @dagwieers
 - aci_bd_dhcp_association
@@ -12,6 +16,7 @@
 
 
 ## Needed functionality
+*What use-cases do you have that require additional functionality ?*
 
 ### Configuration - access policies
 - Creating FEX profiles (NOT VERY COMMON)
