@@ -113,7 +113,8 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 ## Ongoing lead up to release
 * Review and merge backport PRs against the stable-X.Y branch
   * The github search for prs against a branch is: https://github.com/ansible/ansible/issues?q=is%3Aopen+base%3Astable-X.Y
-* If this is an rc-less release (minor releases as opposed to major releases), stop merging backport PRs several days before release (Monday is good last merge day for a release on a Thursday), so that Tower has a chance to test. 
+* If this is an rc-less release (minor releases as opposed to major releases), stop merging backport PRs several days before release (Monday is good last merge day for a release on a Thursday), so that Tower has a chance to test.
+* Ping the tower liaison in the #testing slack channel once you're done merging so they can be sure to test before the next rc/final release.
 
 ## Release procedure
 
