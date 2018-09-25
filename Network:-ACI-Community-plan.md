@@ -9,7 +9,8 @@
 - Integrated label handling (auto-add labels if they do not exist)
 - Persistent connection plugin for ACI MultiSite
 - Should we use "msc_" as the prefix ?
-- Review the user interface
+- Review the current user interface
+- How will we manage schema's ?
 
 ## Needed modules
 *What ACI functionality would you prefer to see added as modules ?*
