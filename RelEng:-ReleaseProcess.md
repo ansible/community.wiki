@@ -99,6 +99,19 @@
 
 * Fix changelog path in porting guide like [this 2.7 example](https://github.com/ansible/ansible/commit/70f3f084ac69c2946aa76ab37177df2f8ee91be0)
 
+### Reporting Deprecated Features
+
+Once the stable branch has been created, we can locate any deprecated features scheduled for removal in the next release and create issues for their removal.
+
+Steps:
+
+* Remove `ansible-deprecated-version` from `test/sanity/pylint/config/default`
+* Submit a pull request with this change
+* Once CI has completed, if there are any scheduled deprecations, CI should fail and give a list of those failures. You can wait for the bot to comment providing this list.
+* Create issues for all scheduled deprecations. This can be done using the `hacking/create_deprecated_issues.py` script.
+  * Create a file with the `ansible-deprecated-version` issues discovered by pylint in the pylint standard output.
+  * Execute `python hacking/create_deprecated_issues.py deprecated.txt`
+    * If you want to automatically add these issues to a project for the next release, you will need to edit `hacking/create_deprecated_issues.py` to indicate the IDs of the project and column.
 
 ### Protecting the stable branches
 
