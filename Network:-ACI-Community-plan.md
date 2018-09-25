@@ -8,6 +8,8 @@
 ## ACI MultiSite TODO list
 - Integrated label handling (auto-add labels if they do not exist)
 - Implement ACI MSC connection plugin
+- Should we use "msc_" as the prefix ?
+- Review the user interface
 
 ## Needed modules
 *What ACI functionality would you prefer to see added as modules ?*
