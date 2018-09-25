@@ -42,6 +42,7 @@
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
 - Add ACI MultiSite modules
+  [#46116](https://github.com/ansible/ansible/pull/46116)
   - **msc_label** -- @dagwieers
   - **msc_role** -- @dagwieers
   - msc_schema -- @dagwieers
