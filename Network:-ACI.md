@@ -20,6 +20,8 @@
 ## Action plan
 
 ### v2.7 release
+- Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298
+  ~[#45588](https://github.com/ansible/ansible/pull/45588)~
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
   [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
 - Update aci-model role using v2.5 branch -- @dagwieers
@@ -53,8 +55,6 @@
   - msc_tenant_user -- @dagwieers
   - **msc_user** -- @dagwieers
   - msc_user_role -- @dagwieers
-- Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298
-  ~[#45588](https://github.com/ansible/ansible/pull/45588)~
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
