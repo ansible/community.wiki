@@ -11,6 +11,9 @@
 - Should we use "msc_" as the prefix ?
 - Review the current user interface
 - How will we manage schemas ?
+- Known issues
+  - MSC Error 400: Bad Request: Cannot Update - APIC Site ID for the new url entered does not match
+  - Initial password reset
 
 ## Needed modules
 *What ACI functionality would you prefer to see added as modules ?*
