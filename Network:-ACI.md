@@ -20,7 +20,7 @@
 ## Action plan
 
 ### v2.7 release
-- Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298
+- Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298, @dagwieers
   ~[#45588](https://github.com/ansible/ansible/pull/45588)~
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
   [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
