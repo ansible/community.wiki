@@ -5,6 +5,10 @@
 *What hierarchical structure would best fit its use ?*
 - Facts related to version information
 
+## ACI MultiSite TODO list
+- Integrated label handling (auto-add labels if they do not exist)
+- Implement ACI MSC connection plugin
+
 ## Needed modules
 *What ACI functionality would you prefer to see added as modules ?*
 - aci_aaa_user_domain (aaa:UserDomain) -- @dagwieers
