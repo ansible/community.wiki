@@ -10,7 +10,7 @@
 - Persistent connection plugin for ACI MultiSite
 - Should we use "msc_" as the prefix ?
 - Review the current user interface
-- How will we manage schema's ?
+- How will we manage schemas ?
 
 ## Needed modules
 *What ACI functionality would you prefer to see added as modules ?*
