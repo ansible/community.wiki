@@ -1,6 +1,3 @@
-[![Github Contributor Experience issues](https://img.shields.io/github/issues/ansible/community/contributor_experience.svg)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:contributor_experience)
-
-
 # Contributor Experience Working Group
 
 ## Aim
@@ -16,6 +13,6 @@ That said, we will look at anything else that could be considered useful to the 
 Ideas and work is tracked via:
 
 * [[Plan|Contributor Experience: Plan]] High level plan and themes
-* [Work in progress](https://github.com/ansible/community/projects/1?card_filter_query=label%3Acontributor_experience)
-* [ansible/ansible work](https://github.com/ansible/ansible/projects/31)
-Discussion welcome in `#ansible-community`
+* [Related issues & PRs](https://github.com/orgs/ansible/projects/2)
+
+Discussion welcome in `#ansible-devel`
