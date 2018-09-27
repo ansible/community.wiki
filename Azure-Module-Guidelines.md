@@ -92,7 +92,7 @@ Following rules should be followed:
 
 Return values should be structured as in following example:
 
-```
+```yaml
 servers:
   - id: /subscriptions/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx/resourceGroups/TestGroup/providers/Microsoft.DBforPostgreSQL/servers/postgreabdud1223
     resource_group: TestGroup
@@ -111,7 +111,7 @@ servers:
 
 Facts module should include full documentation of return value, as in following example:
 
-```
+```yaml
 RETURN = '''
 servers:
     description: A list of dictionaries containing facts for PostgreSQL servers.
