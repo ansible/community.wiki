@@ -2,7 +2,7 @@
 
 - **[[AWS]]**
 - **[[Azure]]:**
-  [[Plan|Azure: Action-plan]]
+  [[Plan|Azure: Action-plan]],
   [[Module Guidelines|Azure-Module-Guidelines]]
 - **[[CloudStack|]]**
 - **[[Community|]]:**
