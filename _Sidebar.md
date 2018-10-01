@@ -58,3 +58,7 @@
 [[unarchive|Module: unarchive]] -
 [[xml|Module: xml]] -
 [[yum|Module: yum]]
+
+## **Plugin communities**
+
+[[httpapi|Plugin: httpapi]]
