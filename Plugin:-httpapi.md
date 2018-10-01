@@ -5,6 +5,10 @@
 - Support both httpapi and local support using the same framework (module_utils)
 - Flexible Cookie support (might need a more flexible interface)
 
+## Concerns
+- Can we have documentation about the design and how it is intended to be extended ?
+- How can we extend the httpapi interface without unknowingly breaking existing use-cases ?
+
 ## Specific functionality per technology
 ### ACI [#36100](https://github.com/ansible/ansible/issues/36100)
 - Cluster-support (testing health of nodes, using an active node)
