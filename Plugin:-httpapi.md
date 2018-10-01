@@ -10,7 +10,8 @@
 - How can we extend the httpapi interface without unknowingly breaking existing use-cases ?
 
 ## Specific functionality per technology
-### ACI ([#36100](https://github.com/ansible/ansible/issues/36100))
+### ACI
+See: [#36100](https://github.com/ansible/ansible/issues/36100)
 - Cluster-support (testing health of nodes, using an active node)
 - Support for signature-based authentication (this is not standard Client-Certificate authentication)
 - URL construction and object-model needs to be tied in
