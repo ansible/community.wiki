@@ -28,5 +28,3 @@ See: [#36100](https://github.com/ansible/ansible/issues/36100)
 ### Tetration
 
 ### UCS
-
-### VMware
