@@ -12,6 +12,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Contributor Experience]]
 - [[Container|]]
 - [[JBoss]]
+- [[Linode]]
 - [[Network|]]
 - [[News|]]
 - [[Outreach|]] (Including Meetups)
