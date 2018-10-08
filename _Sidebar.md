@@ -10,7 +10,7 @@
 - **[[Contributor Experience]]:**
   [[Plan|Contributor Experience: Plan]]
 - **[[Container|]]**
-- **[[Linode|]]:**
+- **[[Linode|]]**
 - **[[JBoss|]]:**
   [[Background|JBoss: Background]],
   [[Roadmap|JBoss: Roadmap]]
