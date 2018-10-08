@@ -12,6 +12,9 @@
 - **[[Container|]]**
 - **[[Docs|]]**
 - **[[Linode|]]**
+  [[Ideas|Linode: community plan]],
+  [[Plan|Linode: action list]],
+  [[Progress|Linode: progress tracker]]
 - **[[JBoss|]]:**
   [[Background|JBoss: Background]],
   [[Roadmap|JBoss: Roadmap]]
