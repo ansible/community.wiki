@@ -43,29 +43,41 @@ Put actions that need to be complete for people to start and do.
 Azure Web Apps: Create and configure your Azure Web Apps hosting web applications, REST APIs, and mobile backends using Ansible.
 
 azure_rm_appserviceplan
+
 azure_rm_appserviceplan_facts
+
 azure_rm_webapp
+
 azure_rm_webapp_facts
 
 Azure Traffic Manager: Create and configure Azure Traffic Manager to distribute traffic optimally to services across global Azure regions using Ansible.
 
 azure_rm_trafficmanagerendpoint
+
 azure_rm_trafficmanagerendpoint_facts
+
 azure_rm_trafficmanagerprofile
+
 azure_rm_trafficmanagerprofile_facts
 
 Azure Database: Create and configure an Azure Database for SQL/MySQL/PostgreSQL server using Ansible.
 
 azure_rm_mysqldatabase_facts
+
 azure_rm_mysqlserver_facts
+
 azure_rm_postgresqldatabase_facts
+
 azure_rm_postgresqlserver_facts
+
 azure_rm_sqlfirewallrule
 
 Azure Route: Create and configure your own routes to override Azure's default routing using Ansible.
 
 azure_rm_routetable
+
 azure_rm_routetable_facts
+
 azure_rm_route
 
 Azure Applicate Gateway: Create and configure an Azure Application Gateway to manage web traffic using Ansible.
@@ -75,11 +87,13 @@ azure_rm_appgateway
 Azure Autoscale: Create and configure Azure autoscale to help applications perform their best when demand changes using Ansible.
 
 azure_rm_autoscale
+
 azure_rm_autoscale_facts
 
 Additional facts module for VM and ACR: Get information about virtual machines or Azure container registry for further configuration using Ansible.
 
 azure_rm_virtualmachine_facts
+
 azure_rm_containerregistry_facts
 
 #### Ansible 2.6
