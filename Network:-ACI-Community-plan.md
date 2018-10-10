@@ -5,6 +5,7 @@
 *What hierarchical structure would best fit its use ?*
 - Facts related to version information
 - Facts deemed highly important for operational decisions (playbook constructs)
+- Facts that don't change too often unexpectedly
 
 ## ACI MultiSite TODO list
 - Integrated label handling (auto-add labels if they do not exist)
