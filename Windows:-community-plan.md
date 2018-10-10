@@ -2,10 +2,11 @@
 
 ## Ideas for new modules/plugins
 - win_wait_for_event
-- win_event_query
+- win_eventlog_query
 
 ## Module development
-- Good sources of info for picking up PowerShell (add these to the Windows module documentation !)
+- Good sources of info for picking up PowerShell
+  - Add these to the Windows module documentation !
 - Consider moving the ConfigureRemotingForAnsible.ps1 into a proper PS module which we could publish on the Powershell Gallery? That would allow us to break it down into manageable chunks and would also ease setup for nodes on PSv5 and higher (with access to the gallery). We'd need a very simple CI pipeline for this. *(trondhindenes)*
   - `Install-module AnsibleSystemPrep -force;invoke-ansiblesystemprep`
 - CI testing on Windows 10 ~and Windows 2016~ ! *(dagwieers)*
