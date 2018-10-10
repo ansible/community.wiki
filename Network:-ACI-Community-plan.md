@@ -4,6 +4,7 @@
 *What basic facts do we need to add as part of the initial connection ?*
 *What hierarchical structure would best fit its use ?*
 - Facts related to version information
+- Facts deemed highly important for operational decisions (playbook constructs)
 
 ## ACI MultiSite TODO list
 - Integrated label handling (auto-add labels if they do not exist)
