@@ -1,5 +1,9 @@
 *This document lists various items discussed for future development*
 
+## Ideas for new modules/plugins
+- win_wait_for_event
+- win_event_query
+
 ## Module development
 - Good sources of info for picking up PowerShell (add these to the Windows module documentation !)
 - Consider moving the ConfigureRemotingForAnsible.ps1 into a proper PS module which we could publish on the Powershell Gallery? That would allow us to break it down into manageable chunks and would also ease setup for nodes on PSv5 and higher (with access to the gallery). We'd need a very simple CI pipeline for this. *(trondhindenes)*
@@ -53,3 +57,6 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
 
 - Clean up Windows roles:
   - [Roles by popularity](https://galaxy.ansible.com/search?tags=windows&order_by=-repository__download_count&page_size=100)
+
+## Known issues
+- A better way to map drives (currently win_mapped_drive does not work beyond isolated WinRM session) or maybe to reuse WinRM session ?
