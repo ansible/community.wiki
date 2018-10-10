@@ -29,26 +29,27 @@
 ## Needed functionality
 *What use-cases do you have that require additional functionality ?*
 
-### Configuration - access policies
+### Configuration - Access Policies
 - Creating FEX profiles (NOT VERY COMMON)
 
 ### Configuration - EPGs
 - Creating EPG Subnets(adding subnets to EPG on top, NOT COMMON)
 
 ### Configuration - Networking
-* L3Out creation (not daily -> one time thing, not necessary to be automated, although contracts and networks are more frequent (relatively common), adding and removing would be the piece of L3out would be necessary)
+* L3Out creation (VERY UNCOMMON)
+  ~[#37570](https://github.com/ansible/ansible/pull/37570)~
   - Logical Node Profiles (NOT COMMON)
   - Logical Interface Profiles (NOT COMMON)
-  - Networks (COMMON)
-  - Contracts (COMMON)
+  - Networks (adding/removing) (COMMON)
+  - Contracts (adding/removing) (COMMON)
 
 ### Configuration - inventory management addresses (COMMON)
-(all these bullets are related when setting new switch up)
-- when putting new switch and setting inband and oob addresses (COMMON)
-- ip address Pools(COMMON)
-- node management addresses (COMMON)
-- managed mode connectivity groups (COMMON)
-- updating of management addresses (VERY COMMON)
+(All these bullets are related when setting new switch up)
+- When putting new switch and setting in-band and OOB addresses (COMMON)
+- IP address Pools(COMMON)
+- Node management addresses (COMMON)
+- Managed mode connectivity groups (COMMON)
+- Updating of management addresses (VERY COMMON)
 
 ### Configuration - protocol policies *(Fabric policies)*
 - Date/Time (NTP) Policy (NOT COMMON, one time fab setup)
