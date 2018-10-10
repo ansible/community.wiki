@@ -44,10 +44,8 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
 
 - Ensure all modules have integration tests, are idempotent and are full-featured.
   - We track legacy module issues in [[our progress tracker|Windows: progress tracker]]
-
 - Bug/PR triage (lots of bugs are waiting for feedback or PRs for review)
   - We are now having meetings and doing sprints to tackle this problem. *(dagwieers)*
-
 - Improve module_utils/powershell.ps1 *(dagwieers)*
   - ~Implement -type "dict" and -type "omap" (deferred)~
   - Implement -type "psobject" (and use it for win_nssm) *(trondhindenes)*
@@ -55,7 +53,6 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
     - failifempty -> required
     - validateset -> choices
     - add no_log option
-
 - Clean up Windows roles:
   - [Roles by popularity](https://galaxy.ansible.com/search?tags=windows&order_by=-repository__download_count&page_size=100)
 
