@@ -49,6 +49,7 @@
 - Write platform_aci documentation -- @dagwieers
 - An aci_rest action plugin for templating ACI payload -- @rost-d
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
+- Update aci-model role using ACI modules -- @dagwieers
 - Upstream aci_listify as a generic Jinja plugin -- @dagwieers
 - Discuss on how we want to provide facts to users
   - Make a list of all operational tasks and what facts are required
@@ -56,6 +57,7 @@
   - Add specialized facts module(s) (related to ACI, APIC, etc.)
     - Can we structure facts so it matches ACI object model ?
     - Can we feed this back into ACI as well ?
+    - **Feedback welcome from operational teams !!**
 
 ### v2.9 release ?
 - **Provide an implementation for "squashing" (aggregating data)**
@@ -82,7 +84,6 @@
   ~[#45588](https://github.com/ansible/ansible/pull/45588)~
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
   [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
-- Update aci-model role using v2.7 branch -- @dagwieers
 - Rewrite of construct_url framework -- @dagwieers
   ~[#43441](https://github.com/ansible/ansible/pull/43441)~
 - Support for filtering by object property -- @dagwieers
