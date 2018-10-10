@@ -1,7 +1,7 @@
 *This document lists various items discussed for future development*
 
 ## Module development
-- Good sources of info for picking up powershell
+- Good sources of info for picking up PowerShell (add these to the Windows module documentation !)
 - Consider moving the ConfigureRemotingForAnsible.ps1 into a proper PS module which we could publish on the Powershell Gallery? That would allow us to break it down into manageable chunks and would also ease setup for nodes on PSv5 and higher (with access to the gallery). We'd need a very simple CI pipeline for this. *(trondhindenes)*
   - `Install-module AnsibleSystemPrep -force;invoke-ansiblesystemprep`
 - CI testing on Windows 10 ~and Windows 2016~ ! *(dagwieers)*
@@ -17,6 +17,7 @@
 - Using SSH as a transport for Windows
 - Decide what to do wrt. group policies (on standalone systems, driving AD ?) *(dagwieers)*
   - Found something to maybe build on, https://github.com/dlwyatt/PolicyFileEditor, use a c# implementation for reading and writing the pol file (dabondi)
+  - Discussion about LGPO: [#39633](https://github.com/ansible/ansible/issues/39633)
 - Decide what to do with functional lists of registry keys *(dagwieers)*
   - i.e. some have been proposed as modules 
     [#20992 (comment)](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)
@@ -36,13 +37,16 @@
 ## Clean up actions
 For progress on module cleanup projects, look at [[our progress tracker|Windows: progress tracker]]
 
+- Ensure all modules have integration tests, are idempotent and are full-featured.
+  - We track legacy module issues in [[our progress tracker|Windows: progress tracker]]
+
 - Bug/PR triage (lots of bugs are waiting for feedback or PRs for review)
   - We are now having meetings and doing sprints to tackle this problem. *(dagwieers)*
 
 - Improve module_utils/powershell.ps1 *(dagwieers)*
   - ~Implement -type "dict" and -type "omap" (deferred)~
   - Implement -type "psobject" (and use it for win_nssm) *(trondhindenes)*
-  - Bring it more in line with the Python library
+  - Bring it more in line with the Python library [#44705](https://github.com/ansible/ansible/pull/44705)
     - failifempty -> required
     - validateset -> choices
     - add no_log option
