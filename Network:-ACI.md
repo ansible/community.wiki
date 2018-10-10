@@ -19,22 +19,6 @@
 
 ## Action plan
 
-### v2.7 release
-- Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298, @dagwieers
-  ~[#45588](https://github.com/ansible/ansible/pull/45588)~
-- Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
-  [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
-- Update aci-model role using v2.5 branch -- @dagwieers
-- Rewrite of construct_url framework -- @dagwieers
-  ~[#43441](https://github.com/ansible/ansible/pull/43441)~
-- Support for filtering by object property -- @dagwieers
-  ~[#45088](https://github.com/ansible/ansible/pull/45088)~
-- Clarify special feature of ACI modules running locally -- @dagwieers
-  ~[#43903](https://github.com/ansible/ansible/pull/43903)~
-- New ACI modules:
-  - aci_interface_policy_ospf -- @dagwieers
-    ~[#42184](https://github.com/ansible/ansible/pull/42184)~
-
 ### v2.8 release
 - New ACI modules:
   - **aci_access_port_block_to_access_port** -- @smnmtzgr
@@ -93,6 +77,22 @@
 - What is needed for ACI support in Tower ?
 
 ## DONE
+### v2.7 release
+- Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298, @dagwieers
+  ~[#45588](https://github.com/ansible/ansible/pull/45588)~
+- Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
+  [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
+- Update aci-model role using v2.7 branch -- @dagwieers
+- Rewrite of construct_url framework -- @dagwieers
+  ~[#43441](https://github.com/ansible/ansible/pull/43441)~
+- Support for filtering by object property -- @dagwieers
+  ~[#45088](https://github.com/ansible/ansible/pull/45088)~
+- Clarify special feature of ACI modules running locally -- @dagwieers
+  ~[#43903](https://github.com/ansible/ansible/pull/43903)~
+- New ACI modules:
+  - aci_interface_policy_ospf -- @dagwieers
+    ~[#42184](https://github.com/ansible/ansible/pull/42184)~
+
 ### v2.6 release (maintenance release)
 - New ACI modules:
   - aci_l3out -- @rost-d
