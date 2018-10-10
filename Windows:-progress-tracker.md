@@ -9,9 +9,7 @@ Make all Windows modules idempotent and add check-mode !
 - [ ] win_dotnet_ngen
 - [ ] win_iis_virtualdirectory
 - [ ] win_iis_website
-  [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
-- [x] win_nssm
-  [#44755](https://github.com/ansible/ansible/pull/44755) (ksubileau)
+  [#25902](https://github.com/ansible/ansible/pull/25902) (@jborean93)
 - [ ] win_owner
   - See comment on [#21385 (comment)](https://github.com/ansible/ansible/pull/21385)
 - [ ] win_regmerge
@@ -29,15 +27,13 @@ Review all integration tests for Windows modules, add missing tests, also see th
 
 - [ ] win_diskimage
 - [ ] win_dns_client
-- [ ] win_domain
+- [x] win_domain (@dagwieers)
 - [ ] win_domain_controller
 - [ ] win_file_version
 - [ ] win_iis_virtualdirectory
 - [ ] win_iis_webapplication
 - [ ] win_iis_website  --
-  [#25902](https://github.com/ansible/ansible/pull/25902) (jborean93)
-- [x] win_nssm
-  [#44755](https://github.com/ansible/ansible/pull/44755) (ksubileau)
+  [#25902](https://github.com/ansible/ansible/pull/25902) (@jborean93)
 - [ ] win_robocopy
 - [ ] win_webipcmd
 
