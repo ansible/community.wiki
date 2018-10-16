@@ -1,6 +1,9 @@
 ## Starting Your Meetup
 
-A reminder: Ansible Inc. can help you get your meetup off the ground. The guidelines are available on the Ansible web site [here](http://www.ansible.com/ansible-meetup-organizer).
+A reminder: Red Hat can help you get your meetup off the ground. The guidelines are available on the Ansible web site [here](http://www.ansible.com/ansible-meetup-organizer).
+
+* Chat to us in `#ansible-community` on Freenode
+* Email us [ansible-outreach Google Group](https://groups.google.com/forum/#!forum/ansible-outreach)
 
 ## Running a Meetup
 
@@ -17,13 +20,16 @@ A reminder: Ansible Inc. can help you get your meetup off the ground. The guidel
   * Announce the scheduling of specific meetups on twitter and email
   * Try to always use appropriate hashtags for your region, such as `#dc` and `#dctech`
     * QUESTION: How do you find these?
+  * Tell us once a new Meetup has been organised and we can help publicize it
 * LinkedIn
   * Consider doing the same on LinkedIn
 * Use http://hootsuite.com/ (or an equivalent) to manage the group’s Twitter handle and LinkedIn page.
   * QUESTION: Is there a free equivalent?
+  * QUESTION: Is this overkill?
 * YouTube
   * If you have the ability to record (even audio) then create a YouTube [brand account](https://support.google.com/accounts/answer/7001996?hl=en)
   * Split talks into individual YouTube videos: `ffmpeg -i 12_October_2017.mov -c copy  -ss 00:55:20 -t 00:09:24 checklists.mov`
+    * Where: `-ss` is the start time, and `-t` is the duration of the talk
   * In the comments link to slides and your Meetup
 
 ### Meetings
@@ -46,7 +52,7 @@ A reminder: Ansible Inc. can help you get your meetup off the ground. The guidel
   * Track actual attendance over time
 * Day before: Email `RSVP:Yes` saying you are looking forward to seeing them, include directions and timings
 * Morning off: Email `RSVP:Yes` saying you are looking forward to seeing them, include directions and timings
-* During the run up of the event tweet titles of talks, @presente, #ansible #devops-$location #ansible-$location
+* During the run up of the event tweet titles of talks, @presenter, #ansible #devops-$location #ansible-$location
 * QUESTION: What else?
 
 ## The meetup
@@ -55,7 +61,7 @@ A reminder: Ansible Inc. can help you get your meetup off the ground. The guidel
 * Encourage attendees to take pictures or videos and post them on twitter and on you group’s meetup.com page
 * Sponsors should pay for the venue, food & drinks.
 * Have food and drinks delivered.  You won’t have time to do this yourself.
-* Sponsors can send money via paypal, checks or direct deposits
+* Sponsors can send money via PayPal, checks or direct deposits
 * Where possible avoid spending your own money
 * Ask for co-sponsors and co-presenters
 * Video tape or live stream the meeting using something like this on Live Youtube using Hangouts on Air
@@ -70,6 +76,7 @@ A reminder: Ansible Inc. can help you get your meetup off the ground. The guidel
   * Thank those that attended
   * Link to YouTube Channel & slides
   * Looking for talks/sponsors for next meetup
+  * Thank speakers & sponsors, ask for copies of slides
 
 [Thanks to Haisam Ido](https://docs.google.com/document/d/12G-O0qEB7qmhhQmZpY2LmumwAnP3Yo1EIi0GGmdEqVk/pub) (Google doc, thanks to Haisam Ido for the help).
 
