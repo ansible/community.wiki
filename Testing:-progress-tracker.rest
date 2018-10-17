@@ -70,13 +70,13 @@ NOTE: The last of the broken imports are fixed by https://github.com/ansible/ans
 Once that is merged we can remove this section.
 
 
-Testing: boilerplate, wildcard imports, and `get_exception`
+Testing: boilerplate
 ------------------------------------------------------------
 
-Tracking three cleanups to the code here:
+Tracking a cleanup to the code to add from __future__ boilerplate here:
 https://github.com/ansible/community/wiki/Testing:-boilerplate,-wildcard-imports,-and-get\_exception
 
-Once clean we'll be able to enable test coverage for all three of them.
+Once clean we'll be able to enable test coverage for boilerplate to every file.
 
 Testing requirements
 ====================
