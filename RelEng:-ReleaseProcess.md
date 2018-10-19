@@ -192,38 +192,18 @@ git push
 
 ### Builds
 * Wait for the Shippable build of the stable branch to pass before continuing: https://app.shippable.com/github/ansible/ansible/dashboard
-* Set up Build Ansible TAR Jenkins job
-  * [Jenkins: Build Tarball (VPN)](https://url.corp.redhat.com/ea10fec)
-    - GIT_BRANCH == release SHA
-    - official YES
-    - IS_FINAL checked
-    - UPLOAD_TO_RELEASES checked
-    - SYMLINK_TO_LATEST checked if X.Y is the current major release, else not
-  * Hit Build
-* Set up Build Ansible Public RPM Branch job
-  * [Jenkins: Build RPMS (VPN)](https://url.corp.redhat.com/d39241b)
-    - GIT_BRANCH == release SHA
+* Run Ansible Release Jenkins job
+  * [Jenkins: Ansible Release](https://url.corp.redhat.com/7b84296)
+    - GIT_SHA == release SHA
     - PUBLISH release (or preview if it’s a preview)
-  * Hit Build
-* Set up Build Ansible DEB job
-  * [Jenkins: Build DEBs (VPN)](https://url.corp.redhat.com/289de61)
-    - GIT BRANCH == release SHA
-    - official YES
-    - DEB_PPA to ppa:ansible/ansible-X.Y
+    - MAJOR_MINOR X.Y portion of the release 
+    - LATEST checked if X.Y is the current major release, else not
   * Hit Build
 
-  * **If X.Y is current major release:**
-    *  **Do not do this for pre-releases!!**
-    * Once DEB build has finished, visit https://launchpad.net/~ansible/+archive/ubuntu/ansible-X.Y/+packages (logged in as jenkins@ansible.com), poll for completed build status
-    * Once all Launchpad package builds have green checkboxes (can take anywhere from 15m to several hours), click "Copy packages" in upper right corner, select current X.Y.Z packages, select Destination PPA as ansible, Destination series as "The same series", Copy options as "Copy existing binaries", then hit "Copy Packages"
-
-* Set up Build Ansible Docs job (Only after stable-X.Y has been branched [beta1])
-  * [Jenkins: Build docs (VPN)](https://url.corp.redhat.com/3334208)
-    - OFFICIAL == yes
-    - CLEAN unchecked
-    - GIT_BRANCH == release SHA
-    - OLD_VERSION no if X.Y is the current major release, else yes
-  * Hit Build
+* **If X.Y is current major release:**
+  *  **Do not do this for pre-releases!!**
+  * Once DEB build has finished, visit https://launchpad.net/~ansible/+archive/ubuntu/ansible-X.Y/+packages (logged in as jenkins@ansible.com), poll for completed build status
+  * Once all Launchpad package builds have green checkboxes (can take anywhere from 15m to several hours), click "Copy packages" in upper right corner, select current X.Y.Z packages, select Destination PPA as ansible, Destination series as "The same series", Copy options as "Copy existing binaries", then hit "Copy Packages"
 
 NOTE: You don’t need to wait for the docs to be published unless they will be referenced in the release announcements and are new or have changed since the last release. For a new X.Y.0 release you will likely want to wait, but probably not for a X.Y.1+ release.
 
