@@ -3,6 +3,8 @@
 ## Ideas for new modules/plugins
 - win_wait_for_event
 - win_eventlog_query
+- win_keyboard
+- win_net_profile
 
 ## Module development
 - Good sources of info for picking up PowerShell
