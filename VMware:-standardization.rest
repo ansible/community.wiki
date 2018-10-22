@@ -100,10 +100,12 @@ use_proxy
 
 common
 ......
-- cluster
+- cluster (not cluster_name)
 - datacenter
 - datastore
 - disk
 - esxi_hostname
 - folder
+- portgroup (not portgroup_name)
 - resource_pool
+- switch (not switch_name)
