@@ -16,6 +16,7 @@ common
 vcenter
 ```````
 ***Question:*** Should we call this plugin **vsphere** or **vmomi** instead ?
+
 - ansible_vcenter_host  »  ansible_host  »  *remote_addr*
 - ansible_vcenter_port  »  ansible_port
 - ansible_vcenter_user  »  ansible_user  »  *remote_user*
