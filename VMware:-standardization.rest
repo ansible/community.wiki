@@ -44,11 +44,15 @@ Module parameters
 .................
 connection-related
 ``````````````````
-- host  -- *(this replaces **hostname**)*
+*The below parameters will disappear when we have a working connection plugin.*
+
+- host  -- (this replaces **hostname**, standardized in Ansible already)
 - port
 - username
 - password
 - validate_certs
+- proxy
+- use_proxy
 
 common
 ``````
