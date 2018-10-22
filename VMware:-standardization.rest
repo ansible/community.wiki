@@ -17,7 +17,7 @@ ansible_vcenter_host
 
 ansible_vcenter_port
   The vCenter or ESXi port to use for the VMOMI connection.
-  (Fallback: **ansible_port**)
+  (Fallback: **ansible_port** or *remote_port*)
 
 ansible_vcenter_user
   The vCenter or ESXi user to use for the VMOMI connection.
