@@ -1,11 +1,11 @@
-VMware parameter standardization
---------------------------------
+VMware Parameter standardization
+================================
 
 Connection plugins
-..................
+------------------
 
 vcenter
-```````
+.......
 *Question:* Should we call this plugin **vsphere** or **vmomi** instead ?
 
 ansible_vcenter_host
@@ -32,11 +32,13 @@ ansible_vcenter_proxy
   The proxy settings to use for the VMOMI connection.
 
 ansible_vcenter_use_proxy
-  Whether to use the system proxy configuration for VMOMI connections
+  Whether to use the system proxy configuration for VMOMI connections.
   (defaults: yes)
 
 vmwaretools
-```````````
+...........
+*Question*: Is **vmwaretools** a good name, or is there a better suggestion for the "connection".
+
 The *vmwaretools* connection plugin would be using the same variables for the VMOMI connection as the *vcenter* connection plugin.
 
 ansible_vmwaretools_host
@@ -64,9 +66,9 @@ ansible_vmwaretools_file_chunksize
 
 
 Module parameters
-.................
+-----------------
 connection-related
-``````````````````
+..................
 *The below parameters will disappear when we have a working connection plugin.*
 
 host
@@ -90,11 +92,11 @@ proxy
   The proxy settings to use.
 
 use_proxy
-  Whether to use the system proxy configuration for VMOMI connections
+  Whether to use the system proxy configuration.
   (defaults: yes)
 
 common
-``````
+......
 - cluster
 - datacenter
 - datastore
