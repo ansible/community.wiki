@@ -15,7 +15,7 @@ common
 
 vcenter
 ```````
-***Question:*** Should we call this plugin **vsphere** or **vmomi** instead ?
+_Question:_ Should we call this plugin **vsphere** or **vmomi** instead ?
 
 - ansible_vcenter_host  »  ansible_host  »  *remote_addr*
 - ansible_vcenter_port  »  ansible_port
@@ -32,8 +32,8 @@ vmwaretools
 - ansible_vcenter_password
 - ansible_vcenter_cert_validation
 - ansible_vcenter_proxy
-- ansible_vmwaretools_host  »  ansible_host  »  remote_addr
-- ansible_vmwaretools_user  »  ansible_user  »  remote_user
+- ansible_vmwaretools_host  »  ansible_host  »  *remote_addr*
+- ansible_vmwaretools_user  »  ansible_user  »  *remote_user*
 - ansible_vmwaretools_password  »  ansible_password
 - ansible_vmwaretools_path
 - ansible_vmwaretools_exec_command_sleep_interval  --  *(Can we maybe shorten this to ansible_vmwaretools_operation_interval ?)*
@@ -44,7 +44,7 @@ Module parameters
 .................
 connection-related
 ``````````````````
-- host  -- *(this replaces **hostname**)*
+- host  -- _(this replaces *hostname*)_
 - port
 - username
 - password
