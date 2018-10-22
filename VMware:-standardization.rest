@@ -44,7 +44,7 @@ Module parameters
 .................
 connection-related
 ``````````````````
-- host  -- _(this replaces *hostname*)_
+- host  -- *(this replaces **hostname**)*
 - port
 - username
 - password
