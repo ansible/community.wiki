@@ -1,6 +1,9 @@
 VMware Parameter standardization
 ================================
 
+.. contents::
+   :local:
+
 Connection plugins
 ------------------
 
