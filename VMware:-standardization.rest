@@ -6,12 +6,22 @@ Connection plugins
 
 common
 ``````
-- ansible_vcenter_host    --    The values for vcenter can hold either vcenter of ESXi values (where supported)
-- ansible_vcenter_user
-- ansible_vcenter_password
-- ansible_vcenter_cert_validation
-- ansible_vcenter_port
-- ansible_vcenter_proxy
+ansible_vcenter_host
+  The vCenter or ESXi hostname or IP address to use for the VMOMI connection.
+ansible_vcenter_port
+  The vCenter or ESXi port to use for the VMOMI connection.
+ansible_vcenter_user
+  The vCenter or ESXi user to use for the VMOMI connection.
+ansible_vcenter_password
+  The vCenter or ESXi user password to use for the VMOMI connection.
+ansible_vcenter_cert_validation
+  Whether SSL certificates need to be validated on connections.
+  (defaults: no)
+ansible_vcenter_proxy
+  The proxy settings to use for the VMOMI connection.
+ansible_vcenter_use_proxy
+  Whether to use the system proxy configuration for VMOMI connections
+  (defaults: yes)
 
 vcenter
 ```````
