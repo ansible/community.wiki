@@ -25,8 +25,8 @@ ansible_vcenter_password
   (Fallback: **ansible_password**)
 
 ansible_vcenter_cert_validation
-  Whether SSL certificates need to be validated on connections.
-  (defaults: no)
+  Whether TLS certificates need to be validated on connections.
+  (defaults: yes)
 
 ansible_vcenter_proxy
   The proxy settings to use for the VMOMI connection.
@@ -69,13 +69,29 @@ connection-related
 ``````````````````
 *The below parameters will disappear when we have a working connection plugin.*
 
-- host  -- (this replaces **hostname**, standardized in Ansible already)
-- port
-- username
-- password
-- validate_certs
-- proxy
-- use_proxy
+host
+  The vCenter or ESXi hostname or IP address to use
+  (Used to be **hostname**, but should become alias for backward compatibility)
+
+port
+  The vCenter or ESXi port to use.
+
+username
+  The vCenter or ESXi user to use.
+
+password
+  The vCenter or ESXi user password to use.
+
+validate_certs
+  Whether TLS certificates need to be validated on connections.
+  (defaults: yes)
+
+proxy
+  The proxy settings to use.
+
+use_proxy
+  Whether to use the system proxy configuration for VMOMI connections
+  (defaults: yes)
 
 common
 ``````
