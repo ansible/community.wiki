@@ -5,12 +5,12 @@
 
 ## Missing idempotency
 Make all Windows modules idempotent and add check-mode !
-- [ ] win_acl
+- [ ] win_acl - jborean93 will work on this in 2.7/2.8
 - [ ] win_dotnet_ngen
 - [ ] win_iis_virtualdirectory
 - [ ] win_iis_website
   [#25902](https://github.com/ansible/ansible/pull/25902) (@jborean93)
-- [ ] win_owner
+- [ ] win_owner - jborean93 will work on this in 2.7/2.8
   - See comment on [#21385 (comment)](https://github.com/ansible/ansible/pull/21385)
 - [ ] win_regmerge
 - [ ] win_robocopy
@@ -19,7 +19,7 @@ Make all Windows modules idempotent and add check-mode !
 
 ## Missing diff support
 Add diff support
-- [ ] win_file
+- [ ] win_file - jborean93 will work on this in 2.7/2.8
 - [ ] win_regmerge
 
 ## Missing integration tests
