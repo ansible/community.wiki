@@ -9,22 +9,10 @@
 | ------------- | ------------- | ------------ | ------------| 
 | vcenter_folder |  [#27005](https://github.com/ansible/ansible/pull/27005) | No | Closed |
 | vmware_spbm | [#36640](https://github.com/ansible/ansible/pull/36640) | No | Closed |
-| vmware_host_facts| [#26492](https://github.com/ansible/ansible/pull/26492) | Yes | Merged |
-| vmware_cfg_backups| [#21070](https://github.com/ansible/ansible/pull/21070) | Yes | Merged |
 | vmware_add_nic |  [#19394](https://github.com/ansible/ansible/pull/19394) | No | Closed due to contributor inactivity | 
 | vmware_register | [#31137](https://github.com/ansible/ansible/pull/31137) | No | Closed due to contributor inactivity |
 | vmware_fetch | [#31128](https://github.com/ansible/ansible/pull/31128) | No | Closed due to contributor inactivity |
 | vmware_vm_host_drs_rule | [#35300](https://github.com/ansible/ansible/pull/35300) | No | Pending on contributor |
-| vmware_guest_disk | [#36165](https://github.com/ansible/ansible/pull/36165) | Yes | Merged |
-| vmware_guest_vnc | [#36282](https://github.com/ansible/ansible/pull/36282) | No | Merged |
-| vmware_host_powerstate | [#36577](https://github.com/ansible/ansible/pull/36577) | Yes | Merged |
-| vmware_portgroup_facts | [#36740](https://github.com/ansible/ansible/pull/36740) | Yes | Pending on review |
-| vmware_cluster_facts | [#37105](https://github.com/ansible/ansible/pull/37105) | Yes | Merged |
-| vmware_local_user_facts | [#37167](https://github.com/ansible/ansible/pull/37167) | Yes | Merged |
-| vmware_vswitch_facts | [#37176](https://github.com/ansible/ansible/pull/37176) | Yes | Merged | 
-| vmware_tag | [#37261](https://github.com/ansible/ansible/pull/37261) | Yes | Merged | 
-| vmware_guest_attribute | [#38114](https://github.com/ansible/ansible/pull/38114) | Yes | Merged |
-| vmware_guest_attribute_defs | [#38144](https://github.com/ansible/ansible/pull/38144) | Yes | Merged |
 
 
 ## Missing idempotency
