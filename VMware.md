@@ -8,6 +8,7 @@ We have **weekly meetings on Mondays** and an IRC channel **#ansible-vmware** to
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/vmware).
 
 This wiki consists of:
+- [[Module development best practices|VMware: Best Practices]]
 - [[Links to VMware documentation|VMware: Documentation]]
 - [[VMware community ideas, concerns, solutions|VMware: community plan]]
 - [[an action plan|VMware: action list]]
