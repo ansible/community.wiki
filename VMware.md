@@ -9,7 +9,7 @@ If you want to bring up an issue, a review-request or a PR to discuss on the mee
 
 This wiki consists of:
 - [[Links to VMware documentation|VMware: Documentation]]
-- [[a list of ideas|VMware: community plan]]
+- [[VMware community ideas, concerns, solutions|VMware: community plan]]
 - [[an action plan|VMware: action list]]
 - [[a progress tracker|VMWare: progress tracker]]
 - [[Issue Tracker|VMware: Issue Tracker]]
