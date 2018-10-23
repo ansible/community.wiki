@@ -14,13 +14,166 @@ Contributor Experience Plan
 
 The *Contributor Experience* had a wide remit, though is currently focusing on the following:
 
-* Theme 1: Build up Working Groups
-* Theme 2: Make it clearer how to develop modules
-* Theme 3: Reduce issue/PR backlog
+* Theme 1: Help new contributors
+* Theme 2: Build up Working Groups
+* Theme 3: Make it clearer how to develop modules
+* Theme 4: Reduce issue/PR backlog
 
 Discussion welcome in ``#ansible-community`` or in `Contributor Experience Etherpad <https://etherpad.openstack.org/p/ansible-contributor-experience>`_
 
-Theme 1: Build up working groups
+Theme 1: Help new contributors
+==============================
+
+Aim
+---
+
+Identify and remove blockers for new contributors
+
+Justification
+-------------
+
+`Mozilla research <https://docs.google.com/presentation/d/1hsJLv1ieSqtXBzd5YZusY-mB8e1VJzaeOmh8Q4VeMio/edit#slide=id.g43d857af8_0177>`_ tells us that:
+
+  Peer reviewed work and Mozilla data (via Mike Hoye) shows that:
+
+  * Contributors who received code reviews within 48 hours on their first bug have an exceptionally high rate of returning and contributing.
+  * Contributors who wait longer than 7 days for code review on their first bug have virtually zero percent likelihood of returning.
+  * Showing a contributor the next bug they can work on dramatically improves the odds of contributing.
+
+In addition:
+
+* New contributors could become future maintainers or core contributors
+* It's easy to test out new ideas on people with no prior knowledge
+* We get ~30 new contributor PRs per week, which is enough to draw conclusions from
+* Analyzing ``new_contributor``'s gives us a good insight into how clear our docs, process and tests are. This is important as we often get sidetracked by regular contributors that have been through these issues before and overcome.
+
+
+
+Metrics
+-------
+
+We can count/track many things, need to be mindful of:
+
+* can we influence what we track, if not is this useful
+* some metrics are just "general trends", and not indicative of anything more than popularity
+
+
+
+
+
+  * interquartile range
+* Unique contributors, cumulative
+* Stats to backup Mozilla research
+  * How can we tell if a new_contributor returns for more
+  * What is more: raises another PR, reviews another PR
+
+What we'd expect to see
+
+* **Days to merge/close**
+
+  * Interquartile range for number of days to merge/close for PRs.
+  * With manual review we'd expect some PRs to be close/merged day they are created
+  * It's possible we may need to update Core's ``needs_triage`` process if it's agreed their are PRs that are not being merged which should
+  * Expect to shift the lower quartile down a bit by:
+
+    * Actually looking (human) and dealing with PRs (though this manual bit wouldn't always scale)
+    * Longer term by improving the process (issues identified by the above)
+
+* **PR open to close (not merged)**
+
+  * A PR being closed at triage means the PR is invalid. This may indicate bad PRs (duplicate, already fixed, not an applicable fix/feature).
+
+* **Days to first clean CI run**
+
+  * Indicates how understandable the CI failures are, as well as how easy to fix they are.
+  * Improvements to the CI error messages (and move to GitHub Checks API) should make the errors easier to understand and therefore we'd expect a reduction in time
+  * Would improving the wording for the link to failing tests reduce the duration
+  * Would improved documentation for certain CI failures help this?
+  * Looking at ``label:new_contributor`` and PRs that are failed CI for longest could indicate the types of CI failures that are harder to a contributor to understand. Addressing these could help reduce the longtail
+  * Need to be mindful that the PR may never go CI green - Need someway of representing that differently days of red = days PR has been open.
+
+* **Days to first review**
+
+  * How long till a human has reviewed the PR
+  * Does a human review within a few days (rather than a few weeks/month) keep the contributor engaged/motivated
+
+    * This maybe more complex to analyse as we need to us
+
+Process
+-------
+
+* Review new_contributor PRs each day
+  * What is confusing/ambigious
+  * Link to documentation where needed
+  * Provide human guidance
+* Review merged new_contributor PRs each day
+  * Identify & document how these PRs got merged
+
+* Any issues should be added to the list of fixes
+
+Specific issues
+---------------
+
+As issues (no matter how small) are identified they should be documented here |ss|strike through|se| once complete with a date.
+
+Coding issues
+~~~~~~~~~~~~~
+
+* Document argspec WIP ``docs-argspec``
+
+What do I need to do next
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+
+
+* CI Issues
+
+  * Are issues found valid
+  * Are the error messages obvious
+  * GitHub Checks API should help this - Waiting on Shippable and Zuul
+
+* Spot trends, do RCA, fix at source
+
+
+Common trates of traits of successful PRs
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+By reviewing new_contributor PRs that have been merged we can identify what is working well
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Theme 2: Build up working groups
 ================================
 
 **Objective:** This is about scale and empowering others to do things themselves
@@ -107,7 +260,7 @@ On hold till till above items have been done
 Series of blog posts, one per working group, showing what they've achieved and how to get involved.
 
 
-Theme 2: How to develop modules
+Theme 3: How to develop modules
 ================================
 
 **Objective:** 
@@ -118,10 +271,10 @@ Theme 2: How to develop modules
 * Docs: How to write a good integration tests
 * Continue to spot common issues with new PRs and doc/automatically test them
 
-Theme 3: PR(/issue) backlog
+Theme 4: PR(/issue) backlog
 ============================
 
-(Will partly be addressed by Theme 1)
+(Will partly be addressed by Theme 2)
 
 Where ever modules live (ansible/(ansible, modules-core, ...) there will always be issues and PRs raised. Understanding how the backlog builds up and empowering people to reduce it is key.
 
@@ -184,45 +337,6 @@ See the almost full `list of labels <https://github.com/ansible/ansibullbot/blob
 New Contributor experience
 --------------------------
 
-Focus on new_contributors
---------------------------
-
-**Why focus on new contributors?**
-
-`Mozilla research <https://docs.google.com/presentation/d/1hsJLv1ieSqtXBzd5YZusY-mB8e1VJzaeOmh8Q4VeMio/edit#slide=id.g43d857af8_0177>`_ tells us that:
-
-  Peer reviewed work and Mozilla data (via Mike Hoye) shows that:
-  
-  * Contributors who received code reviews within 48 hours on their first bug have an exceptionally high rate of returning and contributing. 
-  * Contributors who wait longer than 7 days for code review on their first bug have virtually zero percent likelihood of returning. 
-  * Showing a contributor the next bug they can work on dramatically improves the odds of contributing.
-
-In addition:
-
-* New contributors could become future maintainers or core contributors
-* It's easy to test out new ideas on people with no prior knowledge
-* We get ~40 new contributor PRs per week, which is enough to draw conclusions from 
-
-
-* CI Issues
-
-  * Are issues found valid
-  * Are the error messages obvious
-  * GitHub Checks API should help this - Waiting on Shippable and Zuul
-
-* Spot trends, do RCA, fix at source
-
-
-
-Thanks to Ansibullbot we know if a PR is from a `new_contributor <https://github.com/ansible/ansible/labels/new_contributor>`_
-
-Analyzing ``new_contributor``'s gives us a good insight into how clear our docs, process and tests are. This is important as we often get sidetracked by regular contributors that have been through these issues before and overcome.
-
-
-We can count/track many things, though we need to ensure that:
-
-* Can we influence what we track, if not is this useful - Without 
-* Some metrics as just "general trends"
 
 **Aim**
 
@@ -235,33 +349,7 @@ We can count/track many things, though we need to ensure that:
 
 We need to be able to track the change (positive or negative) that's occurred since the workflow was updated. There will not be one change in workflow, though a steady stream of improvements and tests. This means that the results need to be linked to a date (i.e. horizontal axis is date). FIXME What's the correct way of phrasing this?
 
-**Possible Metrics**
 
-"Number of days from PR being open to merged/closed" - Gives us an overall number, though no idea what the bottlenecks are
-
-To identify the bottlenecks we need to define the workflow and track the progression though:
-
-* **PR open to close (not merged)**
-
-  * A PR being closed at triage means the PR is invalid. This may indicate bad PRs (duplicate, already fixed, not an applicable fix/feature)
-
-* **Days to first clean CI run**
-
-  * Indicates how understandable the CI failures are, as well as how easy to fix they are.
-  * Improvements to the CI error messages (and move to GitHub Checks API) should make the errors easier to understand and therefore we'd expect a reduction in time
-  * Would improving the wording for the link to failing tests reduce the duration
-  * Would improved documentation for certain CI failures help this?
-  * Looking at ``label:new_contributor`` and PRs that are failed CI for longest could indicate the types of CI failures that are harder to a contributor to understand. Addressing these could help reduce the longtail
-  * Need to be mindful that the PR may never go CI green - Need someway of representing that differently days of red = days PR has been open.
-
-* **Days to first review**
-
-  * How long till a human has reviewed the PR
-  * Does a human review within a few days (rather than a few weeks/month) keep the contributor engaged/motivated
-
-    * This maybe more complex to analyse as we need to use this bit of data (days-to-first-review) along with others, such as days-to-merge.
-
-* repeat contributions
 
 Specific Trends
 ~~~~~~~~~~~~~~~
@@ -318,5 +406,5 @@ Timeline
 
 * ``label:docsite_pr`` links
 * ``label:docs`` Review group - acozine is keeping stats
-* 2018-07-23 Theme 1: `Ansibullbot to promote IRC Working groups #820 <https://github.com/ansible/ansibullbot/issues/820>`_ 
-* 2018-08-22 Theme 3: `Simplify issue templates <https://github.com/ansible/ansible/pull/44455>`_
+* 2018-07-23 Theme 2: `Ansibullbot to promote IRC Working groups #820 <https://github.com/ansible/ansibullbot/issues/820>`_
+* 2018-08-22 Theme 4: `Simplify issue templates <https://github.com/ansible/ansible/pull/44455>`_
