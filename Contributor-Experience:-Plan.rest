@@ -14,8 +14,8 @@ Contributor Experience Plan
 
 The *Contributor Experience* had a wide remit, though is currently focusing on the following:
 
-* Theme 1: Help new contributors
-* Theme 2: Build up Working Groups
+* Theme 1: Help new contributors (Initial focus)
+* Theme 2: Build up Working Groups (Initial focus)
 * Theme 3: Make it clearer how to develop modules
 * Theme 4: Reduce issue/PR backlog
 
@@ -47,7 +47,34 @@ In addition:
 * We get ~30 new contributor PRs per week, which is enough to draw conclusions from
 * Analyzing ``new_contributor``'s gives us a good insight into how clear our docs, process and tests are. This is important as we often get sidetracked by regular contributors that have been through these issues before and overcome.
 
+Process
+-------
 
+Review new_contributor PRs
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A few times a week, ideally daily
+
+* What is confusing/ambigious
+
+  * Link to documentation where needed
+  * Provide human guidance to help them, acknowledge that docs could be improved. Link to where you've made a note to improve the docs
+  * Make a note to update docs and ``@mention`` them on the PR
+
+
+Review merged new_contributor
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+These individuals show that the process works, though how exactly (and why doesn't it work for others)
+
+
+ Identify & document how these PRs got merged
+
+
+Build up community to help with analysis & fixing
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* Build up community to help fix & fix these issues
 
 Metrics
 -------
@@ -60,30 +87,44 @@ We can count/track many things, need to be mindful of:
 
 
 
-
-  * interquartile range
 * Unique contributors, cumulative
 * Stats to backup Mozilla research
   * How can we tell if a new_contributor returns for more
   * What is more: raises another PR, reviews another PR
 
-What we'd expect to see
 
-* **Days to merge/close**
+Days to merge
+~~~~~~~~~~~~~
 
-  * Interquartile range for number of days to merge/close for PRs.
-  * With manual review we'd expect some PRs to be close/merged day they are created
-  * It's possible we may need to update Core's ``needs_triage`` process if it's agreed their are PRs that are not being merged which should
-  * Expect to shift the lower quartile down a bit by:
+**Data**
 
-    * Actually looking (human) and dealing with PRs (though this manual bit wouldn't always scale)
-    * Longer term by improving the process (issues identified by the above)
+* Interquartile range for number of days to merge/close for PRs.
+* With manual review we'd expect some PRs to be close/merged day they are created
 
-* **PR open to close (not merged)**
+**How to influence**
 
-  * A PR being closed at triage means the PR is invalid. This may indicate bad PRs (duplicate, already fixed, not an applicable fix/feature).
+* It's possible we may need to update Core's ``needs_triage`` process if it's agreed their are PRs that are not being merged which should
+* Expect to shift the lower quartile down a bit by:
 
-* **Days to first clean CI run**
+  * Actually looking (human) and dealing with PRs (though this manual bit wouldn't always scale)
+  * Longer term by improving the process (issues identified by the above)
+
+PR open to close (not merged)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* A PR being closed at triage means the PR is invalid. This may indicate bad PRs (duplicate, already fixed, not an applicable fix/feature).
+* It's possible we may need to update Core's ``needs_triage`` process if it's agreed their are PRs that are not being closed which should
+* Deprecated feature PRs should perhaps be have an auto message (and perhaps closed)
+
+Days/commits to first clean CI run
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Data**
+
+
+**How to influence**
+
+  * It's possible we may need to update Core's ``needs_triage`` process if it's agreed their are PRs that are not 
 
   * Indicates how understandable the CI failures are, as well as how easy to fix they are.
   * Improvements to the CI error messages (and move to GitHub Checks API) should make the errors easier to understand and therefore we'd expect a reduction in time
@@ -92,29 +133,22 @@ What we'd expect to see
   * Looking at ``label:new_contributor`` and PRs that are failed CI for longest could indicate the types of CI failures that are harder to a contributor to understand. Addressing these could help reduce the longtail
   * Need to be mindful that the PR may never go CI green - Need someway of representing that differently days of red = days PR has been open.
 
-* **Days to first review**
+Days to first review
+~~~~~~~~~~~~~~~~~~~~
 
   * How long till a human has reviewed the PR
   * Does a human review within a few days (rather than a few weeks/month) keep the contributor engaged/motivated
 
     * This maybe more complex to analyse as we need to us
 
-Process
--------
 
-* Review new_contributor PRs each day
-  * What is confusing/ambigious
-  * Link to documentation where needed
-  * Provide human guidance
-* Review merged new_contributor PRs each day
-  * Identify & document how these PRs got merged
 
 * Any issues should be added to the list of fixes
 
 Specific issues
 ---------------
 
-As issues (no matter how small) are identified they should be documented here |ss|strike through|se| once complete with a date.
+As issues (no matter how small) are identified they should be documented here ``|ss|strike through|se|`` once complete with a date.
 
 Coding issues
 ~~~~~~~~~~~~~
@@ -142,7 +176,22 @@ Common trates of traits of successful PRs
 By reviewing new_contributor PRs that have been merged we can identify what is working well
 
 
+* The majority of PRs merged quickly appear to be
 
+  * docs
+  * Small fixes
+  * Docker - Thanks to Felix & co.
+
+
+
+
+Misc items
+~~~~~~~~~~
+
+* Confusion if backports will be done `#46521 <https://github.com/ansible/ansible/pull/46521#issuecomment-428950955>`_
+* After merge direct people to related PRs
+* Should I be a maintainer
+* `label:shipit <https://github.com/ansible/ansible/label/shipit>`_ PRs don't appear to always being getting quick sanity revie and merged
 
 
 
@@ -236,7 +285,7 @@ Ensure each group has some way of showing what it's achieved
 * Such as AWS's boto3 porting and testing monthly stats 
 
 Ensure each group has a task list
---------------------------------
+---------------------------------
 
 **Goal:** Ensure that new people that want to get involved have something to help with
 
@@ -408,3 +457,4 @@ Timeline
 * ``label:docs`` Review group - acozine is keeping stats
 * 2018-07-23 Theme 2: `Ansibullbot to promote IRC Working groups #820 <https://github.com/ansible/ansibullbot/issues/820>`_
 * 2018-08-22 Theme 4: `Simplify issue templates <https://github.com/ansible/ansible/pull/44455>`_
+
