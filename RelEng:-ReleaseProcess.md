@@ -99,6 +99,8 @@
 
 * Fix changelog path in porting guide like [this 2.7 example](https://github.com/ansible/ansible/commit/70f3f084ac69c2946aa76ab37177df2f8ee91be0)
 
+* Update the [Jenkins Nightly RPM](https://url.corp.redhat.com/5187b6e) job to include the new stable branch: 
+
 ### Reporting Deprecated Features
 
 Once the stable branch has been created, we can locate any deprecated features scheduled for removal in the next release and create issues for their removal.
@@ -223,6 +225,8 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
   set __version__ to 'X.Y.Z.post0' (stable release)
   set __version__ to 'X.Y.Z[a/b/rc]N.post0' (a/b/rc release)
   ```
+
+* If this is a new major release (X.Y.0) remove the now unsupported stable branch from the [Jenkins Nightly RPM](https://url.corp.redhat.com/5187b6e) job.
 
 ***
 
