@@ -1,10 +1,12 @@
 *This document lists various items discussed for future development*
 
 ## Ideas for new modules/plugins
-- win_wait_for_event
-- win_eventlog_query
-- win_keyboard
-- win_net_profile
+- win_wait_for_event  --  *Pause the playbook execution until a specific event has happened*
+- win_eventlog_query  --  *Query the event log for specific events*
+- win_keyboard  --  *Configure the keyboard settings for existing users, new users and login page*
+- win_net_profile  --  *Set a network profile as public or private*
+- win_capability  --  *Installing capabilities like language packs or OpenSSH.Server*
+- win_backup  --  *Configure and perform backups*
 
 ## Module development
 - Good sources of info for picking up PowerShell
