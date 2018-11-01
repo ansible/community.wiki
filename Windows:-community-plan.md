@@ -7,6 +7,8 @@
 - win_net_profile  --  *Set a network profile as public or private*
 - win_capability  --  *Installing capabilities like language packs or OpenSSH.Server*
 - win_backup  --  *Configure and perform backups*
+- win_printer  --  *Manager printer ports, printer drivers and printers*
+- win_driver  --  *Installing drivers using pnputil.exe*
 
 ## Module development
 - Good sources of info for picking up PowerShell
