@@ -5,7 +5,7 @@
 Pick apart the thoughts laid out in [this issue](https://github.com/ansible/ansible/issues/36348)
 by a previous maintainer about improving the Linode modules overall.
 
-## Implement new modules based on linode-api4 functionality.
+## Implement new modules based on linode-api4 functionality
 
 See feature set provided by http://linode-api4.readthedocs.io/.
 
