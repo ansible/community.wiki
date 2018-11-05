@@ -26,6 +26,8 @@
   - aci_domain_to_encap_pool -- @dagwieers
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
+  - aci_firmware_policy -- @sgerhart
+  - aci_firmware_group -- @sgerhart
 - Add ACI MultiSite modules
   [#46116](https://github.com/ansible/ansible/pull/46116)
   - **msc_label** -- @dagwieers
