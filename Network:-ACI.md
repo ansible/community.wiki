@@ -29,7 +29,6 @@
   - aci_firmware_policy -- @sgerhart
   - aci_firmware_group -- @sgerhart
 - Add ACI MultiSite modules
-  [#46116](https://github.com/ansible/ansible/pull/46116)
   - **msc_label** -- @dagwieers
     ~[47753](https://github.com/ansible/ansible/pull/47753)~
   - **msc_role** -- @dagwieers
