@@ -31,17 +31,22 @@
 - Add ACI MultiSite modules
   [#46116](https://github.com/ansible/ansible/pull/46116)
   - **msc_label** -- @dagwieers
+    ~[47753](https://github.com/ansible/ansible/pull/47753)~
   - **msc_role** -- @dagwieers
+    ~[47757](https://github.com/ansible/ansible/pull/47757)~
   - msc_schema -- @dagwieers
   - **msc_site** -- @dagwieers
+    ~[47756](https://github.com/ansible/ansible/pull/47756)~
   - msc_site_domain_facts -- @dagwieers
   - msc_site_fabric_facts -- @dagwieers
   - **msc_tenant** -- @dagwieers
+    ~[47755](https://github.com/ansible/ansible/pull/47755)~
   - msc_tenant_l3out_facts -- @dagwieers
   - msc_tenant_schema -- @dagwieers
   - msc_tenant_site -- @dagwieers
   - msc_tenant_user -- @dagwieers
   - **msc_user** -- @dagwieers
+    ~[47754](https://github.com/ansible/ansible/pull/47754)~
   - msc_user_role -- @dagwieers
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
