@@ -34,6 +34,7 @@
   - **msc_role** -- @dagwieers
     ~[47757](https://github.com/ansible/ansible/pull/47757)~
   - msc_schema -- @dagwieers
+    [47758](https://github.com/ansible/ansible/pull/47758)
   - **msc_site** -- @dagwieers
     ~[47756](https://github.com/ansible/ansible/pull/47756)~
   - msc_site_domain_facts -- @dagwieers
