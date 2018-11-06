@@ -12,9 +12,14 @@
    * [Protecting the stable branches](#protecting-the-stable-branches)
 * [Ongoing lead up to release](#ongoing-lead-up-to-release)
 * [Release procedure](#release-procedure)
-   * [Changelogs for 2.5](#changelogs-for-25)
-   * [Changelogs for 2.6](#changelogs-for-26)
+   * [Release pre-check](#release-pre-check)
+   * [Make release (2.5)](#make-release-25)
+     * [Changelogs for 2.5](#changelogs-for-25)
+   * [Make release (2.6+)](#make-release-26)
    * [Builds](#builds)
+   * [Publish release (2.5)](#publish-release-25)
+   * [Publish release (2.6+)](#publish-release-26)
+   * [Job cleanup](#job-cleanup)
    * [Notifications](#notifications)
       * [Google Groups (mailing lists)](#google-groups-mailing-lists)
       * [Freenode](#freenode)
@@ -133,11 +138,16 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 
 ## Release procedure
 
+### Release pre-check
+
 * Check status of [Jenkins Tower Compatibility Test (VPN)](https://url.corp.redhat.com/9401f8d) for target branch for "green" (talk w/ tower QE point person if not)
   * This doesn't block the alpha and beta releases because we're working off devel which is a moving target but will block rcs.  Check it at alpha and beta and let the Tower QE team know that something is failing so that it can be fixed before rc.
   * If the Test hasn't run since the last commit, you will need to run the [Jenkins Stable Ansible Test (VPN)](https://url.corp.redhat.com/db70692) with GIT_TESTED_BRANCHES set to origin/stable-X.Y (and GIT_REFSPEC just left to its default value). This will kick off Ansible builds, Tower Installs, and the Tower compatibility tests. The test pipeline takes about 1.5 hours to complete. The final results will be available at [Jenkins Tower Compatibility Test (VPN)](https://url.corp.redhat.com/9401f8d).
 * Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success" (devel for the alpha release)
 * Ensure no open issues/PRs tagged `tower_blocker`, https://github.com/ansible/ansible/labels/tower_blocker , or coordinate with tower QE point person and others on Tower
+
+### Make release (2.5)
+
 * from stable-X.Y (devel for alpha release) checkout root: 
   ```checkout stable-X.Y from ansible/ansible remote```
 * edit lib/ansible/release.py to current version
@@ -169,28 +179,34 @@ git add changelogs/CHANGELOG-vX.Y.rst
 git commit --amend -m "New release vX.Y.Z"
 push release to stable-X.Y
 ```
-#### Changelogs for 2.6+
-```
-# make sure you’re using the checked out version of ansible
-source hacking/env-setup
 
-# capture the release changes and generate the changelog
-make changelog
+### Make release (2.6+)
 
-# sanity test the changelog changes
-ansible-test sanity changelogs/
-
-# validate changelogs/CHANGELOG-vX.Y.rst in Github
-# create new file", call it "bla.rst", paste in rst, sanity-check in preview
-# this step can probably be skipped in the future once we trust the linting a bit more
-
-# changes expected in changelogs directory: .changes.yaml, CHANGELOG-vX.Y.rst, summary
-git add changelogs/ lib/ansible/release.py
-
-# commit and push release 
-git commit -m "New release vX.Y.Z"
-git push
-```
+* From stable-X.Y (devel for alpha release) checkout root: 
+  ```
+  checkout stable-X.Y from ansible/ansible remote
+  ```
+* Make sure you’re using the checked out version of ansible:
+  ```
+  source hacking/env-setup
+  ```
+* Change to the release directory
+  ```
+  cd packaging/release
+  ```
+* Make the release:
+  ```
+  make release version={version}
+  ```
+  Where the version is:
+  * Alpha releases: X.Y.0a1
+  * Beta releases: X.Y.0b1
+  * Release candidates: X.Y.0rc1
+  * Final: X.Y.0
+* Push the release if you are satisfied with the changes from the previous step:
+  ```
+  git push
+  ```
 
 ### Builds
 * Wait for the Shippable build of the stable branch to pass before continuing: https://app.shippable.com/github/ansible/ansible/dashboard
@@ -214,6 +230,9 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
   * https://releases.ansible.com/ansible/
   * https://releases.ansible.com/ansible/rpm/
   * https://launchpad.net/~ansible/+archive/ubuntu/ansible-X.Y
+
+### Publish release (2.5)
+
 * Once packaged releases are verified working
   ``` 
   git tag -a vX.Y.Z -m "New release vX.Y.Z"
@@ -225,6 +244,19 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
   set __version__ to 'X.Y.Z.post0' (stable release)
   set __version__ to 'X.Y.Z[a/b/rc]N.post0' (a/b/rc release)
   ```
+
+### Publish release (2.6+)
+
+* Once packaged releases are verified working, publish (tag) the release:
+  ```
+  make publish
+  ```
+* Push the release if you are satisfied with the changes from the previous step:
+  ```
+  git push --follow-tags
+  ```
+
+### Job cleanup
 
 * If this is a new major release (X.Y.0) remove the now unsupported stable branch from the [Jenkins Nightly RPM](https://url.corp.redhat.com/5187b6e) job.
 
