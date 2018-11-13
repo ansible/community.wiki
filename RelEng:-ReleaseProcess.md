@@ -114,12 +114,14 @@ Once the stable branch has been created, we can locate any deprecated features s
 Steps:
 
 * Remove `ansible-deprecated-version` from `test/sanity/pylint/config/default`
+* Remove `deprecated-config.py` from `test/sanity/code-smell/skip.txt`
 * Submit a pull request with this change
 * Once CI has completed, if there are any scheduled deprecations, CI should fail and give a list of those failures. You can wait for the bot to comment providing this list.
-* Create issues for all scheduled deprecations. This can be done using the `hacking/create_deprecated_issues.py` script.
+* Create issues for all scheduled deprecations. This can be done using the `hacking/create_deprecated_issues.py` script (This script does not work for deprecated-config currently).
   * Create a file with the `ansible-deprecated-version` issues discovered by pylint in the pylint standard output.
   * Execute `python hacking/create_deprecated_issues.py deprecated.txt`
     * If you want to automatically add these issues to a project for the next release, you will need to edit `hacking/create_deprecated_issues.py` to indicate the IDs of the project and column.
+  * Create issues for `deprecated-config`
 
 ### Protecting the stable branches
 
