@@ -9,6 +9,7 @@
 - win_backup  --  *Configure and perform backups*
 - win_printer  --  *Manager printer ports, printer drivers and printers*
 - win_driver  --  *Installing INF drivers using pnputil.exe*
+- win_restore_point  --  *Create a new restore point*
 
 ## Module development
 - Good sources of info for picking up PowerShell
