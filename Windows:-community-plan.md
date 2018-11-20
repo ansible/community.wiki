@@ -39,27 +39,24 @@
 
 ## Documentation
 - Ansible Windows Powershell 'cookbook' / 1 liners
-  - Would be great to capture some community experience as there are some things that are neatly achieved using a little powershell that don't necessarily have exact equivalents.
+  - Would be great to capture some community experience as there are some things that are neatly achieved using a little powershell that don't necessarily have exact equivalents
 (https://github.com/ansible/ansible/pull/25837) *(dagwieers)*
-  - I guess making into a galaxy role is always an option but might be overkill for simple 1-liners like the above.
+  - I guess making into a galaxy role is always an option but might be overkill for simple oneliners like the above
   - Add the following advice on *Ansible service accounts*
     [#25298 (comment)](https://github.com/ansible/ansible/issues/25298#issuecomment-319690993)
 
 ## Clean up actions
 For progress on module cleanup projects, look at [[our progress tracker|Windows: progress tracker]]
 
-- Ensure all modules have integration tests, are idempotent and are full-featured.
+- Ensure all modules have integration tests, are idempotent and are full-featured
   - We track legacy module issues in [[our progress tracker|Windows: progress tracker]]
 - Bug/PR triage (lots of bugs are waiting for feedback or PRs for review)
-  - We are now having meetings and doing sprints to tackle this problem. *(dagwieers)*
+  - We are now having meetings and doing sprints to tackle this problem *(dagwieers)*
 - Improve module_utils/powershell.ps1 *(dagwieers)*
   - ~Implement -type "dict" and -type "omap" (deferred)~
   - Implement -type "psobject" (and use it for win_nssm) *(trondhindenes)*
-  - Bring it more in line with the Python library [#44705](https://github.com/ansible/ansible/pull/44705)
-    - failifempty -> required
-    - validateset -> choices
-    - add no_log option
-- Clean up Windows roles:
+  - ~Bring it more in line with the Python library~ [#44705](https://github.com/ansible/ansible/pull/44705)
+- Clean up Windows roles
   - [Roles by popularity](https://galaxy.ansible.com/search?tags=windows&order_by=-repository__download_count&page_size=100)
 
 ## Known issues
