@@ -22,7 +22,7 @@ I am *very* much looking for feedback on how you use, or would use, these module
 - API idempotency issues
   - Requires POST for creating and PUT (id) for updating
   - DELETE is not idempotent, only works when exists
-- VLANs are not enabled by default on a network and there is no way to enable them via the API. A network must have VLANs enabled via the Dashboard web interface.
+- VLANs are not enabled by default on a network. Ansible 2.8 or 2.9 will have support for enabling and disabling VLANs via the API. In the meantime, a network must have VLANs enabled via the Dashboard web interface.
 
 ## Public Modules
 - [meraki_organization](https://docs.ansible.com/ansible/latest/modules/meraki_organization_module.html#meraki-organization-module)
@@ -31,66 +31,20 @@ I am *very* much looking for feedback on how you use, or would use, these module
 - [meraki_snmp](https://docs.ansible.com/ansible/latest/modules/meraki_snmp_module.html#meraki-snmp-module)
 
 ## Action Plan
-### 2.7
-  * Configuration templates
-     * Query configuration templates - In development
-     * Remove configuration template - In development
-
-  * Networks
-      * Bind a network to a template - In development
-      * Unbind a network from a template - In development
-
-  * REST interface [#36701](https://github.com/ansible/ansible/pull/36701)
-
-  * Group policies
-      * Query group policies for a network - In development
-
-  * Devices
-      * List devices in a network - In development
-      * Return a single device - In development
-      * Return an array containing the uplink information for a device - In development
-      * Update the attributes of a device - In development
-      * Claim a device into a network - In development
-      * Remove a single device - In development
-      * List LLDP and CDP information for a device - In development
-
-  * VLAN
-     * List VLANs in network - In development
-     * Return a single VLAN - In development
-     * Create a new VLAN - In development
-     * Update a VLAN - In development
-     * Delete a VLAN - In development
-
-  * Switchport
-     * List all switchports on a switch - In development
-     * List one switchport on a switch - In development
-     * Update a switchport configuration - In development
-
-  * SSID
-     * List all SSIDs - In development
-     * List single SSID - In development
-     * Update SSID - In development
-
-  * Static Route
-     * List all static routes - In development
-     * List one static route - In development
-     * Create static route - In development
-     * Update static route - In development
-     * Delete static route - In development
-
-  * MR L3 Firewall
-     * List all firewall rules - In development
-     * Set firewall rules - In development
-
-  * MX L3 Firewall
-     * List all firewall rules - In development
-     * Set firewall rules - In development
 ### Future
 * Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
   * Clients
   * MX VPN firewall
   * Network VPN settings
+  * Wireless health facts
+  * Syslog server configuration
+  * BLE
+  * Webhook HTTP configuration
+  * Service access controls
+* Add support for new features
+  * Network alert configuration
+  * Enable/disable VLANs on network
 
 ## Integration Tests
 Each Meraki module includes a suite of integration tests which help validate module functionality. Running the test is easy once you do a couple of setup steps.
