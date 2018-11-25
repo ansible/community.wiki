@@ -36,6 +36,7 @@ I am *very* much looking for feedback on how you use, or would use, these module
 * Create modules for the following categories:
   * Clients
   * MX VPN firewall
+  * MX cellular firewall
   * Network VPN settings
   * Wireless health facts
   * Syslog server configuration
