@@ -35,6 +35,7 @@ I am *very* much looking for feedback on how you use, or would use, these module
 * Develop Meraki connection plugin (uncertain)
 * Create modules for the following categories:
   * Clients
+  * Static route
   * MX VPN firewall
   * MX cellular firewall
   * Network VPN settings
