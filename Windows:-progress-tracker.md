@@ -27,7 +27,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 
 - [ ] win_diskimage
 - [ ] win_dns_client
-- [x] win_domain (@dagwieers)
+- [ ] win_domain
 - [ ] win_domain_controller
 - [ ] win_file_version
 - [ ] win_iis_virtualdirectory
