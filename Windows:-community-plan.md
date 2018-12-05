@@ -10,6 +10,7 @@
 - win_printer  --  *Manager printer ports, printer drivers and printers*
 - win_driver  --  *Installing INF drivers using pnputil.exe*
 - win_restore_point  --  *Create a new restore point*
+- win_bitlocker  --  *Manage BitLocker*
 
 ## Module development
 - Good sources of info for picking up PowerShell
