@@ -54,12 +54,6 @@ For progress on module cleanup projects, look at [[our progress tracker|Windows:
   - We track legacy module issues in [[our progress tracker|Windows: progress tracker]]
 - Bug/PR triage (lots of bugs are waiting for feedback or PRs for review)
   - We are now having meetings and doing sprints to tackle this problem *(dagwieers)*
-- Improve module_utils/powershell.ps1 *(dagwieers)*
-  - ~Implement -type "dict" and -type "omap" (deferred)~
-  - Implement -type "psobject" (and use it for win_nssm) *(trondhindenes)*
-  - ~Bring it more in line with the Python library~ [#44705](https://github.com/ansible/ansible/pull/44705)
+- Implement `type=psobject` (and use it for win_nssm) *(trondhindenes)*
 - Clean up Windows roles
   - [Roles by popularity](https://galaxy.ansible.com/search?tags=windows&order_by=-repository__download_count&page_size=100)
-
-## Known issues
-- A better way to map drives (currently win_mapped_drive does not work beyond isolated WinRM session) or maybe to reuse WinRM session ?
