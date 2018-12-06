@@ -17,7 +17,7 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 ## Connection plugins: (placeholder)
 
 * httpapi
-* restconf [[REST_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BREST_CONF%5D)
+* * restconf [[REST_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BREST_CONF%5D)
 * grpc/gnmi  [[gRPC]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5gRPC%5D)
 * cliconf config caching [[CLI_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BCLI_CONF%5D)
 
