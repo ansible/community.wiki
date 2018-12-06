@@ -10,12 +10,14 @@ Feedback welcome in `#ansible-network` on Freenode
 
 [GitHub Project](https://github.com/ansible/ansible/projects/10)
 
+[Ansible Roles Project](https://github.com/orgs/ansible-network/projects/1)
+
 Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [NET_CONF].
 
 ## Connection plugins: (placeholder)
 
 * httpapi
-* restconf [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
+** restconf [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
 * grpc/gnmi restconf [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
 * cliconf config caching [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
 
