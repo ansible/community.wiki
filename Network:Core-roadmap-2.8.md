@@ -14,9 +14,21 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 ## Connection plugins: (placeholder)
 
+* httpapi
+restconf [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
+
+grpc/gnmi restconf [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
+
+cliconf config caching [[NET_MOD]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_MOD%5D)
+
+
 ## Plugins:
  
 ## Modules: 
+
+## network modules: net_facts [[NET_FACTS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_FACTS%5D)
+
+
 
 ## network modules: 
 
