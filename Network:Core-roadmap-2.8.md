@@ -4,7 +4,7 @@ Status: **PLANNED**
 
 Feedback welcome in `#ansible-network` on Freenode
 
-For work that is happening outside of the ansible/ansible repo please see [[Network:Core-roadmap-Future]]
+
 
 ## Follow our progress
 
