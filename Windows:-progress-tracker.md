@@ -1,9 +1,12 @@
 [![Github windows issues](https://img.shields.io/github/issues/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)
 [![Github windows PRs](https://img.shields.io/github/issues-pr/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:windows)
 
-*This document lists the progress of various ongoing cleanup actions*
+*This document lists a number of open items anyone could help contributing with*
 
-## Missing idempotency
+## Fixing existing PSLint issues
+Take a look at the [list of ignored PSLint issues](https://github.com/ansible/ansible/blob/devel/test/sanity/pslint/ignore.txt).
+
+## Fixing known idempotency issues
 Make all Windows modules idempotent and add check-mode !
 - [ ] win_acl - jborean93 will work on this in 2.7/2.8
 - [ ] win_dotnet_ngen
@@ -17,12 +20,12 @@ Make all Windows modules idempotent and add check-mode !
 - [ ] win_user
 - [ ] win_webipcmd
 
-## Missing diff support
+## Adding diff support to selected modules
 Add diff support
 - [ ] win_file - jborean93 will work on this in 2.7/2.8
 - [ ] win_regmerge
 
-## Missing integration tests
+## Adding missing integration tests
 Review all integration tests for Windows modules, add missing tests, also see the meeting agenda at [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-306452743)
 
 - [ ] win_diskimage
@@ -37,7 +40,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] win_robocopy
 - [ ] win_webipcmd
 
-## Feature parity with python modules
+## Ensuring feature parity with python modules
 - [ ] win_copy vs copy
 - [ ] win_file vs file
   - [#43060](https://github.com/ansible/ansible/issues/43060)
