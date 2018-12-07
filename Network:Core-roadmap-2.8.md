@@ -25,11 +25,8 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 * NAPALM: (https://github.com/ansible/ansible/pull/45224)
 
 
-## Plugins:
- 
-## Modules: 
 
-## network modules: 
+## Network modules: 
 * net_facts [[NET_FACTS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_FACTS%5D)
   * Proposal: (https://github.com/ansible-network/network-engine/issues/155)
 * restconf_config [[RESTCONF_CONFIG]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5RESTCONF_CONFIG%5D)
@@ -38,6 +35,5 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 
 
-## network modules: 
 
 ## Pre-commit Network Testing:
