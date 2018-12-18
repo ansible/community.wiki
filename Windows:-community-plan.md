@@ -1,6 +1,8 @@
 *This document lists various items discussed for future development*
 
 ## Ideas for new modules/plugins
+- win_font  --  *Install fonts*
+  [#50094](https://github.com/ansible/ansible/issues/50094)
 - win_wait_for_event  --  *Pause the playbook execution until a specific event has happened*
 - win_eventlog_query  --  *Query the event log for specific events*
 - win_keyboard  --  *Configure the keyboard settings for existing users, new users and login page*
