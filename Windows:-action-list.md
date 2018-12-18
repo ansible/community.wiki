@@ -32,8 +32,8 @@
 - Add ~Windows 2016,~ Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs (for testing win_get_url and win_uri) -- *mattclay*
   [#25420](https://github.com/ansible/ansible/issues/25420)
-- Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *richardcs*
-  [#26404 (comment)](https://github.com/ansible/ansible/pull/26404#issuecomment-312963901)
+- Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *dagwieers*
+  [#50033](https://github.com/ansible/ansible/pull/50033)
 
 
 ## TODO
