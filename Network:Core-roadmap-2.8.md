@@ -29,9 +29,9 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 ## Network modules: 
 * net_facts [[NET_FACTS]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNET_FACTS%5D)
   * Proposal: (https://github.com/ansible-network/network-engine/issues/155)
-* restconf_config [[REST_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5RESTCONF_CONFIG%5D)
+* restconf_config [[REST_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5REST_CONF%5D)
   * Proposal: (https://github.com/ansible/ansible/issues/50089)
-* restconf_get [[REST_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5RESTCONF_GET%5D)
+* restconf_get [[REST_CONF]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5REST_CONF%5D)
   * Proposal: (https://github.com/ansible/ansible/issues/50088)
 * frr_bgp [[FRR_BGP]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5FRR_BGP%5D)
 
