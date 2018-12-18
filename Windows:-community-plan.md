@@ -37,7 +37,8 @@
   - i.e. some have been proposed as modules 
     [#20992 (comment)](https://github.com/ansible/ansible/pull/20992#issuecomment-277385149)
   - One or more roles with registry keys and vars to influence them
-- Using Powershell on Unix/Linux (for DSC resources) - The post [DSC Future Direction Update](https://blogs.msdn.microsoft.com/powershell/2017/09/12/dsc-future-direction-update/) at PowerShell Team Blog
+- Using Powershell on Unix/Linux (for DSC resources)
+  - The post [DSC Future Direction Update](https://blogs.msdn.microsoft.com/powershell/2017/09/12/dsc-future-direction-update/) at PowerShell Team Blog
 - Ansible threaded implementation *(jhawkesworth)*
   - Makes it possible to run Ansible on Windows natively, and helps conserve memory
 
