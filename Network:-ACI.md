@@ -64,7 +64,7 @@
     [proposals#97](https://github.com/ansible/proposals/issues/97)
   - Centralize connection information (credentials, proxy, settings) ?
   - Handle HTTP errors more gracefully -- @dagwieers
-- Write platform_aci documentation -- @dagwieers
+  - Write platform_aci documentation -- @dagwieers
 - An aci_rest action plugin for templating ACI payload -- @rost-d
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Update aci-model role using ACI modules -- @dagwieers
