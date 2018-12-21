@@ -23,6 +23,8 @@
 - New ACI modules:
   - **aci_access_port_block_to_access_port** -- @smnmtzgr
     ~[#46182](https://github.com/ansible/ansible/pull/46182)~
+  - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
+    [#32571](https://github.com/ansible/ansible/pull/32571)
   - aci_domain_to_encap_pool -- @dagwieers
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
