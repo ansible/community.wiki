@@ -41,6 +41,9 @@ Feel free to add ideas or help out where you can.*
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:xml]]
 - Make adding attribute values work with just xpath (no attribute parameter)
+- Add more examples or a dedicated xml-module section in official documentation
+  [integration tests](https://github.com/ansible/ansible/tree/devel/test/integration/targets/xml/tasks) /
+  [original project](https://github.com/cmprescott/ansible-xml)
 
 ## Notes/Caveats
 - lxml >= 2.3.0 is required but CentOS 6.x has 2.2.3. Workaround: install pip, libxml2-devel and libxslt-devel (using yum) and then `sudo pip install lxml` (gets you v3.8.0 at the moment - August 2017.) References: [cmprescott/ansible-xml#114](https://github.com/cmprescott/ansible-xml/issues/114), [cmprescott/ansible-xml#115](https://github.com/cmprescott/ansible-xml/issues/115)
