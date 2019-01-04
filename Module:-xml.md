@@ -50,7 +50,7 @@ Feel free to add ideas or help out where you can.*
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:xml]]
 - Make adding attribute values work with just xpath (no attribute parameter)
-- Add more examples or a dedicated xml-module section in official documentation
+- Add more examples or a dedicated xml-module section in official documentation -- 
   [integration tests](https://github.com/ansible/ansible/tree/devel/test/integration/targets/xml/tasks) /
   [original project](https://github.com/cmprescott/ansible-xml)
 
