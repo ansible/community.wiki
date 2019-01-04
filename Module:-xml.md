@@ -6,8 +6,17 @@
 Feel free to add ideas or help out where you can.*
 
 ## News
-- **This module ships with Ansible v2.4 !**
-- **We are looking for more active maintainers. If you want to help, let us know !**
+- This module ships with Ansible v2.4 !
+- We are looking for more active maintainers. If you want to help, let us know !
+- More examples are available from the original project documentation and integration tests
+  - [Integration tests](https://github.com/ansible/ansible/tree/devel/test/integration/targets/xml/tasks)
+  - [Original project README](https://github.com/cmprescott/ansible-xml)
+  - Support examples:
+    [#15](https://github.com/cmprescott/ansible-xml/issues/15),
+    [#27](https://github.com/cmprescott/ansible-xml/issues/27),
+    [#48](https://github.com/cmprescott/ansible-xml/issues/48),
+    [#95](https://github.com/cmprescott/ansible-xml/issues/95),
+    [#117](https://github.com/cmprescott/ansible-xml/issues/117)
 
 ## Contact
 - Dag Wieers (@dagwieers)
