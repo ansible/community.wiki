@@ -10,7 +10,6 @@ Feel free to add ideas or help out where you can.*
 - We are looking for more active maintainers. If you want to help, let us know !
 - More examples are available from the original project documentation and integration tests
   - [Integration tests](https://github.com/ansible/ansible/tree/devel/test/integration/targets/xml/tasks)
-  - [Original project README](https://github.com/cmprescott/ansible-xml)
   - Support examples:
     [#15](https://github.com/cmprescott/ansible-xml/issues/15),
     [#27](https://github.com/cmprescott/ansible-xml/issues/27),
@@ -37,7 +36,6 @@ Feel free to add ideas or help out where you can.*
 - Make adding attribute values work with just xpath (no attribute parameter)
 - Add more examples or a dedicated xml-module section in official documentation -- 
   [integration tests](https://github.com/ansible/ansible/tree/devel/test/integration/targets/xml/tasks) /
-  [original project](https://github.com/cmprescott/ansible-xml)
 
 ## Ideas / Questions
 - Currently `pretty_print` forces `remove_blank_text` and maybe that's not always needed/wanted ?
