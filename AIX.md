@@ -16,10 +16,32 @@
 
 ### v2.8 release
 - New AIX modules:
+  - aix_chsec -- @flynn1973
+    [#49057](https://github.com/ansible/ansible/pull/49057)
+  - aix_devices -- @kairoaraujo
+    [#32290](https://github.com/ansible/ansible/pull/32290)
+  - aix_efix -- @flynn1973
+    [#49058](https://github.com/ansible/ansible/pull/49058)
+  - aix_facts -- @flynn1973
+    [#49062](https://github.com/ansible/ansible/pull/49062)
   - **aix_filesystem** -- @kairoaraujo
     ~[#30810](https://github.com/ansible/ansible/pull/30810)~
-- Fix open AIX issues
-- Merge open AIX pull-requests
+  - aix_ipsec -- @flynn1973
+    [#49065](https://github.com/ansible/ansible/pull/49065)
+  - aix_lvg -- @kairoaraujo
+    [#30381](https://github.com/ansible/ansible/pull/30381)
+  - aix_mount -- @flynn1973
+    [#49066](https://github.com/ansible/ansible/pull/49066)
+  - aix_nimclient -- @flynn1973
+    [#49067](https://github.com/ansible/ansible/pull/49067)
+  - aix_update_all -- @flynn1973
+    [#49068](https://github.com/ansible/ansible/pull/49068)
+  - installp -- @kairoaraujo
+    [#30238](https://github.com/ansible/ansible/pull/30238)
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:aix]]
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:aix]]
 
 ### v2.9 release ?
 - **TBD**
