@@ -24,11 +24,7 @@
   Core:
     [[Ideas|Network:Core community plan]],
     [[Plan|Network:Core action list]],
-    [[2.5|Network:Core roadmap 2.5]],
-    [[2.6|Network:Core roadmap 2.6]],
-    [[2.7|Network:Core roadmap 2.7]],
-    [[2.8|Network:Core roadmap 2.8]],
-    [[Future|Network:Core roadmap future]]
+    [[Roadmap|Network:Core roadmap]]
   <br>
   ACI:
     [[Ideas|Network: ACI Community plan]],
