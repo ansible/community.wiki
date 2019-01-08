@@ -44,6 +44,9 @@
   ~[#50353](https://github.com/ansible/ansible/pull/50353)~
 - Add support for vstatfs to facts -- @inxonic
   ~[#46759](https://github.com/ansible/ansible/pull/46759)~
+- Add missing integration tests for existing modules:
+  - aix_inittab
+  - aix_lvol
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:aix]]
 - Review open pull-requests --
