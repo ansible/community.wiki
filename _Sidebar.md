@@ -1,24 +1,25 @@
 ## **Working groups**
 
+- **[[AIX]]**
 - **[[AWS]]**
 - **[[Azure]]:**
   [[Plan|Azure: Action-plan]],
   [[Module Guidelines|Azure-Module-Guidelines]]
-- **[[CloudStack|]]**
-- **[[Community|]]:**
+- **[[CloudStack]]**
+- **[[Community]]:**
   [[Metrics|Community: Metrics]]
 - **[[Contributor Experience]]:**
   [[Plan|Contributor Experience: Plan]]
-- **[[Container|]]**
-- **[[Docs|]]**
-- **[[Linode|]]**
+- **[[Container]]**
+- **[[Docs]]**
+- **[[Linode]]**
   [[Ideas|Linode: community plan]],
   [[Plan|Linode: action list]],
   [[Progress|Linode: progress tracker]]
-- **[[JBoss|]]:**
+- **[[JBoss]]:**
   [[Background|JBoss: Background]],
   [[Roadmap|JBoss: Roadmap]]
-- **[[Network|]]:**
+- **[[Network]]:**
   <br>
   Core:
     [[Ideas|Network:Core community plan]],
@@ -38,22 +39,22 @@
     [[F5|Network: F5]],
     [[Meraki|Network: Meraki]],
     [[NXOS|Network: NXOS]]
-- **[[News|]]**
+- **[[News]]**
 - **[[Outreach]]:**
   [[Meetups|Outreach: Meetups]],
   [[Speakers|Outreach: Speakers]],
   [[Materials|Outreach: Books and Materials]],
   [[Workshops|Outreach: Workshops]],
   [[Conferences|Community: Conferences]]
-- **[[Testing|]]:**
+- **[[Testing]]:**
   [[Plan|Testing: action list]],
   [[Progress|Testing: progress tracker]]
-- **[[VMware|]]:**
+- **[[VMware]]:**
   [[Docs|VMware: documentation]],
   [[Ideas|VMware: community plan]],
   [[Plan|VMware: action list]],
   [[Progress|VMware: progress tracker]]
-- **[[Windows|]]:**
+- **[[Windows]]:**
   [[Ideas|Windows: community plan]],
   [[Plan|Windows: action list]],
   [[Progress|Windows: progress tracker]],
