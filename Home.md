@@ -5,22 +5,23 @@ This is a collaborative space which serves as the *"community memory"*. It is ac
 Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute more effectively.
 
 ## Working groups
-- [[AWS|]]
-- [[Azure|]]
+- [[AIX]]
+- [[AWS]]
+- [[Azure]]
 - [[CloudStack]]
-- [[Community|]]
+- [[Community]]
 - [[Contributor Experience]]
-- [[Container|]]
+- [[Container]]
 - [[Docs]]
 - [[JBoss]]
 - [[Linode]]
-- [[Network|]]
-- [[News|]]
-- [[Outreach|]] (Including Meetups)
+- [[Network]]
+- [[News]]
+- [[Outreach]] (Including Meetups)
 - [[RelEng]] (Making Ansible Releases)
-- [[Testing|]]
-- [[VMware|]]
-- [[Windows|]]
+- [[Testing]]
+- [[VMware]]
+- [[Windows]]
 
 ## Module communities
 [[unarchive|Module: unarchive]] - [[xml|Module: xml]]
