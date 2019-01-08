@@ -18,6 +18,8 @@
 - New AIX modules:
   - **aix_filesystem** -- @kairoaraujo
     ~[#30810](https://github.com/ansible/ansible/pull/30810)~
+- Fix open AIX issues
+- Merge open AIX pull-requests
 
 ### v2.9 release ?
 - **TBD**
