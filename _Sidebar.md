@@ -23,8 +23,7 @@
   <br>
   Core:
     [[Ideas|Network:Core community plan]],
-    [[Plan|Network:Core action list]],
-    [[Roadmap|Network:Core roadmap]]
+    [[Plan|Network:Core action list]]
   <br>
   ACI:
     [[Ideas|Network: ACI Community plan]],
