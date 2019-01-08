@@ -38,6 +38,10 @@
     [#49068](https://github.com/ansible/ansible/pull/49068)
   - installp -- @kairoaraujo
     [#30238](https://github.com/ansible/ansible/pull/30238)
+- Add AIX group of subsystems support to service module -- @kairoaraujo
+  ~[#33043](https://github.com/ansible/ansible/pull/33043)~
+- Add AIX support to reboot module -- @gfoster
+  [#50353](https://github.com/ansible/ansible/pull/50353)
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:aix]]
 - Review open pull-requests --
