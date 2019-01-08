@@ -3,7 +3,7 @@
 # AIX Working Group
 
 ## News
-- **We formed a new Working Group to improve the AIX support in Ansible.
+- **We formed a new Working Group to improve the AIX support in Ansible.**
 - There is no automated testing infrastructure for AIX yet, individual testing by contributors/users is critical.
 
 ## Community
