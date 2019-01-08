@@ -42,7 +42,7 @@
   ~[#33043](https://github.com/ansible/ansible/pull/33043)~
 - Add AIX support to reboot module -- @gfoster
   ~[#50353](https://github.com/ansible/ansible/pull/50353)~
-- Add support for vstatfs to facts
+- Add support for vstatfs to facts -- @inxonic
   ~[#46759](https://github.com/ansible/ansible/pull/46759)~
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:aix]]
