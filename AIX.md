@@ -16,7 +16,8 @@
 
 ### v2.8 release
 - New AIX modules:
-  - **TBD**
+  - **aix_filesystem** -- @kairoaraujo
+    ~[#30810](https://github.com/ansible/ansible/pull/30810)~
 
 ### v2.9 release ?
 - **TBD**
