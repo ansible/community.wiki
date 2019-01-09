@@ -41,6 +41,7 @@
   [[Materials|Outreach: Books and Materials]],
   [[Workshops|Outreach: Workshops]],
   [[Conferences|Community: Conferences]]
+- **[[Solaris]]**
 - **[[Testing]]:**
   [[Plan|Testing: action list]],
   [[Progress|Testing: progress tracker]]
