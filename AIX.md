@@ -20,25 +20,25 @@
 
 ### v2.8 release
 - New AIX modules:
-  - aix_chsec -- @flynn1973
+  - aix_chsec -- @molekuul
     [#49057](https://github.com/ansible/ansible/pull/49057)
   - aix_devices -- @kairoaraujo
     [#32290](https://github.com/ansible/ansible/pull/32290)
-  - aix_efix -- @flynn1973
+  - aix_efix -- @molekuul
     [#49058](https://github.com/ansible/ansible/pull/49058)
-  - aix_facts -- @flynn1973
+  - aix_facts -- @molekuul
     [#49062](https://github.com/ansible/ansible/pull/49062) &rarr; *Should go into default setup*
   - **aix_filesystem** -- @kairoaraujo
     ~[#30810](https://github.com/ansible/ansible/pull/30810)~
-  - aix_ipsec -- @flynn1973
+  - aix_ipsec -- @molekuul
     [#49065](https://github.com/ansible/ansible/pull/49065)
   - aix_lvg -- @kairoaraujo
     [#30381](https://github.com/ansible/ansible/pull/30381)
-  - aix_mount -- @flynn1973
+  - aix_mount -- @molekuul
     [#49066](https://github.com/ansible/ansible/pull/49066)
-  - aix_nimclient -- @flynn1973
+  - aix_nimclient -- @molekuul
     [#49067](https://github.com/ansible/ansible/pull/49067)
-  - aix_update_all -- @flynn1973
+  - aix_update_all -- @molekuul
     [#49068](https://github.com/ansible/ansible/pull/49068)
   - installp -- @kairoaraujo
     [#30238](https://github.com/ansible/ansible/pull/30238)
