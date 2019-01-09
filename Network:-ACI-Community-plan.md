@@ -10,7 +10,7 @@
 ## ACI MultiSite TODO list
 - ~Integrated label handling (auto-add labels if they do not exist)~
 - Persistent connection plugin for ACI MultiSite
--~ Should we use "msc_" as the prefix ?~
+- ~Should we use "msc_" as the prefix ?~
 - ~Review the current user interface~
 - How will we manage schemas ?
 - Test the minimum requirement with the version
