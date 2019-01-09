@@ -8,15 +8,15 @@
 - Facts that don't change too often unexpectedly
 
 ## ACI MultiSite TODO list
-- Integrated label handling (auto-add labels if they do not exist)
+- ~Integrated label handling (auto-add labels if they do not exist)~
 - Persistent connection plugin for ACI MultiSite
-- Should we use "msc_" as the prefix ?
-- Review the current user interface
+-~ Should we use "msc_" as the prefix ?~
+- ~Review the current user interface~
 - How will we manage schemas ?
 - Test the minimum requirement with the version
 - Known issues
-  - MSC Error 400: Bad Request: Cannot Update - APIC Site ID for the new url entered does not match
-  - Initial password reset
+  - ~MSC Error 400: Bad Request: Cannot Update - APIC Site ID for the new url entered does not match~
+  - ~Initial password reset~
 
 ## Needed modules
 *What ACI functionality would you prefer to see added as modules ?*
