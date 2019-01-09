@@ -60,3 +60,6 @@
 
 ### future
 - **TBD**
+
+## half-baked/ideas
+   (https://github.com/flynn1973/ansible_aix_stanza)
