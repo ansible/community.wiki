@@ -10,10 +10,11 @@
 
 ## Community
 - [Adam Morris](https://github.com/MorrisA) (@MorrisA)
+- [Christian Tremel](https://github.com/flynn1973) (@flynn1973)
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
 - [Gabriel Forster](https://github.com/gforster) (@gforster)
+- [Joris Weijters](https://github.com/molekuul) (@molekuul)
 - [Kairo Araujo](https://github.com/kairoaraujo) (@kairoaraujo)
-- [Christian Tremel](https://github.com/flynn1973) (@flynn1973)
 
 ## Action plan
 
