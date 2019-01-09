@@ -56,8 +56,5 @@
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:aix]]
 
-### v2.9 release ?
-- **TBD**
-
 ### future
 - **TBD**
