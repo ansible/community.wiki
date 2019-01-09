@@ -11,8 +11,8 @@
 ## Community
 - [Adam Morris](https://github.com/MorrisA) (@MorrisA)
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
+- [Gabriel Forster](https://github.com/gforster) (@gforster)
 - [Kairo Araujo](https://github.com/kairoaraujo) (@kairoaraujo)
-- [gforster](https://github.com/gforster) (@gforster)
 
 ## Action plan
 
