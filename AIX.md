@@ -62,4 +62,5 @@
 - **TBD**
 
 ## half-baked/ideas
-   (https://github.com/flynn1973/ansible_aix_stanza)
+- (https://github.com/flynn1973/ansible_aix_stanza)
+- IBM has a few AIX modules that would be nice to incorporate [AIXOSS modules](https://github.com/aixoss/ansible-playbooks/tree/master/library)
