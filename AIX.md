@@ -13,6 +13,7 @@
 - [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
 - [Gabriel Forster](https://github.com/gforster) (@gforster)
 - [Kairo Araujo](https://github.com/kairoaraujo) (@kairoaraujo)
+- [Christian Tremel](https://github.com/flynn1973) (@flynn1973)
 
 ## Action plan
 
