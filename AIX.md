@@ -20,7 +20,7 @@
 
 ### v2.8 release
 - New AIX modules:
-  - aix_chsec -- @molekuul
+  - aix_chsec -- @flynn1973
     [#49057](https://github.com/ansible/ansible/pull/49057)
   - aix_devices -- @kairoaraujo
     [#32290](https://github.com/ansible/ansible/pull/32290)
