@@ -14,7 +14,7 @@
 ## Action plan
 
 ### v2.8 release
-- New AIX modules:
+- New Solaris modules:
   - nictagadm -- @Smithx10
     [#35919](https://github.com/ansible/ansible/pull/35919)
   - zpool -- @mudingay
