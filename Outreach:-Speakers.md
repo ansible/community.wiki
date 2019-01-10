@@ -25,13 +25,20 @@ Here's a recommended list of topics that can be useful for this purpose:
   * Ansible and Jenkins
   * Ansible and Network automation
   * Ansible Tower & AWX
+  * Ansible and Database automation
+  * Ansible and Windows
 * Roles
   * Role deep-dive: pick a role and start dissecting
   * How to write a new module/role (or, how to modify someone else's module/role for your own use)
   * Roles structure - What did your roles look like when you started compared to now?
+  * Roles best practices
+  * Testing roles with molecule and testinfra
 * Ansible Features
   * Jinja2 Templates
   * Groups & inventory management
+  * Integration with Hashicorp Vault for secret storage
+  * Integration with VMWare
+  * Integration with Docker
 * Use case/Real world
   * Ansible & Secrets (Vault, etc)
   * What I wish I knew when I started
@@ -39,10 +46,13 @@ Here's a recommended list of topics that can be useful for this purpose:
   * Running at scale - tips for speeding up executions - e.g. parallelisation, tagging subsets of actions
   * CI/CD pipeline
   * Testing playbooks - staging, ansible-lint, yamllint
+  * Automate public and private clouds ( Openstack, AWS, GCP, etc )
+  * What I learned from using Ansible at...
 * Development
   * Module deep-dive: pick a module and start dissecting, how to create a module
   * Developing a dynamic inventory script
   * Creating integration tests for your favorite modules
+  * Developing lookup plugins
 * ...add your topic idea here!
 
 
