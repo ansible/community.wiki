@@ -26,28 +26,9 @@
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:solaris]]
 - Add missing integration tests to existing modules:
-  - beadm
-  - dladm_etherstub
-  - dladm_iptun
-  - dladm_linkprop
-  - dladm_vlan
-  - dladm_vnic
-  - flowadm
-  - ipadm_addr
-  - ipadm_addrprop
-  - ipadm_if
-  - ipadm_ifprop
-  - ipadm_prop
-  - imgadm
-  - pkg5
-  - pkgin
-  - smartos_image_facts
-  - solaris_zone
-  - svr4pkg
-  - vmadm
-  - zfs
-  - zfs_facts
-  - zpool_facts
+  - beadm, dladm_etherstub, dladm_iptun, dladm_linkprop, dladm_vlan, dladm_vnic, flowadm, 
+    ipadm_addr, ipadm_addrprop, ipadm_if, ipadm_ifprop, ipadm_prop, imgadm, pkg5, pkgin,
+    smartos_image_facts, solaris_zone, svr4pkg, vmadm, zfs, zfs_facts, zpool_facts
 
 ### future
 - **TBD**
