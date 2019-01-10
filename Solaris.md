@@ -1,7 +1,7 @@
 [![Github solaris issues](https://img.shields.io/github/issues/ansible/ansible/solaris.svg?label=solaris+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:solaris)
 [![Github solaris PRs](https://img.shields.io/github/issues-pr/ansible/ansible/solaris.svg?label=solaris+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:solaris)
 # Solaris Working Group
-*The Solaris Working Group collaborates on Solaris and Solaris-related technology (incl. ZFS, SunOS, Illumos, SmartOS) in Ansible.*
+*The Solaris Working Group collaborates on Solaris and Solaris-related technology (incl. ZFS, Illumos, OpenIndiana, SmartOS) in Ansible.*
 
 ## News
 - **We are forming a new Working Group to improve the Solaris support in Ansible.**
@@ -19,6 +19,10 @@
     [#35919](https://github.com/ansible/ansible/pull/35919)
   - zpool -- @mudingay
     [#43690](https://github.com/ansible/ansible/pull/43690)
+- Fix Solaris support in reboot module -- @jpdasma
+  ~[#48986](https://github.com/ansible/ansible/pull/48986)~
+- Add RBAC support to user module -- @jpdasma
+  ~[#48409](https://github.com/ansible/ansible/pull/48409)~
 - Add Solaris documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
   [#16178](https://github.com/ansible/ansible/issues/16178)
 - Review open pull-requests --
