@@ -37,7 +37,7 @@
   - aix_mount -- @molekuul
     [#49066](https://github.com/ansible/ansible/pull/49066)
   - aix_nimclient -- @molekuul
-    [#49067](https://github.com/ansible/ansible/pull/49067)
+    [#50760](https://github.com/ansible/ansible/pull/50760)
   - aix_update_all -- @molekuul
     [#49068](https://github.com/ansible/ansible/pull/49068)
   - installp -- @kairoaraujo
