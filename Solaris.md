@@ -19,14 +19,35 @@
     [#35919](https://github.com/ansible/ansible/pull/35919)
   - zpool -- @mudingay
     [#43690](https://github.com/ansible/ansible/pull/43690)
-- Add missing integration tests to existing modules:
-  - TBD
 - Add Solaris documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
   [#16178](https://github.com/ansible/ansible/issues/16178)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:solaris]]
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:solaris]]
+- Add missing integration tests to existing modules:
+  - beadm
+  - dladm_etherstub
+  - dladm_iptun
+  - dladm_linkprop
+  - dladm_vlan
+  - dladm_vnic
+  - flowadm
+  - ipadm_addr
+  - ipadm_addrprop
+  - ipadm_if
+  - ipadm_ifprop
+  - ipadm_prop
+  - imgadm
+  - pkg5
+  - pkgin
+  - smartos_image_facts
+  - solaris_zone
+  - svr4pkg
+  - vmadm
+  - zfs
+  - zfs_facts
+  - zpool_facts
 
 ### future
 - **TBD**
