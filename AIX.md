@@ -51,9 +51,9 @@
 - Add AIX documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
   [#16178](https://github.com/ansible/ansible/issues/16178)
 - Add missing integration tests to existing modules:
-  - aix_inittab
-  - aix_lvol
-  - mksysb
+  - [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html),
+    [aix_lvol](https://docs.ansible.com/ansible/devel/modules/aix_lvol_module.html),
+    [mksysb](https://docs.ansible.com/ansible/devel/modules/mksysb_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:aix]]
 - Review open issues --
