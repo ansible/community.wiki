@@ -9,7 +9,7 @@
   This is why we need integration tests for every Solaris module.
 
 ## Community
-- [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
+- 
 
 ## Action plan
 
