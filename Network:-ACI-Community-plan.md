@@ -13,6 +13,7 @@
 - ~Should we use "msc_" as the prefix ?~
 - ~Review the current user interface~
 - How will we manage schemas ?
+- Implement change-detection using Modified-header (instead of internal comparison)
 - Test the minimum requirement with the version
 - Known issues
   - ~MSC Error 400: Bad Request: Cannot Update - APIC Site ID for the new url entered does not match~
