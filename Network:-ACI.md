@@ -59,8 +59,8 @@
   - msc_site_fabric_facts -- @dagwieers
   - msc_tenant_l3out_facts -- @dagwieers
   - ~msc_tenant_schema -- @dagwieers~
-  - ~msc_tenant_site -- @dagwieers~
-  - ~msc_tenant_user -- @dagwieers~
+  - msc_tenant_site -- @dagwieers
+  - msc_tenant_user -- @dagwieers
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
