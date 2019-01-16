@@ -45,6 +45,7 @@
     ~[47753](https://github.com/ansible/ansible/pull/47753)~
   - **msc_role** -- @dagwieers
     ~[47757](https://github.com/ansible/ansible/pull/47757)~
+  - **msc_role_permission** -- @dagwieers
   - **msc_site** -- @dagwieers
     ~[47756](https://github.com/ansible/ansible/pull/47756)~
   - **msc_tenant** -- @dagwieers
@@ -53,6 +54,7 @@
   - **msc_tenant_user** -- @dagwieers
   - **msc_user** -- @dagwieers
     ~[47754](https://github.com/ansible/ansible/pull/47754)~
+  - **msc_user_role** -- @dagwieers
   - **msc_schema** -- @dagwieers
     [47758](https://github.com/ansible/ansible/pull/47758)
   - **msc_schema_site** -- @dagwieers
