@@ -41,68 +41,68 @@
   - aci_maintenance_policy -- @sgerhart
     [#48368](https://github.com/ansible/ansible/pull/48368)
 - Add ACI MultiSite modules
-  - **msc_label** -- @dagwieers
+  - **mso_label** -- @dagwieers
     ~[47753](https://github.com/ansible/ansible/pull/47753)~
-  - **msc_role** -- @dagwieers
+  - **mso_role** -- @dagwieers
     ~[47757](https://github.com/ansible/ansible/pull/47757)~
-  - **msc_role_permission** -- @dagwieers
-  - **msc_site** -- @dagwieers
+  - **mso_role_permission** -- @dagwieers
+  - **mso_site** -- @dagwieers
     ~[47756](https://github.com/ansible/ansible/pull/47756)~
-  - **msc_tenant** -- @dagwieers
+  - **mso_tenant** -- @dagwieers
     ~[47755](https://github.com/ansible/ansible/pull/47755)~
-  - **msc_tenant_site** -- @dagwieers
-  - **msc_tenant_user** -- @dagwieers
-  - **msc_user** -- @dagwieers
+  - **mso_tenant_site** -- @dagwieers
+  - **mso_tenant_user** -- @dagwieers
+  - **mso_user** -- @dagwieers
     ~[47754](https://github.com/ansible/ansible/pull/47754)~
-  - **msc_user_role** -- @dagwieers
-  - **msc_schema** -- @dagwieers
+  - **mso_user_role** -- @dagwieers
+  - **mso_schema** -- @dagwieers
     ~[47758](https://github.com/ansible/ansible/pull/47758)~
-  - **msc_schema_site** -- @dagwieers
-  - **msc_schema_template** -- @dagwieers
-  - **msc_schema_template_anp** -- @dagwieers
-  - **msc_schema_template_anp_epg** -- @dagwieers
-  - **msc_schema_template_bd** -- @dagwieers
-  - **msc_schema_template_contract** -- @dagwieers
-  - **msc_schema_template_externalepg** -- @dagwieers
-  - **msc_schema_template_filter** -- @dagwieers
-  - **msc_schema_template_intersitel3out** -- @dagwieers
-  - **msc_schema_template_l3out** -- @dagwieers
-  - **msc_schema_template_vrf** -- @dagwieers
-  - **msc_schema_template_anp_epg_contract -- @dagwieers
-  - msc_schema_template_anp_epg_subnet -- @dagwieers
-  - msc_schema_template_anp_epg_usegattr ?? -- @dagwieers
-  - msc_schema_template_anp_epg_selector -- @dagwieers
-  - msc_schema_template_anp_epg_selector_expression -- @dagwieers
-  - msc_schema_template_bd_subnet -- @dagwieers
-  - msc_schema_template_contract_filter (incl. provider-to-consumer and consumer-to-provider ?) -- @dagwieers
-  - msc_schema_template_contract_filter_directive -- @dagwieers
-  - msc_schema_template_externalepg_subnet -- @dagwieers
-  - msc_schema_template_filter_entry -- @dagwieers
-  - msc_schema_template_intersitel3out -- @dagwieers
-  - msc_schema_template_vrf_contract (incl. consumer and provider) -- @dagwieers
-  - msc_schema_site_anp -- @dagwieers
-  - msc_schema_site_anp_epg -- @dagwieers
-  - msc_schema_site_anp_epg_domain -- @dagwieers
-  - msc_schema_site_anp_epg_selector -- @dagwieers
-  - msc_schema_site_anp_epg_selector_expression -- @dagwieers
-  - msc_schema_site_anp_epg_staticleafs -- @dagwieers
-  - msc_schema_site_anp_epg_staticports -- @dagwieers
-  - msc_schema_site_anp_epg_subnet -- @dagwieers
-  - msc_schema_site_anp_epg_usegattr -- @dagwieers
-  - msc_schema_site_vrf -- @dagwieers
-  - msc_schema_site_vrf_region -- @dagwieers
-  - msc_schema_site_vrf_region_cidr -- @dagwieers
-  - msc_schema_site_vrf_region_cidr_subnet -- @dagwieers
-  - msc_schema_site_bd -- @dagwieers
-  - msc_schema_site_bd_subnet -- @dagwieers
-  - msc_schema_site_bd_l3out -- @dagwieers
-  - msc_schema_site_contract -- @dagwieers
-  - msc_schema_site_externalepg -- @dagwieers
-  - msc_schema_site_externalepg_subnet -- @dagwieers
-  - msc_schema_site_intersitel3out -- @dagwieers
-  - msc_site_domain_facts -- @dagwieers
-  - msc_site_fabric_facts -- @dagwieers
-  - msc_tenant_l3out_facts -- @dagwieers
+  - **mso_schema_site** -- @dagwieers
+  - **mso_schema_template** -- @dagwieers
+  - **mso_schema_template_anp** -- @dagwieers
+  - **mso_schema_template_anp_epg** -- @dagwieers
+  - **mso_schema_template_bd** -- @dagwieers
+  - **mso_schema_template_contract** -- @dagwieers
+  - **mso_schema_template_externalepg** -- @dagwieers
+  - **mso_schema_template_filter** -- @dagwieers
+  - **mso_schema_template_intersitel3out** -- @dagwieers
+  - **mso_schema_template_l3out** -- @dagwieers
+  - **mso_schema_template_vrf** -- @dagwieers
+  - **mso_schema_template_anp_epg_contract -- @dagwieers
+  - mso_schema_template_anp_epg_subnet -- @dagwieers
+  - mso_schema_template_anp_epg_usegattr ?? -- @dagwieers
+  - mso_schema_template_anp_epg_selector -- @dagwieers
+  - mso_schema_template_anp_epg_selector_expression -- @dagwieers
+  - mso_schema_template_bd_subnet -- @dagwieers
+  - mso_schema_template_contract_filter (incl. provider-to-consumer and consumer-to-provider ?) -- @dagwieers
+  - mso_schema_template_contract_filter_directive -- @dagwieers
+  - mso_schema_template_externalepg_subnet -- @dagwieers
+  - mso_schema_template_filter_entry -- @dagwieers
+  - mso_schema_template_intersitel3out -- @dagwieers
+  - mso_schema_template_vrf_contract (incl. consumer and provider) -- @dagwieers
+  - mso_schema_site_anp -- @dagwieers
+  - mso_schema_site_anp_epg -- @dagwieers
+  - mso_schema_site_anp_epg_domain -- @dagwieers
+  - mso_schema_site_anp_epg_selector -- @dagwieers
+  - mso_schema_site_anp_epg_selector_expression -- @dagwieers
+  - mso_schema_site_anp_epg_staticleafs -- @dagwieers
+  - mso_schema_site_anp_epg_staticports -- @dagwieers
+  - mso_schema_site_anp_epg_subnet -- @dagwieers
+  - mso_schema_site_anp_epg_usegattr -- @dagwieers
+  - mso_schema_site_vrf -- @dagwieers
+  - mso_schema_site_vrf_region -- @dagwieers
+  - mso_schema_site_vrf_region_cidr -- @dagwieers
+  - mso_schema_site_vrf_region_cidr_subnet -- @dagwieers
+  - mso_schema_site_bd -- @dagwieers
+  - mso_schema_site_bd_subnet -- @dagwieers
+  - mso_schema_site_bd_l3out -- @dagwieers
+  - mso_schema_site_contract -- @dagwieers
+  - mso_schema_site_externalepg -- @dagwieers
+  - mso_schema_site_externalepg_subnet -- @dagwieers
+  - mso_schema_site_intersitel3out -- @dagwieers
+  - mso_site_domain_facts -- @dagwieers
+  - mso_site_fabric_facts -- @dagwieers
+  - mso_tenant_l3out_facts -- @dagwieers
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
