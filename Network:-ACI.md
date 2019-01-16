@@ -49,18 +49,58 @@
     ~[47756](https://github.com/ansible/ansible/pull/47756)~
   - **msc_tenant** -- @dagwieers
     ~[47755](https://github.com/ansible/ansible/pull/47755)~
+  - msc_tenant_site -- @dagwieers
+  - msc_tenant_user -- @dagwieers
   - **msc_user** -- @dagwieers
     ~[47754](https://github.com/ansible/ansible/pull/47754)~
   - **msc_schema** -- @dagwieers
     [47758](https://github.com/ansible/ansible/pull/47758)
   - **msc_schema_site** -- @dagwieers
   - **msc_schema_template** -- @dagwieers
+  - msc_schema_template_anp
+  - msc_schema_template_anp_epg
+  - msc_schema_template_bd
+  - msc_schema_template_contract
+  - msc_schema_template_externalepg
+  - msc_schema_template_filter
+  - msc_schema_template_intersitel3out
+  - msc_schema_template_l3out
+  - msc_schema_template_vrf
+  - msc_schema_template_anp_epg_contract
+  - msc_schema_template_anp_epg_subnet
+  - msc_schema_template_anp_epg_usegattr ??
+  - msc_schema_template_anp_epg_selector
+  - msc_schema_template_anp_epg_selector_expression
+  - msc_schema_template_bd_subnet
+  - msc_schema_template_contract_filter (incl. provider-to-consumer and consumer-to-provider ?)
+  - msc_schema_template_contract_filter_directive
+  - msc_schema_template_externalepg_subnet
+  - msc_schema_template_filter_entry
+  - msc_schema_template_intersitel3out
+  - msc_schema_template_vrf_contract (incl. consumer and provider)
+  - msc_schema_site_anp
+  - msc_schema_site_anp_epg
+  - msc_schema_site_anp_epg_domain
+  - msc_schema_site_anp_epg_selector
+  - msc_schema_site_anp_epg_selector_expression
+  - msc_schema_site_anp_epg_staticleafs
+  - msc_schema_site_anp_epg_staticports
+  - msc_schema_site_anp_epg_subnet
+  - msc_schema_site_anp_epg_usegattr
+  - msc_schema_site_vrf
+  - msc_schema_site_vrf_region
+  - msc_schema_site_vrf_region_cidr
+  - msc_schema_site_vrf_region_cidr_subnet
+  - msc_schema_site_bd
+  - msc_schema_site_bd_subnet
+  - msc_schema_site_bd_l3out
+  - msc_schema_site_contract
+  - msc_schema_site_externalepg
+  - msc_schema_site_externalepg_subnet
+  - msc_schema_site_intersitel3out
   - msc_site_domain_facts -- @dagwieers
   - msc_site_fabric_facts -- @dagwieers
   - msc_tenant_l3out_facts -- @dagwieers
-  - ~msc_tenant_schema -- @dagwieers~
-  - msc_tenant_site -- @dagwieers
-  - msc_tenant_user -- @dagwieers
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
