@@ -56,7 +56,7 @@
     ~[47754](https://github.com/ansible/ansible/pull/47754)~
   - **msc_user_role** -- @dagwieers
   - **msc_schema** -- @dagwieers
-    [47758](https://github.com/ansible/ansible/pull/47758)
+    ~[47758](https://github.com/ansible/ansible/pull/47758)~
   - **msc_schema_site** -- @dagwieers
   - **msc_schema_template** -- @dagwieers
   - **msc_schema_template_anp** -- @dagwieers
