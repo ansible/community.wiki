@@ -306,7 +306,7 @@ NOTE: Copying a tweet such as the one above from the Twitter UI may result in ad
 ### Notification Sample Content
 #### Short form (Twitter, IRC, etc)
 
-> Ansible 2.5.3 has been released! Get it on PyPI: `pip install ansible==2.5.3`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
+> @ansible 2.5.3 has been released! Get it on PyPI: `pip install ansible==2.5.3`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
 
 #### Long form (email, ML, Google Groups, etc)
 
@@ -353,7 +353,7 @@ Future 2.5 maintenance releases will occur approximately every 2 weeks.
 
 
 
-We've published a porting guide at https://docs.ansible.com/ansible/2.5/porting_guides/porting_guide_2.5.html to help migrate your content to 2.5. If you discover any errors, or if you see any regressions from playbooks which work on 2.4.x and prior, please open a Github issue, and be sure to mention you're using 2.5.3.
+We've published a porting guide at https://docs.ansible.com/ansible/2.5/porting_guides/porting_guide_2.5.html to help migrate your content to 2.5. If you discover any errors, or if you see any regressions from playbooks which work on 2.4.x and prior, please open a GitHub issue, and be sure to mention you're using 2.5.3.
 
 
 
