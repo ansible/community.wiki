@@ -7,6 +7,7 @@
 - **We formed a new Working Group to improve the AIX support in Ansible.**
 - There is no automated testing infrastructure for AIX yet, individual testing by contributors/users is critical.
   This is why we need integration tests for every AIX module.
+- We have an AIX pinboard for communication at: https://github.com/ansible/community/issues/421
 
 ## Community
 - [Adam Morris](https://github.com/MorrisA) (@MorrisA)
