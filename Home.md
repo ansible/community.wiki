@@ -15,6 +15,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Docs]]
 - [[JBoss]]
 - [[Linode]]
+- [[Molecule]]
 - [[Network]]
 - [[News]]
 - [[Outreach]] (Including Meetups)
