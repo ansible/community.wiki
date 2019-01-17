@@ -7,9 +7,7 @@ Pages here:
 Release Managers:
 
 * 2.5 [@nitzmahone](https://github.com/nitzmahone)
-* 2.6 [@mattclay](https://github.com/mattclay)
-* 2.7 [@abadger](https://github.com/abadger)
-* 2.8 [@maxamillion](https://github.com/maxamillion)
+* 2.6 and beyond [@abadger](https://github.com/abadger) with backup from [@jborean](https://github.com/jborean93/), [@mattclay](https://github.com/mattclay), [@maxamillion](https://github.com/maxamillion)
 
 EOL Releases:
 
