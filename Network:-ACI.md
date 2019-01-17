@@ -116,6 +116,7 @@
 - Upstream aci_listify as a generic Jinja plugin -- @dagwieers
 - Make it possible **private_key** is the key, not a file -- @dagwieers
   [info #40636](https://github.com/ansible/ansible/issues/40636#issuecomment-391866133)
+- Document aci_rest payload limit
 - Discuss on how we want to provide facts to users
   - Make a list of all operational tasks and what facts are required
   - Integrate standard facts into ACI `gather_facts`
