@@ -19,7 +19,14 @@
 
 ### v2.8 release
 - New BSD modules:
-  - **TBD**
+  - freebsd_update -- @loqutus
+    [#41976](https://github.com/ansible/ansible/pull/41976)
+  - ezjail -- @hc42
+    [#35111](https://github.com/ansible/ansible/pull/35111)
+  - freebsdport -- @basarevych
+    [#32727](https://github.com/ansible/ansible/pull/32727)
+  - rc_servoce -- @thnee
+    [#26251](https://github.com/ansible/ansible/pull/26251)
 - Add missing integration tests to existing modules:
   - [pkgng](https://docs.ansible.com/ansible/devel/modules/pkgng_module.html),
   - [portinstall](https://docs.ansible.com/ansible/devel/modules/portinstall_module.html),
