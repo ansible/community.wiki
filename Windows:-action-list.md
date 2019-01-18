@@ -14,8 +14,7 @@
 - Review [Windows pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows)  --  *review, feedback*
 - Test [new Windows modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows+label:new_module)  --  *test, review* -- [agenda](https://github.com/ansible/community/issues/195#issuecomment-314705308)
 - Add integration tests to all Windows modules --
-  [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-integration-tests)  --
-  [agenda](https://github.com/ansible/community/issues/195#issuecomment-314706600)
+  [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-integration-tests)
 - Add idempotency and check-mode to all Windows modules  --
   [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-idempotency)
 - Windows feature parity with equiv. Python modules  --
