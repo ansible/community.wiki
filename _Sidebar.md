@@ -1,9 +1,11 @@
 ## **Working groups**
 
+- **[[AIX]]**
 - **[[AWS]]**
 - **[[Azure]]:**
   [[Plan|Azure: Action-plan]],
   [[Module Guidelines|Azure-Module-Guidelines]]
+- **[[BSD]]**
 - **[[CloudStack]]**
 - **[[Community]]:**
   [[Metrics|Community: Metrics]]
@@ -11,6 +13,7 @@
   [[Plan|Contributor Experience: Plan]]
 - **[[Container]]**
 - **[[Docs]]**
+- **[[HP-UX]]**
 - **[[JBoss]]:**
   [[Background|JBoss: Background]],
   [[Roadmap|JBoss: Roadmap]]
@@ -41,14 +44,10 @@
   [[Materials|Outreach: Books and Materials]],
   [[Workshops|Outreach: Workshops]],
   [[Conferences|Community: Conferences]]
+- **[[Solaris]]**
 - **[[Testing]]:**
   [[Plan|Testing: action list]],
   [[Progress|Testing: progress tracker]]
-- **[[Unix]]:**
-  [[AIX]],
-  [[BSD]],
-  [[HP-UX]],
-  [[Solaris]]
 - **[[VMware]]:**
   [[Docs|VMware: documentation]],
   [[Ideas|VMware: community plan]],
