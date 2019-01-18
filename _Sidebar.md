@@ -5,6 +5,7 @@
 - **[[Azure]]:**
   [[Plan|Azure: Action-plan]],
   [[Module Guidelines|Azure-Module-Guidelines]]
+- **[[BSD]]**
 - **[[CloudStack]]**
 - **[[Community]]:**
   [[Metrics|Community: Metrics]]
