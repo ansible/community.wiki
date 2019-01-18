@@ -5,9 +5,9 @@
 
 ## News
 - **We formed a new Working Group to improve the AIX support in Ansible.**
+- We have [an AIX pinboard](https://github.com/ansible/community/issues/421), subscribe to it to stay informed!
 - There is no automated testing infrastructure for AIX yet, individual testing by contributors/users is critical.
   This is why we need integration tests for every AIX module.
-- We have an AIX pinboard for communication at: https://github.com/ansible/community/issues/421
 
 ## Community
 | Name             | GitHub handle / IRC nick                         | Affiliation    |
