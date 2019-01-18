@@ -8,11 +8,13 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[AIX]]
 - [[AWS]]
 - [[Azure]]
+- [[BSD]]
 - [[CloudStack]]
 - [[Community]]
 - [[Contributor Experience]]
 - [[Container]]
 - [[Docs]]
+- [[HP-UX]]
 - [[JBoss]]
 - [[Linode]]
 - [[Molecule]]
@@ -20,6 +22,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[News]]
 - [[Outreach]] (Including Meetups)
 - [[RelEng]] (Making Ansible Releases)
+- [[Solaris]]
 - [[Testing]]
 - [[VMware]]
 - [[Windows]]
