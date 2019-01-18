@@ -21,7 +21,8 @@
 - New BSD modules:
   - **TBD**
 - Add missing integration tests to existing modules:
-  - **TBD**
+  - [pkgng](https://docs.ansible.com/ansible/devel/modules/pkgng_module.html),
+  - [portinstall](https://docs.ansible.com/ansible/devel/modules/portinstall_module.html),
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:bsd]]
 - Review open issues --
