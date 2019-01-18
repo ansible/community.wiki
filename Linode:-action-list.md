@@ -3,6 +3,7 @@
 ## [lwm](https://github.com/lwm)
 * ~~[Add a Linode v4 dynamic inventory plugin](https://github.com/ansible/ansible/pull/45902).~~
 * ~~[Implement the linode_v4 module](https://github.com/ansible/ansible/pull/46151).~~
+* ~~[Add Linode (api v3) driver to Molecule](https://github.com/ansible/molecule/pull/1458).~~
 
 ## rmcintosh
 
