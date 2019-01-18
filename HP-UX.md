@@ -1,0 +1,35 @@
+[![Github hpux issues](https://img.shields.io/github/issues/ansible/ansible/hpux.svg?label=hpux+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:hpux)
+[![Github hpux PRs](https://img.shields.io/github/issues-pr/ansible/ansible/hpux.svg?label=hpux+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:hpux)
+# HP-UX Working Group
+*The HP-UX Working Group collaborates on HP-UX and HP-UX-related technology in Ansible.*
+
+## News
+- **We formed a new Working Group to improve the HP-UX support in Ansible.**
+- We have [an HP-UX pinboard](https://github.com/ansible/community/issues/429), subscribe to it to stay informed!
+- There is no automated testing infrastructure for HP-UX yet, individual testing by contributors/users is critical.
+  This is why we need integration tests for every HP-UX module.
+
+## Community
+- **TBD**
+
+## Ideas
+- Ideas for new HP-UX-specific modules ?
+- Fixes to existing modules to add HP-UX support ?
+- Improvements to HP-UX facts ?
+
+## Action plan
+
+### v2.8 release
+- New HP-UX modules:
+  - No new modules scheduled
+- Add HP-UX documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
+  [#16178](https://github.com/ansible/ansible/issues/16178)
+- Add missing integration tests to existing modules:
+  - [swdepot](https://docs.ansible.com/ansible/devel/modules/swdepot_module.html),
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:hpux]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:hpux]]
+
+### future
+- **TBD**
