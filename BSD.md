@@ -6,8 +6,6 @@
 ## News
 - **We formed a new Working Group to improve the BSD support in Ansible.**
 - We have [a BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
-- There is no automated testing infrastructure for BSD yet, individual testing by contributors/users is critical.
-  This is why we need integration tests for every BSD module.
 
 ## Community
 - **TBD**
