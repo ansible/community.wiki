@@ -1,0 +1,31 @@
+[![Github bsd issues](https://img.shields.io/github/issues/ansible/ansible/bsd.svg?label=bsd+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:bsd)
+[![Github bsd PRs](https://img.shields.io/github/issues-pr/ansible/ansible/bsd.svg?label=bsd+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:bsd)
+# BSD Working Group
+*The BSD Working Group collaborates on BSD and BSD-related technologies (incl. DragonFly, FreeBSD, NetBSD, OpenBSD, OPNSense, pfSense, TrueOS) in Ansible.*
+
+## News
+- **We formed a new Working Group to improve the BSD support in Ansible.**
+- We have [an BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
+- There is no automated testing infrastructure for BSD yet, individual testing by contributors/users is critical.
+  This is why we need integration tests for every BSD module.
+
+## Community
+- **TBD**
+
+## Ideas
+- **TBD**
+
+## Action plan
+
+### v2.8 release
+- New BSD modules:
+  - **TBD**
+- Add missing integration tests to existing modules:
+  - **TBD**
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:bsd]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:bsd]]
+
+### future
+- **TBD**
