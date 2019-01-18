@@ -25,7 +25,7 @@
     [#35111](https://github.com/ansible/ansible/pull/35111)
   - freebsdport -- @basarevych
     [#32727](https://github.com/ansible/ansible/pull/32727)
-  - rc_servoce -- @thnee
+  - rc_service -- @thnee
     [#26251](https://github.com/ansible/ansible/pull/26251)
 - Add missing integration tests to existing modules:
   - [pkgng](https://docs.ansible.com/ansible/devel/modules/pkgng_module.html),
