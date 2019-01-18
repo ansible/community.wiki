@@ -3,8 +3,13 @@
 
 *This document lists actionable items discussed in meetings or on IRC.*
 
-## Community effort (help welcome !)
+## News
+- **A total of [91 dedicated Windows modules](http://docs.ansible.com/ansible/devel/modules/list_of_windows_modules.html) ship with Ansible v2.7 !**
+- We have [a Windows pinboard](https://github.com/ansible/community/issues/421) and
+  [a Windows meeting agenda](https://github.com/ansible/community/issues/420),
+  subscribe to them to stay informed!
 
+## Community effort (help welcome !)
 - Help with [Windows issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
 - Review [Windows pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows)  --  *review, feedback*
 - Test [new Windows modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows+label:new_module)  --  *test, review* -- [agenda](https://github.com/ansible/community/issues/195#issuecomment-314705308)
