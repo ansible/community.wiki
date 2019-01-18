@@ -1,7 +1,7 @@
 [![Github solaris issues](https://img.shields.io/github/issues/ansible/ansible/solaris.svg?label=solaris+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:solaris)
 [![Github solaris PRs](https://img.shields.io/github/issues-pr/ansible/ansible/solaris.svg?label=solaris+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:solaris)
 # Solaris Working Group
-*The Solaris Working Group collaborates on Solaris and Solaris-related technologies (incl. ZFS, Illumos, OpenIndiana, SmartOS) in Ansible.*
+*The Solaris Working Group collaborates on Solaris and Solaris-related technologies (incl. Illumos, OmniOSce, OpenIndiana, SmartOS, ZFS) in Ansible.*
 
 ## News
 - **We are forming a new Working Group to improve the Solaris support in Ansible.**
@@ -10,7 +10,10 @@
   This is why we need integration tests for every Solaris module.
 
 ## Community
-- 
+- **TBD**
+
+## Ideas
+- **TBD**
 
 ## Action plan
 
@@ -56,3 +59,7 @@
 
 ### future
 - **TBD**
+
+## Links
+- [Managing Solaris 11 via Ansible](https://liquidat.wordpress.com/2016/01/04/howto-managing-solaris-11-via-ansible/)
+- 
