@@ -10,12 +10,13 @@
 - We have an AIX pinboard for communication at: https://github.com/ansible/community/issues/421
 
 ## Community
-- [Adam Morris](https://github.com/MorrisA) (@MorrisA)
-- [Christian Tremel](https://github.com/flynn1973) (@flynn1973)
-- [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
-- [Gabriel Forster](https://github.com/gforster) (@gforster)
-- [Joris Weijters](https://github.com/molekuul) (@molekuul)
-- [Kairo Araujo](https://github.com/kairoaraujo) (@kairoaraujo)
+- Adam Morris - [@MorrisA](https://github.com/MorrisA)
+- Christian Tremel - [@flynn1973](https://github.com/flynn1973)
+- Dag Wieers - [@dagwieers](https://github.com/dagwieers)
+- Gabriel Forster - [@gforster](https://github.com/gforster)
+- Joris Weijters - [@molekuul](https://github.com/molekuul)
+- Kairo Araujo - [@kairoaraujo](https://github.com/kairoaraujo)
+- Tyler Cross - [@wtcross](https://github.com/wtcross)
 
 ## Action plan
 
