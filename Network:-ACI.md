@@ -11,11 +11,13 @@
 **HINT:** Functionality missing from the existing modules can be implemented using the idempotent **[aci_rest](http://docs.ansible.com/ansible/devel/modules/aci_rest_module.html)** module. And if you feel up to it, we made it quite easy to [create and contribute your own dedicated ACI modules](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html). Challenge accepted ?
 
 ## Community
-- [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
-- [Jacob McGill](https://github.com/jmcgill298) (@jmcgill298)
-- [Bruno Calogero](https://github.com/brunocalogero) (@brunocalogero)
-- [Ramses Smeyers](https://github.com/rsmeyers) (@rsmeyers)
-- [Swetha Chunduri](https://github.com/schunduri) (@schunduri)
+| Name               | GitHub handle / IRC nick                           | Affiliation   |
+|--------------------|----------------------------------------------------|---------------|
+| Dag Wieers         | [@dagwieers](https://github.com/dagwieers) / dag   | Independent   |
+| Jacob McGill       | [@jmcgill298](https://github.com/jmcgill298)       | NetworkToCode |
+| Bruno Calogero     | [@brunocalogero](https://github.com/brunocalogero) |               |
+| Ramses Smeyers     | [@rsmeyers](https://github.com/rsmeyers)           | Cisco         |
+| Swetha Chunduri    | [@schunduri](https://github.com/schunduri)         | Cisco         |
 
 ## Action plan
 
