@@ -1,7 +1,7 @@
 [![Github hpux issues](https://img.shields.io/github/issues/ansible/ansible/hpux.svg?label=hpux+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:hpux)
 [![Github hpux PRs](https://img.shields.io/github/issues-pr/ansible/ansible/hpux.svg?label=hpux+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:hpux)
 # HP-UX Working Group
-*The HP-UX Working Group collaborates on HP-UX and HP-UX-related technology in Ansible.*
+*The HP-UX Working Group collaborates on HP-UX and HP-UX-related technologies in Ansible.*
 
 ## News
 - **We formed a new Working Group to improve the HP-UX support in Ansible.**
