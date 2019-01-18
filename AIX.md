@@ -20,6 +20,11 @@
 | Kairo Araujo     | [@kairoaraujo](https://github.com/kairoaraujo)   |                |
 | Tyler Cross      | [@wtcross](https://github.com/wtcross)           | RedHat/Ansible |
 
+## Ideas
+- Add modules related to AIX package management
+- Fixes to existing modules to add AIX support
+- Improvements to AIX-specific facts
+
 ## Action plan
 
 ### v2.8 release
