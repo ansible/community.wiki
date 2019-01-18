@@ -6,6 +6,7 @@
 * ~~[Add Linode (api v3) driver to Molecule](https://github.com/ansible/molecule/pull/1458).~~
 * [Deprecate the linode module for the linode_v4 module](https://github.com/ansible/ansible/issues/51060).
 * [Improve linode_v4 module to match functionality of deprecated linode module](https://github.com/ansible/ansible/issues/51061).
+* [Deprecate the linode module for the linode_v4 module](https://github.com/ansible/molecule/issues/1678).
 
 ## rmcintosh
 
