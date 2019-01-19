@@ -10,15 +10,16 @@
   This is why we need integration tests for every AIX module.
 
 ## Community
-| Name             | GitHub handle / IRC nick                         | Affiliation    |
-| ---------------- |--------------------------------------------------|----------------|
-| Adam Morris      | [@MorrisA](https://github.com/MorrisA)           |                |
-| Christian Tremel | [@flynn1973](https://github.com/flynn1973)       |                |
-| Dag Wieers       | [@dagwieers](https://github.com/dagwieers) / dag | Independent    |
-| Gabriel Forster  | [@gforster](https://github.com/gforster)         |                |
-| Joris Weijters   | [@molekuul](https://github.com/molekuul)         |                |
-| Kairo Araujo     | [@kairoaraujo](https://github.com/kairoaraujo)   |                |
-| Tyler Cross      | [@wtcross](https://github.com/wtcross)           | RedHat/Ansible |
+| Name             | GitHub handle / IRC nick                         | Affiliation     |
+| ---------------- |--------------------------------------------------|-----------------|
+| Adam Morris      | [@MorrisA](https://github.com/MorrisA)           |                 |
+| Brian Coca       | [@bcoca](https://github.com/bcoca) / bcoca       | Red Hat/Ansible |
+| Christian Tremel | [@flynn1973](https://github.com/flynn1973)       |                 |
+| Dag Wieers       | [@dagwieers](https://github.com/dagwieers) / dag | Independent     |
+| Gabriel Forster  | [@gforster](https://github.com/gforster)         |                 |
+| Joris Weijters   | [@molekuul](https://github.com/molekuul)         |                 |
+| Kairo Araujo     | [@kairoaraujo](https://github.com/kairoaraujo)   |                 |
+| Tyler Cross      | [@wtcross](https://github.com/wtcross)           | Red Hat/Ansible |
 
 ## Ideas
 - Add modules from the IBM [AIXOSS community](https://github.com/aixoss/ansible-playbooks/tree/master/library)
