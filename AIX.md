@@ -70,3 +70,8 @@
 
 ### future
 - **TBD**
+
+## Links
+- [IBM AIXOSS playbooks](https://github.com/aixoss/ansible-playbooks)
+- [AIX PowerVM automation with Ansible](http://kairo.eti.br/aix-powervm-automation-with-ansible.html) by @kairoaraujo
+- [Ansible on AIX](https://www.djouxtech.net/posts/ansible-on-aix/) by @adejoux
