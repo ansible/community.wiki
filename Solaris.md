@@ -8,7 +8,7 @@
 - **We are forming a new Working Group to improve the Solaris-specific support in Ansible.**
 - We have [a Solaris pinboard](https://github.com/ansible/community/issues/422), subscribe to it to stay informed!
 - There is no automated testing infrastructure for Solaris yet, individual testing by contributors/users is critical.
-  This is why we need integration tests for every Solaris module.
+  This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every Solaris module.
 
 ## Community
 | Name             | GitHub handle / IRC nick                         | Affiliation     |
