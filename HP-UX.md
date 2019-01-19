@@ -4,7 +4,7 @@
 *The HP-UX Working Group collaborates on HP-UX and HP-UX-related technologies in Ansible.*
 
 ## News
-- HP-UX works out of the box with most of standard Unix modules.
+- HP-UX works out of the box with most of the standard Unix modules.
 - **We formed a new Working Group to improve the HP-UX-specific support in Ansible.**
 - We have [an HP-UX pinboard](https://github.com/ansible/community/issues/429), subscribe to it to stay informed!
 - There is no automated testing infrastructure for HP-UX yet, individual testing by contributors/users is critical.
