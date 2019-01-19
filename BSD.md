@@ -9,7 +9,7 @@
 - We have [a BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
 
 ## Community
-| Name            | GitHub handle / IRC nick                         | Affiliation     | Flavors                    |
+| Name            | GitHub / IRC                                     | Affiliation     | Flavors                    |
 |-----------------|--------------------------------------------------|-----------------|----------------------------|
 | Antonio Huete   | [@tuxillo](https://github.com/tuxillo) / tuxillo | Independent     | DragonFly BSD              |
 | Brian Coca      | [@bcoca](https://github.com/bcoca) / bcoca       | Red Hat/Ansible |                            |
