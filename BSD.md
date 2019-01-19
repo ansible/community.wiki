@@ -4,7 +4,8 @@
 *The BSD Working Group collaborates on BSD and BSD-related technologies (incl. DragonFly, FreeBSD, NetBSD, OpenBSD, OPNSense, pfSense, TrueOS) in Ansible.*
 
 ## News
-- **We formed a new Working Group to improve the BSD support in Ansible.**
+- BSD works out of the box with most of the standard Unix modules.
+- **We formed a new Working Group to improve the BSD-specific support in Ansible.**
 - We have [a BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
 
 ## Community
