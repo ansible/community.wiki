@@ -32,6 +32,7 @@
   ~[#48986](https://github.com/ansible/ansible/pull/48986)~
 - Add RBAC support to user module -- @jpdasma
   ~[#48409](https://github.com/ansible/ansible/pull/48409)~
+- Add **See Also** sections to BSD modules referring related modules and websites
 - Add Solaris documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
   [#16178](https://github.com/ansible/ansible/issues/16178)
 - Review open pull-requests --
