@@ -34,8 +34,6 @@
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
 - Add ~Windows 2016,~ Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
-- Make httptester available for Windows VMs (for testing win_get_url and win_uri) -- *mattclay*
-  [#25420](https://github.com/ansible/ansible/issues/25420)
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *dagwieers*
   [#50033](https://github.com/ansible/ansible/pull/50033)
 
@@ -123,6 +121,8 @@ https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
 https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
 
 ## DONE
+- Make httptester available for Windows VMs (for testing win_get_url and win_uri) -- *jborean93*
+  [#46606](https://github.com/ansible/ansible/pull/46606)
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-314290865)
 - Add new DSC documentation and examples to existing Windows docs -- *trondhindenes*
