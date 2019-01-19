@@ -11,8 +11,8 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every AIX module.
 
 ## Community
-| Name             | GitHub handle / IRC nick                         | Affiliation     |
-| ---------------- |--------------------------------------------------|-----------------|
+| Name             | GitHub  / IRC                                    | Affiliation     |
+|------------------|--------------------------------------------------|-----------------|
 | Adam Morris      | [@MorrisA](https://github.com/MorrisA)           |                 |
 | Brian Coca       | [@bcoca](https://github.com/bcoca) / bcoca       | Red Hat/Ansible |
 | Christian Tremel | [@flynn1973](https://github.com/flynn1973)       |                 |
@@ -21,6 +21,8 @@
 | Joris Weijters   | [@molekuul](https://github.com/molekuul)         |                 |
 | Kairo Araujo     | [@kairoaraujo](https://github.com/kairoaraujo)   |                 |
 | Tyler Cross      | [@wtcross](https://github.com/wtcross)           | Red Hat/Ansible |
+
+*Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
 ## Ideas
 - Add modules from the IBM [AIXOSS community](https://github.com/aixoss/ansible-playbooks/tree/master/library)
