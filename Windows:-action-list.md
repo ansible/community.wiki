@@ -31,7 +31,6 @@
   [#63](https://github.com/ansible/proposals/issues/63)
 - Work out matrix of options wrt. ConfigureRemotingForAnsible.ps1 -- *jhawkesworth, trondhindenes*
   [#24938](https://github.com/ansible/ansible/pull/24938)
-- Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
 - Add ~Windows 2016,~ Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *dagwieers*
@@ -121,6 +120,7 @@ https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
 https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
 
 ## DONE
+- Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs (for testing win_get_url and win_uri) -- *jborean93*
   [#46606](https://github.com/ansible/ansible/pull/46606)
 - Create a diagnostic script for common WinRM configuration issues -- *jborean93*
