@@ -8,7 +8,7 @@
 - **We formed a new Working Group to improve the HP-UX-specific support in Ansible.**
 - We have [an HP-UX pinboard](https://github.com/ansible/community/issues/429), subscribe to it to stay informed!
 - There is no automated testing infrastructure for HP-UX yet, individual testing by contributors/users is critical.
-  This is why we need integration tests for every HP-UX module.
+  This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every HP-UX module.
 
 ## Community
 | Name             | GitHub handle / IRC nick                         | Affiliation     |
