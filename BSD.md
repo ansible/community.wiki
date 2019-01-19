@@ -8,7 +8,10 @@
 - We have [a BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
 
 ## Community
-- **TBD**
+| Name             | GitHub handle / IRC nick                         | Affiliation     |
+| ---------------- |--------------------------------------------------|-----------------|
+| Brian Coca       | [@bcoca](https://github.com/bcoca) / bcoca       | Red Hat/Ansible |
+| Dag Wieers       | [@dagwieers](https://github.com/dagwieers) / dag | Independent     |
 
 ## Ideas
 - **TBD**
