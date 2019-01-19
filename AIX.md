@@ -21,7 +21,7 @@
 | Tyler Cross      | [@wtcross](https://github.com/wtcross)           | RedHat/Ansible |
 
 ## Ideas
-- Add modules related to AIX package management
+- Add modules from the IBM [AIXOSS community](https://github.com/aixoss/ansible-playbooks/tree/master/library)
 - Fixes to existing modules to add AIX support
 - Improvements to AIX-specific facts
 
@@ -70,7 +70,3 @@
 
 ### future
 - **TBD**
-
-## half-baked/ideas
-- (https://github.com/flynn1973/ansible_aix_stanza)
-- IBM has a few AIX modules that would be nice to incorporate [AIXOSS modules](https://github.com/aixoss/ansible-playbooks/tree/master/library) &rarr; I added the aixoss ansible contributors in cc
