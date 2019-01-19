@@ -1,7 +1,7 @@
 [![Github solaris issues](https://img.shields.io/github/issues/ansible/ansible/solaris.svg?label=solaris+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:solaris)
 [![Github solaris PRs](https://img.shields.io/github/issues-pr/ansible/ansible/solaris.svg?label=solaris+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:solaris)
 # Solaris Working Group
-*The Solaris Working Group collaborates on Solaris and Solaris-related technologies (incl. Illumos, Nexenta, OmniOS, OpenIndiana, SmartOS, ZFS) in Ansible.*
+*The Solaris Working Group collaborates on Solaris and Solaris-related technologies (incl. Illumos, Nexenta, OmniOS, OpenIndiana, OpenSolaris, SmartOS, ZFS) in Ansible.*
 
 ## News
 - **We are forming a new Working Group to improve the Solaris support in Ansible.**
