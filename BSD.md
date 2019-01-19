@@ -35,6 +35,7 @@
   - Add information about specific BSD-flavors
   - Tips and tricks section
   - Mention BSD Working Group
+- Add **See Also** sections to BSD modules referring related modules and websites
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:bsd]]
 - Review open issues --
