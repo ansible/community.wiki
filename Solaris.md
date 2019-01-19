@@ -10,7 +10,10 @@
   This is why we need integration tests for every Solaris module.
 
 ## Community
-- **TBD**
+| Name             | GitHub handle / IRC nick                         | Affiliation     |
+| ---------------- |--------------------------------------------------|-----------------|
+| Brian Coca       | [@bcoca](https://github.com/bcoca) / bcoca       | Red Hat/Ansible |
+| Dag Wieers       | [@dagwieers](https://github.com/dagwieers) / dag | Independent     |
 
 ## Ideas
 - **TBD**
