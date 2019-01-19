@@ -31,10 +31,17 @@
 - Add missing integration tests to existing modules:
   - [pkgng](https://docs.ansible.com/ansible/devel/modules/pkgng_module.html),
     [portinstall](https://docs.ansible.com/ansible/devel/modules/portinstall_module.html)
+- Update [the BSD documentation](https://docs.ansible.com/ansible/latest/user_guide/intro_bsd.html):
+  - Add information about specific BSD-flavors
+  - Tips and tricks section
+  - Mention BSD Working Group
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:bsd]]
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:bsd]]
 
 ### future
+- **TBD**
+
+## Links
 - **TBD**
