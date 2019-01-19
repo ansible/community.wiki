@@ -22,10 +22,12 @@
 
 ### v2.8 release
 - New Solaris modules:
-  - nictagadm -- @Smithx10
-    [#35919](https://github.com/ansible/ansible/pull/35919)
   - zpool -- @mudingay
     [#43690](https://github.com/ansible/ansible/pull/43690)
+  - nictagadm -- @Smithx10
+    [#35919](https://github.com/ansible/ansible/pull/35919)
+  - zfs_delegate_admin -- @natefoo
+    [#19240](https://github.com/ansible/ansible/pull/19240)
 - Fix Solaris support in reboot module -- @jpdasma
   ~[#48986](https://github.com/ansible/ansible/pull/48986)~
 - Add RBAC support to user module -- @jpdasma
