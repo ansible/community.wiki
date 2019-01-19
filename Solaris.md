@@ -66,4 +66,4 @@
 - **TBD**
 
 ## Links
-- [Managing Solaris 11 via Ansible](https://liquidat.wordpress.com/2016/01/04/howto-managing-solaris-11-via-ansible/)
+- [Managing Solaris 11 via Ansible](https://liquidat.wordpress.com/2016/01/04/howto-managing-solaris-11-via-ansible/) by @liquidat
