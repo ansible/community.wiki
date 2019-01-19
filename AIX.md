@@ -4,6 +4,7 @@
 *The AIX Working Group collaborates on AIX and AIX-related technologies (incl. PowerHA and HACMP) in Ansible.*
 
 ## News
+- AIX works out of the box with most of the standard Unix modules.
 - **We formed a new Working Group to improve the AIX support in Ansible.**
 - We have [an AIX pinboard](https://github.com/ansible/community/issues/421), subscribe to it to stay informed!
 - There is no automated testing infrastructure for AIX yet, individual testing by contributors/users is critical.
