@@ -10,6 +10,6 @@
 
 ## rmcintosh
 
-## displague
+## [displague](https://github.com/displague)
 
 ## intheclouddan
