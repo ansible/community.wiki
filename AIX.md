@@ -76,3 +76,8 @@
 - [IBM AIXOSS playbooks](https://github.com/aixoss/ansible-playbooks)
 - [AIX PowerVM automation with Ansible](http://kairo.eti.br/aix-powervm-automation-with-ansible.html) by @kairoaraujo
 - [Ansible on AIX](https://www.djouxtech.net/posts/ansible-on-aix/) by @adejoux
+- [Automate infrastructure updates in a NIM environment](https://github.com/aixoss/ansible-playbooks/blob/master/docs/Ansible_Automate_infrastructure_updates_in_NIM_environment_v1.0.pdf) (PDF)
+  - [Installation on AIX and first cookbook](https://www.youtube.com/watch?v=-0PsBTDH7PM) (video)
+  - [Ansible SUMA playbook](https://www.youtube.com/watch?v=J_mtUHzo5Io) (video)
+  - [FLRTVC playbook](https://www.youtube.com/watch?v=95BvMB_U8A8) (video)
+- [Automate VIOS update in a NIM environment](https://github.com/aixoss/ansible-playbooks/blob/master/docs/Ansible_Automate_vios_update_in_NIM_environment_v0.9.pdf) (PDF)
