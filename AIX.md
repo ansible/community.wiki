@@ -12,7 +12,7 @@
 
 ## Community
 | Name             | GitHub (+ IRC)                                  | Affiliation     |
-|------------------|-------------------------------------------------|-----------------|
+|:-----------------|:------------------------------------------------|:----------------|
 | Adam Morris      | [MorrisA](https://github.com/MorrisA)           |                 |
 | Brian Coca       | [bcoca](https://github.com/bcoca)               | Red Hat/Ansible |
 | Christian Tremel | [flynn1973](https://github.com/flynn1973)       |                 |
