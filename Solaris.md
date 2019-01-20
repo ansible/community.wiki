@@ -15,6 +15,7 @@
 |------------------|--------------------------------------------------|-----------------|
 | Brian Coca       | [@bcoca](https://github.com/bcoca) / bcoca       | Red Hat/Ansible |
 | Dag Wieers       | [@dagwieers](https://github.com/dagwieers) / dag | Independent     |
+| Jasper Lievisse Adriaanse | [@jasperla](https://github.com/jasperla) / jasperla | Independent |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
