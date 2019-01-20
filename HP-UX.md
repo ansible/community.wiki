@@ -42,4 +42,4 @@
 - **TBD**
 
 ## Links
-- **TBD**
+- [Managing HP-UX using Ansible](https://theargo.io/post/ansible_on_hp_ux_11_dot_31/)
