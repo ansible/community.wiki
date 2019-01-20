@@ -12,7 +12,7 @@
 
 ## Community
 | Name             | GitHub (+ IRC)                                  | Affiliation     |
-|------------------|-------------------------------------------------|-----------------|
+|:-----------------|:------------------------------------------------|:----------------|
 | Brian Coca       | [bcoca](https://github.com/bcoca)               | Red Hat/Ansible |
 | Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
 
