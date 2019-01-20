@@ -11,16 +11,16 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every AIX module.
 
 ## Community
-| Name             | GitHub  / IRC                                    | Affiliation     |
-|------------------|--------------------------------------------------|-----------------|
-| Adam Morris      | [@MorrisA](https://github.com/MorrisA)           |                 |
-| Brian Coca       | [@bcoca](https://github.com/bcoca) / bcoca       | Red Hat/Ansible |
-| Christian Tremel | [@flynn1973](https://github.com/flynn1973)       |                 |
-| Dag Wieers       | [@dagwieers](https://github.com/dagwieers) / dag | Independent     |
-| Gabriel Forster  | [@gforster](https://github.com/gforster)         |                 |
-| Joris Weijters   | [@molekuul](https://github.com/molekuul)         |                 |
-| Kairo Araujo     | [@kairoaraujo](https://github.com/kairoaraujo)   |                 |
-| Tyler Cross      | [@wtcross](https://github.com/wtcross)           | Red Hat/Ansible |
+| Name             | GitHub (+ IRC)                                  | Affiliation     |
+|------------------|-------------------------------------------------|-----------------|
+| Adam Morris      | [MorrisA](https://github.com/MorrisA)           |                 |
+| Brian Coca       | [bcoca](https://github.com/bcoca)               | Red Hat/Ansible |
+| Christian Tremel | [flynn1973](https://github.com/flynn1973)       |                 |
+| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
+| Gabriel Forster  | [gforster](https://github.com/gforster)         |                 |
+| Joris Weijters   | [molekuul](https://github.com/molekuul)         |                 |
+| Kairo Araujo     | [kairoaraujo](https://github.com/kairoaraujo)   |                 |
+| Tyler Cross      | [wtcross](https://github.com/wtcross)           | Red Hat/Ansible |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
