@@ -20,7 +20,7 @@
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
 ## Ideas
-- **TBD**
+- **TBD** *What can be improved?*
 
 ## Action plan
 
