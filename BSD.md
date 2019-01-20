@@ -5,7 +5,7 @@
 
 ## News
 - BSD works out of the box with most of the standard Unix modules.
-- **We formed a new Working Group to improve the BSD-specific support in Ansible.**
+- **We formed a Working Group to improve the BSD-specific support in Ansible.**
 - We have [a BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
 
 ## Community
