@@ -1,7 +1,7 @@
 [![Github bsd issues](https://img.shields.io/github/issues/ansible/ansible/bsd.svg?label=bsd+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:bsd)
 [![Github bsd PRs](https://img.shields.io/github/issues-pr/ansible/ansible/bsd.svg?label=bsd+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:bsd)
 # BSD Working Group
-*The BSD Working Group collaborates on BSD and BSD-related technologies (incl. DragonFly, FreeBSD, NetBSD, OpenBSD, OPNSense, pfSense, TrueOS) in Ansible.*
+*The BSD Working Group collaborates on BSD and BSD-related technologies (incl. DragonFly, FreeBSD, NetBSD, OpenBSD, TrueOS, FreeNAS, OPNSense, pfSense) in Ansible.*
 
 ## News
 - BSD works out of the box with most of the standard Unix modules.
@@ -9,13 +9,13 @@
 - We have [a BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
 
 ## Community
-| Name            | GitHub / IRC                                     | Affiliation     | Flavors                    |
-|-----------------|----------------------------------------------------------|-----------------|----------------------------|
-| Antonio Huete   | [@tuxillo](https://github.com/tuxillo) / tuxillo         | Independent     | DragonFly BSD              |
-| Brian Coca      | [@bcoca](https://github.com/bcoca) / bcoca               | Red Hat/Ansible |                            |
-| Dag Wieers      | [@dagwieers](https://github.com/dagwieers) / dag         | Independent     | FreeBSD, pfSense, OPNsense |
-| Ross Williams   | [@overhacked](https://github.com/overhacked) / overhacked | Independent     | FreeBSD, pfSense, FreeNAS |
-| Jasper Lievisse Adriaanse | [@jasperla](https://github.com/jasperla) / jasperla | Independent | OpenBSD |
+| Name            | GitHub (+ IRC)                                    | Affiliation     | Flavors                    |
+|-----------------|---------------------------------------------------|-----------------|----------------------------|
+| Antonio Huete   | [tuxillo](https://github.com/tuxillo)             | Independent     | DragonFly BSD              |
+| Brian Coca      | [bcoca](https://github.com/bcoca)                 | Red Hat/Ansible |                            |
+| Dag Wieers      | [dagwieers](https://github.com/dagwieers) / dag   | Independent     | FreeBSD, pfSense, OPNsense |
+| Ross Williams   | [overhacked](https://github.com/overhacked)       | Independent     | FreeBSD, pfSense, FreeNAS  |
+| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla) | Independent     | OpenBSD                    |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
