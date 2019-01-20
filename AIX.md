@@ -5,7 +5,7 @@
 
 ## News
 - AIX works out of the box with most of the standard Unix modules.
-- **We formed a new Working Group to improve the AIX-specific support in Ansible.**
+- **We formed a Working Group to improve the AIX-specific support in Ansible.**
 - We have [an AIX pinboard](https://github.com/ansible/community/issues/421), subscribe to it to stay informed!
 - There is no automated testing infrastructure for AIX yet, individual testing by contributors/users is critical.
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every AIX module.
