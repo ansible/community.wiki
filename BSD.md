@@ -10,10 +10,11 @@
 
 ## Community
 | Name            | GitHub / IRC                                     | Affiliation     | Flavors                    |
-|-----------------|--------------------------------------------------|-----------------|----------------------------|
-| Antonio Huete   | [@tuxillo](https://github.com/tuxillo) / tuxillo | Independent     | DragonFly BSD              |
-| Brian Coca      | [@bcoca](https://github.com/bcoca) / bcoca       | Red Hat/Ansible |                            |
-| Dag Wieers      | [@dagwieers](https://github.com/dagwieers) / dag | Independent     | FreeBSD, pfSense, OPNsense |
+|-----------------|----------------------------------------------------------|-----------------|----------------------------|
+| Antonio Huete   | [@tuxillo](https://github.com/tuxillo) / tuxillo         | Independent     | DragonFly BSD              |
+| Brian Coca      | [@bcoca](https://github.com/bcoca) / bcoca               | Red Hat/Ansible |                            |
+| Dag Wieers      | [@dagwieers](https://github.com/dagwieers) / dag         | Independent     | FreeBSD, pfSense, OPNsense |
+| Ross Williams   | [@overhacked](https://github.com/overhacked) / overhacked | Independent     | FreeBSD, pfSense, FreeNAS |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
