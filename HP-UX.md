@@ -26,8 +26,6 @@
 ## Action plan
 
 ### v2.8 release
-- New HP-UX modules:
-  - No new modules scheduled
 - Add HP-UX documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
   [#16178](https://github.com/ansible/ansible/issues/16178)
 - Add missing integration tests to existing modules:
@@ -37,9 +35,6 @@
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:hpux]]
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:hpux]]
-
-### future
-- **TBD**
 
 ## Links
 - [Managing HP-UX using Ansible](https://theargo.io/post/ansible_on_hp_ux_11_dot_31/)
