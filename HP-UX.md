@@ -28,7 +28,6 @@
 ### v2.8 release
 - New HP-UX modules:
   - No new modules scheduled
-- Add **See Also** sections to BSD modules referring related modules and websites
 - Add HP-UX documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
   [#16178](https://github.com/ansible/ansible/issues/16178)
 - Add missing integration tests to existing modules:
