@@ -14,6 +14,7 @@
 | Antonio Huete   | [tuxillo](https://github.com/tuxillo)             | Independent     | DragonFly BSD              |
 | Brian Coca      | [bcoca](https://github.com/bcoca)                 | Red Hat/Ansible |                            |
 | Dag Wieers      | [dagwieers](https://github.com/dagwieers) / dag   | Independent     | FreeBSD, pfSense, OPNsense |
+| Dmitry Marakasov | [AMDmi3](https://github.com/AMDmi3) / AMDmi3     | FreeBSD         | FreeBSD                    |
 | Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla) | Independent     | OpenBSD                    |
 | Ross Williams   | [overhacked](https://github.com/overhacked)       | Independent     | FreeBSD, pfSense, FreeNAS  |
 
