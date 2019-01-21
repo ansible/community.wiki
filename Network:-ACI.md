@@ -70,14 +70,14 @@
   - **mso_schema_template_l3out** -- @dagwieers
   - **mso_schema_template_vrf** -- @dagwieers
   - mso_schema_template_anp_epg_contract -- @dagwieers
-  - mso_schema_template_anp_epg_subnet -- @dagwieers
+  - **mso_schema_template_anp_epg_subnet** -- @dagwieers
   - mso_schema_template_anp_epg_usegattr ?? -- @dagwieers
   - mso_schema_template_anp_epg_selector -- @dagwieers
   - mso_schema_template_anp_epg_selector_expression -- @dagwieers
   - mso_schema_template_bd_subnet -- @dagwieers
   - mso_schema_template_contract_filter (incl. provider-to-consumer and consumer-to-provider ?) -- @dagwieers
   - mso_schema_template_contract_filter_directive -- @dagwieers
-  - mso_schema_template_externalepg_subnet -- @dagwieers
+  - **mso_schema_template_externalepg_subnet** -- @dagwieers
   - mso_schema_template_filter_entry -- @dagwieers
   - mso_schema_template_vrf_contract (incl. consumer and provider) -- @dagwieers
   - mso_schema_site_anp -- @dagwieers
