@@ -17,6 +17,7 @@
 | Dmitry Marakasov | [AMDmi3](https://github.com/AMDmi3)              | FreeBSD         | FreeBSD                    |
 | Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla) | Independent     | OpenBSD                    |
 | Ross Williams   | [overhacked](https://github.com/overhacked)       | Independent     | FreeBSD, pfSense, FreeNAS  |
+| Orion Poplawski | [opoplawski](https://github.com/opoplawski) / orionp | Independent  | pfSense |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
