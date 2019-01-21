@@ -70,7 +70,7 @@
   - **mso_schema_template_intersitel3out** -- @dagwieers
   - **mso_schema_template_l3out** -- @dagwieers
   - **mso_schema_template_vrf** -- @dagwieers
-  - **mso_schema_template_anp_epg_contract -- @dagwieers
+  - mso_schema_template_anp_epg_contract -- @dagwieers
   - mso_schema_template_anp_epg_subnet -- @dagwieers
   - mso_schema_template_anp_epg_usegattr ?? -- @dagwieers
   - mso_schema_template_anp_epg_selector -- @dagwieers
