@@ -45,7 +45,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[AIX]]
 - [[BSD]]
 - [[HP-UX]]
-- [[Remote Management]] -- *Lights out Management*
+- [[Remote Management]] -- *Out-of-band management*
 - [[Solaris]]
 - [[Windows]]
 
