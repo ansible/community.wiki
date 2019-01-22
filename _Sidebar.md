@@ -1,71 +1,47 @@
-## **Working groups**
+## Working groups
+**Ansible:**<br/>
+[[Community]], 
+[[Contributor&nbsp;Experience|Contributor Experience]],
+[[Docs]],
+[[News]],
+[[Outreach]],
+[[Releases|RelEng]],
+[[Testing]]
 
-- **[[AIX]]**
-- **[[AWS]]**
-- **[[Azure]]:**
-  [[Plan|Azure: Action-plan]],
-  [[Module Guidelines|Azure-Module-Guidelines]]
-- **[[BSD]]**
-- **[[CloudStack]]**
-- **[[Community]]:**
-  [[Metrics|Community: Metrics]]
-- **[[Contributor Experience]]:**
-  [[Plan|Contributor Experience: Plan]]
-- **[[Container]]**
-- **[[Docs]]**
-- **[[Gitlab]]**
-- **[[HP-UX]]**
-- **[[JBoss]]:**
-  [[Background|JBoss: Background]],
-  [[Roadmap|JBoss: Roadmap]]
-- **[[Linode]]**
-  [[Ideas|Linode: community plan]],
-  [[Plan|Linode: action list]],
-  [[Progress|Linode: progress tracker]]
-- **[[Molecule]]**
-- **[[Network]]:**
-  <br>
-  Core:
-    [[Ideas|Network:Core community plan]],
-    [[Plan|Network:Core action list]]
-  <br>
-  ACI:
-    [[Ideas|Network: ACI Community plan]],
-    [[Plan|Network: ACI]]
-  <br>
-  More:
-    [[AVI|Network: AVI]],
-    [[F5|Network: F5]],
-    [[Meraki|Network: Meraki]],
-    [[NXOS|Network: NXOS]]
-- **[[News]]**
-- **[[Outreach]]:**
-  [[Meetups|Outreach: Meetups]],
-  [[Speakers|Outreach: Speakers]],
-  [[Materials|Outreach: Books and Materials]],
-  [[Workshops|Outreach: Workshops]],
-  [[Conferences|Community: Conferences]]
-- **[[Solaris]]**
-- **[[Testing]]:**
-  [[Plan|Testing: action list]],
-  [[Progress|Testing: progress tracker]]
-- **[[VMware]]:**
-  [[Docs|VMware: documentation]],
-  [[Ideas|VMware: community plan]],
-  [[Plan|VMware: action list]],
-  [[Progress|VMware: progress tracker]]
-- **[[Windows]]:**
-  [[Ideas|Windows: community plan]],
-  [[Plan|Windows: action list]],
-  [[Progress|Windows: progress tracker]],
-  [[Sprints|Windows: sprints]]
+**Cloud:**<br/>
+[[AWS]],
+[[Azure]],
+[[CloudStack]],
+[[Container]],
+[[Linode]],
+[[VMware]]
 
-## **Module communities**
+**Networking:**<br/>
+[[ACI|Network: ACI]],
+[[AVI|Network: AVI]],
+**[[Core|Network]]**,
+[[F5|Network: F5]],
+[[Meraki|Network: Meraki]],
+[[NXOS|Network: NXOS]]
 
-[[unarchive|Module: unarchive]] -
-[[xml|Module: xml]] -
-[[yum|Module: yum]]
+**Software:**<br/>
+[[Gitlab]],
+[[JBoss]]
 
-## **Plugin communities**
+**System:**<br/>
+[[AIX]],
+[[BSD]],
+[[HP-UX]],
+[[Solaris]],
+[[Windows]]
 
+**Tools:**<br/>
+[[Molecule]]
+
+## Communities
+**Modules:**<br/>
+[[unarchive|Module: unarchive]],
+[[xml|Module: xml]]
+
+**Plugins:**<br/>
 [[httpapi|Plugin: httpapi]]
