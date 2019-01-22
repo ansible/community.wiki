@@ -14,6 +14,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Contributor Experience]]
 - [[Container]]
 - [[Docs]]
+- [[Gitlab]]
 - [[HP-UX]]
 - [[JBoss]]
 - [[Linode]]
