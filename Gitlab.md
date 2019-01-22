@@ -11,10 +11,10 @@
 ## Community
 | Name             | GitHub (+ IRC)                                  | Affiliation     |
 |:-----------------|:------------------------------------------------|:----------------|
-| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
 | Andrea Tartaglia | [Shaps](https://github.com/Shaps) / shaps       | Independent     |
-| Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Independent     |
+| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
 | Marcus Watkins   | [marwatk](https://github.com/marwatk)           | Independent     |
+| Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Independent     |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
