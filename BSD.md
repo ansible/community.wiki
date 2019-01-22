@@ -15,7 +15,7 @@
 |Brian Coca      |[bcoca](https://github.com/bcoca)                   |Red Hat/Ansible|                          |
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag     |Independent    |FreeBSD, pfSense, OPNsense|
 |Dmitry Marakasov|[AMDmi3](https://github.com/AMDmi3)                 |FreeBSD        |FreeBSD                   |
-|Jasper Lievisse Adriaanse| [jasperla](https://github.com/jasperla)   |Independent    |OpenBSD                   |
+|Jasper Lievisse Adriaanse|[jasperla](https://github.com/jasperla)    |Independent    |OpenBSD                   |
 |Orion Poplawski |[opoplawski](https://github.com/opoplawski) / orionp|Independent    |pfSense                   |
 |Ross Williams   |[overhacked](https://github.com/overhacked)         |Independent    |FreeBSD, pfSense, FreeNAS |
 
