@@ -23,19 +23,12 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Linode]]
 - [[VMware]]
 
-## Modules
-- [[unarchive|Module: unarchive]]
-- [[xml|Module: xml]]
-
 ## [[Network|Network]]
 - [[ACI|Network: ACI]]
 - [[AVI|Network: AVI]]
 - [[F5|Network: F5]]
 - [[Meraki|Network: Meraki]]
 - [[NXOS|Network: NXOS]]
-
-## Plugins
-- [[httpapi|Plugin: httpapi]]
 
 ## Software
 - [[GitLab]]
@@ -55,3 +48,11 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[AWX]]
 - [[Galaxy]]
 - [[Molecule]]
+
+### Communities
+## Modules
+- [[unarchive|Module: unarchive]]
+- [[xml|Module: xml]]
+
+## Plugins
+- [[httpapi|Plugin: httpapi]]
