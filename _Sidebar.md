@@ -13,6 +13,7 @@
 [[Azure]],
 [[CloudStack]],
 [[Container]],
+[[Docker]],
 [[Linode]],
 [[VMware]]
 
