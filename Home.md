@@ -6,20 +6,26 @@ Ultimately, it should provide new contributors or passing users insight in how w
 # Working groups
 ## Ansible
 - [[Community]]
-- [[Contributor Experience]]
+- [[Contributor Experience]] -- *How to make life easier for Contributors*
 - [[Docs]]
 - [[News]]
-- [[Outreach]] -- *Includes Meetups*
+- [[Outreach]] -- *Includes Events & Meetups*
 - [[Release Engineering|RelEng]] -- *Making Ansible Releases*
 - [[Testing]]
 
-## Cloud
+## Cloud & VM
 - [[AWS]]
 - [[Azure]]
 - [[CloudStack]]
 - [[Container]]
+- [[Digital Ocean]]
+- [[Docker]]
 - [[Linode]]
 - [[VMware]]
+
+## Modules
+- [[unarchive|Module: unarchive]]
+- [[xml|Module: xml]]
 
 ## [[Network|Network]]
 - [[ACI|Network: ACI]]
@@ -28,14 +34,18 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Meraki|Network: Meraki]]
 - [[NXOS|Network: NXOS]]
 
+## Plugins
+- [[httpapi|Plugin: httpapi]]
+
 ## Software
-- [[Gitlab]]
+- [[GitLab]]
 - [[JBoss]]
 
 ## System
 - [[AIX]]
 - [[BSD]]
 - [[HP-UX]]
+- [[Remote Management]] -- *Lights out Management*
 - [[Solaris]]
 - [[Windows]]
 
@@ -44,11 +54,3 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[AWX]]
 - [[Galaxy]]
 - [[Molecule]]
-
-# Communities
-## Modules
-- [[unarchive|Module: unarchive]]
-- [[xml|Module: xml]]
-
-## Plugins
-- [[httpapi|Plugin: httpapi]]
