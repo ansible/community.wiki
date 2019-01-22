@@ -76,3 +76,6 @@ There are a lot of experienced Ansible speakers all over the world -- and with t
 
 * Add your name here!
 
+## Notes for presenters
+
+* [This repository contains an ever-growing and -evolving list of resources for public speaking. The primary focus is presenting at technical conferences, but many of the lessons here can be applied to many different public speaking events & audiences.](https://github.com/vmbrasseur/Public_Speaking)
