@@ -46,4 +46,4 @@
 - **TBD**
 
 ## Links
-- **TBD**
+- [Galaxy Gitlab roles](https://galaxy.ansible.com/search?keywords=Gitlab&page_size=100)
