@@ -59,7 +59,6 @@
   - **mso_user_role** -- @dagwieers
   - **mso_schema** -- @dagwieers
     ~[47758](https://github.com/ansible/ansible/pull/47758)~
-  - **mso_schema_site** -- @dagwieers
   - **mso_schema_template** -- @dagwieers
   - **mso_schema_template_anp** -- @dagwieers
   - **mso_schema_template_anp_epg** -- @dagwieers
@@ -69,6 +68,7 @@
   - ~**mso_schema_template_contract**~ -- @dagwieers
   - **mso_schema_template_contract_filter** -- @dagwieers
   - **mso_schema_template_externalepg** -- @dagwieers
+  - **mso_schema_template_externalepg_subnet** -- @dagwieers
   - ~**mso_schema_template_filter**~ -- @dagwieers
   - **mso_schema_template_filter_entry** -- @dagwieers
   - **mso_schema_template_l3out** -- @dagwieers
@@ -78,9 +78,9 @@
   - mso_schema_template_anp_epg_selector -- @dagwieers
   - mso_schema_template_anp_epg_selector_expression -- @dagwieers
   - mso_schema_template_contract_filter_directive -- @dagwieers
-  - **mso_schema_template_externalepg_subnet** -- @dagwieers
   - mso_schema_template_filter_entry -- @dagwieers
   - mso_schema_template_vrf_contract (incl. consumer and provider) -- @dagwieers
+  - mso_schema_site -- @dagwieers
   - mso_schema_site_anp -- @dagwieers
   - mso_schema_site_anp_epg -- @dagwieers
   - mso_schema_site_anp_epg_domain -- @dagwieers
