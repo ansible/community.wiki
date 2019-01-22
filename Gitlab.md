@@ -21,6 +21,7 @@
 ## Ideas
 - Add **See Also** sections to Gitlab modules referring related modules and websites
 - Add specific Gitlab  documentation to documentation website
+- Determine which upstream library (if any) to use for all modules
 
 ## Action plan
 
