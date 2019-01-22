@@ -6,7 +6,7 @@
 ## News
 - **We formed a Working Group to improve the Gitlab-specific support in Ansible.**
 - There is no automated testing infrastructure for Gitlab, individual testing by contributors/users is critical.
-  This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every AIX module.
+  This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every GitLab module.
 
 ## Community
 | Name             | GitHub (+ IRC)                                  | Affiliation     |
