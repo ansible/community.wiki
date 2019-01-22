@@ -35,7 +35,7 @@
 [[Solaris]],
 [[Windows]]
 
-**Tools:**<br/>
+**Tooling:**<br/>
 [[Molecule]]
 
 ## Communities
