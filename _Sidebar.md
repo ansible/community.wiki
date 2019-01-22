@@ -35,6 +35,9 @@
 [[Windows]]
 
 **Tooling:**<br/>
+[[ansible-lint]],
+[[AWX]],
+[[Galaxy]],
 [[Molecule]]
 
 ## Communities
