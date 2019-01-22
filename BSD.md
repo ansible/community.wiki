@@ -9,15 +9,15 @@
 - We have [a BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
 
 ## Community
-| Name            | GitHub (+ IRC)                                    | Affiliation     | Flavours                   |
-|:----------------|:--------------------------------------------------|:----------------|:---------------------------|
-| Antonio Huete   | [tuxillo](https://github.com/tuxillo)             | Independent     | DragonFly BSD              |
-| Brian Coca      | [bcoca](https://github.com/bcoca)                 | Red Hat/Ansible |                            |
-| Dag Wieers      | [dagwieers](https://github.com/dagwieers) / dag   | Independent     | FreeBSD, pfSense, OPNsense |
-| Dmitry Marakasov | [AMDmi3](https://github.com/AMDmi3)              | FreeBSD         | FreeBSD                    |
-| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla) | Independent     | OpenBSD                    |
-| Ross Williams   | [overhacked](https://github.com/overhacked)       | Independent     | FreeBSD, pfSense, FreeNAS  |
-| Orion Poplawski | [opoplawski](https://github.com/opoplawski) / orionp | Independent  | pfSense |
+|Name            |GitHub (+ IRC)                                      |Affiliation    |Flavours                  |
+|:---------------|:---------------------------------------------------|:--------------|:-------------------------|
+|Antonio Huete   |[tuxillo](https://github.com/tuxillo)               |Independent    |DragonFly BSD             |
+|Brian Coca      |[bcoca](https://github.com/bcoca)                   |Red Hat/Ansible|                          |
+|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag     |Independent    |FreeBSD, pfSense, OPNsense|
+|Dmitry Marakasov|[AMDmi3](https://github.com/AMDmi3)                 |FreeBSD        |FreeBSD                   |
+|Jasper Lievisse Adriaanse| [jasperla](https://github.com/jasperla)   |Independent    |OpenBSD                   |
+|Orion Poplawski |[opoplawski](https://github.com/opoplawski) / orionp|Independent    |pfSense                   |
+|Ross Williams   |[overhacked](https://github.com/overhacked)         |Independent    |FreeBSD, pfSense, FreeNAS |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
