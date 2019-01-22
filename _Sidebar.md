@@ -13,6 +13,7 @@
 [[Azure]],
 [[CloudStack]],
 [[Container]],
+[[Digital&nbsp;Ocean|Digital Ocean]],
 [[Docker]],
 [[Linode]],
 [[VMware]]
@@ -32,6 +33,8 @@
 [[AIX]],
 [[BSD]],
 [[HP-UX]],
+[[Lockdown]],
+[[Remote Management]],
 [[Solaris]],
 [[Windows]]
 
