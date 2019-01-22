@@ -12,6 +12,7 @@
 | Name             | GitHub (+ IRC)                                  | Affiliation     |
 |:-----------------|:------------------------------------------------|:----------------|
 | Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
+| Andrea Tartaglia | [Shaps](https://github.com/Shaps) / shaps       | Independent     |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
