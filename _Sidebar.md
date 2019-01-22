@@ -16,10 +16,9 @@
 [[Linode]],
 [[VMware]]
 
-**Networking:**<br/>
+**[[Networking|Network]]:**<br/>
 [[ACI|Network: ACI]],
 [[AVI|Network: AVI]],
-**[[Core|Network]]**,
 [[F5|Network: F5]],
 [[Meraki|Network: Meraki]],
 [[NXOS|Network: NXOS]]
