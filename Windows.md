@@ -26,9 +26,10 @@ More information about the community and its participants are at: https://github
 
 
 ## Meetings
-We have **weekly meetings on Tuesdays** and IRC channel **#ansible-windows** to collaborate.
-
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/windows).
+
+We have **weekly meetings on Tuesdays** on IRC channel
+[#ansible-windows](https://webchat.freenode.net/?channels=ansible-windows).
 
 Meeting minutes and logs are available
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-windows) or
