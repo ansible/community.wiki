@@ -44,4 +44,5 @@
 - **TBD**
 
 ## Links
-- **TBD**
+- [Managing your Macbook with Ansible](https://dzone.com/articles/managing-your-macbook-with-ansible)
+- [Mac Development Ansible Playbook](https://github.com/geerlingguy/mac-dev-playbook)
