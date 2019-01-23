@@ -15,6 +15,7 @@
 | Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
 | Marcus Watkins   | [marwatk](https://github.com/marwatk)           | Independent     |
 | Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Independent     |
+| Guillaume Lunik   | [Lunik](https://github.com/Lunik)              | Independent     |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
