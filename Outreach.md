@@ -21,3 +21,7 @@ A starting point with [[tips and tricks|Outreach: Workshops]] for organizing an 
 ## Reaching Out to Other Meetups
 
 There are likely other meetups in your area. They might be interested in Ansible too! Here's a [[brief guide|Outreach: Other Meetups]] to reaching out to them. 
+
+## Related conferences
+
+[[Various conferences|Community: Conferences]] are held around the world where Ansible would fit the description.
