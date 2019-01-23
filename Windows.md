@@ -16,12 +16,13 @@
 More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-windows
 
 ## Community
-| Name                      | GitHub (+ IRC)                                  | Affiliation     |
-|:--------------------------|:------------------------------------------------|:----------------|
-| **Jordan Borean**         | [jborean93](https://github.com/jborean93)       | Red Hat/Ansible |
-| **Matt Davis**            | [nitzmahone](https://github.com/nitzmahone)     | Red Hat/Ansible |
-| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
-| John Hawkesworth          | [jhawkesworth](https://github.com/jhawkesworth) |                 |
+| Name                      | GitHub (+ IRC)                                   | Affiliation     |
+|:--------------------------|:-------------------------------------------------|:----------------|
+| **Jordan Borean**         | [jborean93](https://github.com/jborean93)        | Red Hat/Ansible |
+| **Matt Davis**            | [nitzmahone](https://github.com/nitzmahone)      | Red Hat/Ansible |
+| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag  | Independent     |
+| John Hawkesworth          | [jhawkesworth](https://github.com/jhawkesworth)  |                 |
+| Trond Hindenes            | [trondhindenes](https://github.com/trondhindenes |                 |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
