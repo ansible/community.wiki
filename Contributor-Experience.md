@@ -12,7 +12,7 @@ That said, we will look at anything else that could be considered useful to the 
 
 Ideas and work is tracked via:
 
-* [[Plan|Contributor Experience: Plan]] High level plan and themes
+* [[Plan|Contributor Experience: Plan]] -- *High level plan and themes*
 * [Related issues & PRs](https://github.com/orgs/ansible/projects/2)
 
 Discussion welcome in `#ansible-devel`
