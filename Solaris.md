@@ -30,9 +30,9 @@
   - zpool -- @mudingay
     [#43690](https://github.com/ansible/ansible/pull/43690)
   - nictagadm -- @Smithx10
-    [#35919](https://github.com/ansible/ansible/pull/35919)
+    ~[#35919](https://github.com/ansible/ansible/pull/35919)~
   - zfs_delegate_admin -- @natefoo
-    [#19240](https://github.com/ansible/ansible/pull/19240)
+    ~[#19240](https://github.com/ansible/ansible/pull/19240)~
 - Fix Solaris support in reboot module -- @jpdasma
   ~[#48986](https://github.com/ansible/ansible/pull/48986)~
 - Add RBAC support to user module -- @jpdasma
@@ -58,6 +58,7 @@
     [ipadm_ifprop](https://docs.ansible.com/ansible/devel/modules/ipadm_ifprop_module.html),
     [ipadm_prop](https://docs.ansible.com/ansible/devel/modules/ipadm_prop_module.html),
     [imgadm](https://docs.ansible.com/ansible/devel/modules/imgadm_module.html),
+    [nictagadm](https://docs.ansible.com/ansible/devel/modules/nictagadm_module.html),
     [pkg5](https://docs.ansible.com/ansible/devel/modules/pkg5_module.html),
     [pkgin](https://docs.ansible.com/ansible/devel/modules/pkgin_module.html),
     [smartos_image_facts](https://docs.ansible.com/ansible/devel/modules/smartos_image_facts_module.html),
@@ -65,6 +66,7 @@
     [svr4pkg](https://docs.ansible.com/ansible/devel/modules/srv4pkg_module.html),
     [vmadm](https://docs.ansible.com/ansible/devel/modules/vmadm_module.html),
     [zfs](https://docs.ansible.com/ansible/devel/modules/zfs_module.html),
+    [zfs_delegate_admin](https://docs.ansible.com/ansible/devel/modules/zfs_delegate_admin_module.html),
     [zfs_facts](https://docs.ansible.com/ansible/devel/modules/zfs_facts_module.html),
     [zpool_facts](https://docs.ansible.com/ansible/devel/modules/zpool_facts_module.html)
 
