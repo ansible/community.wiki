@@ -32,7 +32,7 @@ If you want to bring up an issue, a review-request or a PR to discuss on the mee
 
 Meeting minutes and logs are available
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-windows) or
-[by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=windows_working_group) (2017).
+[by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=windows_working_group).
 
 ## Community effort (help welcome !)
 - Help with [Windows issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
