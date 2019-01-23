@@ -7,7 +7,7 @@
 ## News
 - **A total of [91 dedicated Windows modules](http://docs.ansible.com/ansible/devel/modules/list_of_windows_modules.html) ship with Ansible v2.7 !**
 - We have [a Windows meeting agenda](https://github.com/ansible/community/issues/420) and
-  [a Windows pinboard](https://github.com/ansible/community/issues/421), subscribe to them to stay informed!
+  [a pinboard](https://github.com/ansible/community/issues/421), subscribe to them to stay informed!
 - We have [[a list of ideas|Windows: community plan]] and [[a progress tracker|Windows: progress tracker]] on this Wiki.
 - From time to time we do [[sprints|Windows: sprints]] to help fight the growing issue and PR queue.
 
