@@ -34,6 +34,7 @@
 [[BSD]],
 [[HP-UX]],
 [[Lockdown]],
+[[macOS]],
 [[Remote Management]],
 [[Solaris]],
 [[Windows]]
