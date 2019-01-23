@@ -28,9 +28,9 @@
 
 ### v2.8 release
 - New macOS modules:
-  - homebrew_bundle -- @danieljaouen
+  - **homebrew_bundle** -- @danieljaouen
     [#46401](https://github.com/ansible/ansible/pull/46401)
-  - macos_pref -- @kinglouie
+  - **macos_pref** -- @kinglouie
     [#35683](https://github.com/ansible/ansible/pull/35683)
 - Add missing integration tests to existing modules:
   - [macports](https://docs.ansible.com/ansible/devel/modules/macports_module.html),
