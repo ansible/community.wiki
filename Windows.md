@@ -30,6 +30,10 @@ We have **weekly meetings on Tuesdays** and IRC channel **#ansible-windows** to 
 
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/windows).
 
+Meeting minutes and logs are available
+[by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-windows) or
+[by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=windows_working_group).
+
 ## Community effort (help welcome !)
 - Help with [Windows issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
 - Review [Windows pull-requests](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:windows)  --  *review, feedback*
