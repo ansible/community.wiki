@@ -1,13 +1,35 @@
 [![Github windows issues](https://img.shields.io/github/issues/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)
 [![Github windows PRs](https://img.shields.io/github/issues-pr/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:windows)
 
-*This document lists actionable items discussed in meetings or on IRC.*
+# Windows Working Group
+*The Windows Working Group collaborates on Windows and Windows-related technologies in Ansible.*
 
 ## News
 - **A total of [91 dedicated Windows modules](http://docs.ansible.com/ansible/devel/modules/list_of_windows_modules.html) ship with Ansible v2.7 !**
+- We have **weekly meetings on Tuesdays** and IRC channel **#ansible-windows** to collaborate.
 - We have [a Windows pinboard](https://github.com/ansible/community/issues/421) and
   [a Windows meeting agenda](https://github.com/ansible/community/issues/420),
   subscribe to them to stay informed!
+- We have [[a list of ideas|Windows: community plan]] and [[a progress tracker|Windows: progress tracker]] on this Wiki.
+- From time to time we do [[sprints|Windows: sprints]] to help fight the growing issue and PR queue.
+
+More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-windows
+
+## Community
+| Name                      | GitHub (+ IRC)                                  | Affiliation     |
+|:--------------------------|:------------------------------------------------|:----------------|
+| **Jordan Borean**         | [jborean93](https://github.com/jborean93)       | Red Hat/Ansible |
+| **Matt Davis**            | [nitzmahone](https://github.com/nitzmahone)     | Red Hat/Ansible |
+| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
+| John Hawkesworth          | [jhawkesworth](https://github.com/jhawkesworth) |                 |
+
+*Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
+
+
+## Meetings
+We have **weekly meetings on Tuesdays** and IRC channel **#ansible-windows** to collaborate.
+
+If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/windows).
 
 ## Community effort (help welcome !)
 - Help with [Windows issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
@@ -21,8 +43,6 @@
   [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#feature-parity-with-python-modules)
 - Add diff support to Windows modules  --
   [progress](https://github.com/ansible/community/wiki/Windows:-progress-tracker#missing-diff-support)
-
-## Easy fixes
 
 
 ## Individual actions
