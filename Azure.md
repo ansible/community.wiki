@@ -7,7 +7,7 @@ The #ansible-azure IRC channel is a common place to collaborate. The weekly work
 
 - [A list of ideas](https://github.com/ansible/community/wiki/Azure:-A-list-of-idea)
 
-- An action plan](https://github.com/ansible/community/wiki/Azure:-Action-plan) -- *List of things todo or are in progress for this space*
+- [An action plan](https://github.com/ansible/community/wiki/Azure:-Action-plan) -- *List of things todo or are in progress for this space*
 
 - [[Module Guidelines|Azure-Module-Guidelines]]
 
