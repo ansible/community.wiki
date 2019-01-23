@@ -46,12 +46,11 @@ If you want to bring up an issue, a review-request or a PR to discuss on the mee
 
 ## Individual actions
 - Threaded Ansible implementation -- *jimi-c*
-- Integrate Powershell coding style and syntax checking, coverage support -- *nitzmahone*
+- Integrate Powershell coverage support -- *nitzmahone*
   [#63](https://github.com/ansible/proposals/issues/63)
 - Work out matrix of options wrt. ConfigureRemotingForAnsible.ps1 -- *jhawkesworth, trondhindenes*
   [#24938](https://github.com/ansible/ansible/pull/24938)
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
-- Add ~Windows 2016,~ Windows Nano (and Windows 10 ?) test targets -- *nitzmahone, mattclay*
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *dagwieers*
   [#50033](https://github.com/ansible/ansible/pull/50033)
 
@@ -63,8 +62,6 @@ If you want to bring up an issue, a review-request or a PR to discuss on the mee
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-312738930)
 - Create integration tests for glob-paths to determine scope of -LiteralPath issues
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-313718853)
-- Fix win_chocolatey tests to be robust to flaky network conditions (S3 Nuget for packages, active mirror deploy script/bits?) --
-  [discussion](https://github.com/ansible/ansible/pull/26523#issuecomment-314874892)
 - Implement a solution for updating facts from modules in a more granular fashion.
 
 ## Roadmap
