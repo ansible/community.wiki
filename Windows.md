@@ -11,7 +11,6 @@
 - We have [[a list of ideas|Windows: community plan]] and [[a progress tracker|Windows: progress tracker]] on this Wiki.
 - From time to time we do [[sprints|Windows: sprints]] to help fight the growing issue and PR queue.
 
-More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-windows
 
 ## Community
 | Name                      | GitHub (+ IRC)                                    | Affiliation     |
@@ -34,6 +33,7 @@ We have **weekly meetings on Tuesdays** on IRC channel
 Meeting minutes and logs are available
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-windows) or
 [by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=windows_working_group).
+
 
 ## Community effort (help welcome !)
 - Help with [Windows issues](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)  --  *reproduce, interact, fix/close*
