@@ -28,7 +28,8 @@
 - Add modules from the IBM [AIXOSS community](https://github.com/aixoss/ansible-playbooks/tree/master/library)
 - Add **See Also** sections to AIX modules referring related modules and websites
 - Add AIX documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
-  [#16178](https://github.com/ansible/ansible/issues/16178)- Fixes to existing modules to add AIX support
+  [#16178](https://github.com/ansible/ansible/issues/16178)
+- Fixes to existing modules to add AIX support
 - Improvements to AIX-specific facts
 
 ## Action plan
