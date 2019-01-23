@@ -39,6 +39,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[BSD]]
 - [[HP-UX]]
 - [[Lockdown]]
+- [[macOS]]
 - [[Remote Management]] -- *Out-of-band management*
 - [[Solaris]]
 - [[Windows]]
