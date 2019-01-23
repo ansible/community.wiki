@@ -5,9 +5,30 @@
 
 Currently using the Molecule agenda [Molecule Agenda](https://github.com/ansible/community/issues/427) for planning.
 
-## Community
-- [John Gundalow Barker](https://github.com/gundalow) (@gundalow)
-- You? - Feel free to edit this page
 
-## Action plan
+
+## Meetings
+
+* Weekly on Wednesday at [19:00 UTC](http://www.thetimezoneconverter.com/?t=19:00&tz=UTC)
+  ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/molecule.ics))
+* [Meeting agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:molecule)
+* [Meeting notes](https://meetbot.fedoraproject.org/sresults/?group_id=ansible_molecule_working_group&type=team)
+
+## Join the discussion
+
+* `#ansible-molecule` on Freenode
+* [Molecule mailing list](https://groups.google.com/forum/#!forum/molecule-users)
+
+## Community
+* [John Gundalow Barker](https://github.com/gundalow) (@gundalow)
+* [Luke Murphy](https://github.com/)
+* [Luke Murphy](https://github.com/lwm), decentral1se
+* [Ben Watson](https://github.com/watsonb), watsonb
+* [Nick Wilburn](https://github.com/ragingpastry), nwilburn
+* You? Just edit this page, you have the powers :)
+
+## Development
+
+* See what's scheduled for the next release by looking at the [Molecule release Milestones](https://github.com/ansible/molecule/milestones)
+* Group triage being done in  [Molecules Etherpad](https://etherpad.openstack.org/p/ansible-molecule)
 
