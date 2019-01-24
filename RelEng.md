@@ -2,9 +2,9 @@
 
 The wiki space for the RelEng working group is used for coordinating documentation related to making Ansible Releases.  
 
-## Process
-* [Release Process (2.5+)](https://github.com/ansible/community/wiki/RelEng:-ReleaseProcess)
-* [Release Process (2.4 and before)](https://docs.google.com/document/d/10EWLkMesi9s_CK_GmbZlE_ZLhuQr6TBrdMLKo5dnMAI/edit#heading=h.ooo3izcel3cz)
+## Release Process
+* [Ansible 2.5 and newer](https://github.com/ansible/community/wiki/RelEng:-ReleaseProcess)
+* [Ansible 2.4 and older](https://docs.google.com/document/d/10EWLkMesi9s_CK_GmbZlE_ZLhuQr6TBrdMLKo5dnMAI/edit#heading=h.ooo3izcel3cz)
 
 ## Release Managers
 | Release                  | Release Manager                                              |
