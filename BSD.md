@@ -1,5 +1,6 @@
 [![Github bsd issues](https://img.shields.io/github/issues/ansible/ansible/bsd.svg?label=bsd+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:bsd)
 [![Github bsd PRs](https://img.shields.io/github/issues-pr/ansible/ansible/bsd.svg?label=bsd+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:bsd)
+[![Github bsd easyfixes](https://img.shields.io/github/issues-pr/ansible/ansible/bsd.svg?label=bsd+easyfixes)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:bsd+label:easyfix)
 # BSD Working Group
 *The BSD Working Group collaborates on BSD and BSD-related technologies (incl. DragonFly, FreeBSD, NetBSD, OpenBSD, TrueOS, FreeNAS, OPNSense, pfSense) in Ansible.*
 
