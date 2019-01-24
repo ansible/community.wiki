@@ -11,13 +11,15 @@
 **HINT:** Functionality missing from the existing modules can be implemented using the idempotent **[aci_rest](http://docs.ansible.com/ansible/devel/modules/aci_rest_module.html)** module. And if you feel up to it, we made it quite easy to [create and contribute your own dedicated ACI modules](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html). Challenge accepted ?
 
 ## Community
-| Name               | GitHub (+ IRC)                                    | Affiliation   |
-|:-------------------|:--------------------------------------------------|---------------|
-| Dag Wieers         | [dagwieers](https://github.com/dagwieers) / dag   | Independent   |
-| Jacob McGill       | [jmcgill298](https://github.com/jmcgill298)       | NetworkToCode |
-| Bruno Calogero     | [brunocalogero](https://github.com/brunocalogero) |               |
-| Ramses Smeyers     | [rsmeyers](https://github.com/rsmeyers)           | Cisco         |
-| Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Cisco         |
+| Name               | GitHub (+ IRC)                                    | Role     | Affiliation   |
+|:-------------------|:--------------------------------------------------|:---------|:--------------|
+| **Dag Wieers**     | [dagwieers](https://github.com/dagwieers) / dag   | Lead     | Independent   |
+| Jacob McGill       | [jmcgill298](https://github.com/jmcgill298)       | Reviewer | NetworkToCode |
+| Ramses Smeyers     | [rsmeyers](https://github.com/rsmeyers)           | Reviewer | Cisco         |
+| Bruno Calogero     | [brunocalogero](https://github.com/brunocalogero) | Member   |               |
+| Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
+
+*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
 ## Action plan
 
