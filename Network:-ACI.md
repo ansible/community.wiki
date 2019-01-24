@@ -91,7 +91,6 @@
   - mso_schema_template_anp_epg_selector -- @dagwieers
   - mso_schema_template_anp_epg_selector_expression -- @dagwieers
   - mso_schema_template_contract_filter_directive -- @dagwieers
-  - mso_schema_template_filter_entry -- @dagwieers
   - mso_schema_template_vrf_contract (incl. consumer and provider) -- @dagwieers
   - mso_schema_site -- @dagwieers
   - mso_schema_site_anp -- @dagwieers
