@@ -1,7 +1,7 @@
 [![Github windows issues](https://img.shields.io/github/issues/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)
 [![Github windows PRs](https://img.shields.io/github/issues-pr/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:windows)
 [![Windows agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/420.svg?label=agenda+update)](https://github.com/ansible/community/issues/420)
-[![Windows pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/421.svg?label=pinboard+update)](https://github.com/ansible/community/issues/421)
+[![Windows pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/208.svg?label=pinboard+update)](https://github.com/ansible/community/issues/208)
 
 # Windows Working Group
 *The Windows Working Group collaborates on Windows and Windows-related technologies in Ansible.*
@@ -9,7 +9,7 @@
 ## News
 - **A total of [91 dedicated Windows modules](http://docs.ansible.com/ansible/devel/modules/list_of_windows_modules.html) ship with Ansible v2.7 !**
 - We have [a Windows meeting agenda](https://github.com/ansible/community/issues/420) and
-  [a pinboard](https://github.com/ansible/community/issues/421), subscribe to them to stay informed!
+  [a pinboard](https://github.com/ansible/community/issues/208), subscribe to them to stay informed!
 - We have [[a list of ideas|Windows: community plan]] and [[a progress tracker|Windows: progress tracker]] on this Wiki.
 - From time to time we do [[sprints|Windows: sprints]] to help fight the growing issue and PR queue.
 
