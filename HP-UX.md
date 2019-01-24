@@ -1,5 +1,7 @@
 [![Github hpux issues](https://img.shields.io/github/issues/ansible/ansible/hpux.svg?label=hpux+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:hpux)
 [![Github hpux PRs](https://img.shields.io/github/issues-pr/ansible/ansible/hpux.svg?label=hpux+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:hpux)
+[![HP-UX pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/429.svg?label=pinboard+update)](https://github.com/ansible/community/issues/429)
+
 # HP-UX Working Group
 *The HP-UX Working Group collaborates on HP-UX and HP-UX-related technologies in Ansible.*
 
