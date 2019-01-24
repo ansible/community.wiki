@@ -1,5 +1,7 @@
 [![Github gitlab issues](https://img.shields.io/github/issues/ansible/ansible/gitlab.svg?label=gitlab+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:gitlab)
 [![Github gitlab PRs](https://img.shields.io/github/issues-pr/ansible/ansible/gitlab.svg?label=gitlab+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:gitlab)
+[![Gitlab pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/431.svg?label=pinboard+update)](https://github.com/ansible/community/issues/431)
+
 # Gitlab Working Group
 *The Gitlab Working Group collaborates on Gitlab-related functionality in Ansible.*
 
