@@ -14,6 +14,7 @@
 | Name             | GitHub (+ IRC)                                  | Role     | Affiliation     |
 |:-----------------|:------------------------------------------------|:---------|:----------------|
 | Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Reviewer | Independent     |
+| Kyle Benson      | [kyleabenson](https://github.com/kyleabenson) / kbenson | Member | Red Hat     |
 
 *Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
