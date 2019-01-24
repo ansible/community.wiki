@@ -1,6 +1,7 @@
 [![Github windows issues](https://img.shields.io/github/issues/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)
 [![Github windows PRs](https://img.shields.io/github/issues-pr/ansible/ansible/windows.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:windows)
-[![Windows agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/420.svg)](https://github.com/ansible/community/issues/420)
+[![Windows agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/420.svg?label=agenda+update)](https://github.com/ansible/community/issues/420)
+[![Windows pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/421.svg?label=pinboard+update)](https://github.com/ansible/community/issues/421)
 
 # Windows Working Group
 *The Windows Working Group collaborates on Windows and Windows-related technologies in Ansible.*
