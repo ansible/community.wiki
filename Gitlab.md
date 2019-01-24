@@ -13,16 +13,16 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every Gitlab module.
 
 ## Community
-| Name             | GitHub (+ IRC)                                  | Affiliation     | Role       |
-|:-----------------|:------------------------------------------------|:----------------|------------|
-| Andrea Tartaglia | [Shaps](https://github.com/Shaps) / shaps       | Independent     | Reviewer   |
-| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     | Reviewer   |
-| Guillaume Lunik  | [Lunik](https://github.com/Lunik)               | Independent     | Reviewer   |
-| Marcus Watkins   | [marwatk](https://github.com/marwatk)           | Independent     | Reviewer   |
-| Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Independent     | Reviewer   |
-| Werner Dijkerman | [dj-wasabi](https://github.com/dj-wasabi)       | Independent     | Reviewer   |
+| Name             | GitHub (+ IRC)                                  | Role     | Affiliation     |
+|:-----------------|:------------------------------------------------|:---------|:----------------|
+| Andrea Tartaglia | [Shaps](https://github.com/Shaps) / shaps       | Reviewer | Independent     |
+| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Reviewer | Independent     |
+| Guillaume Lunik  | [Lunik](https://github.com/Lunik)               | Reviewer | Independent     |
+| Marcus Watkins   | [marwatk](https://github.com/marwatk)           | Reviewer | Independent     |
+| Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Reviewer | Independent     |
+| Werner Dijkerman | [dj-wasabi](https://github.com/dj-wasabi)       | Reviewer | Independent     |
 
-*Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
+*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
 ## Process
 - We have [Gitlab module guidelines](https://github.com/ansible/community/wiki/Gitlab-Module-Guidelines)
