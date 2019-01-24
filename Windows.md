@@ -15,13 +15,13 @@
 
 
 ## Community
-| Name                      | GitHub (+ IRC)                                    | Affiliation     |
-|:--------------------------|:--------------------------------------------------|:----------------|
-| **Jordan Borean**         | [jborean93](https://github.com/jborean93)         | Red Hat/Ansible |
-| **Matt Davis**            | [nitzmahone](https://github.com/nitzmahone)       | Red Hat/Ansible |
-| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag   | Independent     |
-| John Hawkesworth          | [jhawkesworth](https://github.com/jhawkesworth)   |                 |
-| Trond Hindenes            | [trondhindenes](https://github.com/trondhindenes) |                 |
+| Name                      | GitHub (+ IRC)                                    | Role     | Affiliation     |
+|:--------------------------|:--------------------------------------------------|:---------|:----------------|
+| **Jordan Borean**         | [jborean93](https://github.com/jborean93)         | Lead     | Red Hat/Ansible |
+| **Matt Davis**            | [nitzmahone](https://github.com/nitzmahone)       | Lead     | Red Hat/Ansible |
+| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag   | Reviewer | Independent     |
+| John Hawkesworth          | [jhawkesworth](https://github.com/jhawkesworth)   | Reviewer |                 |
+| Trond Hindenes            | [trondhindenes](https://github.com/trondhindenes) | Reviewer |                 |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
