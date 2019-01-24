@@ -1,5 +1,7 @@
 [![Github solaris issues](https://img.shields.io/github/issues/ansible/ansible/solaris.svg?label=solaris+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:solaris)
 [![Github solaris PRs](https://img.shields.io/github/issues-pr/ansible/ansible/solaris.svg?label=solaris+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:solaris)
+[![Solaris pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/422.svg?label=pinboard+update)](https://github.com/ansible/community/issues/422)
+
 # Solaris Working Group
 *The Solaris Working Group collaborates on Solaris and Solaris-related technologies (incl. Illumos, Nexenta, OmniOSce, OpenIndiana, SmartOS, ZFS) in Ansible.*
 
