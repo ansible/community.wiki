@@ -20,6 +20,7 @@
 | Guillaume Lunik  | [Lunik](https://github.com/Lunik)               | Independent     |
 | Marcus Watkins   | [marwatk](https://github.com/marwatk)           | Independent     |
 | Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Independent     |
+| Werner Dijkerman | [dj-wasabi](https://github.com/dj-wasabi)       | Independent     |
 
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
