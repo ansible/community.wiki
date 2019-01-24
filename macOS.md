@@ -11,11 +11,11 @@
 - We have [a macOS pinboard](https://github.com/ansible/community/issues/432), subscribe to it to stay informed!
 
 ## Community
-| Name             | GitHub (+ IRC)                                  | Affiliation     |
-|:-----------------|:------------------------------------------------|:----------------|
-| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
+| Name             | GitHub (+ IRC)                                  | Role     | Affiliation     |
+|:-----------------|:------------------------------------------------|:---------|:----------------|
+| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Reviewer | Independent     |
 
-*Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
+*Add yourself to this list if you want to help out reviewing issues/PRs (reviewer) and discuss future roadmaps (member).*
 
 ## Ideas
 - Add **See Also** sections to macOS modules referring related modules and websites
