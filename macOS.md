@@ -15,7 +15,7 @@
 |:-----------------|:------------------------------------------------|:---------|:----------------|
 | Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Reviewer | Independent     |
 
-*Add yourself to this list as a Reviewer (help out reviewing PRs) or Member (discuss issues and future roadmap).*
+*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
 ## Ideas
 - Add **See Also** sections to macOS modules referring related modules and websites
