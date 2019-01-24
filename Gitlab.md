@@ -22,8 +22,10 @@
 | Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Independent     |
 | Werner Dijkerman | [dj-wasabi](https://github.com/dj-wasabi)       | Independent     |
 
-
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
+
+## Process
+- We have [Gitlab module guidelines](https://github.com/ansible/community/wiki/Gitlab-Module-Guidelines)
 
 ## Ideas
 - Add **See Also** sections to Gitlab modules referring related modules and websites
