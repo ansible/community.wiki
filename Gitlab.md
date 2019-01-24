@@ -6,6 +6,7 @@
 *The Gitlab Working Group collaborates on Gitlab-related functionality in Ansible.*
 
 ## News
+- Created the [Module development guidelines Wiki](https://github.com/ansible/community/wiki/Gitlab-Module-Guidelines)
 - **We formed a Working Group to improve the Gitlab-specific support in Ansible.**
 - We have [a Gitlab pinboard](https://github.com/ansible/community/issues/431), subscribe to it to stay informed!
 - There is no automated testing infrastructure for Gitlab, individual testing by contributors/users is critical.
