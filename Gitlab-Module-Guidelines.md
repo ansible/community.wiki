@@ -4,6 +4,7 @@ Note: This section is still under development
 
 ### General Rules
 - modules should support **check_mode**
+- the module **must** use the [python-gitlab API](https://python-gitlab.readthedocs.io/en/stable) to make API calls. 
 
 ## Input Parameters
 
@@ -19,12 +20,14 @@ Note: This section is still under development
 | parameters | condition |
 |:-----------|:----------|
 | login_user & login_token | mutually_exclusive |
-| login_user & login_token | mutually_exclusive |
+| login_password & login_token | mutually_exclusive |
+| login_user & login_password | required_together |
+| login_user & login_token | required_one_of |
 
 ## Return values for main modules
 
 Return values should include only minimal information:
-- resource **id**
+- resource **object**
 - any specific information allocated by the service that is important for the user
 
 ## Idempotence
