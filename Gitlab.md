@@ -13,14 +13,14 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every Gitlab module.
 
 ## Community
-| Name             | GitHub (+ IRC)                                  | Affiliation     |
-|:-----------------|:------------------------------------------------|:----------------|
-| Andrea Tartaglia | [Shaps](https://github.com/Shaps) / shaps       | Independent     |
-| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
-| Guillaume Lunik  | [Lunik](https://github.com/Lunik)               | Independent     |
-| Marcus Watkins   | [marwatk](https://github.com/marwatk)           | Independent     |
-| Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Independent     |
-| Werner Dijkerman | [dj-wasabi](https://github.com/dj-wasabi)       | Independent     |
+| Name             | GitHub (+ IRC)                                  | Affiliation     | Role       |
+|:-----------------|:------------------------------------------------|:----------------|------------|
+| Andrea Tartaglia | [Shaps](https://github.com/Shaps) / shaps       | Independent     | Reviewer   |
+| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Independent     | Reviewer   |
+| Guillaume Lunik  | [Lunik](https://github.com/Lunik)               | Independent     | Reviewer   |
+| Marcus Watkins   | [marwatk](https://github.com/marwatk)           | Independent     | Reviewer   |
+| Waheed Barghouti | [waheedi](https://github.com/waheedi) / waheedi | Independent     | Reviewer   |
+| Werner Dijkerman | [dj-wasabi](https://github.com/dj-wasabi)       | Independent     | Reviewer   |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
