@@ -20,6 +20,7 @@
 |Jasper Lievisse Adriaanse|[jasperla](https://github.com/jasperla)    |Independent    |OpenBSD                   |
 |Orion Poplawski |[opoplawski](https://github.com/opoplawski) / orionp|Independent    |pfSense                   |
 |Ross Williams   |[overhacked](https://github.com/overhacked)         |Independent    |FreeBSD, pfSense, FreeNAS |
+|Goran Mekić     |[mekanix](https://github.com/mekanix) / meka        |Independent    |FreeBSD, HardenedBSD       |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
