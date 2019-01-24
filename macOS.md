@@ -1,5 +1,5 @@
-[![Github macos issues](https://img.shields.io/github/issues/ansible/ansible/macos.svg?label=macos+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:macos)
-[![Github macos PRs](https://img.shields.io/github/issues-pr/ansible/ansible/macos.svg?label=macos+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:macos)
+[![Github macos issues](https://img.shields.io/github/issues/ansible/ansible/macos.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:macos)
+[![Github macos PRs](https://img.shields.io/github/issues-pr/ansible/ansible/macos.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:macos)
 [![macOS pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/432.svg?label=pinboard+update)](https://github.com/ansible/community/issues/432)
 
 # macOS Working Group
