@@ -75,7 +75,7 @@
     ~[#51282](https://github.com/ansible/ansible/pull/51282)~
   - ~**mso_schema_template_contract**~ -- @dagwieers
   - **mso_schema_template_contract_filter** -- @dagwieers
-    ~[#51297](https://github.com/ansible/ansible/pull/51297)~
+    ~[#51300](https://github.com/ansible/ansible/pull/51300)~
   - **mso_schema_template_externalepg** -- @dagwieers
     ~[#51285](https://github.com/ansible/ansible/pull/51285)~
   - **mso_schema_template_externalepg_subnet** -- @dagwieers
