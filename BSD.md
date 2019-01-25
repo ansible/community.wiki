@@ -11,16 +11,16 @@
 - We have [a BSD pinboard](https://github.com/ansible/community/issues/430), subscribe to it to stay informed!
 
 ## Community
-|Name            |GitHub (+ IRC)                                      |Affiliation    |Flavours                  |
-|:---------------|:---------------------------------------------------|:--------------|:-------------------------|
-|Antonio Huete   |[tuxillo](https://github.com/tuxillo)               |Independent    |DragonFly BSD             |
-|Brian Coca      |[bcoca](https://github.com/bcoca)                   |Red Hat/Ansible|                          |
-|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag     |Independent    |FreeBSD, pfSense, OPNsense|
-|Dmitry Marakasov|[AMDmi3](https://github.com/AMDmi3)                 |FreeBSD        |FreeBSD                   |
-|Jasper Lievisse Adriaanse|[jasperla](https://github.com/jasperla)    |Independent    |OpenBSD                   |
-|Orion Poplawski |[opoplawski](https://github.com/opoplawski) / orionp|Independent    |pfSense                   |
-|Ross Williams   |[overhacked](https://github.com/overhacked)         |Independent    |FreeBSD, pfSense, FreeNAS |
-|Goran Mekić     |[mekanix](https://github.com/mekanix) / meka        |Independent    |FreeBSD, HardenedBSD       |
+|Name            |GitHub (+ IRC)                                      |Flavours            |Role    |Affiliation     |
+|:---------------|:---------------------------------------------------|:-------------------|:-------|:---------------|
+|Antonio Huete   |[tuxillo](https://github.com/tuxillo)               |DragonFly BSD       |Reviewer|Independent     |
+|Brian Coca      |[bcoca](https://github.com/bcoca)                   |                    |Reviewer|Red Hat/Ansible |
+|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag     |FreeBSD, pfSense, OPNsense|Reviewer|Independent|
+|Dmitry Marakasov|[AMDmi3](https://github.com/AMDmi3)                 |FreeBSD             |Reviewer|FreeBSD         |
+|Goran Mekić     |[mekanix](https://github.com/mekanix) / meka        ||FreeBSD, HardenedBSD|Reviewer|Independent    |
+|Jasper Lievisse Adriaanse|[jasperla](https://github.com/jasperla)    |OpenBSD             |Reviewer|Independent     |
+|Orion Poplawski |[opoplawski](https://github.com/opoplawski) / orionp|pfSense             |Reviewer|Independent     |
+|Ross Williams   |[overhacked](https://github.com/overhacked)         |FreeBSD, pfSense, FreeNAS|Reviewer|Independent|
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
