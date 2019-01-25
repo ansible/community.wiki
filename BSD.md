@@ -15,7 +15,7 @@
 |:---------------|:---------------------------------------------------|:-------------------|:-------|:---------------|
 |Antonio Huete   |[tuxillo](https://github.com/tuxillo)               |DragonFly BSD       |Reviewer|Independent     |
 |Brian Coca      |[bcoca](https://github.com/bcoca)                   |                    |Reviewer|Red Hat/Ansible |
-|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag     |FreeBSD, pfSense, OPNsense|Reviewer|Independent|
+|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag     |FreeBSD, pfSense, OPNsense|Support|Independent|
 |Dmitry Marakasov|[AMDmi3](https://github.com/AMDmi3)                 |FreeBSD             |Reviewer|FreeBSD         |
 |Goran Mekić     |[mekanix](https://github.com/mekanix) / meka        ||FreeBSD, HardenedBSD|Reviewer|Independent    |
 |Jasper Lievisse Adriaanse|[jasperla](https://github.com/jasperla)    |OpenBSD             |Reviewer|Independent     |
