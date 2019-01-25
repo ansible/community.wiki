@@ -46,46 +46,46 @@
     [#48368](https://github.com/ansible/ansible/pull/48368)
 - Add ACI MultiSite modules
   - **mso_label** -- @dagwieers
-    ~[47753](https://github.com/ansible/ansible/pull/47753)~
+    ~[#47753](https://github.com/ansible/ansible/pull/47753)~
   - **mso_role** -- @dagwieers
-    ~[47757](https://github.com/ansible/ansible/pull/47757)~
+    ~[#47757](https://github.com/ansible/ansible/pull/47757)~
   - **mso_role_permission** -- @dagwieers
   - **mso_site** -- @dagwieers
-    ~[47756](https://github.com/ansible/ansible/pull/47756)~
+    ~[#47756](https://github.com/ansible/ansible/pull/47756)~
   - **mso_tenant** -- @dagwieers
-    ~[47755](https://github.com/ansible/ansible/pull/47755)~
+    ~[#47755](https://github.com/ansible/ansible/pull/47755)~
   - **mso_tenant_site** -- @dagwieers
   - **mso_tenant_user** -- @dagwieers
   - **mso_user** -- @dagwieers
-    ~[47754](https://github.com/ansible/ansible/pull/47754)~
+    ~[#47754](https://github.com/ansible/ansible/pull/47754)~
   - **mso_user_role** -- @dagwieers
   - **mso_schema** -- @dagwieers
-    ~[47758](https://github.com/ansible/ansible/pull/47758)~
+    ~[#47758](https://github.com/ansible/ansible/pull/47758)~
   - **mso_schema_template** -- @dagwieers
-    [51277](https://github.com/ansible/ansible/pull/51277)
+    ~[#51277](https://github.com/ansible/ansible/pull/51277)~
   - **mso_schema_template_anp** -- @dagwieers
-    [51274](https://github.com/ansible/ansible/pull/51274)
+    ~[#51274](https://github.com/ansible/ansible/pull/51274)~
   - **mso_schema_template_anp_epg** -- @dagwieers
-    [51275](https://github.com/ansible/ansible/pull/51275)
+    ~[#51275](https://github.com/ansible/ansible/pull/51275)~
   - **mso_schema_template_anp_epg_subnet** -- @dagwieers
-    [51278](https://github.com/ansible/ansible/pull/51278)
+    ~[#51278](https://github.com/ansible/ansible/pull/51278)~
   - **mso_schema_template_bd** -- @dagwieers
-    [51279](https://github.com/ansible/ansible/pull/51279)
+    ~[#51279](https://github.com/ansible/ansible/pull/51279)~
   - **mso_schema_template_bd_subnet** -- @dagwieers
-    [51282](https://github.com/ansible/ansible/pull/51282)
+    ~[#51282](https://github.com/ansible/ansible/pull/51282)~
   - ~**mso_schema_template_contract**~ -- @dagwieers
   - **mso_schema_template_contract_filter** -- @dagwieers
-    [51297](https://github.com/ansible/ansible/pull/51297)
+    ~[#51297](https://github.com/ansible/ansible/pull/51297)~
   - **mso_schema_template_externalepg** -- @dagwieers
-    [51285](https://github.com/ansible/ansible/pull/51285)
+    ~[#51285](https://github.com/ansible/ansible/pull/51285)~
   - **mso_schema_template_externalepg_subnet** -- @dagwieers
   - ~**mso_schema_template_filter**~ -- @dagwieers
   - **mso_schema_template_filter_entry** -- @dagwieers
-    [51290](https://github.com/ansible/ansible/pull/51290)
+    ~[#51290](https://github.com/ansible/ansible/pull/51290)~
   - **mso_schema_template_l3out** -- @dagwieers
-    [51291](https://github.com/ansible/ansible/pull/51291)
+    ~[#51291](https://github.com/ansible/ansible/pull/51291)~
   - **mso_schema_template_vrf** -- @dagwieers
-    [51292](https://github.com/ansible/ansible/pull/51292)
+    ~[#51292](https://github.com/ansible/ansible/pull/51292)~
   - mso_schema_template_anp_epg_contract -- @dagwieers
   - mso_schema_template_anp_epg_usegattr ?? -- @dagwieers
   - mso_schema_template_anp_epg_selector -- @dagwieers
