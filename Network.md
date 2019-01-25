@@ -1,5 +1,5 @@
-[![Github networking issues](https://img.shields.io/github/issues/ansible/ansible/networking.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:networking)
-[![Github networking PRs](https://img.shields.io/github/issues-pr/ansible/ansible/networking.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:networking)
+[![Github networking issues](https://img.shields.io/github/issues/ansible/ansible/networking.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:networking)
+[![Github networking PRs](https://img.shields.io/github/issues-pr/ansible/ansible/networking.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:networking)
 [![Network agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/363.svg?label=agenda+update)](https://github.com/ansible/community/issues/363)
 
 # Network Working Group
