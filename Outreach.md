@@ -1,5 +1,4 @@
-[![Github outreach issues](https://img.shields.io/github/issues/ansible/community/outreach.svg)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:outreach)
-[![Github outreach PRs](https://img.shields.io/github/issues-pr/ansible/community/outreach.svg)](https://github.com/ansible/community/issues?q=is:open+is:pr+label:outreach)
+[![Github outreach issues](https://img.shields.io/github/issues/ansible/community/outreach.svg?label=issues)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:outreach)
 
 # Outreach Working Group
 
