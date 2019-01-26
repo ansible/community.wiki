@@ -1,5 +1,5 @@
 ## Working groups
-**Ansible:**<br/>
+**Ansible project:**<br/>
 [[Community]], 
 [[Contributor&nbsp;Experience|Contributor Experience]],
 [[Docs]],
