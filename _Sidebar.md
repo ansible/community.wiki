@@ -18,7 +18,7 @@
 [[Linode]],
 [[VMware]]
 
-**[[Networking|Network]]:**<br/>
+**[[Network]]:**<br/>
 [[ACI|Network: ACI]],
 [[AVI|Network: AVI]],
 [[F5|Network: F5]],
