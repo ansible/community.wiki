@@ -4,7 +4,7 @@ This is a collaborative space which serves as the *"community memory"*. It is ac
 Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute more effectively.
 
 # Working groups
-## Ansible
+## Ansible project
 - [[Community]]
 - [[Contributor Experience]] -- *How to make life easier for Contributors*
 - [[Docs]]
