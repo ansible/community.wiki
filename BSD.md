@@ -53,6 +53,9 @@
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:bsd]]
 
 ### future
+- **DragonFly BSD**
+  - hammer_facts / hammer2_facts (similar to community [zpool_facts](https://docs.ansible.com/ansible/latest/modules/zpool_facts_module.html))
+  - hammer / hammer2 module (similar to community [zfs](https://docs.ansible.com/ansible/latest/modules/zfs_module.html))
 - **TBD**
 
 ## Links
