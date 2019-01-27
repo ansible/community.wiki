@@ -13,10 +13,11 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every HP-UX module.
 
 ## Community
-| Name             | GitHub (+ IRC)                                  | Role     | Affiliation     |
-|:-----------------|:------------------------------------------------|:---------|:----------------|
-| Brian Coca       | [bcoca](https://github.com/bcoca)               |Reviewer  | Red Hat/Ansible |
-| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag |Supporting| Independent     |
+| Name             | GitHub (+ IRC)                                  | Role       | Affiliation     |
+|:-----------------|:------------------------------------------------|:-----------|:----------------|
+| Brian Coca       | [bcoca](https://github.com/bcoca)               | Reviewer   | Red Hat/Ansible |
+| Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Supporting | Independent     |
+| David X. Messer  | (davx8342)[https://github.com/davx8342)         | Reviewer   |                 |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
