@@ -19,6 +19,7 @@
 | Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
 | Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla)         | Independent     |
 | Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)           | Independent     |
+| Reza Jelveh | [fishman](https://github.com/fishman) | Independent |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
