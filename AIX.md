@@ -68,6 +68,7 @@
   ~[#50353](https://github.com/ansible/ansible/pull/50353)~
 - Add support for vstatfs to facts -- @inxonic
   ~[#46759](https://github.com/ansible/ansible/pull/46759)~
+- Add `ansible_pkg_mgr: installp` to AIX facts gathering
 - Add missing integration tests to existing modules:
   - [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html),
     [aix_lvol](https://docs.ansible.com/ansible/devel/modules/aix_lvol_module.html),
