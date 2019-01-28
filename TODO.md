@@ -13,7 +13,7 @@
   - openshift
   - openssl
   - ovirt
-  - postgresql
+  - **postgresql**
   - proxysql
   - **rabbitmq**
   - sensu
