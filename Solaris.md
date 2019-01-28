@@ -22,7 +22,7 @@
 | Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)           | Reviewer   | Independent     |
 | Reza Jelveh               | [fishman](https://github.com/fishman)           | Reviewer   | Independent     |
 
-*Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
+*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
 ## Ideas
 - Add **See Also** sections to BSD modules referring related modules and websites
