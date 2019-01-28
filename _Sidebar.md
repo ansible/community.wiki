@@ -30,6 +30,7 @@
 [[JBoss]],
 [[MongoDB]],
 [[MySQL]],
+[[PostgreSQL]],
 [[RabbitMQ]]
 
 **System:**<br/>
