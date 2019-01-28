@@ -17,4 +17,4 @@
   - proxysql
   - **rabbitmq**
   - sensu
-  - zabbix
+  - **zabbix**
