@@ -67,6 +67,8 @@
     ~[#51274](https://github.com/ansible/ansible/pull/51274)~
   - **mso_schema_template_anp_epg** -- @dagwieers
     ~[#51275](https://github.com/ansible/ansible/pull/51275)~
+  - **mso_schema_template_anp_epg_contract** -- @dagwieers
+    ~[#51383](https://github.com/ansible/ansible/pull/51383)~
   - **mso_schema_template_anp_epg_subnet** -- @dagwieers
     ~[#51278](https://github.com/ansible/ansible/pull/51278)~
   - **mso_schema_template_bd** -- @dagwieers
@@ -76,6 +78,8 @@
   - ~**mso_schema_template_contract**~ -- @dagwieers
   - **mso_schema_template_contract_filter** -- @dagwieers
     ~[#51300](https://github.com/ansible/ansible/pull/51300)~
+  - **mso_schema_template_deploy** -- @dagwieers
+    ~[#51379](https://github.com/ansible/ansible/pull/51379)~
   - **mso_schema_template_externalepg** -- @dagwieers
     ~[#51285](https://github.com/ansible/ansible/pull/51285)~
   - **mso_schema_template_externalepg_subnet** -- @dagwieers
