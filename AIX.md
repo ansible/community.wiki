@@ -15,6 +15,7 @@
 ## Community
 | Name             | GitHub (+ IRC)                                  | Role     |Affiliation      |
 |:-----------------|:------------------------------------------------|:---------|:----------------|
+| Anatoly Pugachev | [mator](https://github.com/mator)               |Reviewer  |                 |
 | Adam Morris      | [MorrisA](https://github.com/MorrisA)           |Reviewer  |                 |
 | Brian Coca       | [bcoca](https://github.com/bcoca)               |Reviewer  | Red Hat/Ansible |
 | Christian Tremel | [flynn1973](https://github.com/flynn1973)       |Reviewer  |                 |
