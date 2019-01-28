@@ -22,7 +22,7 @@
 |Orion Poplawski |[opoplawski](https://github.com/opoplawski) / orionp|pfSense             |Reviewer|Independent     |
 |Ross Williams   |[overhacked](https://github.com/overhacked)         |FreeBSD, pfSense, FreeNAS|Reviewer|Independent|
 
-*Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
+*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
 ## Ideas
 - **TBD** *What can be improved?*
