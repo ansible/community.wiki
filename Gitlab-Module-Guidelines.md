@@ -5,16 +5,17 @@ Note: This section is still under development
 ### General Rules
 - modules should support **check_mode**
 - the module **must** use the [python-gitlab API](https://python-gitlab.readthedocs.io/en/stable) to make API calls. 
+- modules should include integration tests (*test/integration/targets*)
 
 ## Input Parameters
 
-| name | required | default | Description | Example |
-|:-----|:---------|:--------|:------------|:--------|
-| server_url | yes | | Url of the Gitlab instance | "https://gitlab.com" |
-| verify_ssl | false | yes | Should the module verify SSL certificate when calling Gitlab API | |
-| login_user | false | | Login username for Gitlab API authentication | |
-| login_password | false | | Login password for Gitlab API authentication | |
-| login_token | false | | Login tokenfor Gitlab API authentication. Actually a private token generated on the Gitlab Interface | |
+|name          |required|default|Description                                      |Example             |
+|:-------------|:-------|:------|:------------------------------------------------|:-------------------|
+|server_url    | yes    |       |URL of the Gitlab instance                       |"https://gitlab.com"|
+|login_user    |        |       |Login username for Gitlab API authentication.    |                    |
+|login_password|        |       |Login password for Gitlab API authentication.    |                    |
+|login_token   |        |       |Login token for Gitlab API authentication. (Private token generated on the Gitlab Interface) | |
+|validate_certs|        | yes   |Verify SSL certificates when calling Gitlab API? |                    |
 
 ### Parameters conditions
 | parameters | condition |
@@ -33,7 +34,7 @@ Return values should include only minimal information:
 ## Idempotence
 
 - modules should be idempotent -- calling with the same options  should not result in any change
-- there may be some exceptions, for instance passwords, when they can't be compared ith existing passwords. When password option is not specified, it should be ommited in idempotence check. Specifying password should cause update.
+- there may be some exceptions, for instance passwords, when they can't be compared with existing passwords. When password option is not specified, it should be omitted in idempotence check. Specifying password should cause update.
 
 ### How to implement idempotence?
 
@@ -54,9 +55,9 @@ Points (4) and (5) are important in order to preserve properties of resource tha
 - create resource again with the same parameters, make sure no change was recorded
 - create resource again with different parameters, make sure proper changes were made and change was recorded
 - delete resource, make sure change was recorded
-- delete unexising resource, make sure no change was recorder
+- delete non-existing resource, make sure no change was recorder
 
 ### Testing Idempotence
 
 - every field that should be idempotent shall be tested using check_mode
-- single udpate test should be done with changes to all fields to check if they were updated correctly
+- single update test should be done with changes to all fields to check if they were updated correctly
