@@ -7,7 +7,7 @@
 ## Community
 |Name            |GitHub (+ IRC)                                              | Role     |Affiliation    |
 |:---------------|:-----------------------------------------------------------|:---------|:--------------|
-|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Reviewer  ||Independent   |
+|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Reviewer  |Independent    |
 
 *Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
