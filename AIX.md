@@ -23,7 +23,7 @@
 | Joris Weijters   | [molekuul](https://github.com/molekuul)         |Reviewer  |                 |
 | Kairo Araujo     | [kairoaraujo](https://github.com/kairoaraujo)   |Reviewer  |                 |
 | Tyler Cross      | [wtcross](https://github.com/wtcross)           |Reviewer  | Red Hat/Ansible |
-| Marvin Sinister  | [marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |                 |
+| Jurica Zrna  | [marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |                 |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
