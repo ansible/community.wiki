@@ -13,13 +13,14 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every Solaris module.
 
 ## Community
-| Name                      | GitHub (+ IRC)                                  | Affiliation     |
-|:--------------------------|:------------------------------------------------|:----------------|
-| Brian Coca                | [bcoca](https://github.com/bcoca)               | Red Hat/Ansible |
-| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag | Independent     |
-| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla)         | Independent     |
-| Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)           | Independent     |
-| Reza Jelveh | [fishman](https://github.com/fishman) | Independent |
+| Name                      | GitHub (+ IRC)                                  | Role       | Affiliation     |
+|:--------------------------|:------------------------------------------------|:-----------|:----------------|
+| Anatoly Pugachev          | [mator](https://github.com/mator)               | Reviewer   |                 |
+| Brian Coca                | [bcoca](https://github.com/bcoca)               | Reviewer   | Red Hat/Ansible |
+| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag | Supporting | Independent     |
+| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla)         | Reviewer   | Independent     |
+| Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)           | Reviewer   | Independent     |
+| Reza Jelveh               | [fishman](https://github.com/fishman)           | Reviewer   | Independent     |
 
 *Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
 
