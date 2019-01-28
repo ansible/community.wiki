@@ -61,7 +61,7 @@
   - aix_update_all -- @molekuul
     [#49068](https://github.com/ansible/ansible/pull/49068)
   - installp -- @kairoaraujo
-    [#30238](https://github.com/ansible/ansible/pull/30238)
+    ~[#30238](https://github.com/ansible/ansible/pull/30238)~
 - Add AIX group of subsystems support to service module -- @kairoaraujo
   ~[#33043](https://github.com/ansible/ansible/pull/33043)~
 - Add AIX support to reboot module -- @gfoster
@@ -71,8 +71,10 @@
 - Add `ansible_pkg_mgr: installp` to AIX facts gathering
 - Move AIX-specific packages into its own sub-directory
 - Add missing integration tests to existing modules:
-  - [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html),
+  - [aix_filesystem](https://docs.ansible.com/ansible/devel/modules/aix_filesystem_module.html),
+    [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html),
     [aix_lvol](https://docs.ansible.com/ansible/devel/modules/aix_lvol_module.html),
+    [installp](https://docs.ansible.com/ansible/devel/modules/installp_module.html),
     [mksysb](https://docs.ansible.com/ansible/devel/modules/mksysb_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:aix]]
