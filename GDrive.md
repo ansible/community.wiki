@@ -8,6 +8,7 @@
 |Name            |GitHub (+ IRC)                                              | Role     |Affiliation    |
 |:---------------|:-----------------------------------------------------------|:---------|:--------------|
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Reviewer  |Independent    |
+|Chris Blum      |[mulbc](https://github.com/mulbc) / mulbc             |Reviewer  |Independent    |
 
 *Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
