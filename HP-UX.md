@@ -19,7 +19,7 @@
 | Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Supporting | Independent     |
 | David X. Messer  | [davx8342](https://github.com/davx8342)         | Reviewer   |                 |
 
-*Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
+*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
 ## Ideas
 - Ideas for new HP-UX-specific modules ?
