@@ -7,7 +7,7 @@
   - grafana
   - icinga2
   - kubernetes
-  - mongodb
+  - **mongodb**
   - mssql
   - opennebula
   - openshift
@@ -15,6 +15,6 @@
   - ovirt
   - postgresql
   - proxysql
-  - rabbitmq
+  - **rabbitmq**
   - sensu
   - zabbix
