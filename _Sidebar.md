@@ -28,7 +28,8 @@
 **Software:**<br/>
 [[Gitlab]],
 [[JBoss]],
-[[MySQL]]
+[[MySQL]],
+[[RabbitMQ]]
 
 **System:**<br/>
 [[AIX]],
