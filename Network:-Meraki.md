@@ -29,24 +29,35 @@ I am *very* much looking for feedback on how you use, or would use, these module
 - [meraki_network](https://docs.ansible.com/ansible/latest/modules/meraki_network_module.html#meraki-network-module)
 - [meraki_admin](https://docs.ansible.com/ansible/latest/modules/meraki_admin_module.html#meraki-admin-module)
 - [meraki_snmp](https://docs.ansible.com/ansible/latest/modules/meraki_snmp_module.html#meraki-snmp-module)
+- [meraki_config_template](https://docs.ansible.com/ansible/latest/modules/meraki_config_template_module.html#meraki-config-template-module)
+- [meraki_device](https://docs.ansible.com/ansible/latest/modules/meraki_device_module.html#meraki-device-module)
+- [meraki_mr_l3_firewall](https://docs.ansible.com/ansible/latest/modules/meraki_mr_l3_firewall_module.html#meraki-mr-l3-firewall-module)
+- [meraki_mx_l3_firewall](https://docs.ansible.com/ansible/latest/modules/meraki_mx_l3_firewall_module.html#meraki-mx-l3-firewall-module)
+- [meraki_snmp](https://docs.ansible.com/ansible/latest/modules/meraki_snmp_module.html#meraki-snmp-module)
+- [meraki_ssid](https://docs.ansible.com/ansible/latest/modules/meraki_ssid_module.html#meraki-ssid-module)
+- [meraki_switchport](https://docs.ansible.com/ansible/latest/modules/meraki_switchport_module.html#meraki-switchport-module)
+- [meraki_vlan](https://docs.ansible.com/ansible/latest/modules/meraki_vlan_module.html#meraki-vlan-module)
 
 ## Action Plan
+### 2.8
+  * Static route
+  * Syslog server configuration
+  * Enable/disable VLANs on network
+
 ### Future
 * Develop Meraki connection plugin (uncertain)
+* Support for forthcoming BulkAction API, if appropriate
 * Create modules for the following categories:
   * Clients
-  * Static route
-  * MX VPN firewall
+ * MX VPN firewall
   * MX cellular firewall
   * Network VPN settings
   * Wireless health facts
-  * Syslog server configuration
-  * BLE
+ * BLE
   * Webhook HTTP configuration
   * Service access controls
 * Add support for new features
   * Network alert configuration
-  * Enable/disable VLANs on network
 
 ## Integration Tests
 Each Meraki module includes a suite of integration tests which help validate module functionality. Running the test is easy once you do a couple of setup steps.
