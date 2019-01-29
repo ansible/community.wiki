@@ -90,7 +90,6 @@
     ~[#51291](https://github.com/ansible/ansible/pull/51291)~
   - **mso_schema_template_vrf** -- @dagwieers
     ~[#51292](https://github.com/ansible/ansible/pull/51292)~
-  - mso_schema_template_anp_epg_contract -- @dagwieers
   - mso_schema_template_anp_epg_usegattr ?? -- @dagwieers
   - mso_schema_template_anp_epg_selector -- @dagwieers
   - mso_schema_template_anp_epg_selector_expression -- @dagwieers
