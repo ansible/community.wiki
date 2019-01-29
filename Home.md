@@ -31,8 +31,14 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[NXOS|Network: NXOS]]
 
 ## Software
+- [[GDrive]]
 - [[GitLab]]
 - [[JBoss]]
+- [[MongoDB]]
+- [[MySQL]]
+- [[PostgreSQL]]
+- [[RabbitMQ]]
+- [[Zabbix]]
 
 ## System
 - [[AIX]]
