@@ -8,6 +8,13 @@ The WG lead is the first person to contact for questions related to the WG or WG
 
 *The lead is added in BOTMETA.yml as a maintainer and has shipit rights. She will be notified of related issues and PRs.*
 
+### Responsibilities
+- Regularly (re-)evaluate open issues and open PRs and engage to get them solved/merged
+- Keep the Working Group wiki page up-to-date and community pinboard engaged
+- Collect ideas and engage the community to speak up on solutions/implementation
+- Raise blocking issues to Community WG or the core team
+- Empower others to engage in improving the WG
+- Question and expand WG leadership when required
 
 ## Reviewer
 A reviewer is someone interested in helping improve new contributions and supporting others with issues. A reviewer will review issues and PRs regularly, especially when asked by contributors or WG leadership. A reviewer usually has access to infrastructure to run integration tests against, but that is not always necessary for reviewing PR.
@@ -16,11 +23,21 @@ If a reviewer does review a PR without the ability to test running code, he shou
 
 *A reviewer is added in BOTMETA.yml as a maintainer and has shipit rights. She will be notified of related issues and PRs.*
 
+### Responsibilities
+- Review issues and PRs when they are opened, or when WG leadership asks for help
+- Help others to do reviews, perform tests or write integration tests
+- Collaborate on new functionality
+- Provide expert feedback to the Working Group during discussions
+
 
 ## Member
 A member is interested to follow and engage into discussions, but has limited time or experience to review code.
 
 *A member is added in BOTMETA.yml as being notified for related issues/PRs, but does not have shipit rights.*
+
+### Responsibilities
+- Help others to do reviews, perform tests or write integration tests
+- Provide expert feedback to the Working Group during discussions
 
 
 ## Pinboard subscriber
