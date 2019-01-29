@@ -23,5 +23,5 @@ A member is interested to follow and engage into discussions, but has limited ti
 *A member is added in BOTMETA.yml as being notified for related issues/PRs, but does not have shipit rights.*
 
 
-## Pinboard subscribed
+## Pinboard subscriber
 Anyone can subscribe to a community pinboard to stay informed on general discussions or news items on the pinboard. They are not added as members on the Working Group as such and are largely anonymous unless they engage in a discussion on the pinboard.
