@@ -4,7 +4,7 @@
 ## Reviewing issues
 Users often report issues with Ansible or Ansible modules. The first thing that is needed is to verify the behaviour.
 - Verify if the user made an obvious mistake in the example code. We often see user errors reported as bugs.
-- Sometimes to problem is the user expected a different behaviour, sometimes the documentation is unclear.
+- Sometimes the user expected a different behaviour, sometimes the documentation is unclear. Clarify.
 - If it looks a real bug, does the behaviour still exist in the most recent release, or the devel branch?
 - If there is no minimal reproducer, ask the reporter to reduce the complexity. This helps pinpoint the issue.
 
