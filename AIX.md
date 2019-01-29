@@ -13,18 +13,18 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every AIX module.
 
 ## Community
-|Name            |GitHub (+ IRC)                                              | Role     |Affiliation    |
-|:---------------|:-----------------------------------------------------------|:---------|:--------------|
-|**Kairo Araujo**|[kairoaraujo](https://github.com/kairoaraujo) / kairo       |Lead      |Independent    |
-|Anatoly Pugachev|[mator](https://github.com/mator)                           |Reviewer  |               |
-|Adam Morris     |[MorrisA](https://github.com/MorrisA)                       |Reviewer  |               |
-|Brian Coca      |[bcoca](https://github.com/bcoca)                           |Reviewer  |Red Hat/Ansible|
-|Christian Tremel|[flynn1973](https://github.com/flynn1973)                   |Reviewer  |               |
-|Gabriel Forster |[gforster](https://github.com/gforster)                     |Reviewer  |               |
-|Joris Weijters  |[molekuul](https://github.com/molekuul)                     |Reviewer  |               |
-|Jurica Zrna     |[marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |               |
-|Tyler Cross     |[wtcross](https://github.com/wtcross)                       |Reviewer  |Red Hat/Ansible|
-|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Supporting|Independent    |
+|Name            |GitHub (+ IRC)                                              |Role      |Affiliation    | HW? |
+|:---------------|:-----------------------------------------------------------|:---------|:--------------|-----|
+|**Kairo Araujo**|[kairoaraujo](https://github.com/kairoaraujo) / kairo       |Lead      |Independent    | yes |
+|Anatoly Pugachev|[mator](https://github.com/mator)                           |Reviewer  |               |     |
+|Adam Morris     |[MorrisA](https://github.com/MorrisA)                       |Reviewer  |               | yes |
+|Brian Coca      |[bcoca](https://github.com/bcoca)                           |Reviewer  |Red Hat/Ansible|     |
+|Christian Tremel|[flynn1973](https://github.com/flynn1973)                   |Reviewer  |               |     |
+|Gabriel Forster |[gforster](https://github.com/gforster)                     |Reviewer  |               |     |
+|Joris Weijters  |[molekuul](https://github.com/molekuul)                     |Reviewer  |               | yes |
+|Jurica Zrna     |[marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |               | no  |
+|Tyler Cross     |[wtcross](https://github.com/wtcross)                       |Reviewer  |Red Hat/Ansible|     |
+|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Supporting|Independent    | no  |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
