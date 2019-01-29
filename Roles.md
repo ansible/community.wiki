@@ -10,7 +10,7 @@ The WG lead is the first person to contact for questions related to the WG or WG
 
 ### Responsibilities
 - Regularly (re-)evaluate open issues and open PRs and engage to get them solved/merged
-- Keep the Working Group wiki page up-to-date and community pinboard engaged
+- Keep the Working Group wiki page up-to-date and community pinboard engaging
 - Collect ideas and engage the community to speak up on solutions/implementation
 - Raise blocking issues to Community WG or the core team
 - Empower others to engage in improving the WG
