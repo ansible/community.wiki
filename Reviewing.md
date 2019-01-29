@@ -37,7 +37,7 @@ So if a typical module would be used to manage (create, change, remove) an objec
 3. Failure conditions
 4. Clean up the supporting environment
 
-Each of these test actions tested will have to be tested four times:
+Each of these test actions will have to be tested four times:
 - Perform action in check-mode (this should indicate a change)
 - Perform action for real (this should indicate a change)
 - Perform action again in check-mode (this should indicate *no* change)
