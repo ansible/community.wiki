@@ -23,7 +23,7 @@
 |Gabriel Forster |[gforster](https://github.com/gforster)                     |Reviewer  |               |
 |Joris Weijters  |[molekuul](https://github.com/molekuul)                     |Reviewer  |               |
 |Jurica Zrna     |[marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |               |
-|Kairo Araujo    |[kairoaraujo](https://github.com/kairoaraujo)               |Reviewer  |               |
+|Kairo Araujo    |[kairoaraujo](https://github.com/kairoaraujo) / kairo       |Reviewer  |Independent    |
 |Tyler Cross     |[wtcross](https://github.com/wtcross)                       |Reviewer  |Red Hat/Ansible|
 
 *Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
