@@ -32,7 +32,8 @@
 [[MongoDB]],
 [[MySQL]],
 [[PostgreSQL]],
-[[RabbitMQ]]
+[[RabbitMQ]],
+[[Zabbix]]
 
 **System:**<br/>
 [[AIX]],
