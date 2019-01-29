@@ -34,7 +34,7 @@
 - Add missing integration tests to existing modules:
   - [swdepot](https://docs.ansible.com/ansible/devel/modules/swdepot_module.html) -- @dagwieers
     [#51106](https://github.com/ansible/ansible/pull/51106)
-- Add `ansible_pkg_mgr: installp` to AIX facts gathering
+- Add `ansible_pkg_mgr: swdepot` to HP-UX facts gathering
   [#51411](https://github.com/ansible/ansible/pull/51411)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:hpux]]
