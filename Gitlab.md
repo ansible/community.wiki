@@ -22,6 +22,7 @@
 | Waheed Barghouti    | [waheedi](https://github.com/waheedi)           | Reviewer   | Independent     |
 | Werner Dijkerman    | [dj-wasabi](https://github.com/dj-wasabi)       | Reviewer   | Independent     |
 | Jonathan Lozada D.  | [jlozadad](https://github.com/jlozadad / jlozadad | member   | Red Hatter      |
+
 *Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
 ## Process
