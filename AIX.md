@@ -15,18 +15,19 @@
 ## Community
 |Name            |GitHub (+ IRC)                                              | Role     |Affiliation    |
 |:---------------|:-----------------------------------------------------------|:---------|:--------------|
+|**Kairo Araujo**|[kairoaraujo](https://github.com/kairoaraujo) / kairo       |Lead      |Independent    |
 |Anatoly Pugachev|[mator](https://github.com/mator)                           |Reviewer  |               |
 |Adam Morris     |[MorrisA](https://github.com/MorrisA)                       |Reviewer  |               |
 |Brian Coca      |[bcoca](https://github.com/bcoca)                           |Reviewer  |Red Hat/Ansible|
 |Christian Tremel|[flynn1973](https://github.com/flynn1973)                   |Reviewer  |               |
-|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Supporting|Independent    |
 |Gabriel Forster |[gforster](https://github.com/gforster)                     |Reviewer  |               |
 |Joris Weijters  |[molekuul](https://github.com/molekuul)                     |Reviewer  |               |
 |Jurica Zrna     |[marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |               |
-|Kairo Araujo    |[kairoaraujo](https://github.com/kairoaraujo) / kairo       |Reviewer  |Independent    |
 |Tyler Cross     |[wtcross](https://github.com/wtcross)                       |Reviewer  |Red Hat/Ansible|
+|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Supporting|Independent    |
 
-*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Ideas
 - Add modules from the IBM [AIXOSS community](https://github.com/aixoss/ansible-playbooks/tree/master/library)
