@@ -5,11 +5,12 @@
 Users often report issues with Ansible or Ansible modules. The first thing that is needed is to verify the behaviour.
 - Verify if the user made an obvious mistake in the example code. We often see user errors reported as bugs.
 - Sometimes the user expected a different behaviour, sometimes the documentation is unclear. Clarify.
-- If it looks a real bug, does the behaviour still exist in the most recent release, or the devel branch?
 - If there is no minimal reproducer, ask the reporter to reduce the complexity. This helps pinpoint the issue.
+- If it looks a real bug, does the behaviour still exist in the most recent release, or the devel branch?
 
-If you can reproduce, understanding what happens in the code and eventually fixing the issue becomes a reality.
-A lot of issues never get past a proper reproducer, which may indicate this is an issue with the user's environment.
+If you can reproduce the reported issue, understanding what happens in the code and eventually fixing the issue becomes a reality. A lot of issues never get past a proper reproducer, which may indicate this is an issue with the user's environment.
+
+If you require more information from the reporter, you can comment with *needs_info* and @ansibot will label the issue and the reporter will be notified. If the reporter does not answer questions or report back, an issue can be closed in due time.
 
 ## Reviewing PRs
 When new modules are contributed, or new functionality is added, or bugs are fixed, we need to test if the new code works as expected. For this it helps that we have integration tests for every module.
