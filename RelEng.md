@@ -9,8 +9,8 @@ The wiki space for the RelEng working group is used for coordinating documentati
 ## Release Managers
 | Release                  | Release Manager                                              |
 |:-------------------------|:-------------------------------------------------------------|
-| **Ansible 2.8 (devel)**  | Toshio Kuratomi [@abadger](https://github.com/abadger)       |
-| **Ansible 2.7 (latest)** | Toshio Kuratomi [@abadger](https://github.com/abadger)       |
-| Ansible 2.6              | Toshio Kuratomi [@abadger](https://github.com/abadger)       |
-| Ansible 2.5              | Matt Davis [@nitzmahone](https://github.com/nitzmahone)      |
-| Ansible 2.4 (EOL)        | Toshio Kuratomi [@abadger](https://github.com/abadger)       |
+| **Ansible 2.8 (devel)**  | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
+| **Ansible 2.7 (latest)** | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
+| Ansible 2.6              | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
+| Ansible 2.5              | Matt Davis ([@nitzmahone](https://github.com/nitzmahone))    |
+| Ansible 2.4 (EOL)        | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
