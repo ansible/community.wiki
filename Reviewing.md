@@ -31,9 +31,9 @@ So when constructing integration tests you have to think about **what are the di
 So if a typical module would be used to manage (create, change, remove) an object a typical playbook would consists of the following stages:
 1. Prepare the supporting environment
 2. Test actions
-  - Create the object
-  - Change the object (in different ways)
-  - Remove the object
+   - Create the object
+   - Change the object (in different ways)
+   - Remove the object
 3. Failure conditions
 4. Clean up the supporting environment
 
