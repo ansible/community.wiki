@@ -1,16 +1,8 @@
 [ [[Roles]] | [[Reviewing]] | [[TODO]] ]
 
 # Wiki work
-
+- Document more processes
 - Add more Working Groups
-  - acme, consul, github, grafana, icinga2, kubernetes,   - **mongodb**
-  - mssql
-  - opennebula
-  - openshift
-  - openssl
-  - ovirt
-  - **postgresql**
-  - proxysql
-  - **rabbitmq**
-  - sensu
-  - **zabbix**
+  - acme, consul, github, grafana, icinga2, kubernetes, **mongodb**, mssql,
+    opennebula, openshift, openssl, ovirt, **postgresql**, proxysql, **rabbitmq**,
+    sensu, **zabbix**
