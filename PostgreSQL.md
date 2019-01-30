@@ -2,4 +2,6 @@
 [![Github postgresql PRs](https://img.shields.io/github/issues-pr/ansible/ansible/postgresql.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:postgresql)
 
 # PostgreSQL Working Group
-*We have not started a PostgreSQL Working Group yet. If you are interested to start this Working Group, open an issue ticket at https://github.com/ansible/ansible/issues/new and add @gundalow and @dagwieers in your comment.*
+*We have not started a PostgreSQL Working Group yet.*
+
+If you are interested to start this Working Group, open an issue ticket at https://github.com/ansible/ansible/issues/new and add @gundalow and @dagwieers in your comment.
