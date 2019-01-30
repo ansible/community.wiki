@@ -4,7 +4,7 @@ This is a collaborative space which serves as the *"community memory"*. It is ac
 Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute more effectively.
 
 # Working groups
-Working groups are collectives of people interested in a specific technology domain that are empowered to support, review and merge code in Ansible.
+Working groups are a collective of people that share and interest in a specific technology domain that are empowered to support, review and merge code in Ansible.
 
 ## Ansible project
 - [[Community]]
