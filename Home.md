@@ -1,9 +1,11 @@
-# Welcome to the community wiki!
+# Welcome to the Ansible community wiki!
 This is a collaborative space which serves as the *"community memory"*. It is actively used for planning and tracking progress of working groups, as well as module communities. As such, the information stored in this wiki is temporary/fluid in nature and requires regular updates to keep fresh and relevant.
 
 Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute more effectively.
 
 # Working groups
+Working groups are collectives of people interested in a specific technology domain that are empowered to support, review and merge code in Ansible.
+
 ## Ansible project
 - [[Community]]
 - [[Contributor Experience]] -- *How to make life easier for Contributors*
