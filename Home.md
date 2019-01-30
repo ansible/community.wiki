@@ -28,7 +28,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 ## Networking
 - [[ACI|Network: ACI]]
 - [[AVI|Network: AVI]]
-- **[[Core|Network]]
+- **[[Core|Network]]**
 - [[F5|Network: F5]]
 - [[Meraki|Network: Meraki]]
 - [[NXOS|Network: NXOS]]
