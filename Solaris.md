@@ -13,16 +13,17 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every Solaris module.
 
 ## Community
-| Name                      | GitHub (+ IRC)                                  | Role       | Affiliation     |
-|:--------------------------|:------------------------------------------------|:-----------|:----------------|
-| Anatoly Pugachev          | [mator](https://github.com/mator)               | Reviewer   |                 |
-| Brian Coca                | [bcoca](https://github.com/bcoca)               | Reviewer   | Red Hat/Ansible |
-| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag | Supporting | Independent     |
-| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla)         | Reviewer   | Independent     |
-| Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)           | Reviewer   | Independent     |
-| Reza Jelveh               | [fishman](https://github.com/fishman)           | Reviewer   | Independent     |
+| Name                      | GitHub (+ IRC)                                  | Role       | Affiliation     |HW?|
+|:--------------------------|:------------------------------------------------|:-----------|:----------------|---|
+| Anatoly Pugachev          | [mator](https://github.com/mator)               | Reviewer   |                 |   |
+| Brian Coca                | [bcoca](https://github.com/bcoca)               | Reviewer   | Red Hat/Ansible |   |
+| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla)         | Reviewer   | Independent     |   |
+| Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)           | Reviewer   | Independent     |   |
+| Reza Jelveh               | [fishman](https://github.com/fishman)           | Reviewer   | Independent     |   |
+| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag | Supporting | Independent     |no |
 
-*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Ideas
 - Add **See Also** sections to BSD modules referring related modules and websites
