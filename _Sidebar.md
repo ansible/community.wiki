@@ -13,8 +13,8 @@
 [[Azure]],
 [[CloudStack]],
 [[Container]],
-[[Digital&nbsp;Ocean|Digital Ocean]],
-[[Docker]],
+[[Digital&nbsp;Ocean|Digital Ocean]]^,
+[[Docker]]^,
 [[Linode]],
 [[VMware]]
 
@@ -29,26 +29,26 @@
 [[GDrive]],
 [[Gitlab]],
 [[JBoss]],
-[[MongoDB]],
-[[MySQL]],
-[[PostgreSQL]],
-[[RabbitMQ]],
-[[Zabbix]]
+[[MongoDB]]^,
+[[MySQL]]^,
+[[PostgreSQL]]^,
+[[RabbitMQ]]^,
+[[Zabbix]]^
 
 **System:**<br/>
 [[AIX]],
 [[BSD]],
 [[HP-UX]],
-[[Lockdown]],
+[[Lockdown]]^,
 [[macOS]],
-[[Remote Management]],
+[[Remote Management]]^,
 [[Solaris]],
 [[Windows]]
 
 **Tooling:**<br/>
-[[ansible-lint]],
-[[AWX]],
-[[Galaxy]],
+[[ansible-lint]]^,
+[[AWX]]^,
+[[Galaxy]]^,
 [[Molecule]]
 
 ## Communities
