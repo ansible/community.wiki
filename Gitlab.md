@@ -22,7 +22,8 @@
 |Werner Dijkerman      |[dj-wasabi](https://github.com/dj-wasabi)            |Reviewer|Independent     |
 |Jonathan Lozada D.    |[jlozadad](https://github.com/jlozadad) / jlozadad   |Member  |Red Hatter      |
 
-*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Process
 - We have [Gitlab module guidelines](https://github.com/ansible/community/wiki/Gitlab-Module-Guidelines)
