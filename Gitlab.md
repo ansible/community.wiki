@@ -13,14 +13,14 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every Gitlab module.
 
 ## Community
-|Name                  |GitHub (+ IRC)                                       |Role    |Affiliation     |
-|:---------------------|:----------------------------------------------------|:-------|:---------------|
-|**Guillaume Martinez**|[Lunik](https://github.com/Lunik)                    |Lead    |Independent     |
-|**Andrea Tartaglia**  |[Shaps](https://github.com/Shaps) / shaps            |Lead    |Independent     |
-|Marcus Watkins        |[marwatk](https://github.com/marwatk)                |Reviewer|Independent     |
-|Waheed Barghouti      |[waheedi](https://github.com/waheedi)                |Reviewer|Independent     |
-|Werner Dijkerman      |[dj-wasabi](https://github.com/dj-wasabi)            |Reviewer|Independent     |
-|Jonathan Lozada D.    |[jlozadad](https://github.com/jlozadad) / jlozadad   |Member  |Red Hatter      |
+|Name                     |GitHub (+ IRC)                                 |Role    |Affiliation     |
+|:------------------------|:----------------------------------------------|:-------|:---------------|
+|**Guillaume Martinez**   |[Lunik](https://github.com/Lunik)              |Lead    |Independent     |
+|**Andrea Tartaglia**     |[Shaps](https://github.com/Shaps) / shaps      |Lead    |Independent     |
+|Marcus Watkins           |[marwatk](https://github.com/marwatk)          |Reviewer|Independent     |
+|Waheed Barghouti         |[waheedi](https://github.com/waheedi)          |Reviewer|Independent     |
+|Werner Dijkerman         |[dj-wasabi](https://github.com/dj-wasabi)      |Reviewer|Independent     |
+|Jonathan Lozada D.       |[jlozadad](https://github.com/jlozadad)        |Member  |Red Hatter      |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
