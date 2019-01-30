@@ -18,13 +18,14 @@
 ## Action plan
 
 ### v2.8 release
-- New AIX modules:
+- New modules:
   - drive_append_to_sheet -- @mulbc
     [#51389](https://github.com/ansible/ansible/pull/51389)
+
 #- Review open pull-requests --
-#  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:aix]]
+#  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:FIXME]]
 #- Review open issues --
-#  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:aix]]
+#  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:FIXME]]
 
 ### future
 - **TBD**
