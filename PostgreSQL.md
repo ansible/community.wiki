@@ -4,4 +4,4 @@
 # PostgreSQL Working Group
 *We have not started a PostgreSQL Working Group yet.*
 
-If you are interested to start this Working Group, open an issue ticket at https://github.com/ansible/ansible/issues/new and add @gundalow and @dagwieers in your comment.
+If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new?subject=PostgreSQL+Working+Group&description=%0A%0Acc+@gundalow+@dagwieers) and add @gundalow and @dagwieers in your comment.
