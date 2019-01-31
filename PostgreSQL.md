@@ -18,3 +18,25 @@
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+
+## Ideas
+- Add **See Also** sections to PostgreSQL modules referring related modules and websites
+
+## Action plan
+
+### v2.8 release
+- New PostgreSQL modules:
+  - **TBD**
+- Add missing integration tests to existing modules:
+  - **TBD**
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:postgresql]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:postgresql]]
+
+### future
+- **TBD**
+
+## Links
+- **TBD**
