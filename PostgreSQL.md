@@ -16,6 +16,7 @@
 |:--------------------|:-----------------------------------------------------------|:---------|:--------------|
 |**Andrew Klychkov**  |[Andersson007](https://github.com/Andersson007)             |Lead      |Independent    |
 |Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab            |Reviewer  |2ndQuadrant    |
+|Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer|Independent   |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers) / dag             |Reviewer  |Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
