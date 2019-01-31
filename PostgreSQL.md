@@ -52,7 +52,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - postgresql_tablespace -- @Dorn-
     [#23603](https://github.com/ansible/ansible/pull/23603)
 - Add missing integration tests to existing modules:
-  - **TBD**
+  - [postgresql_ext](https://docs.ansible.com/ansible/devel/modules/postgresql_ext_module.html)
+  - [postgresql_idx](https://docs.ansible.com/ansible/devel/modules/postgresql_idx_module.html)
+  - [postgresql_lang](https://docs.ansible.com/ansible/devel/modules/postgresql_lang_module.html)
+  - [postgresql_schema](https://docs.ansible.com/ansible/devel/modules/postgresql_schema_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:postgresql]]
 - Review open issues --
