@@ -30,23 +30,23 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - postgresql_ping -- @Andersson007 
     [#51477](https://github.com/ansible/ansible/pull/51477)
   - postgresql_facts -- @Andersson007 
-    [#](https://github.com/ansible/ansible/pull/51164)
+    [#51164](https://github.com/ansible/ansible/pull/51164)
   - postgresql_table -- @Andersson007 
-    [#](https://github.com/ansible/ansible/pull/50931)
+    [#50931](https://github.com/ansible/ansible/pull/50931)
   - postgresql_tablespace -- @antoinell
-    [#](https://github.com/ansible/ansible/pull/50568)
+    [#50568](https://github.com/ansible/ansible/pull/50568)
   - postgresql_set -- @Andersson007 
-    [#](https://github.com/ansible/ansible/pull/49858)
+    [#49858](https://github.com/ansible/ansible/pull/49858)
   - postgresql_slot -- @jbscalia
-    [#](https://github.com/ansible/ansible/pull/39902)
+    [#39902](https://github.com/ansible/ansible/pull/39902)
   - pg_hba -- @sebasmannem
-    [#](https://github.com/ansible/ansible/pull/32666)
+    [#32666](https://github.com/ansible/ansible/pull/32666)
   - postgresql_publication -- @nerzhul
-    [#](https://github.com/ansible/ansible/pull/31939)
+    [#31939](https://github.com/ansible/ansible/pull/31939)
   - postgresql_query -- @archf
-    [#](https://github.com/ansible/ansible/pull/25411)
+    [#25411](https://github.com/ansible/ansible/pull/25411)
   - postgresql_tablespace -- @Dorn-
-    [#](https://github.com/ansible/ansible/pull/23603)
+    [#23603](https://github.com/ansible/ansible/pull/23603)
 - Add missing integration tests to existing modules:
   - **TBD**
 - Review open pull-requests --
