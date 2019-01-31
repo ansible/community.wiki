@@ -69,8 +69,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   ~[#50353](https://github.com/ansible/ansible/pull/50353)~
 - Add support for vstatfs to facts -- @inxonic
   ~[#46759](https://github.com/ansible/ansible/pull/46759)~
-- Add `ansible_pkg_mgr: installp` to AIX facts gathering
-  [#51410](https://github.com/ansible/ansible/pull/51410)
+- Add `ansible_pkg_mgr: installp` to AIX facts gathering -- @dagwieers
+  ~[#51410](https://github.com/ansible/ansible/pull/51410)~
 - Move AIX-specific packages into its own sub-directory
 - Add missing integration tests to existing modules:
   - [aix_filesystem](https://docs.ansible.com/ansible/devel/modules/aix_filesystem_module.html),
