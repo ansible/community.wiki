@@ -15,6 +15,7 @@
 |Name            |GitHub (+ IRC)                                              |Role      |Affiliation    |
 |:---------------|:-----------------------------------------------------------|:---------|:--------------|
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Reviewer  |Independent    |
+|Abhijit Menon-Sen|[amenonsen](https://github.com/amenonsen) / crab           |Reviewer  |2ndQuadrant    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
