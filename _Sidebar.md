@@ -32,7 +32,7 @@
 [[JBoss]],
 *[[MongoDB]]*,
 *[[MySQL]]*,
-*[[PostgreSQL]]*,
+[[PostgreSQL]],
 *[[RabbitMQ]]*,
 *[[Zabbix]]*
 
