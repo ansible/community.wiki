@@ -7,7 +7,24 @@ This wiki space for the Docs working group is used for group coordination.  Comm
 
 * [Docs Project Board](https://github.com/ansible/ansible/projects/27)
 
-More information related to the docs working group at:
-https://github.com/ansible/community/tree/master/group-docs
+## Meetings
+* Weekly on Tuesdays at [15:30 UTC](http://www.thetimezoneconverter.com/?t=15:30&tz=UTC)
+  ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/docs.ics))
+* [Meeting agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:docs)
+* [Meeting notes](https://meetbot.fedoraproject.org/sresults/?group_id=ansible_documentation_working_group&type=team)
 
-Join us in `#ansible-docs` on Freenode IRC
+## Leads
+
+* [Alicia Cozine](https://github.com/acozine), acozine
+* [Sandra McCann](https://github.com/samccann), samccann
+
+## Active Members
+
+* [Dag Wieers](https://github.com/dagwieers), dagwieers
+* [John Barker](https://github.com/nitzmahone), gundalow
+
+## Contact
+
+* [#ansible-docs IRC channel](https://webchat.freenode.net/?channels=ansible-docs) on Freenode.net
+* For security-related concerns email security@ansible.com and see our [security disclosure](https://www.ansible.com/security) for more
+    information.
