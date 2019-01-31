@@ -22,11 +22,11 @@ Currently using the Molecule agenda [Molecule Agenda](https://github.com/ansible
 
 ## Community
 * [John Gundalow Barker](https://github.com/gundalow) (@gundalow)
-* [Luke Murphy](https://github.com/lwm), decentral1se
+* [Luke Murphy](https://github.com/lwm), decentral1se, Linode
 * [Fabrice Flore-Thébault](https://github.com/themr0c), themr0c
 * [Ben Watson](https://github.com/watsonb), watsonb
 * [Nick Wilburn](https://github.com/ragingpastry), nwilburn
-* You? Just edit this page, you have the powers :)
+* You? Just edit this page, you have the powers :) Please detail which drivers you are interested in, this helps with reviews
 
 ## Development
 
