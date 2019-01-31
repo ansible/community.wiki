@@ -12,12 +12,12 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every PostgreSQL module.
 
 ## Community
-|Name                 |GitHub (+ IRC)                                              |Role      |Affiliation    |
-|:--------------------|:-----------------------------------------------------------|:---------|:--------------|
-|**Andrew Klychkov**  |[Andersson007](https://github.com/Andersson007)             |Lead      |Independent    |
-|Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab            |Reviewer  |2ndQuadrant    |
+|Name                 |GitHub (+ IRC)                                                 |Role      |Affiliation    |
+|:--------------------|:--------------------------------------------------------------|:---------|:--------------|
+|**Andrew Klychkov**  |[Andersson007](https://github.com/Andersson007)                |Lead      |Independent    |
+|Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab               |Reviewer  |2ndQuadrant    |
 |Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer|Independent   |
-|Dag Wieers           |[dagwieers](https://github.com/dagwieers) / dag             |Reviewer  |Independent    |
+|Dag Wieers           |[dagwieers](https://github.com/dagwieers) / dag                |Supporting |Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
