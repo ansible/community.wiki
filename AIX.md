@@ -73,11 +73,11 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   ~[#51410](https://github.com/ansible/ansible/pull/51410)~
 - Move AIX-specific packages into its own sub-directory
 - Add missing integration tests to existing modules:
-  - [aix_filesystem](https://docs.ansible.com/ansible/devel/modules/aix_filesystem_module.html),
-    [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html),
-    [aix_lvol](https://docs.ansible.com/ansible/devel/modules/aix_lvol_module.html),
-    [installp](https://docs.ansible.com/ansible/devel/modules/installp_module.html),
-    [mksysb](https://docs.ansible.com/ansible/devel/modules/mksysb_module.html)
+  - [aix_filesystem](https://docs.ansible.com/ansible/devel/modules/aix_filesystem_module.html)
+  - [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html)
+  - [aix_lvol](https://docs.ansible.com/ansible/devel/modules/aix_lvol_module.html)
+  - [installp](https://docs.ansible.com/ansible/devel/modules/installp_module.html)
+  - [mksysb](https://docs.ansible.com/ansible/devel/modules/mksysb_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:aix]]
 - Review open issues --
