@@ -23,7 +23,7 @@
 |Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Member  |Independent     |
 |Jonathan Lozada D.       |[jlozadad](https://github.com/jlozadad)          |Member  |Red Hatter      |
 
-*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Process
