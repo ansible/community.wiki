@@ -14,7 +14,7 @@
 ## Community
 |Name                 |GitHub (+ IRC)                                                 |Role      |Affiliation    |
 |:--------------------|:--------------------------------------------------------------|:---------|:--------------|
-|**Andrew Klychkov**  |[Andersson007](https://github.com/Andersson007)                |Lead      |Independent    |
+|**Andrew Klychkov**  |[Andersson007](https://github.com/Andersson007)                |Leader    |Independent    |
 |Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab               |Reviewer  |2ndQuadrant    |
 |Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer|Independent   |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers) / dag                |Supporting |Independent    |
