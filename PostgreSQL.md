@@ -14,6 +14,7 @@
 ## Community
 |Name            |GitHub (+ IRC)                                              |Role      |Affiliation    |
 |:---------------|:-----------------------------------------------------------|:---------|:--------------|
+|Andrew Klychkov |[Andersson007](https://github.com/Andersson007)              |Leader    |Independent    |
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Reviewer  |Independent    |
 |Abhijit Menon-Sen|[amenonsen](https://github.com/amenonsen) / crab           |Reviewer  |2ndQuadrant    |
 
