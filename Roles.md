@@ -18,7 +18,7 @@ The WG lead is the first person to contact for questions related to the WG or WG
 - Empower others to engage in improving the WG
 - Question and expand WG leadership when required
 
-*The lead is added in BOTMETA.yml as a maintainer and has shipit rights. She will be notified of related issues and PRs.*
+*The lead is added in BOTMETA.yml as a maintainer and has shipit rights. She will be notified of related issues and PRs. [The @ansibot help page](https://github.com/ansible/ansibullbot/blob/master/ISSUE_HELP.md#when-to-use-label-commands) details your new privileges.*
 
 
 ## Reviewer
@@ -32,7 +32,7 @@ If a reviewer does review a PR without the ability to test running code, he shou
 - Collaborate on new functionality
 - Provide expert feedback to the Working Group during discussions
 
-*A reviewer is added in BOTMETA.yml as a maintainer and has shipit rights. She will be notified of related issues and PRs.*
+*A reviewer is added in BOTMETA.yml as a maintainer and has shipit rights. She will be notified of related issues and PRs. [The @ansibot help page](https://github.com/ansible/ansibullbot/blob/master/ISSUE_HELP.md#when-to-use-label-commands) details your new privileges.*
 
 
 ## Member
