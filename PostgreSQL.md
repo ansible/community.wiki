@@ -26,6 +26,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Ideas
 - Add **See Also** sections to PostgreSQL modules referring related modules and websites
+- Add new module **postgresql_column** with support to add/drop/alter PostgreSQL column
 
 ## Action plan
 
