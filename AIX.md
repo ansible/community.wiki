@@ -16,7 +16,7 @@
 |Name            |GitHub (+ IRC)                                              |Role      |Affiliation    | HW? |
 |:---------------|:-----------------------------------------------------------|:---------|:--------------|-----|
 |**Kairo Araujo**|[kairoaraujo](https://github.com/kairoaraujo) / kairo       |Lead      |Independent    | yes |
-|Anatoly Pugachev|[mator](https://github.com/mator)                           |Reviewer  |               |     |
+|Anatoly Pugachev|[mator](https://github.com/mator)                           |Reviewer  |Independent    | yes |
 |Adam Morris     |[MorrisA](https://github.com/MorrisA)                       |Reviewer  |               | yes |
 |Brian Coca      |[bcoca](https://github.com/bcoca)                           |Reviewer  |Red Hat/Ansible| no  |
 |Christian Tremel|[flynn1973](https://github.com/flynn1973)                   |Reviewer  |               |     |
