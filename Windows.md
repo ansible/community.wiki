@@ -23,8 +23,8 @@
 | John Hawkesworth          | [jhawkesworth](https://github.com/jhawkesworth)   | Reviewer |                 |
 | Trond Hindenes            | [trondhindenes](https://github.com/trondhindenes) | Reviewer |                 |
 
-*Add yourself to this list if you want to help out reviewing issues/PRs and discuss future roadmaps.*
-
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/windows).
