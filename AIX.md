@@ -23,6 +23,7 @@
 |Gabriel Forster |[gforster](https://github.com/gforster)                     |Reviewer  |               | yes |
 |Joris Weijters  |[molekuul](https://github.com/molekuul)                     |Reviewer  |               | yes |
 |Jurica Zrna     |[marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |               | no  |
+|Ramoon Camacho  |[ramooncamacho](https://github.com/ramooncamacho)           |Reviewer  |               | yes |
 |Tyler Cross     |[wtcross](https://github.com/wtcross)                       |Reviewer  |Red Hat/Ansible|     |
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag             |Supporting|Independent    | no  |
 
