@@ -67,7 +67,7 @@ HW? - hardware access available
   - [nictagadm](https://docs.ansible.com/ansible/devel/modules/nictagadm_module.html)
   - [pkg5](https://docs.ansible.com/ansible/devel/modules/pkg5_module.html)
   - [pkgin](https://docs.ansible.com/ansible/devel/modules/pkgin_module.html)
-  - [pkgutil](https://docs.ansible.com/ansible/devel/modules/pkgutil_module.html)
+  - [pkgutil](https://docs.ansible.com/ansible/devel/modules/pkgutil_module.html) -- @dagwieers
     [#51651](https://github.com/ansible/ansible/pull/51651)
   - [smartos_image_facts](https://docs.ansible.com/ansible/devel/modules/smartos_image_facts_module.html)
   - [solaris_zone](https://docs.ansible.com/ansible/devel/modules/solaris_zone_module.html)
