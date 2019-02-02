@@ -51,30 +51,32 @@ HW? - hardware access available
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:solaris]]
 - Add missing integration tests to existing modules:
-  - [beadm](https://docs.ansible.com/ansible/devel/modules/beadm_module.html),
-    [dladm_etherstub](https://docs.ansible.com/ansible/devel/modules/dlam_etherstub_module.html),
-    [dladm_iptun](https://docs.ansible.com/ansible/devel/modules/dlam_iptun_module.html),
-    [dladm_linkprop](https://docs.ansible.com/ansible/devel/modules/dlam_linkprop_module.html),
-    [dladm_vlan](https://docs.ansible.com/ansible/devel/modules/dladm_vlan_module.html),
-    [dladm_vnic](https://docs.ansible.com/ansible/devel/modules/dladm_vnic_module.html),
-    [flowadm](https://docs.ansible.com/ansible/devel/modules/flowadm_module.html),
-    [ipadm_addr](https://docs.ansible.com/ansible/devel/modules/ipadm_addr_module.html),
-    [ipadm_addrprop](https://docs.ansible.com/ansible/devel/modules/ipadm_addrprop_module.html),
-    [ipadm_if](https://docs.ansible.com/ansible/devel/modules/ipadm_if_module.html),
-    [ipadm_ifprop](https://docs.ansible.com/ansible/devel/modules/ipadm_ifprop_module.html),
-    [ipadm_prop](https://docs.ansible.com/ansible/devel/modules/ipadm_prop_module.html),
-    [imgadm](https://docs.ansible.com/ansible/devel/modules/imgadm_module.html),
-    [nictagadm](https://docs.ansible.com/ansible/devel/modules/nictagadm_module.html),
-    [pkg5](https://docs.ansible.com/ansible/devel/modules/pkg5_module.html),
-    [pkgin](https://docs.ansible.com/ansible/devel/modules/pkgin_module.html),
-    [smartos_image_facts](https://docs.ansible.com/ansible/devel/modules/smartos_image_facts_module.html),
-    [solaris_zone](https://docs.ansible.com/ansible/devel/modules/solaris_zone_module.html),
-    [svr4pkg](https://docs.ansible.com/ansible/devel/modules/srv4pkg_module.html),
-    [vmadm](https://docs.ansible.com/ansible/devel/modules/vmadm_module.html),
-    [zfs](https://docs.ansible.com/ansible/devel/modules/zfs_module.html),
-    [zfs_delegate_admin](https://docs.ansible.com/ansible/devel/modules/zfs_delegate_admin_module.html),
-    [zfs_facts](https://docs.ansible.com/ansible/devel/modules/zfs_facts_module.html),
-    [zpool_facts](https://docs.ansible.com/ansible/devel/modules/zpool_facts_module.html)
+  - [beadm](https://docs.ansible.com/ansible/devel/modules/beadm_module.html)
+  - [dladm_etherstub](https://docs.ansible.com/ansible/devel/modules/dlam_etherstub_module.html)
+  - [dladm_iptun](https://docs.ansible.com/ansible/devel/modules/dlam_iptun_module.html)
+  - [dladm_linkprop](https://docs.ansible.com/ansible/devel/modules/dlam_linkprop_module.html)
+  - [dladm_vlan](https://docs.ansible.com/ansible/devel/modules/dladm_vlan_module.html)
+  - [dladm_vnic](https://docs.ansible.com/ansible/devel/modules/dladm_vnic_module.html)
+  - [flowadm](https://docs.ansible.com/ansible/devel/modules/flowadm_module.html)
+  - [ipadm_addr](https://docs.ansible.com/ansible/devel/modules/ipadm_addr_module.html)
+  - [ipadm_addrprop](https://docs.ansible.com/ansible/devel/modules/ipadm_addrprop_module.html)
+  - [ipadm_if](https://docs.ansible.com/ansible/devel/modules/ipadm_if_module.html)
+  - [ipadm_ifprop](https://docs.ansible.com/ansible/devel/modules/ipadm_ifprop_module.html)
+  - [ipadm_prop](https://docs.ansible.com/ansible/devel/modules/ipadm_prop_module.html)
+  - [imgadm](https://docs.ansible.com/ansible/devel/modules/imgadm_module.html)
+  - [nictagadm](https://docs.ansible.com/ansible/devel/modules/nictagadm_module.html)
+  - [pkg5](https://docs.ansible.com/ansible/devel/modules/pkg5_module.html)
+  - [pkgin](https://docs.ansible.com/ansible/devel/modules/pkgin_module.html)
+  - [pkgutil](https://docs.ansible.com/ansible/devel/modules/pkgutil_module.html)
+    [#51651](https://github.com/ansible/ansible/pull/51651)
+  - [smartos_image_facts](https://docs.ansible.com/ansible/devel/modules/smartos_image_facts_module.html)
+  - [solaris_zone](https://docs.ansible.com/ansible/devel/modules/solaris_zone_module.html)
+  - [svr4pkg](https://docs.ansible.com/ansible/devel/modules/srv4pkg_module.html)
+  - [vmadm](https://docs.ansible.com/ansible/devel/modules/vmadm_module.html)
+  - [zfs](https://docs.ansible.com/ansible/devel/modules/zfs_module.html)
+  - [zfs_delegate_admin](https://docs.ansible.com/ansible/devel/modules/zfs_delegate_admin_module.html)
+  - [zfs_facts](https://docs.ansible.com/ansible/devel/modules/zfs_facts_module.html)
+  - [zpool_facts](https://docs.ansible.com/ansible/devel/modules/zpool_facts_module.html)
 
 ### future
 - **TBD**
