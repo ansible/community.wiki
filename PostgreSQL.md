@@ -20,6 +20,7 @@
 |Thomas O'Donnell     |[andytom](https://github.com/andytom)                          |Reviewer  |Independent    |
 |John Scalia          |[jbscalia](https://github.com/jbscalia)                        |Member    |Independent    |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers) / dag                |Supporting|Independent    |
+|Strahinja Kustudic           |[kustodian](https://github.com/kustodian)                |Reviewer|Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
