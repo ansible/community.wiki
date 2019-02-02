@@ -49,6 +49,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#32666](https://github.com/ansible/ansible/pull/32666)
   - postgresql_publication -- @nerzhul
     [#31939](https://github.com/ansible/ansible/pull/31939)
+  - postgresql_merge -- 
+    [#31160](https://github.com/ansible/ansible/pull/31160)
   - postgresql_query -- @archf
     [#25411](https://github.com/ansible/ansible/pull/25411)
   - postgresql_tablespace -- @Dorn-
