@@ -15,12 +15,13 @@
 |Name                 |GitHub (+ IRC)                                                 |Role      |Affiliation    |
 |:--------------------|:--------------------------------------------------------------|:---------|:--------------|
 |**Andrew Klychkov**  |[Andersson007](https://github.com/Andersson007)                |Leader    |Independent    |
+|Strahinja Kustudic   |[kustodian](https://github.com/kustodian)                      |Reviewer  |Independent    |
+|Sebastiaan Mannem    |[sebasmannem](https://github.com/sebasmannem)                  |Reviewer  |EnterproseDB   |
 |Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab               |Reviewer  |2ndQuadrant    |
 |Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer  |Independent    |
 |Thomas O'Donnell     |[andytom](https://github.com/andytom)                          |Reviewer  |Independent    |
 |John Scalia          |[jbscalia](https://github.com/jbscalia)                        |Member    |Independent    |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers) / dag                |Supporting|Independent    |
-|Strahinja Kustudic           |[kustodian](https://github.com/kustodian)                |Reviewer|Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
