@@ -22,7 +22,7 @@
 | Reza Jelveh               | [fishman](https://github.com/fishman)           | Reviewer   | Independent     |   |
 | Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag | Supporting | Independent     |no |
 
-*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 HW? - hardware access available
