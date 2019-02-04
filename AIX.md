@@ -55,7 +55,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - aix_ipsec -- @molekuul
     [#49065](https://github.com/ansible/ansible/pull/49065)
   - aix_lvg -- @kairoaraujo
-    [#30381](https://github.com/ansible/ansible/pull/30381)
+    ~[#30381](https://github.com/ansible/ansible/pull/30381)~
   - aix_mount -- @molekuul
     [#49066](https://github.com/ansible/ansible/pull/49066)
   - aix_nimclient -- @molekuul
@@ -76,6 +76,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add missing integration tests to existing modules:
   - [aix_filesystem](https://docs.ansible.com/ansible/devel/modules/aix_filesystem_module.html)
   - [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html)
+  - [aix_lvg](https://docs.ansible.com/ansible/devel/modules/aix_lvg_module.html)
   - [aix_lvol](https://docs.ansible.com/ansible/devel/modules/aix_lvol_module.html)
   - [installp](https://docs.ansible.com/ansible/devel/modules/installp_module.html)
   - [mksysb](https://docs.ansible.com/ansible/devel/modules/mksysb_module.html)
