@@ -54,7 +54,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#30810](https://github.com/ansible/ansible/pull/30810)~
   - aix_ipsec -- @molekuul
     [#49065](https://github.com/ansible/ansible/pull/49065)
-  - aix_lvg -- @kairoaraujo
+  - **aix_lvg** -- @kairoaraujo
     ~[#30381](https://github.com/ansible/ansible/pull/30381)~
   - aix_mount -- @molekuul
     [#49066](https://github.com/ansible/ansible/pull/49066)
@@ -62,7 +62,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#50760](https://github.com/ansible/ansible/pull/50760)
   - aix_update_all -- @molekuul
     [#49068](https://github.com/ansible/ansible/pull/49068)
-  - installp -- @kairoaraujo
+  - **installp** -- @kairoaraujo
     ~[#30238](https://github.com/ansible/ansible/pull/30238)~
 - Add AIX group of subsystems support to service module -- @kairoaraujo
   ~[#33043](https://github.com/ansible/ansible/pull/33043)~
