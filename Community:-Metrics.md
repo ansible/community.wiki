@@ -1,1 +1,1 @@
-We moved the community metrics back into the main [Community wiki page|Community].
+We moved the community metrics back into the main [[Community wiki page|Community]].
