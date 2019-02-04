@@ -19,7 +19,7 @@
 | David X. Messer  | [davx8342](https://github.com/davx8342)         | Reviewer   |                 |yes|
 | Dag Wieers       | [dagwieers](https://github.com/dagwieers) / dag | Supporting | Independent     |no |
 
-*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#lead)
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Ideas
@@ -36,7 +36,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - [swdepot](https://docs.ansible.com/ansible/devel/modules/swdepot_module.html) -- @dagwieers
     [#51106](https://github.com/ansible/ansible/pull/51106)
 - Add `ansible_pkg_mgr: swdepot` to HP-UX facts gathering
-  [#51411](https://github.com/ansible/ansible/pull/51411)
+  ~[#51411](https://github.com/ansible/ansible/pull/51411)~
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:hpux]]
 - Review open issues --
