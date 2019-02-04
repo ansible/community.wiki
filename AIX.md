@@ -44,8 +44,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - New AIX modules:
   - aix_chsec -- @flynn1973
     [#49057](https://github.com/ansible/ansible/pull/49057)
-  - aix_devices -- @kairoaraujo
-    [#32290](https://github.com/ansible/ansible/pull/32290)
+  - **aix_devices** -- @kairoaraujo
+    ~[#32290](https://github.com/ansible/ansible/pull/32290)~
   - aix_efix -- @molekuul
     [#49058](https://github.com/ansible/ansible/pull/49058)
   - aix_facts -- @molekuul
@@ -74,6 +74,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   ~[#51410](https://github.com/ansible/ansible/pull/51410)~
 - Move AIX-specific packages into its own sub-directory
 - Add missing integration tests to existing modules:
+  - [aix_devices](https://docs.ansible.com/ansible/devel/modules/aix_devices_module.html)
   - [aix_filesystem](https://docs.ansible.com/ansible/devel/modules/aix_filesystem_module.html)
   - [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html)
   - [aix_lvg](https://docs.ansible.com/ansible/devel/modules/aix_lvg_module.html)
