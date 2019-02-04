@@ -22,7 +22,8 @@
 |Orion Poplawski |[opoplawski](https://github.com/opoplawski) / orionp|pfSense             |Reviewer|Independent     |
 |Ross Williams   |[overhacked](https://github.com/overhacked)         |FreeBSD, pfSense, FreeNAS|Reviewer|Independent|
 
-*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Ideas
 - **TBD** *What can be improved?*
