@@ -7,13 +7,21 @@ A reminder: Red Hat can help you get your meetup off the ground. The guidelines 
 
 ## Running a Meetup
 
+## github.com/ansible-community
+
+https://github.com/ansible-community/ has been setup to help organisers of meetups. The [ansible-london-meetup repo](https://github.com/ansible-community/ansible-london-meetup) is a good example, which features
+
+* [Issue templates for submitting talks](https://github.com/ansible-community/ansible-london-meetup/issues/new/choose)
+* [Directory per completed event to store slides](https://github.com/ansible-community/ansible-london-meetup/tree/master/presentations/2019-01-31)
+
+Ask in `#ansible-community` or the [Ansible-outreach email list](https://groups.google.com/forum/#!forum/ansible-outreach) if you'd like one setup
 ### Social Media
 * Twitter
-  * Create a Twitter handle for the group (`#ansible-LOCATION`)
+  * Create a Twitter handle for the group (`@ansible-LOCATION`)
   * Replace the default Twitter icon immediately, with a relevant icon
   * Put the group’s meetup URL on the group’s Twitter handle
   * Put the group’s Twitter handle on the group’s meetup page
-  * Add the Twitter handle of person organizing the group’s twitter handle and visa-versa
+  * Add the Twitter handle of person organizing the group’s Twitter handle and visa-versa
   * Request sponsorship or co-sponsorship on Twitter and via meetup group email
   * Request presentations or co-presentations on Twitter and via meetup group email
   * Announce sponsorship on Twitter and via meetup group email
