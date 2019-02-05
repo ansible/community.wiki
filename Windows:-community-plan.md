@@ -14,6 +14,7 @@
 - win_restore_point  --  *Create a new restore point*
 - win_bitlocker  --  *Manage BitLocker*
 - win_proxy  --  *Manage Windows proxy settings*
+- win_uac -- *Manage UAC settings*
 
 ## Module development
 - Good sources of info for picking up PowerShell
