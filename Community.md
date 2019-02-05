@@ -10,6 +10,7 @@ Here's a collection of interesting metrics about the Ansible community.
 * [GitHub Stats](https://githubstats.com/ansible/ansible) -- *time-series of various GitHub statistics: stars, forks, open and closed issues, open and closed PRs, etc.*
 * [Octoverse](https://octoverse.github.com/) -- *latest Octoverse report from GitHub, with many Ansible mentions*
 * [Open Hub](https://www.openhub.net/p/ansible-ssh) -- *general project metrics, compare to other projects*
+* [LGTM.com](https://lgtm.com/projects/g/ansible/ansible/) -- *code quality*
 * [SonarCloud](https://sonarcloud.io/project/issues?id=Rodney-Reis_ansible&resolved=false&types=VULNERABILITY) -- *vulnerabilities and bugs in Ansible*
 * [Avalia: Red Hat's hidden treasure](https://avalia.io/red-hat-software-due-diligence/) -- *a very nice analysis of Ansible's community strength*
 * Got an interesting metric? Add it here!
