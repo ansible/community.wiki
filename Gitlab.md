@@ -44,13 +44,13 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#39991](https://github.com/ansible/ansible/pull/39991)
 - Gitlab runners dynamic inventory
   [#42664](https://github.com/ansible/ansible/pull/42664)
-- Add missing integration tests to existing modules:
-  - [gitlab_deploy_key](https://docs.ansible.com/ansible/devel/modules/gitlab_deploy_key_module.html)
-  - [gitlab_group](https://docs.ansible.com/ansible/devel/modules/gitlab_group_module.html)
-  - [gitlab_hooks](https://docs.ansible.com/ansible/devel/modules/gitlab_hooks_module.html)
-  - [gitlab_project](https://docs.ansible.com/ansible/devel/modules/gitlab_project_module.html)
-  - [gitlab_runner](https://docs.ansible.com/ansible/devel/modules/gitlab_runner_module.html)
-  - [gitlab_user](https://docs.ansible.com/ansible/devel/modules/gitlab_user_module.html)
+- Add missing integration tests to existing modules [#51490](https://github.com/ansible/ansible/pull/51490):
+  - [x] gitlab_deploy_key
+  - [x] gitlab_group
+  - [x] gitlab_hooks
+  - [x] gitlab_project
+  - [x] gitlab_runner
+  - [x] gitlab_user
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:gitlab]]
 - Review open issues --
