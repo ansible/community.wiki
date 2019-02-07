@@ -1,5 +1,5 @@
-[![Github vmware issues](https://img.shields.io/github/issues/ansible/ansible/vmware.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware)
-[![Github vmware PRs](https://img.shields.io/github/issues-pr/ansible/ansible/vmware.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:vmware)
+[![Github vmware issues](https://img.shields.io/github/issues/ansible/ansible/vmware.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware)
+[![Github vmware PRs](https://img.shields.io/github/issues-pr/ansible/ansible/vmware.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:vmware)
 [![VMware agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/423.svg?label=agenda+update)](https://github.com/ansible/community/issues/423)
 [![VMware pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/207.svg?label=pinboard+update)](https://github.com/ansible/community/issues/207)
 
