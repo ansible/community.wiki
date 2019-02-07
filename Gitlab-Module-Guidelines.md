@@ -9,21 +9,29 @@ Note: This section is still under development
 
 ## Input Parameters
 
+- Usage of `auth_basic` doc_fragments
+- Usage of `auth_basic` module utils from `api` which provides this options
+
+|name           |required|default|Description                                              |Example             |
+|:--------------|:-------|:------|:--------------------------------------------------------|:-------------------|
+|api_url        | yes    |       |The resolvable endpoint for the API                      |"https://gitlab.com"|
+|api_username   |        |       |The username to use for authentication against the API   |                    |
+|api_password   |        |       |The password to use for authentication against the API   |                    |
+|validate_certs |        | yes   |Whether or not to validate SSL certs when supplying a https endpoint. |       |
+
+- Then Gitlab parameters:
+
 |name          |required|default|Description                                      |Example             |
 |:-------------|:-------|:------|:------------------------------------------------|:-------------------|
-|server_url    | yes    |       |URL of the Gitlab instance                       |"https://gitlab.com"|
-|login_user    |        |       |Login username for Gitlab API authentication.    |                    |
-|login_password|        |       |Login password for Gitlab API authentication.    |                    |
-|login_token   |        |       |Login token for Gitlab API authentication. (Private token generated on the Gitlab Interface) | |
-|validate_certs|        | yes   |Verify SSL certificates when calling Gitlab API? |                    |
+|api_token     |        |       |Login token for Gitlab API authentication. (Private token generated on the Gitlab Interface) | |
 
 ### Parameters conditions
 | parameters | condition |
 |:-----------|:----------|
-| login_user & login_token | mutually_exclusive |
-| login_password & login_token | mutually_exclusive |
-| login_user & login_password | required_together |
-| login_user & login_token | required_one_of |
+| api_username & api_token | mutually_exclusive |
+| api_password & api_token | mutually_exclusive |
+| api_username & api_password | required_together |
+| api_username & api_token | required_one_of |
 
 ## Return values for main modules
 
