@@ -34,6 +34,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[NXOS|Network: NXOS]]
 
 ## Software
+- [[Crypto]]
 - [[GDrive]]
 - [[GitLab]]
 - [[JBoss]]
