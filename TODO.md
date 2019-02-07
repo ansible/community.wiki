@@ -3,6 +3,6 @@
 # Wiki work
 - Document more processes
 - Add more Working Groups
-  - acme, consul, github, grafana, icinga2, kubernetes, **mongodb**, mssql,
-    opennebula, openshift, openssl, ovirt, **postgresql**, proxysql, **rabbitmq**,
+  - acme, consul, foreman, github, grafana, icinga2, ipa, kubernetes, **mongodb**, mssql,
+    opennebula, openshift, openssl, ovirt, proxysql, **rabbitmq**,
     sensu, **zabbix**
