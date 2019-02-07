@@ -27,6 +27,7 @@
 [[NXOS|Network: NXOS]]
 
 **Software:**<br/>
+*[[Crypto]]*,
 *[[GDrive]]*,
 [[Gitlab]],
 [[JBoss]],
