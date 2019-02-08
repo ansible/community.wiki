@@ -22,7 +22,9 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Container]]
 - [[Digital Ocean]]
 - [[Docker]]
+- [[Kubernetes]]
 - [[Linode]]
+- [[Ovirt]]
 - [[VMware]]
 
 ## Networking
