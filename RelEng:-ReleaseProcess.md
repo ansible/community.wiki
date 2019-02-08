@@ -317,56 +317,45 @@ NOTE: Copying a tweet such as the one above from the Twitter UI may result in ad
 #### Long form (email, ML, Google Groups, etc)
 
 ```
-Hi all- we're happy to announce that the general release of Ansible 2.5.3 is now available! 
-
-
+Hi all- we're happy to announce that the general release of Ansible 2.7.7 and Ansible 2.6.13 are now available! 
 
 
 How do you get it?
-----------------------------------------------------------------------
+------------------
 
-
-$ pip install ansible==2.5.3 --user
-
+$ pip install ansible==2.6.13 --user
+or
+$ pip install ansible==2.7.7 --user
 
 The tar.gz of the release can be found here:
 
+* 2.7.7
+  https://releases.ansible.com/ansible/ansible-2.7.7.tar.gz
+  SHA256: 
+* 2.6.13
+  https://releases.ansible.com/ansible/ansible-2.6.13.tar.gz
+  SHA256: 
 
-https://releases.ansible.com/ansible/ansible-2.5.3.tar.gz
-SHA256: 0b34126dad0a77fce220d264ba5179221bbff82af5fda5de197dffb96171749c
+What's new in 2.7.7 and 2.6.13?
+-------------------------------
 
+These releases are maintenance releases containing numerous bugfixes. The full changelog is at:
 
-
-
-What's new in 2.5.3?
-----------------------------------------------------------------------
-
-
-The 2.5.3 release is a maintenance release containing numerous bugfixes. The full changelog is at:
-
-
-https://github.com/ansible/ansible/blob/stable-2.5/changelogs/CHANGELOG-v2.5.rst
-
-
-
-
-What's the schedule for future 2.5 maintenance releases?
-----------------------------------------------------------------------
+* 2.7.7
+   https://github.com/ansible/ansible/blob/stable-2.7/changelogs/CHANGELOG-v2.7.rst
+* 2.6.13
+  https://github.com/ansible/ansible/blob/stable-2.6/changelogs/CHANGELOG-v2.6.rst
 
 
-Future 2.5 maintenance releases will occur approximately every 2 weeks.
+What's the schedule for future maintenance releases?
+----------------------------------------------------
+
+Future maintenance releases will occur approximately every 3 weeks.  So expect the next one around February 28th.
 
 
-
-
-We've published a porting guide at https://docs.ansible.com/ansible/2.5/porting_guides/porting_guide_2.5.html to help migrate your content to 2.5. If you discover any errors, or if you see any regressions from playbooks which work on 2.4.x and prior, please open a GitHub issue, and be sure to mention you're using 2.5.3.
-
-
-
+We've published a porting guide at https://docs.ansible.com/ansible/devel/porting_guides/porting_guide_2.7.html to help migrate your content to 2.7. If you discover any errors, or if you see any regressions from playbooks which work on 2.7.6 and prior, please open a GitHub issue, and be sure to mention you're using 2.7.7.
 
 Thanks!
 
-
-Matt Davis (@nitzmahone)
-Ansible Core Engineering / 2.5 release manager
+-Toshio Kuratomi
 ```
