@@ -29,7 +29,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - gitlab_service -- @dzraf
     [#40053](https://github.com/ansible/ansible/pull/40053)
 - Add missing integration tests to existing modules:
-  - **TBD**
+  - [mysql_replication](https://docs.ansible.com/ansible/devel/modules/mysql_replication_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:mysql]]
 - Review open issues --
