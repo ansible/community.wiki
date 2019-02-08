@@ -2,8 +2,34 @@
 [![Github crypto PRs](https://img.shields.io/github/issues-pr/ansible/ansible/crypto.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:crypto)
 
 # Crypto Working Group
-*We have not started a Crypto Working Group yet.*
+*The Crypto Working Group collaborates on Crypto-related technologies (incl. ACME, OpenSSL and OpenSSH) in Ansible.*
 
-If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow and @dagwieers in your comment.
+## News
+- **We formed a Working Group to improve the Crypto-specific support in Ansible.**
+- We have [a Crypto pinboard](https://github.com/ansible/community/issues/438), subscribe to it to stay informed!
 
-- Information on [[how Working Groups operate|Roles]].
+## Community
+|Name            |GitHub (+ IRC)                                  |Affinity            |Role      |Affiliation   |
+|:---------------|:-----------------------------------------------|:-------------------|:---------|:-------------|
+|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag |OpenSSL             |Member    |Independent   |
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+## Ideas
+- Add Crypto-related documentation
+- Add **See Also** sections to BSD modules referring related modules and websites
+
+## Action plan
+
+### v2.8 release
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:bsd]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:bsd]]
+
+### future
+- **TBD**
+
+## Links
+- **TBD**
