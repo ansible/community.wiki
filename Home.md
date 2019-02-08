@@ -35,8 +35,11 @@ Ultimately, it should provide new contributors or passing users insight in how w
 
 ## Software
 - [[Crypto]]
+- [[Foreman]]
 - [[GDrive]]
 - [[GitLab]]
+- [[Grafana]]
+- [[IPA]]
 - [[JBoss]]
 - [[MongoDB]]
 - [[MySQL]]
