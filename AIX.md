@@ -38,7 +38,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Fixes to existing modules to add AIX support
   - Add support for AIX (and */etc/filesystems*) to the **mount** module,
     see [aix_mount](https://github.com/ansible/ansible/pull/49066/files)
-- Improvements to AIX-specific facts
+- Improvements to AIX-specific facts, see [aix_facts](https://github.com/ansible/ansible/pull/49062/files)
 
 ## Action plan
 
@@ -50,8 +50,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#32290](https://github.com/ansible/ansible/pull/32290)~
   - aix_efix -- @molekuul
     [#49058](https://github.com/ansible/ansible/pull/49058)
-  - aix_facts -- @molekuul
-    [#49062](https://github.com/ansible/ansible/pull/49062) &rarr; *Should go into default setup*
   - **aix_filesystem** -- @kairoaraujo
     ~[#30810](https://github.com/ansible/ansible/pull/30810)~
   - aix_ipsec -- @molekuul
