@@ -12,9 +12,9 @@
 ## Community
 |Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
 |:------------------------|:------------------------------------------------|:---------|:---------------------|
-|Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Member    |Independent           |
-|David Busby              |[oneiroi](https://github.com/oneiroi) / oneiroi  |Member    |Percona / Independent |
-|Benjamin Malynovytch     |[bmalynovytch](https://github.com/bmalynovytch)  |Member    |AdmanTIC / Independent |
+|David Busby              |[oneiroi](https://github.com/oneiroi)            |Member    |Percona / Independent |
+|Benjamin Malynovytch     |[bmalynovytch](https://github.com/bmalynovytch)  |Member    |AdmanTIC / Independent|
+|Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Supporting|Independent           |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
@@ -26,9 +26,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Action plan
 
 ### v2.8 release
-- New MySQL modules to review:
-  - gitlab_service -- @dzraf
-    [#40053](https://github.com/ansible/ansible/pull/40053)
 - Add missing integration tests to existing modules:
   - [mysql_replication](https://docs.ansible.com/ansible/devel/modules/mysql_replication_module.html)
 - Review open pull-requests --
