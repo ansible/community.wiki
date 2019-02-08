@@ -10,9 +10,10 @@
 - We have [a MySQL pinboard](https://github.com/ansible/community/issues/439), subscribe to it to stay informed!
 
 ## Community
-|Name                     |GitHub (+ IRC)                                   |Role      |Affiliation     |
-|:------------------------|:------------------------------------------------|:---------|:---------------|
-|Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Member    |Independent     |
+|Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
+|:------------------------|:------------------------------------------------|:---------|:---------------------|
+|Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Member    |Independent           |
+|David Busby              |[oneiroi](https://github.com/oneiroi) / oneiroi  |Member    |Percona / Independent |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
