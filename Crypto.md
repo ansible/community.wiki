@@ -13,7 +13,7 @@
 |Name            |GitHub (+ IRC)                                  |Affinity            |Role      |Affiliation|
 |:---------------|:-----------------------------------------------|:-------------------|:---------|:----------|
 |Josh Bladen     |[xyon](https://github.com/Xyon) / unacceptable  |OpenSSL OpenSSH     |Reviewer  |Independent|
-|Felix Fontein   |[felixfontein](https://github.com/felixfontein) |ACME, OpenSSL, OpenSSH, LUKS|Member|Independent|
+|Felix Fontein   |[felixfontein](https://github.com/felixfontein) |ACME, OpenSSL, OpenSSH, LUKS|Reviewer|Independent|
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag |OpenSSL             |Supporting|Independent|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
