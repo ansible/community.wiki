@@ -29,7 +29,7 @@
 [[NXOS|Network: NXOS]]
 
 **Software:**<br/>
-*[[Crypto]]*,
+[[Crypto]],
 *[[Foreman]]*,
 *[[GDrive]]*,
 [[GitLab]],
