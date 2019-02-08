@@ -15,7 +15,9 @@
 [[Container]],
 *[[Digital&nbsp;Ocean|Digital Ocean]]*,
 *[[Docker]]*,
+*[[Kubernetes]]*,
 [[Linode]],
+*[[Ovirt]]*,
 [[VMware]]
 
 **Networking:**<br/>
