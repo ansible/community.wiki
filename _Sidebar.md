@@ -32,7 +32,7 @@
 *[[Crypto]]*,
 *[[Foreman]]*,
 *[[GDrive]]*,
-[[Gitlab]],
+[[GitLab]],
 *[[Grafana]]*,
 *[[IPA]]*,
 [[JBoss]],
