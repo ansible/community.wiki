@@ -12,12 +12,12 @@
 ## Community
 |Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
 |:------------------------|:------------------------------------------------|:---------|:---------------------|
+|Josh Bladen              |[Xyon](https://github.com/Xyon) / unacceptable   |Reviewer  |Independent           |
 |David Busby              |[oneiroi](https://github.com/oneiroi)            |Member    |Percona / Independent |
 |Benjamin Malynovytch     |[bmalynovytch](https://github.com/bmalynovytch)  |Member    |AdmanTIC / Independent|
-|Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Supporting|Independent           |
 |Michael Coburn           |[michaelcoburn](https://github.com/michaelcoburn)|Member    |Percona / Independent |
 |Tom Hodder               |[tolland](https://github.com/tolland)            |Member    |Independent           |
-|Josh Bladen              |[Xyon](https://github.com/Xyon) / unacceptable   |Reviewer  |Independent           |
+|Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Supporting|Independent           |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
