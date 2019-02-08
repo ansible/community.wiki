@@ -1,9 +1,41 @@
 [![Github mysql issues](https://img.shields.io/github/issues/ansible/ansible/mysql.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:mysql)
 [![Github mysql PRs](https://img.shields.io/github/issues-pr/ansible/ansible/mysql.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:mysql)
+[![Gitlab pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/439.svg?label=pinboard+update)](https://github.com/ansible/community/issues/439)
 
 # MySQL Working Group
-*We have not started a MySQL Working Group yet.*
+*The MySQL Working Group collaborates on MySQL-related functionality (incl. MariaDB) in Ansible.*
 
-If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow and @dagwieers in your comment.
+## News
+- **We formed a Working Group to improve the MySQL-specific support in Ansible.**
+- We have [a MySQL pinboard](https://github.com/ansible/community/issues/439), subscribe to it to stay informed!
 
-- Information on [[how Working Groups operate|Roles]].
+## Community
+|Name                     |GitHub (+ IRC)                                   |Role      |Affiliation     |
+|:------------------------|:------------------------------------------------|:---------|:---------------|
+|Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Member    |Independent     |
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+## Ideas
+- Add **See Also** sections to MySQL modules referring related modules and websites
+- Add specific MySQL  documentation to documentation website
+
+## Action plan
+
+### v2.8 release
+- New MySQL modules to review:
+  - gitlab_service -- @dzraf
+    [#40053](https://github.com/ansible/ansible/pull/40053)
+- Add missing integration tests to existing modules:
+  - **TBD**
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:mysql]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:mysql]]
+
+### future
+- **TBD**
+
+## Links
+- **TBD**
