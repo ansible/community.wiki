@@ -20,6 +20,7 @@
 |Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab               |Reviewer  |2ndQuadrant    |
 |Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer  |Independent    |
 |Thomas O'Donnell     |[andytom](https://github.com/andytom)                          |Reviewer  |Independent    |
+|Flavien Chantelot           |[Dorn-](https://github.com/Dorn-)                |Reviewer|Independent    |
 |John Scalia          |[jbscalia](https://github.com/jbscalia)                        |Member    |Independent    |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers) / dag                |Supporting|Independent    |
 
