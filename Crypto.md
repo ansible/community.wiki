@@ -19,15 +19,15 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Ideas
 - Add Crypto-related documentation
-- Add **See Also** sections to BSD modules referring related modules and websites
+- Add **See Also** sections to Crypto modules referring related modules and websites
 
 ## Action plan
 
 ### v2.8 release
 - Review open pull-requests --
-  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:bsd]]
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:crypto]]
 - Review open issues --
-  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:bsd]]
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:crypto]]
 
 ### future
 - **TBD**
