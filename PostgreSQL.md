@@ -3,7 +3,7 @@
 [![postgresql pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/435.svg?label=pinboard+update)](https://github.com/ansible/community/issues/435)
 
 # PostgreSQL Working Group
-*The PostgreSQL Working Group collaborates on PostgreSQL and PostgreSQL-related technologies in Ansible.*
+*The PostgreSQL Working Group collaborates on PostgreSQL and PostgreSQL-related technologies (incl. EnterpriseDB) in Ansible.*
 
 ## News
 - **We formed a Working Group to improve the PostgreSQL-specific support in Ansible.**
