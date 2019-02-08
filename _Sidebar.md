@@ -37,7 +37,7 @@
 *[[IPA]]*,
 [[JBoss]],
 *[[MongoDB]]*,
-*[[MySQL]]*,
+[[MySQL]],
 [[PostgreSQL]],
 *[[RabbitMQ]]*,
 *[[Zabbix]]*
