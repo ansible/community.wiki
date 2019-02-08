@@ -30,7 +30,9 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - We have [Gitlab module guidelines](https://github.com/ansible/community/wiki/Gitlab-Module-Guidelines)
 
 ## Ideas
+- Move all GitLab modules in its own *gitlab/* sub-directory
 - Add **See Also** sections to Gitlab modules referring related modules and websites
+- Properly capitalize GitLab (we are using Gitlab everywhere, while upstream is using GitLab)
 - Add specific Gitlab  documentation to documentation website
 - Determine which upstream library (if any) to use for all modules
 
