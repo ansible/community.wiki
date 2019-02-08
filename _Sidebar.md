@@ -28,8 +28,11 @@
 
 **Software:**<br/>
 *[[Crypto]]*,
+*[[Foreman]]*,
 *[[GDrive]]*,
 [[Gitlab]],
+*[[Grafana]]*,
+*[[IPA]]*,
 [[JBoss]],
 *[[MongoDB]]*,
 *[[MySQL]]*,
