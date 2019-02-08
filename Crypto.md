@@ -1,5 +1,6 @@
 [![Github crypto issues](https://img.shields.io/github/issues/ansible/ansible/crypto.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:crypto)
 [![Github crypto PRs](https://img.shields.io/github/issues-pr/ansible/ansible/crypto.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:crypto)
+[![Crypto pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/438.svg?label=pinboard+update)](https://github.com/ansible/community/issues/438)
 
 # Crypto Working Group
 *The Crypto Working Group collaborates on Crypto-related technologies (incl. ACME, Let's Encrypt, OpenSSL and OpenSSH) in Ansible.*
