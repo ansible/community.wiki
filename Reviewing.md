@@ -23,9 +23,9 @@ Before you start reviewing new code, rest assured that we have already implement
 The CI framework will report any issues found and @ansibot will report those issues and label the PR accordingly. Depending on the state of the PR, you can already review the code and comment specific code segments or comment the structure, flow and implementation of the module.
 
 ### Integration tests
-In Ansible integration tests are really just playbooks that test every aspect of a module under different conditions. So every possible use of the module should be tested against:
+In Ansible integration tests are really just playbooks (located at [test/integration/targets/](https://github.com/ansible/ansible/tree/devel/test/integration/targets)) that test every aspect of a module under different conditions. So every possible use of the module should be tested against:
 - Idempotency (Does rerunning a task report no changes?)
-- Check-mode (Does dry-runnning a task behaves the same as a real run? Does it not make any changes?
+- Check-mode (Does dry-running a task behaves the same as a real run? Does it not make any changes?
 - Return values (Does the module return values consistently under different conditions)
 
 So when constructing integration tests you have to think about **what are the different ways to use this module?** and **how can I test every possible incarnation of the module?**.
