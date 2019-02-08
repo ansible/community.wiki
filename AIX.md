@@ -36,8 +36,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add AIX documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
   [#16178](https://github.com/ansible/ansible/issues/16178)
 - Fixes to existing modules to add AIX support
-  - Add support for AIX (and */etc/filesystems*) to the **mount** module
-  (See [aix_mount](https://github.com/ansible/ansible/pull/49066/files))
+  - Add support for AIX (and */etc/filesystems*) to the **mount** module,
+    see [aix_mount](https://github.com/ansible/ansible/pull/49066/files)
 - Improvements to AIX-specific facts
 
 ## Action plan
