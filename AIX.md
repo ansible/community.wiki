@@ -56,8 +56,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#49065](https://github.com/ansible/ansible/pull/49065)
   - **aix_lvg** -- @kairoaraujo
     ~[#30381](https://github.com/ansible/ansible/pull/30381)~
-  - aix_mount -- @molekuul
-    [#49066](https://github.com/ansible/ansible/pull/49066)
   - aix_nimclient -- @molekuul
     [#50760](https://github.com/ansible/ansible/pull/50760)
   - aix_update_all -- @molekuul
@@ -72,6 +70,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   ~[#46759](https://github.com/ansible/ansible/pull/46759)~
 - Add `ansible_pkg_mgr: installp` to AIX facts gathering -- @dagwieers
   ~[#51410](https://github.com/ansible/ansible/pull/51410)~
+- Add support for AIX (and */etc/filesystems*) to the **mount** module
 - Move AIX-specific packages into its own sub-directory
 - Add missing integration tests to existing modules:
   - [aix_devices](https://docs.ansible.com/ansible/devel/modules/aix_devices_module.html)
