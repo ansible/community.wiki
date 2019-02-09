@@ -8,8 +8,6 @@
 ## News
 - **We formed a Working Group to improve the PostgreSQL-specific support in Ansible.**
 - We have [a PostgreSQL pinboard](https://github.com/ansible/community/issues/435), subscribe to it to stay informed!
-- There is no automated testing infrastructure for PostgreSQL yet, individual testing by contributors/users is critical.
-  This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every PostgreSQL module.
 
 ## Community
 |Name                 |GitHub (+ IRC)                                                 |Role      |Affiliation    |
