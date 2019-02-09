@@ -12,7 +12,7 @@
 ## Community
 |Name            |GitHub (+ IRC)                                  |Affinity            |Role      |Affiliation|
 |:---------------|:-----------------------------------------------|:-------------------|:---------|:----------|
-|Josh Bladen     |[xyon](https://github.com/Xyon) / unacceptable  |OpenSSL OpenSSH     |Reviewer  |Independent|
+|Josh Bladen     |[xyon](https://github.com/Xyon) / unacceptable  |OpenSSL OpenSSH LUKS    |Reviewer  |Independent|
 |Felix Fontein   |[felixfontein](https://github.com/felixfontein) |ACME, OpenSSL, OpenSSH, LUKS|Reviewer|Independent|
 |Andrea Tartaglia|[Shaps](https://github.com/Shaps) / shaps       |ACME(Some), OpenSSL, OpenSSH|Reviewer|Independent|
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag |OpenSSL             |Supporting|Independent|
