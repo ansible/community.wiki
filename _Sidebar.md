@@ -23,9 +23,9 @@
 **Networking:**<br/>
 [[ACI|Network: ACI]],
 [[AVI|Network: AVI]],
-**[[Network]]**,
 [[F5|Network: F5]],
 [[Meraki|Network: Meraki]],
+**[[Network]]**,
 [[NXOS|Network: NXOS]]
 
 **Software:**<br/>
