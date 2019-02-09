@@ -23,7 +23,7 @@
 **Networking:**<br/>
 [[ACI|Network: ACI]],
 [[AVI|Network: AVI]],
-**[[Core|Network]]**,
+**[[Network]]**,
 [[F5|Network: F5]],
 [[Meraki|Network: Meraki]],
 [[NXOS|Network: NXOS]]
