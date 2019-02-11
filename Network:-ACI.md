@@ -21,7 +21,7 @@
 | Ramses Smeyers     | [rsmeyers](https://github.com/rsmeyers)           | Reviewer | Cisco         |
 | Bruno Calogero     | [brunocalogero](https://github.com/brunocalogero) | Member   |               |
 | Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
-| Kamlesh Koladiya   | [koladiya] (https://github.com/koladiya)          | Member   | Automation    |
+| Kamlesh Koladiya   | [koladiya](https://github.com/koladiya)          | Member   | Automation    |
 
 *Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
