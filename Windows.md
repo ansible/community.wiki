@@ -29,7 +29,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/windows).
 
-We have **weekly meetings on Tuesdays** at 20:00 UTC on IRC channel
+We have **weekly meetings on Tuesdays at 20:00 UTC** on IRC channel
 [#ansible-windows](https://webchat.freenode.net/?channels=ansible-windows).
 
 Meeting minutes and logs are available
