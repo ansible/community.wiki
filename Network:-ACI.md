@@ -4,6 +4,7 @@
 
 ## News
 - **A total of [54 ACI modules](http://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#aci) ship with Ansible v2.7 !**
+- We have [an ACI pinboard](https://github.com/ansible/community/issues/440), subscribe to it to stay informed!
 - End-user documentation in the [Cisco ACI User Guide](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)
 - Develop your own ACI modules using the [Cisco ACI Development Guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html)
 - New ideas and brainstorming goes in the [community plan](https://github.com/ansible/community/wiki/Network%3A-ACI-Community-plan)
