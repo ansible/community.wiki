@@ -29,7 +29,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Ideas
 - Add **See Also** sections to PostgreSQL modules referring related modules and websites
 - Add new module **postgresql_column** with support to add/drop/alter PostgreSQL column
-- Add "query" returned values that returns the executed query (only for modules that changes DB: to know that
+- Add "query" returned values that return the executed queries (only for modules that changes DB: to know that
   was really happened, for debug, for CI tests).
 
 ## Action plan
