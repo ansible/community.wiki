@@ -15,8 +15,8 @@
 |Josh Bladen     |[xyon](https://github.com/Xyon) / unacceptable  |OpenSSL OpenSSH LUKS    |Reviewer  |Independent|
 |Felix Fontein   |[felixfontein](https://github.com/felixfontein) |ACME, OpenSSL, OpenSSH, LUKS|Reviewer|Independent|
 |Andrea Tartaglia|[Shaps](https://github.com/Shaps) / shaps       |ACME(Some), OpenSSL, OpenSSH|Reviewer|Independent|
+|Markus Teufelberger|[MarkusTeufelberger](https://github.com/MarkusTeufelberger)|OpenSSL, OpenSSH|Reviewer|[mgIT GmbH](https://mgit.at)|
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag |OpenSSL             |Supporting|Independent|
-|Markus Teufelberger |[MarkusTeufelberger](https://github.com/MarkusTeufelberger) |OpenSSL, OpenSSH |Supporting/Reviewer|[mgIT GmbH](https://mgit.at)|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
