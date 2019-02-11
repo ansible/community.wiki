@@ -17,7 +17,7 @@
 *[[Docker]]*,
 *[[Kubernetes]]*,
 [[Linode]],
-*[[Ovirt]]*,
+*[[Virt]]*,
 [[VMware]]
 
 **Networking:**<br/>
