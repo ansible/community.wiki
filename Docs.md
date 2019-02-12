@@ -3,7 +3,7 @@
 [![Docs agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/389.svg?label=agenda+update)](https://github.com/ansible/community/issues/389)
 
 # Docs Working Group
-This wiki space for the Docs working group is used for group coordination.  Community documentation should go in the [main working group pages](https://github.com/ansible/community/tree/master/group-docs).  
+This wiki space for the Docs working group is used for group coordination. 
 
 * [Docs Project Board](https://github.com/ansible/ansible/projects/27)
 
