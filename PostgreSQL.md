@@ -41,7 +41,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - postgresql_facts -- @Andersson007 
     [#51164](https://github.com/ansible/ansible/pull/51164)
   - postgresql_table -- @Andersson007 
-    [#50931](https://github.com/ansible/ansible/pull/50931)
+    [#52077](https://github.com/ansible/ansible/pull/52077)
   - postgresql_tablespace -- @antoinell
     [#50568](https://github.com/ansible/ansible/pull/50568)
   - postgresql_set -- @Andersson007 
