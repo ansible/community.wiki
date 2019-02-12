@@ -4,17 +4,42 @@
 [![VMware pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/207.svg?label=pinboard+update)](https://github.com/ansible/community/issues/207)
 
 # VMware Working Group
+The VMware Working Group collaborates on VMware and vCenter-related technologies in Ansible.
 
-We have **weekly meetings on Mondays** and an IRC channel **#ansible-vmware** to collaborate.
+## News
+- **A total of [105 dedicated VMware modules](http://docs.ansible.com/ansible/devel/modules/list_of_cloud_modules.html#vmware) will ship with Ansible v2.8 !**
+- We have [a VMware meeting agenda](https://github.com/ansible/community/issues/423) and
+  [a pinboard](https://github.com/ansible/community/issues/207), subscribe to them to stay informed!
+- We have [[a list of ideas|VMware: community plan]] and [[a progress tracker|VMWare: progress tracker]] on this Wiki.
 
+## Community
+|Name                      |GitHub (+ IRC)                                  |Role      |Affiliation    |
+|:-------------------------|:-----------------------------------------------|:---------|:--------------|
+|**Abhijeet Kasurde**      |[akasurde](https://github.com/akasurde)         |Lead      |Red Hat/Ansible|
+|**James Tanner**          |[jctanner](https://github.com/jctanner)         |Lead      |Red Hat/Ansible|
+|Davis Phillips            |[dav1x](https://github.com/dav1x)               |Reviewer  |Red Hat        |
+|John Hawley               |[warthog9](https://github.com/warthog9)         |Reviewer  |VMware         |
+|Christian Kotte           |[ckotte](https://github.com/ckotte)             |Reviewer  |VMware         |
+|Philippe Dellaert         |[pdellaert](https://github.com/pdellaert)       |Member    |Nuage Networks |
+|Dag Wieers                |[dagwieers](https://github.com/dagwieers) / dag |Supporting|Independent    |
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/vmware).
 
+We have **weekly meetings on Mondays at 16:00 UTC** on IRC channel
+[#ansible-vmware](https://webchat.freenode.net/?channels=ansible-vmware).
+
+Meeting minutes and logs are available
+[by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-vmware).
+
+## Additional resources
 This wiki consists of:
 - [[Module development best practices|VMware: Best Practices]]
 - [[Links to VMware documentation|VMware: Documentation]]
-- [[VMware community ideas, concerns, solutions|VMware: community plan]]
 - [[an action plan|VMware: action list]]
-- [[a progress tracker|VMWare: progress tracker]]
 - [[Issue Tracker|VMware: Issue Tracker]]
 - [[Testing efforts|VMware: Testing Efforts]]
 - [[Installing and configuring govcsim|VMware: govcsim]]
@@ -25,5 +50,3 @@ This wiki consists of:
 - [[Weekly issue triage| VMware:weekly_issue_triage]]
 - [[Customisation support | VMware:customisation]]
 - [[FAQs| VMware: faqs]]
-
-More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-vmware
