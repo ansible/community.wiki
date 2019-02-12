@@ -1,9 +1,38 @@
 [![Github mongodb issues](https://img.shields.io/github/issues/ansible/ansible/mongodb.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:mongodb)
 [![Github mongodb PRs](https://img.shields.io/github/issues-pr/ansible/ansible/mongodb.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:mongodb)
+[![MongoDB pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/442.svg?label=pinboard+update)](https://github.com/ansible/community/issues/442)
 
 # MongoDB Working Group
-*We have not started a MongoDB Working Group yet.*
+*The MongoDB Working Group collaborates on MongoDB-related functionality in Ansible.*
 
-If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow and @dagwieers in your comment.
+## News
+- **We formed a Working Group to improve the MongoDB-specific support in Ansible.**
+- We have [a MongoDB pinboard](https://github.com/ansible/community/issues/442), subscribe to it to stay informed!
 
-- Information on [[how Working Groups operate|Roles]].
+## Community
+|Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
+|:------------------------|:------------------------------------------------|:---------|:---------------------|
+|Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Reviewer  |Independent           |
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+## Ideas
+- Add **See Also** sections to MongoDB modules referring related modules and websites
+- Add specific MongoDB documentation to documentation website
+
+## Action plan
+
+### v2.8 release
+- Add missing integration tests to existing modules:
+  - **TBD**
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:mongodb]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:mongodb]]
+
+### future
+- **TBD**
+
+## Links
+- **TBD**
