@@ -21,6 +21,7 @@
 |Jasper Lievisse Adriaanse|[jasperla](https://github.com/jasperla)    |OpenBSD             |Reviewer|Independent     |
 |Orion Poplawski |[opoplawski](https://github.com/opoplawski) / orionp|pfSense             |Reviewer|Independent     |
 |Ross Williams   |[overhacked](https://github.com/overhacked)         |FreeBSD, pfSense, FreeNAS|Reviewer|Independent|
+|MacLemon   |[MacLemon](https://github.com/MacLemon)         |FreeBSD|Reviewer|Independent|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
