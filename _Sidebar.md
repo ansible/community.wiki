@@ -36,7 +36,7 @@
 *[[Grafana]]*,
 *[[IPA]]*,
 [[JBoss]],
-*[[MongoDB]]*,
+[[MongoDB]],
 [[MySQL]],
 [[PostgreSQL]],
 *[[RabbitMQ]]*,
