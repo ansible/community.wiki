@@ -10,14 +10,14 @@
 - We have [a Crypto pinboard](https://github.com/ansible/community/issues/438), subscribe to it to stay informed!
 
 ## Community
-|Name            |GitHub (+ IRC)                                  |Affinity            |Role      |Affiliation|
-|:---------------|:-----------------------------------------------|:-------------------|:---------|:----------|
-|Josh Bladen     |[xyon](https://github.com/Xyon) / unacceptable  |OpenSSL OpenSSH LUKS    |Reviewer  |Independent|
-|Felix Fontein   |[felixfontein](https://github.com/felixfontein) |ACME, OpenSSL, OpenSSH, LUKS|Reviewer|Independent|
-|Andrea Tartaglia|[Shaps](https://github.com/Shaps) / shaps       |ACME(Some), OpenSSL, OpenSSH|Reviewer|Independent|
-|Markus Teufelberger|[MarkusTeufelberger](https://github.com/MarkusTeufelberger)|OpenSSL, OpenSSH|Reviewer|[mgIT GmbH](https://mgit.at)|
-|Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag |OpenSSL             |Supporting|Independent|
-|Patrick Uiterwijk|[puiterwijk](https://github.com/puiterwijk) / puiterwijk |ACME, OpenSSL, OpenSSH, Kerberos             |Reviewer|Independent|
+|Name               |GitHub (+ IRC)                                  |Affinity            |Role      |Affiliation|
+|:------------------|:-----------------------------------------------|:-------------------|:---------|:----------|
+|Josh Bladen        |[xyon](https://github.com/Xyon) / unacceptable  |OpenSSL OpenSSH LUKS    |Reviewer  |Independent|
+|Felix Fontein      |[felixfontein](https://github.com/felixfontein) |ACME, OpenSSL, OpenSSH, LUKS |Reviewer|Independent|
+|Andrea Tartaglia   |[Shaps](https://github.com/Shaps) / shaps       |ACME(Some), OpenSSL, OpenSSH |Reviewer|Independent|
+|Markus Teufelberger|[MarkusTeufelberger](https://github.com/MarkusTeufelberger)|OpenSSL, OpenSSH|Reviewer|mgIT GmbH|
+|Patrick Uiterwijk  |[puiterwijk](https://github.com/puiterwijk)     |ACME, OpenSSL, OpenSSH, Kerberos             |Reviewer|Independent|
+|Dag Wieers         |[dagwieers](https://github.com/dagwieers) / dag |OpenSSL             |Supporting|Independent|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
