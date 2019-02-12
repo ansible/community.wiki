@@ -3,7 +3,7 @@
 [![Gitlab pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/439.svg?label=pinboard+update)](https://github.com/ansible/community/issues/439)
 
 # MySQL Working Group
-*The MySQL Working Group collaborates on MySQL-related functionality (incl. MariaDB) in Ansible.*
+*The MySQL Working Group collaborates on MySQL-related functionality (incl. MariaDB and ProxySQL) in Ansible.*
 
 ## News
 - **We formed a Working Group to improve the MySQL-specific support in Ansible.**
@@ -24,7 +24,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Ideas
 - Add **See Also** sections to MySQL modules referring related modules and websites
-- Add specific MySQL  documentation to documentation website
+- Add specific MySQL and ProxySQL documentation to documentation website
+- Ensure ProxySQL modules have integration tests
 
 ## Action plan
 
