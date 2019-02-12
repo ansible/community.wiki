@@ -7,8 +7,13 @@
 - Feedback is very much appreciated.
 
 ## Community
-- [Kevin Breit](https://github.com/kbreit/) (@kbreit)
-- [Dag Wieers](https://github.com/dagwieers) (@dagwieers)
+|Name               |GitHub (+ IRC)                                    |Role      |Affiliation   |
+|:------------------|:-------------------------------------------------|:---------|:-------------|
+|**Kevin Breit**    |[kbreit](https://github.com/kbreit) / mrproper    |Lead      |              |
+|Dag Wieers         |[dagwieers](https://github.com/dagwieers) / dag   |Reviewer  |Independent   |
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Feedback
 I am *very* much looking for feedback on how you use, or would use, these modules. Please submit issues on the [Ansible New Issues page](https://github.com/ansible/ansible/issues/new/choose) if you would like to see functionality changed or enhanced.
