@@ -55,8 +55,6 @@ Meeting minutes and logs are available
 - Threaded Ansible implementation -- *jimi-c*
 - Integrate Powershell coverage support -- *nitzmahone*
   [#63](https://github.com/ansible/proposals/issues/63)
-- Work out matrix of options wrt. ConfigureRemotingForAnsible.ps1 -- *jhawkesworth, trondhindenes*
-  [#24938](https://github.com/ansible/ansible/pull/24938)
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
 - Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *dagwieers*
   [#50033](https://github.com/ansible/ansible/pull/50033)
