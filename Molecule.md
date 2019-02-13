@@ -26,6 +26,7 @@ Currently using the Molecule agenda [Molecule Agenda](https://github.com/ansible
 * [Fabrice Flore-Thébault](https://github.com/themr0c), themr0c
 * [Ben Watson](https://github.com/watsonb), watsonb
 * [Nick Wilburn](https://github.com/ragingpastry), nwilburn
+* [Fabian von Feilitzsch](https://github.com/fabianvf), (@fabianvf). Docker, hopefully Kubernetes soon.
 * You? Just edit this page, you have the powers :) Please detail which drivers you are interested in, this helps with reviews
 
 ## Development
