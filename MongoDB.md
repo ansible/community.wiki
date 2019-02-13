@@ -25,6 +25,13 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Action plan
 
 ### v2.8 release
+- New MongoDB modules:
+  - mongodb_replicaset -- @rhysmeister
+    [#49690](https://github.com/ansible/ansible/pull/49690)
+  - mongodb_role -- @jkramarz 
+    [#45488](https://github.com/ansible/ansible/pull/45488)
+  - mongodb_role -- @Lujeni
+    [#19686](https://github.com/ansible/ansible/pull/19686)
 - Add missing integration tests to existing modules:
   - [mongodb_parameter](https://docs.ansible.com/ansible/devel/modules/mongodb_parameter_module.html)
   - [mongodb_shard](https://docs.ansible.com/ansible/devel/modules/mongodb_shard_module.html)
