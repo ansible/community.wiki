@@ -13,6 +13,7 @@
 |Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
 |:------------------------|:------------------------------------------------|:---------|:---------------------|
 |Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Reviewer  |Independent           |
+|Rhys Campbell            |[rhysmeister](https://github.com/rhysmeister)    |Reviewer  |Independent           |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
