@@ -21,4 +21,9 @@ Welcome! Welcome to our working group wiki space. Find out more about what we do
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 
-Join us in `#ansible-linode` on Freenode IRC.
+## Contact
+* [#ansible-linode IRC channel](https://webchat.freenode.net/?channels=ansible-linode) on Freenode.net
+* [ansible-devel mailinglist](https://groups.google.com/forum/#!forum/ansible-devel) on Google Groups
+* For security-related concerns email security@ansible.com and see our [security disclosure](https://www.ansible.com/security) for more
+    information.
+
