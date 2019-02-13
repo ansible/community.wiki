@@ -19,6 +19,7 @@ JBoss module and next steps would be either to expand the module to support the 
 | Will Refvem               | [wbrefvem](https://github.com/wbrefvem)           | ?        | ?               |
 | Jairo Junior              | [jairojunior](https://github.com/jairojunior)     | ?        | Red Hat         |
 | Antonio Insuasti          | [Wolfant](https://github.com/Wolfant)             | ?        | Red Hat         |
+
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
