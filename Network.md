@@ -2,11 +2,39 @@
 [![Github networking PRs](https://img.shields.io/github/issues-pr/ansible/ansible/networking.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:networking)
 [![Network agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/363.svg?label=agenda+update)](https://github.com/ansible/community/issues/363)
 
-# Network Working Group
+## Meetings
+* Weekly on Wednesdays at [16:00 UTC](http://www.thetimezoneconverter.com/?t=16:00&tz=UTC)
+  ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/network.ics))
+* [Meeting agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:network)
+* [Meeting notes](https://meetbot.fedoraproject.org/sresults/?group_id=network_working_group&type=team)
 
-We have **weekly meetings on Wednesdays** and an IRC channel **#ansible-network** to collaborate.
+## Leads
+* [Peter Sprygada](https://github.com/privateip), privateip
+* [Iftikhar Khan](https://github.com/ikhan2010), ikhan2010
 
-More information at: https://github.com/ansible/community/tree/master/group-network
+## Active Members
+*GitHub, IRC [, Group]*
+
+* [Nate Case](https://github.com/Qalthos), Qalthos
+* [Ricardo Carrillo Cruz](https://github.com/rcarrillocruz), rcarrillocruz
+* [Ganesh Nalawade](https://github.com/ganeshrn), ganeshrn
+* [Trishna Guha](https://github.com/trishnaguha), trishnag
+* [Kedar Kekan](https://github.com/kedarX), kedarX
+* [Nilashish Chakraborty](https://github.com/NilashishC), nilashishc
+* [Deepak Agrawal](https://github.com/gdpak), dagrawal
+* [Dag Wieers](https://github.com/dagwieers), dagwieers -- *Cisco ACI*
+* [Swetha Chunduri](https://github.com/schunduri), schunduri -- *Cisco ACI*
+* [Eric Anderson](https://github.com/ericsysmin), ericsysmin -- *Avi Networks*
+* [Gaurav Rastogi](https://github.com/grastogi23), grastogi23 -- *Avi Networks*
+* [Mike Wiebe](https://github.com/mikewiebe), mikewiebe -- *Cisco Nexus*
+* [Rahul Shenoy](https://github.com/rahushen), rahushen -- *Cisco Nexus*
+* [Sai Chintalapudi](https://github.com/saichint), saichint -- *Cisco Nexus*
+* [James Mighion](https://github.com/jmighion), bearrito
+* [Thomas A. McGonagle](https://github.com/mcgonagle), mcgonagle -- *F5 Networks*
+* [Carl Moberg](https://github.com/cmoberg), cmoberg -- *Cisco NSO*
+* [Sumit Jaiswal](https://github.com/justjais), justjais
+* [Sandra McCann](https://github.com/samccann), samccann - *Ansible Network documentation*
+
 
 The Ansible Network Working group provides a number of subgroups focus on specific technologies and/or platforms.  Please visit the subgroups for more information.  If you would like to organize a subgroup, please come visit us in the weekly IRC meeting and we will be happy to discuss it with you.
 
@@ -34,3 +62,7 @@ The Ansible Network Working group provides a number of subgroups focus on specif
 
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
+
+## Contact
+* [#ansible-network IRC channel](https://webchat.freenode.net/?channels=ansible-network) on Freenode.net
+
