@@ -9,8 +9,16 @@ Welcome! Welcome to our working group wiki space. Find out more about what we do
   * [Hacking On / Blowing Up / Squandering Life On](https://github.com/ansible/community/wiki/Linode%3A-action-list)
   * [Things We Actually Did](https://github.com/ansible/community/wiki/Linode%3A-progress-tracker)
 
-More information related to the Linode working group at:
+## Community
+| Name                      | GitHub (+ IRC)                                    | Role     | Affiliation     |
+|:--------------------------|:--------------------------------------------------|:---------|:----------------|
+| **Dan O'Brien**           | [intheclouddan](https://github.com/intheclouddan) / intheclouddan[m]         | Lead     | ? |
+| **Muke Murphy**           | [lwm](https://github.com/lwm) /decentral1se        | Lead     | ?              |
+| **Marques Johansson**     | [displague](https://github.com/displague) / marques| Lead     | ?              |
+| **rmcintosh**            | [rmcintosh](https://github.com/rmcintosh) /mcintosh | Lead     | ?              |
 
-> https://github.com/ansible/community/tree/master/group-linode
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
 
 Join us in `#ansible-linode` on Freenode IRC.
