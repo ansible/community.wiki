@@ -7,3 +7,6 @@
 If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow and @dagwieers in your comment.
 
 - Information on [[how Working Groups operate|Roles]].
+
+
+* [Digital Ocean driver for Molecule](https://github.com/ansible/molecule/pull/1736)
