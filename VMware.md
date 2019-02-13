@@ -21,6 +21,7 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 |John Hawley               |[warthog9](https://github.com/warthog9)         |Reviewer  |VMware         |
 |Christian Kotte           |[ckotte](https://github.com/ckotte)             |Reviewer  |VMware         |
 |Philippe Dellaert         |[pdellaert](https://github.com/pdellaert)       |Member    |Nuage Networks |
+|Lloyd Parkes              |[lparkes](https://github.com/lparkes)           |Member    |Independent    |
 |Dag Wieers                |[dagwieers](https://github.com/dagwieers) / dag |Supporting|Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
