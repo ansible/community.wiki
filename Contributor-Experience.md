@@ -17,9 +17,17 @@ That said, we will look at anything else that could be considered useful to the 
 * Build and support the various [Working Groups](https://github.com/ansible/community/wiki)
 * [Community PR Review Days](https://github.com/ansible/community/issues/407)
 
+## Meetings
+
+* Thursday [19:00 UTC](http://www.thetimezoneconverter.com/?t=18:00&tz=UTC) - [ical](httpshttps://raw.githubusercontent.com/ansible/community/master/meetings/ical/contributor_experience.ics)
+* [Agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:contributor_experience)
+
+
 ## Ideas and work is tracked via
 
 * [[Plan|Contributor Experience: Plan]] -- *High level plan and themes*
 * [Related issues & PRs](https://github.com/orgs/ansible/projects/2)
 
-Discussion welcome in `#ansible-devel` & `#ansible-community`
+## Contact
+
+* [#ansible-community IRC channel](https://webchat.freenode.net/?channels=ansible-community) on Freenode.net
