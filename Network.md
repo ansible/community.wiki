@@ -3,10 +3,14 @@
 [![Network agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/363.svg?label=agenda+update)](https://github.com/ansible/community/issues/363)
 
 ## Meetings
-* Weekly on Wednesdays at [16:00 UTC](http://www.thetimezoneconverter.com/?t=16:00&tz=UTC)
-  ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/network.ics))
-* [Meeting agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:network)
-* [Meeting notes](https://meetbot.fedoraproject.org/sresults/?group_id=network_working_group&type=team)
+If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/network).
+
+We have **weekly meetings on Wednesdays at [16:00 UTC](http://www.thetimezoneconverter.com/?t=16:00&tz=UTC)** ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/network.ics)) on IRC channel
+[#ansible-network](https://webchat.freenode.net/?channels=ansible-network).
+
+Meeting minutes and logs are available
+[by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=network_working_group).
+
 
 ## Members
 ## Community
