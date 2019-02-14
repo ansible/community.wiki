@@ -3,6 +3,7 @@
 
 ## Module status
 - Does every module have an integration test that covers all aspects of the module ?
+  - *Even when the module cannot be automatically tested, having integration tests helps the WG to evaluate changes.*
   - Does it cover idempotency *and* check-mode ?
   - Does it test error-conditions ?
   - Does it test special conditions or optional logic (e.g. backup) ?
