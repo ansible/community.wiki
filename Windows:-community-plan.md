@@ -31,7 +31,6 @@
 ## Features
 - Proxying WinRM and PSRP sessions over an HTTP proxy
   [#44141](https://github.com/ansible/ansible/issues/44141)
-- Using SSH as a transport for Windows
 - Decide what to do wrt. group policies (on standalone systems, driving AD ?) *(dagwieers)*
   - Found something to maybe build on, https://github.com/dlwyatt/PolicyFileEditor, use a c# implementation for reading and writing the pol file (dabondi)
   - Discussion about LGPO: [#39633](https://github.com/ansible/ansible/issues/39633)
