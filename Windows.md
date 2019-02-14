@@ -57,10 +57,10 @@ Meeting minutes and logs are available
 - Integrate Powershell coverage support -- *nitzmahone*
   [#63](https://github.com/ansible/proposals/issues/63)
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
-- Propose backup-facility for some modules (e.g. win_copy, win_template, win_lineinfile) -- *dagwieers*
+- Propose backup-facility for some modules -- *dagwieers*
   [#50033](https://github.com/ansible/ansible/pull/50033)
 - Using SSH as a transport for Windows -- *jborean*
-  [#47732](https://github.com/ansible/ansible/pulls/47732)
+  [#47732](https://github.com/ansible/ansible/pull/47732)
 
 
 ## TODO
