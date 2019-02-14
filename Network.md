@@ -8,33 +8,31 @@
 * [Meeting agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:network)
 * [Meeting notes](https://meetbot.fedoraproject.org/sresults/?group_id=network_working_group&type=team)
 
-## Leads
-* [Peter Sprygada](https://github.com/privateip), privateip
-* [Iftikhar Khan](https://github.com/ikhan2010), ikhan2010
-
-## Active Members
-*GitHub, IRC [, Group]*
-
-* [Nate Case](https://github.com/Qalthos), Qalthos
-* [Ricardo Carrillo Cruz](https://github.com/rcarrillocruz), rcarrillocruz
-* [Ganesh Nalawade](https://github.com/ganeshrn), ganeshrn
-* [Trishna Guha](https://github.com/trishnaguha), trishnag
-* [Kedar Kekan](https://github.com/kedarX), kedarX
-* [Nilashish Chakraborty](https://github.com/NilashishC), nilashishc
-* [Deepak Agrawal](https://github.com/gdpak), dagrawal
-* [Dag Wieers](https://github.com/dagwieers), dagwieers -- *Cisco ACI*
-* [Swetha Chunduri](https://github.com/schunduri), schunduri -- *Cisco ACI*
-* [Eric Anderson](https://github.com/ericsysmin), ericsysmin -- *Avi Networks*
-* [Gaurav Rastogi](https://github.com/grastogi23), grastogi23 -- *Avi Networks*
-* [Mike Wiebe](https://github.com/mikewiebe), mikewiebe -- *Cisco Nexus*
-* [Rahul Shenoy](https://github.com/rahushen), rahushen -- *Cisco Nexus*
-* [Sai Chintalapudi](https://github.com/saichint), saichint -- *Cisco Nexus*
-* [James Mighion](https://github.com/jmighion), bearrito
-* [Thomas A. McGonagle](https://github.com/mcgonagle), mcgonagle -- *F5 Networks*
-* [Carl Moberg](https://github.com/cmoberg), cmoberg -- *Cisco NSO*
-* [Sumit Jaiswal](https://github.com/justjais), justjais
-* [Sandra McCann](https://github.com/samccann), samccann - *Ansible Network documentation*
-
+## Members
+## Community
+|Name                 |GitHub (+ IRC)                                    |Affinity      |Role      |Affiliation |
+|:--------------------|:-------------------------------------------------|:-------------|:---------|:-----------|
+|**Peter Sprygada**   |[privateip](https://github.com/privateip)         |*             |**Lead**  |Ansible     |
+|**Iftikhar Khan**    |[ikhan2010](https://github.com/ikhan2010)         |*             |**Lead**  |Ansible     |
+|Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
+|Nate Case            |[Qalthos](https://github.com/Qalthos)             |              |Reviewer  |Ansible     |
+|Ricardo Carrillo Cruz|[rcarrillocruz](https://github.com/rcarrillocruz) |              |Reviewer  |Ansible     |
+|Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |              |Reviewer  |Ansible     |
+|Trishna Guha         |[trishnaguha](https://github.com/trishnaguha), trishna |         |Reviewer  |Ansible     |
+|Kedar Kekan          |[kedarX](https://github.com/kedarX)               |              |Reviewer  |Ansible     |
+|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC), nilashishc|         |Reviewer  |Ansible     |
+|Deepak Agrawal       |[gdpak](https://github.com/gdpak), dagrawal       |              |Reviewer  |Ansible     |
+|Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
+|Mike Wiebe           |[mikewiebe](https://github.com/mikewiebe)         |Cisco Nexus   |Reviewer  |Cisco       |
+|Carl Moberg          |[cmoberg](https://github.com/cmoberg)             |Cisco NSO     |Reviewer  |Cisco       |
+|Swetha Chunduri      |[schunduri](https://github.com/schunduri)         |Cisco ACI     |Member    |Cisco       |
+|Eric Anderson        |[ericsysmin](https://github.com/ericsysmin)       |Avi           |          |Avi Networks|
+|Gaurav Rastogi       |[grastogi23](https://github.com/grastogi23)       |Avi           |Member    |Avi Networks|
+|Rahul Shenoy         |[rahushen](https://github.com/rahushen)           |Cisco Nexus   |Member    |Cisco       |
+|Sai Chintalapudi     |[saichint](https://github.com/saichint)           |Cisco Nexus   |Member    |Cisco       |
+|James Mighion        |[jmighion](https://github.com/jmighion)           |              |Member    |            |
+|Thomas A. McGonagle  |[mcgonagle](https://github.com/mcgonagle)         |F5            |Member    |F5 Networks |
+|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |              |Member    |            |
 
 The Ansible Network Working group provides a number of subgroups focus on specific technologies and/or platforms.  Please visit the subgroups for more information.  If you would like to organize a subgroup, please come visit us in the weekly IRC meeting and we will be happy to discuss it with you.
 
