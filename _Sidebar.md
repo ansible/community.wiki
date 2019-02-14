@@ -67,6 +67,7 @@
 [[httpapi|Plugin: httpapi]]
 
 ## Wiki
+[[Communication]],
 [[Reviewing]],
 [[Roles]],
 [[TODO]]
