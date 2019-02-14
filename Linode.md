@@ -12,7 +12,7 @@ Welcome! Welcome to our working group wiki space. Find out more about what we do
 ## Community
 | Name                      | GitHub (+ IRC)                                    | Role     | Affiliation     |
 |:--------------------------|:--------------------------------------------------|:---------|:----------------|
-| Dan O'brien               | [intheclouddan](https://github.com/intheclouddan) / intheclouddan[m]         | ex-Lead   | ? |
+| Dan O'Brien               | [intheclouddan](https://github.com/intheclouddan) / intheclouddan[m]         | ex-Lead   | ? |
 | **Luke Murphy**           | [lwm](https://github.com/lwm) /decentral1se        | Lead     | ?              |
 | **Marques Johansson**     | [displague](https://github.com/displague) / marques| Lead     | Linode            |
 | **rmcintosh**            | [rmcintosh](https://github.com/rmcintosh) /mcintosh | Lead     | Linode       |
