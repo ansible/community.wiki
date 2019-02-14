@@ -13,7 +13,6 @@ Meeting minutes and logs are available
 
 
 ## Members
-## Community
 |Name                 |GitHub (+ IRC)                                    |Affinity      |Role      |Affiliation |
 |:--------------------|:-------------------------------------------------|:-------------|:---------|:-----------|
 |**Peter Sprygada**   |[privateip](https://github.com/privateip)         |*             |**Lead**  |Ansible     |
