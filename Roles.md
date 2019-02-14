@@ -1,4 +1,4 @@
-[ [[Roles]] | [[Reviewing]] | [[TODO]] ]
+[ [[Communication]] | [[Roles]] | [[Reviewing]] | [[TODO]] ]
 
 # Working Group Roles
 *While this new Ansible community thing is unfolding and we are finding better ways to collaborate, let's discuss what roles we have and what your role really means.*
