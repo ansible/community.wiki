@@ -33,9 +33,9 @@ Meeting minutes and logs are available
 |Gaurav Rastogi       |[grastogi23](https://github.com/grastogi23)       |Avi           |Member    |Avi Networks|
 |Rahul Shenoy         |[rahushen](https://github.com/rahushen)           |Cisco Nexus   |Member    |Cisco       |
 |Sai Chintalapudi     |[saichint](https://github.com/saichint)           |Cisco Nexus   |Member    |Cisco       |
-|James Mighion        |[jmighion](https://github.com/jmighion)           |              |Member    |            |
+|James Mighion        |[jmighion](https://github.com/jmighion)           |              |Member    |Red Hat     |
 |Thomas A. McGonagle  |[mcgonagle](https://github.com/mcgonagle)         |F5            |Member    |F5 Networks |
-|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |              |Member    |            |
+|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |              |Member    |Red Hat     |
 
 The Ansible Network Working group provides a number of subgroups focus on specific technologies and/or platforms.  Please visit the subgroups for more information.  If you would like to organize a subgroup, please come visit us in the weekly IRC meeting and we will be happy to discuss it with you.
 
