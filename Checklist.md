@@ -1,4 +1,4 @@
-# Self-assessment checklist
+# Self-assessment checklist (draft)
 *A Working Group has many fronts to cover and some of them are more important than others. Below we have a list of things any Working Group can evaluate to see how they score compared to others, and what they could be working on.*
 
 ## Module status
