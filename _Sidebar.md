@@ -55,7 +55,7 @@
 **Tooling:**<br/>
 *[[ansible-lint]]*,
 *[[AWX]]*,
-*[[Galaxy]]*,
+[[Galaxy]],
 [[Molecule]]
 
 ## Communities
