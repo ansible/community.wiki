@@ -17,6 +17,9 @@
   - Would an IRC channel or Matrix bridge help the WG's cause ?
   - Would an open agenda and regular meetings be of any use ?
 - Are there any processes or tools your WG is using that would be beneficial to others ?
+- Is your issue and PR backlog under control ?
+  - Do all issues and PR have recent activity ?
+  - What would be needed to speed up closing issues and PRs ?
 
 ## Module status
 - Does every module have an integration test that covers all aspects of the module ?
@@ -32,12 +35,6 @@
 - Are any of your modules listed to ignore certain tests (because they fail) ?
   - Did you check the [validate-modules](https://github.com/ansible/ansible/blob/devel/test/sanity/validate-modules/ignore.txt) ignore list ?
   - Did you check the [pylint](https://github.com/ansible/ansible/blob/devel/test/sanity/pylint/ignore.txt) or [pslint](https://github.com/ansible/ansible/blob/devel/test/sanity/pslint/ignore.txt) ignore list ?
-
-## Backlog
-- Is your issue backlog under control ?
-  - Do all issues have recent activity ?
-- Is your PR backlog under control ?
-  - Do all PRs have recent activity ?
 
 ## Documentation
 - Do you have a *doc_fragments* section so that the common documentation is shared between modules ?
