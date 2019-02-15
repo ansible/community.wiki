@@ -5,6 +5,7 @@
 
 Most Ansible collaborators interact using Github about a specific issue or feature, in isolation with some core developers or the accidental bypasser. The main goal for having these Working Groups is to get more people involved working around specific technologies, and at the same time empowering those communities so there is a richer discussion, a better solution and a faster response with people that relate to the specific technology.
 
+
 ## Lead
 One or more leads ensure that the Working Group stays active on working on open issues, open PRs and new functionality or ideas. This is not exclusive to WG leadership, any member of the Working Group can engage others to help out reviewing or commenting on open issues and PRs, but it is the WG leadership that should be aware of keeping the fire burning while at the same time not overexposing members with too much calls for action.
 
@@ -46,4 +47,4 @@ A member is interested to follow and engage into discussions, but has limited ti
 
 
 ## Pinboard subscriber
-Anyone can subscribe to a community pinboard to stay informed on general discussions or news items on the pinboard. They are not added as members on the Working Group as such and are largely anonymous unless they engage in a discussion on the pinboard.
+Anyone can subscribe to [any community pinboard](https://github.com/ansible/community/issues/labels/pinboard) to stay informed on general discussions or news items on the pinboard. They are not added as members on the Working Group as such and are largely anonymous unless they engage in a discussion on the pinboard.
