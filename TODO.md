@@ -1,4 +1,4 @@
-[ [[Communication]] | [[Roles]] | [[Reviewing]] | [[TODO]] ]
+[ [[Roles]] | [[Communication]] | [[Reviewing]] | [[Checklist]] | [[TODO]] ]
 
 # Wiki work
 - Document more processes
