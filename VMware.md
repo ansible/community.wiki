@@ -24,6 +24,8 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 |Lloyd Parkes              |[lparkes](https://github.com/lparkes)           |Member    |Independent    |
 |Dag Wieers                |[dagwieers](https://github.com/dagwieers) / dag |Supporting|Independent    |
 |Michael Eaton             |[if-meaton](https://github.com/if-meaton) / square1 |Supporting|Independent|
+|Aaron Longchamps          |[alongchamps](https://github.com/alongchamps) / alongchamps |Member|Liberty Mutual Insurance|
+
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
