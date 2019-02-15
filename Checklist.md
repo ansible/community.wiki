@@ -3,6 +3,21 @@
 # Self-assessment checklist (draft)
 *A Working Group has many fronts to cover and some of them are more important than others. Below we have a list of things any Working Group can evaluate to see how they score compared to others, and what they could be working on.*
 
+## Working Group status
+- Does your Working Group have at least 2 active leads ?
+  - Would it be beneficial if new leads were elected ?
+- Is there regular activity in your Working Group ?
+  - Are open issues and PRs being discussed regularly ?
+  - Are design changes being discussed between members ?
+  - Are there regular meetings or sprints to tackle issues ?
+  - Do members actively review each others issues and PR's ? Are people mentored ?
+- Are new members invited to help out in the Working Group ?
+  - *Often new members bring new ideas, but need to be mentored to become active*
+- Would other communication channels help improve the Working Group ?
+  - Would an IRC channel or Matrix bridge help the WG's cause ?
+  - Would an open agenda and regular meetings be of any use ?
+- Are there any processes or tools your WG is using that would be beneficial to others ?
+
 ## Module status
 - Does every module have an integration test that covers all aspects of the module ?
   - *Even when the module cannot be automatically tested, having integration tests helps the WG to evaluate changes.*
