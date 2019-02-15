@@ -23,6 +23,7 @@
 | Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
 | Kamlesh Koladiya   | [koladiya](https://github.com/koladiya)           | Member   | Automation    |
 | Simon Metzger      | [smnmtzgr](https://github.com/smnmtzgr)           | Member   | dmTECH GmbH   |
+| Mike Torelli       | [mtorelli](https://github.com/mtorelli)           | Reviewer | NetApp        |
 
 *Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
 
