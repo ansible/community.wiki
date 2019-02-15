@@ -1,4 +1,4 @@
-[ [[Communication]] | [[Roles]] | [[Reviewing]] | [[TODO]] ]
+[ [[Roles]] | [[Communication]] | [[Reviewing]] | [[Checklist]] | [[TODO]] ]
 
 # Communication channels
 *Various channels exist to communicate within a Working Group, but not all channels are suited for every kind of communication.*
