@@ -13,4 +13,3 @@ This wiki consists of:
 - [[a progress tracker|Windows: progress tracker]]
 - [[sprint information|Windows: sprints]]
 
-More information about the community and its participants are at: https://github.com/ansible/community/tree/master/group-windows

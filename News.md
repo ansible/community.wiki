@@ -9,4 +9,3 @@ The Ansible News Working Group sources, curates, and promotes existing Ansible-r
 * Ideas
 * Roadmap / Plans
 
-For more information about this working group, see https://github.com/ansible/community/tree/master/group-news. 

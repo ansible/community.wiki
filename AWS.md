@@ -7,5 +7,3 @@ Pages here:
 
 * [[AWS: Pull Request Priorities|AWS:-Pull-Request-Priorities]]
 
-More information related to the AWS working group at:
-https://github.com/ansible/community/tree/master/group-aws
