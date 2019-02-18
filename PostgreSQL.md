@@ -18,9 +18,8 @@
 |Abhijit Menon-Sen    |[amenonsen](https://github.com/amenonsen) / crab               |Reviewer  |2ndQuadrant    |
 |Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer  |Independent    |
 |Thomas O'Donnell     |[andytom](https://github.com/andytom)                          |Reviewer  |Independent    |
-|Flavien Chantelot           |[Dorn-](https://github.com/Dorn-)                |Reviewer|Independent    |
+|Flavien Chantelot    |[Dorn-](https://github.com/Dorn-)                              |Reviewer  |Independent    |
 |John Scalia          |[jbscalia](https://github.com/jbscalia)                        |Member    |Independent    |
-|Dag Wieers           |[dagwieers](https://github.com/dagwieers) / dag                |Supporting|Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
