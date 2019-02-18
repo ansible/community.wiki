@@ -25,7 +25,8 @@
 | Simon Metzger      | [smnmtzgr](https://github.com/smnmtzgr)           | Member   | dmTECH GmbH   |
 | Mike Torelli       | [mtorelli](https://github.com/mtorelli)           | Reviewer | NetApp        |
 
-*Add yourself to this list as a Reviewer (help review PRs) or Member (discuss issues/roadmap).*
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Action plan
 
