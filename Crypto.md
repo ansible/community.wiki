@@ -15,10 +15,9 @@
 |**Yanis Guenane**  |[Spredzy](https://github.com/Spredzy)          |*                   |**Lead**  |           |
 |**Felix Fontein**  |[felixfontein](https://github.com/felixfontein)|*                   |**Lead**  |Independent|
 |Josh Bladen        |[xyon](https://github.com/Xyon) / unacceptable |OpenSSL OpenSSH LUKS|Reviewer  |Independent|
-|Andrea Tartaglia   |[Shaps](https://github.com/Shaps) / shaps      |ACME OpenSSL OpenSSH|Reviewer|Independent|
+|Andrea Tartaglia   |[Shaps](https://github.com/Shaps) / shaps      |ACME OpenSSL OpenSSH|Reviewer  |Independent|
 |Markus Teufelberger|[MarkusTeufelberger](https://github.com/MarkusTeufelberger)|OpenSSL OpenSSH|Reviewer|mgIT GmbH|
-|Patrick Uiterwijk  |[puiterwijk](https://github.com/puiterwijk)    |*                   |Reviewer|Independent|
-|Dag Wieers         |[dagwieers](https://github.com/dagwieers) / dag|OpenSSL             |Supporting|Independent|
+|Patrick Uiterwijk  |[puiterwijk](https://github.com/puiterwijk)    |*                   |Reviewer  |Independent|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
