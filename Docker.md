@@ -28,6 +28,25 @@
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 
+## Ideas
+- Add **See Also** sections to Docker modules referring related modules and websites
+- Improve Docker documentation ([guide_docker](https://docs.ansible.com/ansible/devel/user_guide/guide_docker.html))
 
+## Action plan
 
-- Information on [[how Working Groups operate|Roles]].
+### v2.8 release
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:docker]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:docker]]
+- Add missing integration tests to existing modules:
+  - [docker_compose](https://docs.ansible.com/ansible/devel/modules/docker_compose_module.html)
+  - [docker_container](https://docs.ansible.com/ansible/devel/modules/docker_container_module.html)
+  - [docker_login](https://docs.ansible.com/ansible/devel/modules/docker_login_module.html)
+  - [docker_node](https://docs.ansible.com/ansible/devel/modules/docker_node_module.html)
+
+### future
+- **TBD**
+
+## Links
+- **TBD**
