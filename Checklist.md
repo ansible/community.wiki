@@ -37,11 +37,11 @@
   - Did you check the [pylint](https://github.com/ansible/ansible/blob/devel/test/sanity/pylint/ignore.txt) or [pslint](https://github.com/ansible/ansible/blob/devel/test/sanity/pslint/ignore.txt) ignore list ?
 
 ## Documentation
-- Do you have a *doc_fragments* section so that the common documentation is shared between modules ?
+- Do you have a [doc_fragments](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_documenting.html#documentation-fragments) section so that the common documentation is shared between modules ?
   - Does your *doc_fragments* include a **notes:** or **seealso:** section for all modules ?
 - Does your module documentation have references to other documentation ?
   - Does it include **seealso:** references to other modules ?
   - Does it include **seealso:** references to other Internet documentation ?
-- Does your module documentation include type information for every parameter ?
+- Does your module documentation include [type information](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_documenting.html) for every parameter ?
 - Does your Working Group have a guide in the official Ansible documentation on how to use your modules ?
   - Including best practices and tips-and-tricks ?
