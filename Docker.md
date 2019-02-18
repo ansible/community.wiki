@@ -8,16 +8,16 @@
 ## Community
 |Name                      |GitHub (+ IRC)                                      |Role      |Affiliation     |
 |:-------------------------|:---------------------------------------------------|:---------|:---------------|
-|**Felix Fontain**         |[felixfontein](https://github.com/felixfontein)     |Lead      |Independent |
-|John Barker               |[gundalow](https://github.com/gundalow)             |Support   |Red Hat/Ansible |
-|akshay196                |[akshay196](https://github.com/akshay196)           |?  |Independent     |
-|danihodovic          |[danihodovic](https://github.com/danihodovic)     |?  |                |
-|dariko            |[dariko](https://github.com/dariko)   |?  |                |
-|DBendit            |[DBendit](https://github.com/DBendit)   |?  |                |
-|jwitko            |[jwitko](https://github.com/jwitko)   |?  |                |
-|kassiansun            |[kassiansun](https://github.com/kassiansun)   |?  |                |
-|tbouvet            |[tbouvet](https://github.com/tbouvet)   |?  |                |
-|WojciechowskiPiotr            |[WojciechowskiPiotr](https://github.com/WojciechowskiPiotr)   |?  |                |
+|**Felix Fontein**         |[felixfontein](https://github.com/felixfontein)     |Lead      |Independent |
+|akshay196                 |[akshay196](https://github.com/akshay196)           |Reviewer  |Independent     |
+|danihodovic               |[danihodovic](https://github.com/danihodovic)       |Reviewer  |                |
+|dariko                    |[dariko](https://github.com/dariko)                 |Reviewer  |                |
+|DBendit                   |[DBendit](https://github.com/DBendit)               |Reviewer  |                |
+|jwitko                    |[jwitko](https://github.com/jwitko)                 |Reviewer  |                |
+|kassiansun                |[kassiansun](https://github.com/kassiansun)         |Reviewer  |                |
+|tbouvet                   |[tbouvet](https://github.com/tbouvet)               |Reviewer  |                |
+|WojciechowskiPiotr        |[WojciechowskiPiotr](https://github.com/WojciechowskiPiotr)|Reviewer  |         |
+|John Barker               |[gundalow](https://github.com/gundalow)             |Supporting|Red Hat/Ansible |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
