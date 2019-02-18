@@ -14,7 +14,7 @@
 [[CloudStack]],
 [[Container]],
 *[[Digital&nbsp;Ocean|Digital Ocean]]*,
-*[[Docker]]*,
+[[Docker]],
 *[[Kubernetes]]*,
 [[Linode]],
 *[[Virt]]*,
