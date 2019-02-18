@@ -6,18 +6,18 @@
 * [Docker Agenda/task list](https://github.com/ansible/community/issues/408)
 
 ## Community
-|Name                      |GitHub (+ IRC)                                      |Role      |Affiliation     |
-|:-------------------------|:---------------------------------------------------|:---------|:---------------|
-|**Felix Fontein**         |[felixfontein](https://github.com/felixfontein)     |Lead      |Independent |
-|akshay196                 |[akshay196](https://github.com/akshay196)           |Reviewer  |Independent     |
-|danihodovic               |[danihodovic](https://github.com/danihodovic)       |Reviewer  |                |
-|dariko                    |[dariko](https://github.com/dariko)                 |Reviewer  |                |
-|DBendit                   |[DBendit](https://github.com/DBendit)               |Reviewer  |                |
-|jwitko                    |[jwitko](https://github.com/jwitko)                 |Reviewer  |                |
-|kassiansun                |[kassiansun](https://github.com/kassiansun)         |Reviewer  |                |
-|tbouvet                   |[tbouvet](https://github.com/tbouvet)               |Reviewer  |                |
-|WojciechowskiPiotr        |[WojciechowskiPiotr](https://github.com/WojciechowskiPiotr)|Reviewer  |         |
-|John Barker               |[gundalow](https://github.com/gundalow)             |Supporting|Red Hat/Ansible |
+|Name                  |GitHub (+ IRC)                                             |Role      |Affiliation     |
+|:---------------------|:----------------------------------------------------------|:---------|:---------------|
+|**Felix Fontein**     |[felixfontein](https://github.com/felixfontein)            |Lead      |Independent |
+|Akshay Gaikwad        |[akshay196](https://github.com/akshay196)                  |Reviewer  |Independent     |
+|Dani Hodovic          |[danihodovic](https://github.com/danihodovic)              |Reviewer  |                |
+|Dario Zanzico         |[dariko](https://github.com/dariko)                        |Reviewer  |                |
+|Dave Bendit           |[DBendit](https://github.com/DBendit)                      |Reviewer  |                |
+|Jason Witkowski       |[jwitko](https://github.com/jwitko)                        |Reviewer  |                |
+|Kassian Sun           |[kassiansun](https://github.com/kassiansun)                |Reviewer  |                |
+|Thierry Bouvet        |[tbouvet](https://github.com/tbouvet)                      |Reviewer  |                |
+|Piotr Wojciechowski   |[WojciechowskiPiotr](https://github.com/WojciechowskiPiotr)|Reviewer  |                |
+|John Barker           |[gundalow](https://github.com/gundalow)                    |Supporting|Red Hat/Ansible |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
