@@ -23,7 +23,7 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 |Philippe Dellaert         |[pdellaert](https://github.com/pdellaert)       |Member    |Nuage Networks |
 |Lloyd Parkes              |[lparkes](https://github.com/lparkes)           |Member    |Independent    |
 |Dag Wieers                |[dagwieers](https://github.com/dagwieers) / dag |Supporting|Independent    |
-|Michael Eaton             |[if-meaton](https://github.com/if-meaton) / square1 |Supporting|Independent|
+|Michael Eaton             |[if-meaton](https://github.com/michaeldeaton) / square1 |Supporting|Independent|
 |Aaron Longchamps          |[alongchamps](https://github.com/alongchamps) / alongchamps |Member|Liberty Mutual Insurance|
 |Adam Robinson             |[adarobin](https://github.com/adarobin)         |Member    |University of Michigan|
 
