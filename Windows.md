@@ -22,7 +22,7 @@
 |Dag Wieers                |[dagwieers](https://github.com/dagwieers) / dag     |Reviewer  |Independent     |
 |John Hawkesworth          |[jhawkesworth](https://github.com/jhawkesworth)     |Reviewer  |                |
 |Trond Hindenes            |[trondhindenes](https://github.com/trondhindenes)   |Reviewer  |                |
-|Michael Eaton             |[if-meaton](https://github.com/if-meaton) / square1 |Member    |Independant     |
+|Michael Eaton             |[michaeldeaton](https://github.com/michaeldeaton) / square1 |Member    |Independant     |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
