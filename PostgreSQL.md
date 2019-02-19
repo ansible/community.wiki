@@ -53,8 +53,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#31939](https://github.com/ansible/ansible/pull/31939)
   - postgresql_merge -- @tdtrask
     [#31160](https://github.com/ansible/ansible/pull/31160)
-  - postgresql_query -- @archf
-    [#25411](https://github.com/ansible/ansible/pull/25411)
+  - postgresql_query -- @archf @Andersson007
+    [#52555](https://github.com/ansible/ansible/pull/52555)
   - postgresql_tablespace -- @Dorn-
     [#23603](https://github.com/ansible/ansible/pull/23603)
 - Add missing integration tests to existing modules:
