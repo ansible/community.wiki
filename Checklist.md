@@ -27,7 +27,7 @@
   - Does it cover idempotency *and* check-mode ?
   - Does it test error-conditions ?
   - Does it test special conditions or optional logic (e.g. backup) ?
-- Do you have a *module_utils* library that shares codes between modules ?
+- Do you have a [*module_utils*](https://docs.ansible.com/ansible/latest/dev_guide/developing_module_utilities.html) library that shares codes between modules ?
   - Does it have an *argument_spec* definition that shares common module parameters ?
 - Does check-mode actually cover all changes made, or is it just a stub exit-function at the top ?
   - Does check-mode behaves as closely as possible to a real run ?
@@ -35,6 +35,7 @@
 - Are any of your modules listed to ignore certain tests (because they fail) ?
   - Did you check the [validate-modules](https://github.com/ansible/ansible/blob/devel/test/sanity/validate-modules/ignore.txt) ignore list ?
   - Did you check the [pylint](https://github.com/ansible/ansible/blob/devel/test/sanity/pylint/ignore.txt) or [pslint](https://github.com/ansible/ansible/blob/devel/test/sanity/pslint/ignore.txt) ignore list ?
+- For additional requirements when developing modules, see [Ansible's Conventions, tips, and pitfalls documentation](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_best_practices.html).
 
 ## Documentation
 - Do you have a [doc_fragments](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_documenting.html#documentation-fragments) section so that the common documentation is shared between modules ?
