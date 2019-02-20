@@ -8,33 +8,30 @@
 - **We formed a Working Group to improve the OpenStack-specific support in Ansible.**
 
 ## Community
-|Name                  |GitHub (+ IRC)                                             |Role      |Affiliation     |
-|:---------------------|:----------------------------------------------------------|:---------|:---------------|
-|Monty Taylor          |[emonty](https://github.com/emonty)                        |Reviewer  |Red Hat         |
-|Julia Kreger          |[juliakreger](https://github.com/juliakreger)              |Reviewer  |Red Hat         |
-|Ricardo Carrillo Cruz |[rcarrillocruz](https://github.com/rcarrillocruz)          |Reviewer  |Ansible         |
-|David Shrewsbury      |[Shrews](https://github.com/Shrews)                        |Reviewer  |                |
-|Davide Agnello        |[dagnello](https://github.com/dagnello)                    |Reviewer  |Teradata        |
-|Mohammed Naser        |[mnaser](https://github.com/mnaser)                        |Reviewer  |                |
-|Jesse Pretorius       |[odyssey4me](https://github.com/odyssey4me)                |Reviewer  |Rackspace       |
-|Jean-Philippe Evrard  |[evrardjp](https://github.com/evrardjp)                    |Reviewer  |SuSE            |
-|Kevin Carter          |[cloudnull](https://github.com/cloudnull)                  |Reviewer  |Rackspace       |
+
+IRC: LukasKaemmerling Github: @LKaemmerling
+IRC: cschmitt-hcloud Github: @cschmitt-hcloud
+
+|Name                 |GitHub (+ IRC)                                                        |Role      |Affiliation |
+|:--------------------|:---------------------------------------------------------------------|:---------|:-----------|
+|**Lukas Kaemmerling**|[LukasKaemmerling](https://github.com/LukasKaemmerling) / LKaemmerling|Lead      |Hetzner     |
+|cschmitt              |[cschmitt-hcloud](https://github.com/cschmitt-hcloud)                |Lead      |Hetzner     |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 
 ## Ideas
-- Add **See Also** sections to OpenStack modules referring related modules and websites
-- Create an OpenStack guide in Ansible documentation
+- Add **See Also** sections to hcloud modules referring related modules and websites
+- Create an hcloud guide in Ansible documentation
 
 ## Action plan
 
 ### v2.8 release
 - Review open pull-requests --
-  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:openstack]]
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:hcloud]]
 - Review open issues --
-  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:openstack]]
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:hcloud]]
 - Add missing integration tests to existing modules:
   - **TBD**
 
