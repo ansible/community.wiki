@@ -24,6 +24,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Docker]]
 - [[Kubernetes]]
 - [[Linode]]
+- [[OpenStack]]
 - [[Virt]]
 - [[VMware]]
 
