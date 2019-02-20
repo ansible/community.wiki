@@ -17,6 +17,7 @@
 [[Docker]],
 *[[Kubernetes]]*,
 [[Linode]],
+[[OpenStack]],
 *[[Virt]]*,
 [[VMware]]
 
