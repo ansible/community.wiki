@@ -12,9 +12,9 @@
 ## Community
 |Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
 |:------------------------|:------------------------------------------------|:---------|:---------------------|
+|**Benjamin Malynovytch** |[bmalynovytch](https://github.com/bmalynovytch)  |Lead      |AdmanTIC / Independent|
 |Josh Bladen              |[Xyon](https://github.com/Xyon) / unacceptable   |Reviewer  |Independent           |
 |David Busby              |[oneiroi](https://github.com/oneiroi)            |Reviewer  |Percona / Independent |
-|Benjamin Malynovytch     |[bmalynovytch](https://github.com/bmalynovytch)  |Reviewer<br> (Lead possible)  |AdmanTIC / Independent|
 |Michael Coburn           |[michaelcoburn](https://github.com/michaelcoburn)|Reviewer  |Percona / Independent |
 |Tom Hodder               |[tolland](https://github.com/tolland)            |Reviewer  |Independent           |
 |Dag Wieers               |[dagwieers](https://github.com/dagwieers) / dag  |Supporting|Independent           |
