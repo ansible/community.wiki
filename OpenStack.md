@@ -1,0 +1,45 @@
+[![Github openstack issues](https://img.shields.io/github/issues/ansible/ansible/openstack.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:openstack)
+[![Github openstack PRs](https://img.shields.io/github/issues-pr/ansible/ansible/openstack.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:openstack)
+
+# OpenStack Working Group
+*The OpenStack Working Group collaborates on OpenStack and OpenStack-related technologies in Ansible.*
+
+## News
+- **We formed a Working Group to improve the OpenStack-specific support in Ansible.**
+
+## Community
+|Name                  |GitHub (+ IRC)                                             |Role      |Affiliation     |
+|:---------------------|:----------------------------------------------------------|:---------|:---------------|
+|Monty Taylor          |[emonty](https://github.com/emonty)                        |Reviewer  |Red Hat         |
+|Julia Kreger          |[juliakreger](https://github.com/juliakreger)              |Reviewer  |Red Hat         |
+|Ricardo Carrillo Cruz |[rcarrillocruz](https://github.com/rcarrillocruz)          |Reviewer  |Ansible         |
+|David Shrewsbury      |[Shrews](https://github.com/Shrews)                        |Reviewer  |                |
+|Davide Agnello        |[dagnello](https://github.com/dagnello)                    |Reviewer  |Teradata        |
+|Mohammed Naser        |[mnaser](https://github.com/mnaser)                        |Reviewer  |                |
+|Jesse Pretorius       |[odyssey4me](https://github.com/odyssey4me)                |Reviewer  |Rackspace       |
+|Jean-Philippe Evrard  |[evrardjp](https://github.com/evrardjp)                    |Reviewer  |SuSE            |
+|Kevin Carter          |[cloudnull](https://github.com/cloudnull)                  |Reviewer  |Rackspace       |
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+
+## Ideas
+- Add **See Also** sections to OpenStack modules referring related modules and websites
+- Improve Docker documentation ([guide_openstack](https://docs.ansible.com/ansible/devel/user_guide/guide_openstack.html))
+
+## Action plan
+
+### v2.8 release
+- Review open pull-requests --
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:openstack]]
+- Review open issues --
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:openstack]]
+- Add missing integration tests to existing modules:
+  - **TBD**
+
+### future
+- **TBD**
+
+## Links
+- **TBD**
