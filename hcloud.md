@@ -11,7 +11,7 @@
 |Name                 |GitHub (+ IRC)                                                        |Role      |Affiliation |
 |:--------------------|:---------------------------------------------------------------------|:---------|:-----------|
 |**Lukas Kaemmerling**|[LukasKaemmerling](https://github.com/LukasKaemmerling) / LKaemmerling|Lead      |Hetzner     |
-|cschmitt              |[cschmitt-hcloud](https://github.com/cschmitt-hcloud)                |Lead      |Hetzner     |
+|**cschmitt**         |[cschmitt-hcloud](https://github.com/cschmitt-hcloud)                 |Lead      |Hetzner     |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
