@@ -19,6 +19,7 @@
 |Jesse Pretorius       |[odyssey4me](https://github.com/odyssey4me)                |Reviewer  |Rackspace       |
 |Jean-Philippe Evrard  |[evrardjp](https://github.com/evrardjp)                    |Reviewer  |SuSE            |
 |Kevin Carter          |[cloudnull](https://github.com/cloudnull)                  |Reviewer  |Rackspace       |
+|James Cassell         |[jamescassell](https://github.com/jamescassell) (cyberpear)|Reviewer  |                |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
