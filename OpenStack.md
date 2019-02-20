@@ -26,7 +26,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Ideas
 - Add **See Also** sections to OpenStack modules referring related modules and websites
-- Improve Docker documentation ([guide_openstack](https://docs.ansible.com/ansible/devel/user_guide/guide_openstack.html))
+- Create an OpenStack guide in Ansible documentation
 
 ## Action plan
 
