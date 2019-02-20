@@ -15,6 +15,7 @@
 [[Container]],
 *[[Digital&nbsp;Ocean|Digital Ocean]]*,
 [[Docker]],
+[[hcloud]],
 *[[Kubernetes]]*,
 [[Linode]],
 [[OpenStack]],
