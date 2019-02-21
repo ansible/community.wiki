@@ -13,20 +13,20 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 - We have [[a list of ideas|VMware: community plan]] and [[a progress tracker|VMWare: progress tracker]] on this Wiki.
 
 ## Community
-|Name                      |GitHub (+ IRC)                                  |Role      |Affiliation    |
-|:-------------------------|:-----------------------------------------------|:---------|:--------------|
-|**Abhijeet Kasurde**      |[akasurde](https://github.com/akasurde)         |Lead      |Red Hat/Ansible|
-|**James Tanner**          |[jctanner](https://github.com/jctanner)         |Lead      |Red Hat/Ansible|
-|Davis Phillips            |[dav1x](https://github.com/dav1x)               |Member  |Red Hat        |
-|John Hawley               |[warthog9](https://github.com/warthog9)         |Member  |VMware         |
-|Diane Wang                |[Tomorrow9](https://github.com/Tomorrow9)       |Member  |VMware         |
-|Christian Kotte           |[ckotte](https://github.com/ckotte)             |Member  | **Not sure**     |
-|Philippe Dellaert         |[pdellaert](https://github.com/pdellaert)       |Member    |Nuage Networks |
-|Lloyd Parkes              |[lparkes](https://github.com/lparkes)           |Member    |Independent    |
-|Dag Wieers                |[dagwieers](https://github.com/dagwieers) / dag |Supporting|Independent    |
-|Michael Eaton             |[if-meaton](https://github.com/michaeldeaton) / square1 |Supporting|Independent|
-|Aaron Longchamps          |[alongchamps](https://github.com/alongchamps) / alongchamps |Member|Liberty Mutual Insurance|
-|Adam Robinson             |[adarobin](https://github.com/adarobin)         |Member    |University of Michigan|
+|Name                   |GitHub (+ IRC)                                          |Role      |Affiliation    |
+|:----------------------|:-------------------------------------------------------|:---------|:--------------|
+|**Abhijeet Kasurde**   |[akasurde](https://github.com/akasurde)                 |Lead      |Ansible        |
+|**James Tanner**       |[jctanner](https://github.com/jctanner)                 |Lead      |Ansible        |
+|Davis Phillips         |[dav1x](https://github.com/dav1x)                       |Member    |Red Hat        |
+|John Hawley            |[warthog9](https://github.com/warthog9)                 |Member    |VMware         |
+|Diane Wang             |[Tomorrow9](https://github.com/Tomorrow9)               |Member    |VMware         |
+|Christian Kotte        |[ckotte](https://github.com/ckotte)                     |Member    | **Not sure**  |
+|Philippe Dellaert      |[pdellaert](https://github.com/pdellaert)               |Member    |Nuage Networks |
+|Lloyd Parkes           |[lparkes](https://github.com/lparkes)                   |Member    |Independent    |
+|Aaron Longchamps       |[alongchamps](https://github.com/alongchamps)           |Member|Liberty Mutual Insurance|
+|Adam Robinson          |[adarobin](https://github.com/adarobin)                 |Member|University of Michigan|
+|Michael Eaton          |[if-meaton](https://github.com/michaeldeaton) / square1 |Supporting|Independent    |
+|Dag Wieers             |[dagwieers](https://github.com/dagwieers) / dag         |Supporting|Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
