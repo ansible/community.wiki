@@ -25,7 +25,7 @@
 | Lars Kellogg-Stedman   | [larsks](https://github.com/larsks)                         | Reviewer   | Red Hat          |
 | Lingxian Kong          | [lingxiankong](https://github.com/lingxiankong)             | Reviewer   | Catalyst Cloud   |
 | Mark Goddard           | [markgoddard](https://github.com/markgoddard)               | Member     | StackHPC |
-| Artem Goncharov        | [gtema](https://github.com/gtema)                           | Reviewer   | OpenTelekomCloud   |
+| Artem Goncharov        | [gtema](https://github.com/gtema)                           | Reviewer   | T-Systems   |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
