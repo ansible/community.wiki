@@ -14,7 +14,7 @@
 |Name                |GitHub (+ IRC)                                            |Role      |Affiliation     |
 |:-------------------|:---------------------------------------------------------|:---------|:---------------|
 |Abhijeet Kasurde    |[akasurde](https://github.com/akasurde)                   |Reviewer  |Red Hat/Ansible |
-|Kyle Benson         |[kyleabenson](https://github.com/kyleabenson) / kbenson   |Member    |Red Hat         |
+|Kyle Benson         |[kyleabenson](https://github.com/kyleabenson) / kbenson   |Reviewer  |Red Hat         |
 |Chris Short         |[chris-short](https://github.com/chris-short) / ChrisShort|Member    |Red Hat         |
 |Dag Wieers          |[dagwieers](https://github.com/dagwieers) / dag           |Supporting|Independent     |
 
