@@ -36,6 +36,19 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Action plan
 
 ### v2.8 release
+- New OpenStack modules:
+  - os_tempest_parse_results -- @TalShafir
+    [#24153](https://github.com/ansible/ansible/pull/24153)
+  - os_tempest_run -- @TalShafir
+    [#24173](https://github.com/ansible/ansible/pull/24173)
+  - os_security_group_facts -- @Durburz
+    [#28717](https://github.com/ansible/ansible/pull/28717)
+  - os_nova_service -- @mnaser
+    [#45701](https://github.com/ansible/ansible/pull/45701)
+  - os_stack_facts.py -- @xinau
+    [#47748](https://github.com/ansible/ansible/pull/47748)
+  - os_server_tag -- @gtema
+    [#48086](https://github.com/ansible/ansible/pull/48086)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:openstack]]
 - Review open issues --
