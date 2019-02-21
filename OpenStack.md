@@ -10,23 +10,23 @@
 - We have [an OpenStack pinboard](https://github.com/ansible/community/issues/447), subscribe to it to stay informed!
 
 ## Community
-| Name                   | GitHub (+ IRC)                                              | Role       | Affiliation      |
-| :--------------------- | :---------------------------------------------------------- | :--------- | :--------------- |
-| Monty Taylor           | [emonty](https://github.com/emonty)                         | Reviewer   | Red Hat          |
-| Julia Kreger           | [juliakreger](https://github.com/juliakreger)               | Reviewer   | Red Hat          |
-| Ricardo Carrillo Cruz  | [rcarrillocruz](https://github.com/rcarrillocruz)           | Reviewer   | Ansible          |
-| David Shrewsbury       | [Shrews](https://github.com/Shrews)                         | Reviewer   |                  |
-| Davide Agnello         | [dagnello](https://github.com/dagnello)                     | Reviewer   | Teradata         |
-| Mohammed Naser         | [mnaser](https://github.com/mnaser)                         | Reviewer   |                  |
-| Jesse Pretorius        | [odyssey4me](https://github.com/odyssey4me)                 | Reviewer   | Rackspace        |
-| Jean-Philippe Evrard   | [evrardjp](https://github.com/evrardjp)                     | Reviewer   | SuSE             |
-| Kevin Carter           | [cloudnull](https://github.com/cloudnull)                   | Reviewer   | Rackspace        |
-| James Cassell          | [jamescassell](https://github.com/jamescassell) / cyberpear | Reviewer   |                  |
-| Lars Kellogg-Stedman   | [larsks](https://github.com/larsks)                         | Reviewer   | Red Hat          |
-| Lingxian Kong          | [lingxiankong](https://github.com/lingxiankong)             | Reviewer   | Catalyst Cloud   |
-| Mark Goddard           | [markgoddard](https://github.com/markgoddard)               | Member     | StackHPC |
-| Artem Goncharov        | [gtema](https://github.com/gtema)                           | Reviewer   | T-Systems   |
-| Chenjun Shen        | [pshen](https://github.com/pshen) / cshen                           | Member   | METRONOM   |
+|Name                 |GitHub (+ IRC)                                             |Role      |Affiliation   |
+|:--------------------|:----------------------------------------------------------|:---------|:-------------|
+|Monty Taylor         |[emonty](https://github.com/emonty)                        |Reviewer  |Red Hat       |
+|Julia Kreger         |[juliakreger](https://github.com/juliakreger)              |Reviewer  |Red Hat       |
+|Ricardo Carrillo Cruz|[rcarrillocruz](https://github.com/rcarrillocruz)          |Reviewer  |Ansible       |
+|David Shrewsbury     |[Shrews](https://github.com/Shrews)                        |Reviewer  |              |
+|Davide Agnello       |[dagnello](https://github.com/dagnello)                    |Reviewer  |Teradata      |
+|Mohammed Naser       |[mnaser](https://github.com/mnaser)                        |Reviewer  |              |
+|Jesse Pretorius      |[odyssey4me](https://github.com/odyssey4me)                |Reviewer  |Rackspace     |
+|Jean-Philippe Evrard |[evrardjp](https://github.com/evrardjp)                    |Reviewer  |SuSE          |
+|Kevin Carter         |[cloudnull](https://github.com/cloudnull)                  |Reviewer  |Rackspace     |
+|James Cassell        |[jamescassell](https://github.com/jamescassell) / cyberpear|Reviewer  |              |
+|Lars Kellogg-Stedman |[larsks](https://github.com/larsks)                        |Reviewer  |Red Hat       |
+|Lingxian Kong        |[lingxiankong](https://github.com/lingxiankong)            |Reviewer  |Catalyst Cloud|
+|Artem Goncharov      |[gtema](https://github.com/gtema)                          |Reviewer  |T-Systems     |
+|Mark Goddard         |[markgoddard](https://github.com/markgoddard)              |Member    |StackHPC      |
+|Chenjun Shen         |[pshen](https://github.com/pshen) / cshen                  |Member    |METRONOM      |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
