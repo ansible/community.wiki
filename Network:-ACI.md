@@ -22,7 +22,7 @@
 | Bruno Calogero     | [brunocalogero](https://github.com/brunocalogero) | Member   |               |
 | Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
 | Kamlesh Koladiya   | [koladiya](https://github.com/koladiya)           | Member   | Automation    |
-| Simon Metzger      | [smnmtzgr](https://github.com/smnmtzgr)           | Member   | dmTECH GmbH   |
+| Simon Metzger      | [smnmtzgr](https://github.com/smnmtzgr)           | Reviewer   | dmTECH GmbH   |
 | Mike Torelli       | [mtorelli](https://github.com/mtorelli)           | Reviewer | NetApp        |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
