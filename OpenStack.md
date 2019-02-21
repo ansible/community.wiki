@@ -4,6 +4,7 @@
 
 # OpenStack Working Group
 *The OpenStack Working Group collaborates on OpenStack and OpenStack-related technologies in Ansible.*
+- We have [an OpenStack pinboard](https://github.com/ansible/community/issues/447), subscribe to it to stay informed!
 
 ## News
 - **We formed a Working Group to improve the OpenStack-specific support in Ansible.**
