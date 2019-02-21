@@ -23,6 +23,7 @@
 | Kevin Carter           | [cloudnull](https://github.com/cloudnull)                   | Reviewer   | Rackspace        |
 | James Cassell          | [jamescassell](https://github.com/jamescassell) / cyberpear | Reviewer   |                  |
 | Lars Kellogg-Stedman   | [larsks](https://github.com/larsks)                         | Reviewer   | Red Hat          |
+| Lingxian Kong          | [lingxiankong](https://github.com/lingxiankong)             | Reviewer   | Catalyst Cloud   |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
