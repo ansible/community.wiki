@@ -17,9 +17,10 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 |:-------------------------|:-----------------------------------------------|:---------|:--------------|
 |**Abhijeet Kasurde**      |[akasurde](https://github.com/akasurde)         |Lead      |Red Hat/Ansible|
 |**James Tanner**          |[jctanner](https://github.com/jctanner)         |Lead      |Red Hat/Ansible|
-|Davis Phillips            |[dav1x](https://github.com/dav1x)               |Reviewer  |Red Hat        |
-|John Hawley               |[warthog9](https://github.com/warthog9)         |Reviewer  |VMware         |
-|Christian Kotte           |[ckotte](https://github.com/ckotte)             |Reviewer  |VMware         |
+|Davis Phillips            |[dav1x](https://github.com/dav1x)               |Member  |Red Hat        |
+|John Hawley               |[warthog9](https://github.com/warthog9)         |Member  |VMware         |
+|Diane Wang                |[Tomorrow9](https://github.com/Tomorrow9)       |Member  |VMware         |
+|Christian Kotte           |[ckotte](https://github.com/ckotte)             |Member  | **Not sure**     |
 |Philippe Dellaert         |[pdellaert](https://github.com/pdellaert)       |Member    |Nuage Networks |
 |Lloyd Parkes              |[lparkes](https://github.com/lparkes)           |Member    |Independent    |
 |Dag Wieers                |[dagwieers](https://github.com/dagwieers) / dag |Supporting|Independent    |
