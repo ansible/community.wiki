@@ -13,4 +13,5 @@ Here's a collection of interesting metrics about the Ansible community.
 * [LGTM.com](https://lgtm.com/projects/g/ansible/ansible/) -- *code quality*
 * [SonarCloud](https://sonarcloud.io/project/issues?id=Rodney-Reis_ansible&resolved=false&types=VULNERABILITY) -- *vulnerabilities and bugs in Ansible*
 * [Avalia: Red Hat's hidden treasure](https://avalia.io/red-hat-software-due-diligence/) -- *a very nice analysis of Ansible's community strength*
+* [Stackalytics](https://www.stackalytics.com/unaffiliated?project_type=ansible-group&date=all)
 * Got an interesting metric? Add it here!
