@@ -26,7 +26,7 @@
 | Lingxian Kong          | [lingxiankong](https://github.com/lingxiankong)             | Reviewer   | Catalyst Cloud   |
 | Mark Goddard           | [markgoddard](https://github.com/markgoddard)               | Member     | StackHPC |
 | Artem Goncharov        | [gtema](https://github.com/gtema)                           | Reviewer   | T-Systems   |
-| Chenjun Shen        | [pshen](https://github.com/pshen) / cshen                           | Reviewer   | METRONOM   |
+| Chenjun Shen        | [pshen](https://github.com/pshen) / cshen                           | Member   | METRONOM   |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
