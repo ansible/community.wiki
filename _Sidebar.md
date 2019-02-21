@@ -19,6 +19,7 @@
 *[[Kubernetes]]*,
 [[Linode]],
 [[OpenStack]],
+[[oVirt]],
 *[[Virt]]*,
 [[VMware]]
 
