@@ -27,6 +27,7 @@
 |Artem Goncharov      |[gtema](https://github.com/gtema)                          |Reviewer  |T-Systems     |
 |Mark Goddard         |[markgoddard](https://github.com/markgoddard)              |Member    |StackHPC      |
 |Chenjun Shen         |[pshen](https://github.com/pshen) / cshen                  |Member    |METRONOM      |
+|David Medberry       |[med_](https://github.com/medberry)                        |Reviewer  |Red Hat       |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
