@@ -14,7 +14,7 @@
 |:--------------------|:--------------------------------------------------------------|:---------|:--------------|
 |**Martin Perina**    |[mwperina](https://github.com/mwperina)                        |Lead      |Red Hat        |
 |**Ondra Machacek**   |[machacekondra](https://github.com/machacekondra)              |Lead      |               |
-|**Aren**   |[funixz](https://github.com/funixz)              |member      |Arctiq.ca         |
+|Aren                 |[funixz](https://github.com/funixz)                            |Member    |Arctiq.ca      |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
