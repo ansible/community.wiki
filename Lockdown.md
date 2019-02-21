@@ -1,4 +1,4 @@
-[![Windows agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/420.svg?label=agenda+update)](https://github.com/ansible/community/issues/420)
+[![Windows agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/388.svg?label=agenda+update)](https://github.com/ansible/community/issues/388)
 
 # Lockdown Working Group
 
