@@ -28,7 +28,7 @@
 |Mark Goddard         |[markgoddard](https://github.com/markgoddard)              |Member    |StackHPC      |
 |Chenjun Shen         |[pshen](https://github.com/pshen) / cshen                  |Member    |METRONOM      |
 |David Medberry       |[medberry](https://github.com/medberry) / med_             |Reviewer  |Red Hat       |
-|Luis Rueda           |[userlerueda](https://github.com/userlerueda               |Reviewer  |Cisco         |
+|Luis Rueda           |[userlerueda](https://github.com/userlerueda)              |Reviewer  |Cisco         |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
