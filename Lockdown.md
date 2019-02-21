@@ -1,5 +1,6 @@
-Lockdown Working Group
-======================
+[![Windows agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/420.svg?label=agenda+update)](https://github.com/ansible/community/issues/420)
+
+# Lockdown Working Group
 
 The Lockdown Working group focuses on developing out roles that automate well known security standards. At the moment the principal focus is around hardening via STIG and CIS guidance.
 
