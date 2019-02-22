@@ -13,7 +13,7 @@
 |Name                 |GitHub (+ IRC)                                                 |Role      |Affiliation    |
 |:--------------------|:--------------------------------------------------------------|:---------|:--------------|
 |**Martin Perina**    |[mwperina](https://github.com/mwperina)                        |Lead      |Red Hat        |
-|**Ondra Machacek**   |[machacekondra](https://github.com/machacekondra)              |Lead      |               |
+|**Ondra Machacek**   |[machacekondra](https://github.com/machacekondra)              |Lead      |Red Hat        |
 |Aren                 |[funixz](https://github.com/funixz)                            |Member    |Arctiq.ca      |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
