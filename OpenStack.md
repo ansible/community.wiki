@@ -25,10 +25,10 @@
 |Lars Kellogg-Stedman |[larsks](https://github.com/larsks)                        |Reviewer  |Red Hat       |
 |Lingxian Kong        |[lingxiankong](https://github.com/lingxiankong)            |Reviewer  |Catalyst Cloud|
 |Artem Goncharov      |[gtema](https://github.com/gtema)                          |Reviewer  |T-Systems     |
-|Mark Goddard         |[markgoddard](https://github.com/markgoddard)              |Member    |StackHPC      |
-|Chenjun Shen         |[pshen](https://github.com/pshen) / cshen                  |Member    |METRONOM      |
 |David Medberry       |[medberry](https://github.com/medberry) / med_             |Reviewer  |Red Hat       |
 |Luis Rueda           |[userlerueda](https://github.com/userlerueda)              |Reviewer  |Cisco         |
+|Mark Goddard         |[markgoddard](https://github.com/markgoddard)              |Member    |StackHPC      |
+|Chenjun Shen         |[pshen](https://github.com/pshen) / cshen                  |Member    |METRONOM      |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
