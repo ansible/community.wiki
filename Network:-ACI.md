@@ -31,7 +31,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Action plan
 
 ### v2.8 release
-- New ACI modules:
+- [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
   - **aci_access_port_block_to_access_port** -- @smnmtzgr
     ~[#46182](https://github.com/ansible/ansible/pull/46182)~
   - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
