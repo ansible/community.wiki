@@ -12,6 +12,7 @@
 |:--------------------|:---------------------------------------------------------------------|:---------|:-----------|
 |**Lukas Kaemmerling**|[LukasKaemmerling](https://github.com/LukasKaemmerling) / LKaemmerling|Lead      |Hetzner     |
 |**cschmitt**         |[cschmitt-hcloud](https://github.com/cschmitt-hcloud)                 |Lead      |Hetzner     |
+|**resmo**            |[resmo](https://github.com/resmo)                                     |Reviewer  |            |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
