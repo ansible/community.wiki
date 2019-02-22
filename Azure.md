@@ -16,7 +16,6 @@ The `#ansible-azure` IRC channel is a commonplace to collaborate. The weekly wor
 | Stuart R. Kirk            | [stuartatmicrosoft](https://github.com/stuartatmicrosoft)  / stkirk| ?     | ? |
 | Thomas Stringer           | [tstringer](https://github.com/tstringer)         | ?        | ?               |
 | Zim Kalinowski            | [zikalino](https://github.com/zikalino)           | ?        | ?               |
-| Zim Kalinowski            | [zikalino](https://github.com/zikalino)           | ?        | ?               |
 | Yuwei Zhou                | [yuwzho](https://github.com/yuwzho)               | ?        | ?               |
 
 
