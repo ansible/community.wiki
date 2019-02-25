@@ -37,8 +37,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#46401](https://github.com/ansible/ansible/pull/46401)
   - **launchd** -- @martinm82
     [#45541](https://github.com/ansible/ansible/pull/45541)
-  - **macos_pref** -- @kinglouie
-    [#35683](https://github.com/ansible/ansible/pull/35683)
+  - ~**macos_pref** -- @kinglouie
+    [#35683](https://github.com/ansible/ansible/pull/35683)~
 - Add missing integration tests to existing modules:
   - [macports](https://docs.ansible.com/ansible/devel/modules/macports_module.html),
     [homebrew](https://docs.ansible.com/ansible/devel/modules/homebrew_module.html),
