@@ -30,6 +30,7 @@
 |Mark Goddard         |[markgoddard](https://github.com/markgoddard)              |Member    |StackHPC      |
 |Chenjun Shen         |[pshen](https://github.com/pshen) / cshen                  |Member    |METRONOM      |
 |Erol Guzoğlu         |[erolg](https://github.com/erolg)                          |Reviewer  |Kartaca       |
+|Christian Berendt    |[berendt](https://github.com/berendt)                      |Reviewer  |Betacloud     |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
