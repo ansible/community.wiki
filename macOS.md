@@ -40,10 +40,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - ~**macos_pref** -- @kinglouie
     [#35683](https://github.com/ansible/ansible/pull/35683)~
 - Add missing integration tests to existing modules:
-  - [macports](https://docs.ansible.com/ansible/devel/modules/macports_module.html),
-    [homebrew](https://docs.ansible.com/ansible/devel/modules/homebrew_module.html),
-    [homebrew_cask](https://docs.ansible.com/ansible/devel/modules/homebrew_cask_module.html)
-    [homebrew_tap](https://docs.ansible.com/ansible/devel/modules/homebrew_tap_module.html)
+  - [macports](https://docs.ansible.com/ansible/devel/modules/macports_module.html)
+  - [homebrew](https://docs.ansible.com/ansible/devel/modules/homebrew_module.html)
+  - [homebrew_cask](https://docs.ansible.com/ansible/devel/modules/homebrew_cask_module.html)
+  - [homebrew_tap](https://docs.ansible.com/ansible/devel/modules/homebrew_tap_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:macports]]
 - Review open issues --
