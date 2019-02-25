@@ -17,6 +17,7 @@
 |Kyle Benson         |[kyleabenson](https://github.com/kyleabenson) / kbenson   |Reviewer  |Red Hat         |
 |Chris Short         |[chris-short](https://github.com/chris-short) / ChrisShort|Member    |Red Hat         |
 |Dag Wieers          |[dagwieers](https://github.com/dagwieers) / dag           |Supporting|Independent     |
+|Martin Migasiewicz  |[martinm82](https://github.com/martinm82)                 |Reviewer/Supporting|Independent|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
