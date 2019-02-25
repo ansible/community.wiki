@@ -28,6 +28,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [#16178](https://github.com/ansible/ansible/issues/16178)
 - Fixes to existing modules to add macOS support
 - Improvements to macOS-specific facts
+- Move macOS-specific modules to its own directory structure (e.g. *system/macos/* and *packaging/macos/*)
 
 ## Action plan
 
