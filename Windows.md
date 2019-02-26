@@ -71,14 +71,7 @@ Meeting minutes and logs are available
 - Implement a solution for updating facts from modules in a more granular fashion.
 
 ## Roadmap
-- **[Roadmap v2.8](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_8.rst#windows)**
-- [Roadmap v2.7](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_7.rst#windows)
-- [Roadmap v2.6](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_6.rst#windows)
-- [Roadmap v2.5](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_5.rst#windows)
-- [Roadmap v2.4](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_4.rst#windows)
-- [Roadmap v2.3](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_3.rst#windows)
-- [Roadmap v2.2](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_2.rst#windows)
-- [Roadmap v2.1](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/ROADMAP_2_1.rst#windows)
+You can find roadmaps at [Roadmaps](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/).
 
 ## Pywinrm Work
 Here is a list of things that need to be done in Pywinrm.
