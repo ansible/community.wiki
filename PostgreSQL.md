@@ -53,19 +53,20 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#31939](https://github.com/ansible/ansible/pull/31939)
   - postgresql_merge -- @tdtrask
     [#31160](https://github.com/ansible/ansible/pull/31160)
-  - postgresql_query -- @archf @Andersson007
-    [#52555](https://github.com/ansible/ansible/pull/52555)
-  - postgresql_tablespace -- @Dorn-
-    [#23603](https://github.com/ansible/ansible/pull/23603)
 - Add missing integration tests to existing modules:
   - [postgresql_ext](https://docs.ansible.com/ansible/devel/modules/postgresql_ext_module.html)
-  - [postgresql_idx](https://docs.ansible.com/ansible/devel/modules/postgresql_idx_module.html)
   - [postgresql_lang](https://docs.ansible.com/ansible/devel/modules/postgresql_lang_module.html)
   - [postgresql_schema](https://docs.ansible.com/ansible/devel/modules/postgresql_schema_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:postgresql]]
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:postgresql]]
+
+## Done
+- Add missing integration tests to
+[postgresql_idx](https://docs.ansible.com/ansible/devel/modules/postgresql_idx_module.html)
+- New module postgresql_query -- @archf @Andersson007
+  [#52555](https://github.com/ansible/ansible/pull/52555)
 
 ### future
 - **TBD**
