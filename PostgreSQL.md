@@ -30,6 +30,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add new module **postgresql_column** with support to add/drop/alter PostgreSQL column
 - Add "query" returned values that return the executed queries (only for modules that changes DB: to know that
   was really happened, for debug, for CI tests).
+- Add AES-256 encryption support [#41787](https://github.com/ansible/ansible/issues/41787).
 
 ## Action plan
 
