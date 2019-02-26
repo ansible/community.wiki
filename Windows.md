@@ -57,8 +57,6 @@ Meeting minutes and logs are available
 - Integrate Powershell coverage support -- *nitzmahone*
   [#63](https://github.com/ansible/proposals/issues/63)
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
-- Propose backup-facility for some modules -- *dagwieers*
-  [#50033](https://github.com/ansible/ansible/pull/50033)
 - Using SSH as a transport for Windows -- *jborean*
   [#47732](https://github.com/ansible/ansible/pull/47732)
 
@@ -144,6 +142,8 @@ https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
 https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
 
 ## DONE
+- Propose backup-facility for some modules -- *dagwieers*
+  [#50033](https://github.com/ansible/ansible/pull/50033)
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
 - Make httptester available for Windows VMs (for testing win_get_url and win_uri) -- *jborean93*
   [#46606](https://github.com/ansible/ansible/pull/46606)
