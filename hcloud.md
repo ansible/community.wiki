@@ -10,7 +10,7 @@
 ## Community
 |Name                 |GitHub (+ IRC)                                                        |Role      |Affiliation |
 |:--------------------|:---------------------------------------------------------------------|:---------|:-----------|
-|**Lukas Kaemmerling**|[LukasKaemmerling](https://github.com/LukasKaemmerling) / LKaemmerling|Lead      |Hetzner     |
+|**Lukas Kaemmerling**|[LKaemmerling](https://github.com/LKaemmerling) / LukasKaemmerling .  |Lead      |Hetzner     |
 |**cschmitt**         |[cschmitt-hcloud](https://github.com/cschmitt-hcloud)                 |Lead      |Hetzner     |
 |**resmo**            |[resmo](https://github.com/resmo)                                     |Reviewer  |            |
 
