@@ -32,6 +32,7 @@
 |Erol Guzoğlu         |[erolg](https://github.com/erolg)                          |Reviewer  |Kartaca       |
 |Christian Berendt    |[berendt](https://github.com/berendt)                      |Reviewer  |Betacloud     |
 |Jiri Stransky        |[jistr](https://github.com/jistr)                          |Reviewer  |Red Hat       |
+|Jill Rouleau         |[jillr](https://github.com/jillr)                          |Reviewer  |Red Hat       |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
