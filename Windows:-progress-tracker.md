@@ -46,7 +46,8 @@ Review all integration tests for Windows modules, add missing tests, also see th
 - [ ] win_blockinfile vs blockinfile
 - [ ] win_copy vs copy
 - [ ] win_file vs file
-  - [#43060](https://github.com/ansible/ansible/issues/43060)
+  - Managing links [#43060](https://github.com/ansible/ansible/issues/43060)
+  - Managing file attributes (archive, hidden, ...)
 - [ ] win_find vs find
 - [ ] win_get_url vs get_url 
   - **[#39587](https://github.com/ansible/ansible/issues/39587)**
