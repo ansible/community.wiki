@@ -27,10 +27,11 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Ideas
 - Add **See Also** sections to PostgreSQL modules referring related modules and websites
-- Add new module **postgresql_column** with support to add/drop/alter PostgreSQL column
+- Add new module **postgresql_column** with support to add/drop/alter PostgreSQL column (free)
 - Add "query" returned values that return the executed queries (only for modules that changes DB: to know that
   was really happened, for debug, for CI tests).
 - Add AES-256 encryption support [#41787](https://github.com/ansible/ansible/issues/41787).
+- Add new module **postgresql_copy** to implement COPY command behavior with all possible params (free).
 
 ## Action plan
 
