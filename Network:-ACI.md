@@ -97,21 +97,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#51291](https://github.com/ansible/ansible/pull/51291)~
   - **mso_schema_template_vrf** -- @dagwieers
     ~[#51292](https://github.com/ansible/ansible/pull/51292)~
-  - mso_schema_template_anp_epg_usegattr ?? -- @dagwieers
-  - mso_schema_template_anp_epg_selector -- @dagwieers
-  - mso_schema_template_anp_epg_selector_expression -- @dagwieers
-  - mso_schema_template_contract_filter_directive -- @dagwieers
-  - mso_schema_template_vrf_contract (incl. consumer and provider) -- @dagwieers
-  - mso_schema_site -- @dagwieers
-  - mso_schema_site_anp -- @dagwieers
-  - mso_schema_site_anp_epg -- @dagwieers
-  - mso_schema_site_anp_epg_domain -- @dagwieers
-  - mso_schema_site_anp_epg_selector -- @dagwieers
-  - mso_schema_site_anp_epg_selector_expression -- @dagwieers
-  - mso_schema_site_anp_epg_staticleafs -- @dagwieers
-  - mso_schema_site_anp_epg_staticports -- @dagwieers
-  - mso_schema_site_anp_epg_subnet -- @dagwieers
-  - mso_schema_site_anp_epg_usegattr -- @dagwieers
+  - **mso_schema_site_anp_epg_domain** -- @dagwieers
+  - **mso_schema_site_anp_epg_staticleafs** -- @dagwieers
+  - **mso_schema_site_anp_epg_staticports** -- @dagwieers
+  - **mso_schema_site_anp_epg_subnet** -- @dagwieers
   - mso_schema_site_vrf -- @dagwieers
   - mso_schema_site_vrf_region -- @dagwieers
   - mso_schema_site_vrf_region_cidr -- @dagwieers
@@ -119,13 +108,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - mso_schema_site_bd -- @dagwieers
   - mso_schema_site_bd_subnet -- @dagwieers
   - mso_schema_site_bd_l3out -- @dagwieers
-  - mso_schema_site_contract -- @dagwieers
   - mso_schema_site_externalepg -- @dagwieers
   - mso_schema_site_externalepg_subnet -- @dagwieers
   - mso_schema_site_intersitel3out -- @dagwieers
-  - mso_site_domain_facts -- @dagwieers
-  - mso_site_fabric_facts -- @dagwieers
-  - mso_tenant_l3out_facts -- @dagwieers
+
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
