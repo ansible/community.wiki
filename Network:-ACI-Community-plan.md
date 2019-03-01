@@ -1,5 +1,7 @@
-[![Github aci issues](https://img.shields.io/github/issues/ansible/ansible/aci.svg?label=aci+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:aci)
-[![Github aci PRs](https://img.shields.io/github/issues-pr/ansible/ansible/aci.svg?label=aci+PRs)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:aci)
+[![Github aci issues](https://img.shields.io/github/issues/ansible/ansible/aci.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:aci)
+[![Github aci PRs](https://img.shields.io/github/issues-pr/ansible/ansible/aci.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:aci)
+[![ACI pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/440.svg?label=pinboard+update)](https://github.com/ansible/community/issues/440)
+
 ## Bare facts for the connection plugin (ACI + MultiSite)
 *What basic facts do we need to add as part of the initial connection ?*
 *What hierarchical structure would best fit its use ?*
