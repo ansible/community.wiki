@@ -26,6 +26,17 @@
 - aci_bd_dhcp_association
 - aci_taboo_contract_subject
 - aci_vmm_controller (vmm:CtrlrP)
+- mso_site_domain_facts
+- mso_site_fabric_facts
+- mso_tenant_l3out_facts
+- mso_schema_template_anp_epg_selector
+- mso_schema_template_anp_epg_selector_expression
+- mso_schema_template_anp_epg_usegattr ??
+- mso_schema_template_contract_filter_directive
+- mso_schema_template_vrf_contract (incl. consumer and provider)
+- mso_schema_site_anp_epg_selector
+- mso_schema_site_anp_epg_selector_expression
+- mso_schema_site_anp_epg_usegattr
 - *your module here ?*
 
 
