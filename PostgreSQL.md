@@ -26,7 +26,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 
 ## Ideas
-(if you're going to start to work on some, please, inform the community by message here [#pinboard](https://github.com/ansible/community/issues/435))
+(if you're going to start to work on some, please, inform the community by message here [pinboard](https://github.com/ansible/community/issues/435))
 - Add **See Also** sections to PostgreSQL modules referring related modules and websites
 - Add new module **postgresql_column** with support to add/drop/alter PostgreSQL column (free)
 - Add "query" returned values that return the executed queries (only for modules that changes DB: to know that
