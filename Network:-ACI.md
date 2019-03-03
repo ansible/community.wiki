@@ -100,8 +100,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - **mso_schema_site_anp** -- @dagwieers
   - **mso_schema_site_anp_epg** -- @dagwieers
   - mso_schema_site_anp_epg_domain -- @dagwieers
-  - **mso_schema_site_anp_epg_staticleafs** -- @dagwieers
-  - **mso_schema_site_anp_epg_staticports** -- @dagwieers
+  - **mso_schema_site_anp_epg_staticleaf** -- @dagwieers
+  - **mso_schema_site_anp_epg_staticport** -- @dagwieers
   - **mso_schema_site_anp_epg_subnet** -- @dagwieers
   - mso_schema_site_vrf -- @dagwieers
   - mso_schema_site_vrf_region -- @dagwieers
