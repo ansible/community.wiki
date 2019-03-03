@@ -103,10 +103,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - **mso_schema_site_anp_epg_staticleaf** -- @dagwieers
   - **mso_schema_site_anp_epg_staticport** -- @dagwieers
   - **mso_schema_site_anp_epg_subnet** -- @dagwieers
-  - mso_schema_site_vrf -- @dagwieers
-  - mso_schema_site_vrf_region -- @dagwieers
-  - mso_schema_site_vrf_region_cidr -- @dagwieers
-  - mso_schema_site_vrf_region_cidr_subnet -- @dagwieers
+  - **mso_schema_site_vrf** -- @dagwieers
+  - **mso_schema_site_vrf_region** -- @dagwieers
+  - **mso_schema_site_vrf_region_cidr** -- @dagwieers
+  - **mso_schema_site_vrf_region_cidr_subnet** -- @dagwieers
   - mso_schema_site_bd -- @dagwieers
   - mso_schema_site_bd_subnet -- @dagwieers
   - mso_schema_site_bd_l3out -- @dagwieers
