@@ -97,6 +97,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#51291](https://github.com/ansible/ansible/pull/51291)~
   - **mso_schema_template_vrf** -- @dagwieers
     ~[#51292](https://github.com/ansible/ansible/pull/51292)~
+  - **mso_schema_site_anp** -- @dagwieers
+  - **mso_schema_site_anp_epg** -- @dagwieers
   - **mso_schema_site_anp_epg_domain** -- @dagwieers
   - **mso_schema_site_anp_epg_staticleafs** -- @dagwieers
   - **mso_schema_site_anp_epg_staticports** -- @dagwieers
