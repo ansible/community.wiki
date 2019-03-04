@@ -56,16 +56,12 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#47753](https://github.com/ansible/ansible/pull/47753)~
   - **mso_role** -- @dagwieers
     ~[#47757](https://github.com/ansible/ansible/pull/47757)~
-  - **mso_role_permission** -- @dagwieers
   - **mso_site** -- @dagwieers
     ~[#47756](https://github.com/ansible/ansible/pull/47756)~
   - **mso_tenant** -- @dagwieers
     ~[#47755](https://github.com/ansible/ansible/pull/47755)~
-  - **mso_tenant_site** -- @dagwieers
-  - **mso_tenant_user** -- @dagwieers
   - **mso_user** -- @dagwieers
     ~[#47754](https://github.com/ansible/ansible/pull/47754)~
-  - **mso_user_role** -- @dagwieers
   - **mso_schema** -- @dagwieers
     ~[#47758](https://github.com/ansible/ansible/pull/47758)~
   - **mso_schema_template** -- @dagwieers
@@ -89,7 +85,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#51379](https://github.com/ansible/ansible/pull/51379)~
   - **mso_schema_template_externalepg** -- @dagwieers
     ~[#51285](https://github.com/ansible/ansible/pull/51285)~
-  - mso_schema_template_externalepg_subnet -- @dagwieers
   - ~mso_schema_template_filter~ -- @dagwieers
   - **mso_schema_template_filter_entry** -- @dagwieers
     ~[#51290](https://github.com/ansible/ansible/pull/51290)~
@@ -101,7 +96,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#53243](https://github.com/ansible/ansible/pull/53243)~
   - **mso_schema_site_anp_epg** -- @dagwieers
     ~[#53244](https://github.com/ansible/ansible/pull/53244)~
-  - mso_schema_site_anp_epg_domain -- @dagwieers
   - **mso_schema_site_anp_epg_staticleaf** -- @dagwieers
     ~[#53245](https://github.com/ansible/ansible/pull/53245)~
   - **mso_schema_site_anp_epg_staticport** -- @dagwieers
@@ -122,9 +116,23 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#53253](https://github.com/ansible/ansible/pull/53253)~
   - **mso_schema_site_vrf_region_cidr_subnet** -- @dagwieers
     ~[#53254](https://github.com/ansible/ansible/pull/53254)~
-  - mso_schema_site_externalepg -- @dagwieers
-  - mso_schema_site_externalepg_subnet -- @dagwieers
-  - mso_schema_site_intersitel3out -- @dagwieers
+  - mso_role_permission
+  - mso_schema_site_anp_epg_domain -- @dagwieers
+  - mso_schema_site_anp_epg_selector
+  - mso_schema_site_anp_epg_selector_expression
+  - mso_schema_site_anp_epg_usegattr ??
+  - mso_schema_site_externalepg
+  - mso_schema_site_externalepg_subnet
+  - mso_schema_site_intersitel3out
+  - mso_schema_template_anp_epg_selector
+  - mso_schema_template_anp_epg_selector_expression
+  - mso_schema_template_anp_epg_usegattr ??
+  - mso_schema_template_contract_filter_directive
+  - mso_schema_template_externalepg_subnet
+  - mso_schema_template_vrf_contract (incl. consumer and provider)
+  - mso_tenant_site
+  - mso_tenant_user
+  - mso_user_role
 
 - **Persistent connection plugin for REST/ACI** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
