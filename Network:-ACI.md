@@ -98,18 +98,30 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - **mso_schema_template_vrf** -- @dagwieers
     ~[#51292](https://github.com/ansible/ansible/pull/51292)~
   - **mso_schema_site_anp** -- @dagwieers
+    ~[#53243](https://github.com/ansible/ansible/pull/53243)~
   - **mso_schema_site_anp_epg** -- @dagwieers
+    ~[#53244](https://github.com/ansible/ansible/pull/53244)~
   - mso_schema_site_anp_epg_domain -- @dagwieers
   - **mso_schema_site_anp_epg_staticleaf** -- @dagwieers
+    ~[#53245](https://github.com/ansible/ansible/pull/53245)~
   - **mso_schema_site_anp_epg_staticport** -- @dagwieers
+    ~[#53246](https://github.com/ansible/ansible/pull/53246)~
   - **mso_schema_site_anp_epg_subnet** -- @dagwieers
-  - **mso_schema_site_vrf** -- @dagwieers
-  - **mso_schema_site_vrf_region** -- @dagwieers
-  - **mso_schema_site_vrf_region_cidr** -- @dagwieers
-  - **mso_schema_site_vrf_region_cidr_subnet** -- @dagwieers
+    ~[#53247](https://github.com/ansible/ansible/pull/53247)~
   - **mso_schema_site_bd** -- @dagwieers
-  - **mso_schema_site_bd_subnet** -- @dagwieers
+    ~[#53248](https://github.com/ansible/ansible/pull/53248)~
   - **mso_schema_site_bd_l3out** -- @dagwieers
+    ~[#53249](https://github.com/ansible/ansible/pull/53249)~
+  - **mso_schema_site_bd_subnet** -- @dagwieers
+    ~[#53250](https://github.com/ansible/ansible/pull/53250)~
+  - **mso_schema_site_vrf** -- @dagwieers
+    ~[#53251](https://github.com/ansible/ansible/pull/53251)~
+  - **mso_schema_site_vrf_region** -- @dagwieers
+    ~[#53252](https://github.com/ansible/ansible/pull/53252)~
+  - **mso_schema_site_vrf_region_cidr** -- @dagwieers
+    ~[#53253](https://github.com/ansible/ansible/pull/53253)~
+  - **mso_schema_site_vrf_region_cidr_subnet** -- @dagwieers
+    ~[#53254](https://github.com/ansible/ansible/pull/53254)~
   - mso_schema_site_externalepg -- @dagwieers
   - mso_schema_site_externalepg_subnet -- @dagwieers
   - mso_schema_site_intersitel3out -- @dagwieers
