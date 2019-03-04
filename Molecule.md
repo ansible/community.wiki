@@ -31,6 +31,6 @@ Currently using the Molecule agenda [Molecule Agenda](https://github.com/ansible
 
 ## Development
 
-* See what's scheduled for the next release by looking at the [Molecule release Milestones](https://github.com/ansible/molecule/milestones)
+* See what's scheduled for the next release by looking at the [Molecule Project Board](https://github.com/ansible/molecule/projects)
 * Group triage being done in  [Molecules Etherpad](https://etherpad.openstack.org/p/ansible-molecule)
 
