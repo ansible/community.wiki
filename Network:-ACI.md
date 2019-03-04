@@ -82,15 +82,15 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#51279](https://github.com/ansible/ansible/pull/51279)~
   - **mso_schema_template_bd_subnet** -- @dagwieers
     ~[#51282](https://github.com/ansible/ansible/pull/51282)~
-  - ~**mso_schema_template_contract**~ -- @dagwieers
+  - ~mso_schema_template_contract~ -- @dagwieers
   - **mso_schema_template_contract_filter** -- @dagwieers
     ~[#51300](https://github.com/ansible/ansible/pull/51300)~
   - **mso_schema_template_deploy** -- @dagwieers
     ~[#51379](https://github.com/ansible/ansible/pull/51379)~
   - **mso_schema_template_externalepg** -- @dagwieers
     ~[#51285](https://github.com/ansible/ansible/pull/51285)~
-  - **mso_schema_template_externalepg_subnet** -- @dagwieers
-  - ~**mso_schema_template_filter**~ -- @dagwieers
+  - mso_schema_template_externalepg_subnet -- @dagwieers
+  - ~mso_schema_template_filter~ -- @dagwieers
   - **mso_schema_template_filter_entry** -- @dagwieers
     ~[#51290](https://github.com/ansible/ansible/pull/51290)~
   - **mso_schema_template_l3out** -- @dagwieers
