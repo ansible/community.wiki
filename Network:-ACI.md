@@ -34,24 +34,26 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
   - **aci_access_port_block_to_access_port** -- @smnmtzgr
     ~[#46182](https://github.com/ansible/ansible/pull/46182)~
-  - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
-    [#32571](https://github.com/ansible/ansible/pull/32571)
   - aci_domain_to_encap_pool -- @dagwieers
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
-  - aci_fabric_scheduler -- @sgerhart
-    [#48332](https://github.com/ansible/ansible/pull/48332)
-  - aci_firmware_group -- @sgerhart
-    [#48346](https://github.com/ansible/ansible/pull/48346)
-  - aci_firmware_policy -- @sgerhart
-    [#48356](https://github.com/ansible/ansible/pull/48356)
-  - aci_firmware_group_node -- @sgerhart
-    [#48357](https://github.com/ansible/ansible/pull/48357)
-  - aci_maintenance_group -- @sgerhart
-    [#48358](https://github.com/ansible/ansible/pull/48358)
+  - **aci_fabric_scheduler** -- @sgerhart
+    ~[#48332](https://github.com/ansible/ansible/pull/48332)~
+  - **aci_firmware_group** -- @sgerhart
+    ~[#48346](https://github.com/ansible/ansible/pull/48346)~
+  - **aci_firmware_group_node** -- @sgerhart
+    ~[#48357](https://github.com/ansible/ansible/pull/48357)~
+  - **aci_firmware_policy** -- @sgerhart
+    ~[#48356](https://github.com/ansible/ansible/pull/48356)~
+  - **aci_maintenance_group** -- @sgerhart
+    ~[#48358](https://github.com/ansible/ansible/pull/48358)~
+  - **aci_maintenance_group_node** -- @sgerhart
+    ~[#53094](https://github.com/ansible/ansible/pull/53094)~
   - aci_maintenance_policy -- @sgerhart
     [#48368](https://github.com/ansible/ansible/pull/48368)
-- Add ACI MultiSite modules
+  - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
+    [#32571](https://github.com/ansible/ansible/pull/32571)
+- New ACI MultiSite modules
   - **mso_label** -- @dagwieers
     ~[#47753](https://github.com/ansible/ansible/pull/47753)~
   - **mso_role** -- @dagwieers
