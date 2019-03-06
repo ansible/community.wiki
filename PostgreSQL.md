@@ -39,8 +39,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ### v2.8 release
 - New PostgreSQL modules:
-  - postgresql_ping -- @Andersson007 
-    [#51477](https://github.com/ansible/ansible/pull/51477)
   - postgresql_facts -- @Andersson007 
     [#51164](https://github.com/ansible/ansible/pull/51164)
   - postgresql_table -- @Andersson007 
@@ -71,6 +69,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 [postgresql_idx](https://docs.ansible.com/ansible/devel/modules/postgresql_idx_module.html)
 - New module postgresql_query -- @archf @Andersson007
   [#52555](https://github.com/ansible/ansible/pull/52555)
+- postgresql_ping -- @Andersson007 
+  [#51477](https://github.com/ansible/ansible/pull/51477)
 
 ### future
 - **TBD**
