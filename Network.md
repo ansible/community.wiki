@@ -65,5 +65,6 @@ The Ansible Network Working group provides a number of subgroups focus on specif
 Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
 
 ## Contact
+* [Ansible Network Slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY)
 * [#ansible-network IRC channel](https://webchat.freenode.net/?channels=ansible-network) on Freenode.net
 
