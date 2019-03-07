@@ -56,3 +56,4 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Links
 - [Managing your Macbook with Ansible](https://dzone.com/articles/managing-your-macbook-with-ansible)
 - [Mac Development Ansible Playbook](https://github.com/geerlingguy/mac-dev-playbook)
+- [Role to manage your Mac with Ansible](https://github.com/superlumic/superlumic-config)
