@@ -9,7 +9,7 @@ Connection plugins
 
 vcenter
 .......
-*Question:* Should we call this plugin **vsphere** or **vmomi** instead ?
+*Question:* Should we call this plugin **vsphere** or **vmomi** instead (or just **vmware**) ?
 
 ansible_vcenter_host
   The vCenter or ESXi hostname or IP address to use for the VMOMI connection.
@@ -27,7 +27,7 @@ ansible_vcenter_password
   The vCenter or ESXi user password to use for the VMOMI connection.
   (Fallback: **ansible_password**)
 
-ansible_vcenter_cert_validation
+ansible_vcenter_validate_certs
   Whether TLS certificates need to be validated on connections.
   (defaults: yes)
 
@@ -61,7 +61,7 @@ ansible_vmwaretools_folder
 
 ansible_vmwaretools_operation_delay
   The delay between VMOMI operations in seconds.
-  (Default: 5)
+  (Default: 5) (Why 5?)
 
 ansible_vmwaretools_file_chunksize
   The file chunksize to be used for VMOMI file operations.
@@ -81,7 +81,7 @@ host
 port
   The vCenter or ESXi port to use.
 
-username
+user
   The vCenter or ESXi user to use.
 
 password
