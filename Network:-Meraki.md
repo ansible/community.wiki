@@ -49,16 +49,19 @@ I am *very* much looking for feedback on how you use, or would use, these module
   * Syslog server configuration
   * Enable/disable VLANs on network
 
-### Future
-* Develop Meraki connection plugin (uncertain)
-* Support for forthcoming BulkAction API, if appropriate
+### 2.9
+* Massive bugfix and code quality improvements
 * Create modules for the following categories:
   * Clients
- * MX VPN firewall
+  * MX VPN firewall
   * MX cellular firewall
   * Network VPN settings
   * Wireless health facts
- * BLE
+
+### Future
+* Develop Meraki connection plugin (uncertain)
+* Support for forthcoming BulkAction API, if appropriate
+* BLE
   * Webhook HTTP configuration
   * Service access controls
 * Add support for new features
