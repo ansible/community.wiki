@@ -21,7 +21,9 @@ This wiki space for the Docs working group is used for group coordination.
 ## Active Members
 
 * [Dag Wieers](https://github.com/dagwieers), dagwieers
-* [John Barker](https://github.com/nitzmahone), gundalow
+* [John Barker](https://github.com/gundalow), gundalow
+* [Xaroth](https://github.com/Xaroth), Xaroth
+* [Aaron Longchamps](https://github.com/alongchamps), alongchamps
 
 ## Contact
 
