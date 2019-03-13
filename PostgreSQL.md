@@ -45,6 +45,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#52077](https://github.com/ansible/ansible/pull/52077)
   - postgresql_set -- @Andersson007 
     [#51875](https://github.com/ansible/ansible/pull/51875)
+  - postgresql_membership -- @Andersson007
+    [#53733](https://github.com/ansible/ansible/pull/53733)
   - postgresql_slot -- @jbscalia
     [#39902](https://github.com/ansible/ansible/pull/39902)
   - postgresql_pg_hba -- @sebasmannem
