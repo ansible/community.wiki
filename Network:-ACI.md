@@ -155,7 +155,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Upstream aci_listify as a generic Jinja plugin -- @dagwieers
 - Make it possible **private_key** is the key, not a file -- @dagwieers
   [info #40636](https://github.com/ansible/ansible/issues/40636#issuecomment-391866133)
-- Discuss on how we want to provide facts to users
+- **Discuss on how we want to provide facts to users**
   - Make a list of all operational tasks and what facts are required
   - Integrate standard facts into ACI `gather_facts`
   - Add specialized facts module(s) (related to ACI, APIC, etc.)
@@ -172,7 +172,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [proposals#71](https://github.com/ansible/proposals/issues/71)
   - This would make it possible to define all existing entries, rather than adding/removing items
   - Required for real declarative use of Ansible
-- Run ACI integration tests through [Distributed CI](https://github.com/ansible/dci-partner-ansible) -- @devarshishah3 @nilloBE
+- **Run ACI integration tests through [Distributed CI](https://github.com/ansible/dci-partner-ansible)** -- @devarshishah3 @nilloBE
   - Testing multiple Ansible version and ACI versions
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
