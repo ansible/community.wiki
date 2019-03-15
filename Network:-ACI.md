@@ -138,8 +138,11 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - mso_tenant_site
   - mso_tenant_user
   - mso_user_role
+- Document aci_rest payload limit
 
-- **Persistent connection plugin for REST/ACI** -- @dagwieers
+### v2.9 release
+- Cloud APIC support
+- **Persistent connection plugin for ACI and MSO** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
   - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
     [proposals#97](https://github.com/ansible/proposals/issues/97)
@@ -152,7 +155,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Upstream aci_listify as a generic Jinja plugin -- @dagwieers
 - Make it possible **private_key** is the key, not a file -- @dagwieers
   [info #40636](https://github.com/ansible/ansible/issues/40636#issuecomment-391866133)
-- Document aci_rest payload limit
 - Discuss on how we want to provide facts to users
   - Make a list of all operational tasks and what facts are required
   - Integrate standard facts into ACI `gather_facts`
@@ -161,7 +163,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     - Can we feed this back into ACI as well ?
     - **Feedback welcome from operational teams !!**
 
-### v2.9 release ?
+### Future ideas
 - **Provide an implementation for "squashing" (aggregating data)**
   [proposals#71](https://github.com/ansible/proposals/issues/71)
   - This would speed up runs with thousands of items using a single module task
@@ -170,15 +172,12 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [proposals#71](https://github.com/ansible/proposals/issues/71)
   - This would make it possible to define all existing entries, rather than adding/removing items
   - Required for real declarative use of Ansible
-
-### future
 - Run ACI integration tests through [Distributed CI](https://github.com/ansible/dci-partner-ansible) -- @devarshishah3 @nilloBE
   - Testing multiple Ansible version and ACI versions
   - This is required if we want the modules to be tested automatically on every change
   - This is mandatory to guarantee quality (fit-for-purpose)
 - Look into ACI notification handlers
   - **aci_wait_for** -- A generic module for waiting for some event to happen (e.g. fully-fit)
-- What is needed for ACI support in Tower ?
 
 ## DONE
 ### v2.7 release
