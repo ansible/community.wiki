@@ -57,8 +57,6 @@ Meeting minutes and logs are available
 - Integrate Powershell coverage support -- *nitzmahone*
   [#63](https://github.com/ansible/proposals/issues/63)
 - Intermediate module output to support the 5 different streams of output -- *nitzmahone, bcoca*
-- Using SSH as a transport for Windows -- *jborean*
-  [#47732](https://github.com/ansible/ansible/pull/47732)
 
 
 ## TODO
@@ -75,28 +73,21 @@ You can find roadmaps at [Roadmaps](https://github.com/ansible/ansible/blob/deve
 Here is a list of things that need to be done in Pywinrm.
 
 ### Nice to Have
-
 - Bypass Proxy
     * https://github.com/diyan/pywinrm/pull/165 - (Chosen impl) http and https_proxy passed as separate args, no `no_proxy`
     * https://github.com/diyan/pywinrm/pull/151 - options are passed as 1 dict
-
 - Allow custom CA paths
     * ~https://github.com/diyan/pywinrm/pull/182~
-
 - Automatically parse `*_timeout_sec` vars as an int and fail with a better error
     * ~https://github.com/diyan/pywinrm/pull/186~
-
 - Kerberos
     * ~https://github.com/diyan/pywinrm/pull/144~ - fix to override default service of `HTTP` (fixed in 186
     * ~https://github.com/diyan/pywinrm/pull/192~ - message encryption
-
 - SSL Warning Suppression RHEL7
     * ~https://github.com/diyan/pywinrm/pull/176~
-
 - Send Message Retry 
     * https://github.com/diyan/pywinrm/pull/175
     * https://github.com/diyan/pywinrm/pull/174 - Dag's implementation
-
 - Better Exception Errors
     * ~https://github.com/diyan/pywinrm/pull/189~
 
@@ -106,11 +97,9 @@ Here is a list of things that need to be done in Pywinrm.
     * https://github.com/diyan/pywinrm/pull/178 - encoding fix for stream output (is this still an issue)
     * https://github.com/diyan/pywinrm/pull/137 - fix when running `run_ps` on Python 3 so stderr is a string not bytes
     * https://github.com/diyan/pywinrm/pull/112 - another fix for the above
-
 - Command Output
     * https://github.com/diyan/pywinrm/pull/170 - for clixml
     * https://github.com/diyan/pywinrm/pull/168 - convert exception output to bytes (not really needed)
-
 - Other
     * https://github.com/diyan/pywinrm/pull/145 - `run_ps` to use UTF-8 instead of UTF-16
     * https://github.com/diyan/pywinrm/pull/132 - override close session to not close the shell but still close TCP session
@@ -120,19 +109,16 @@ Here is a list of things that need to be done in Pywinrm.
     * https://github.com/diyan/pywinrm/pull/42 - cli interface
 
 ### Should be Closed
-https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
-
-~https://github.com/diyan/pywinrm/pull/115~ - python-devel for Kerb (already done)
-
-~https://github.com/diyan/pywinrm/pull/122~ - don't use, set's port based on ntlm transport
-
-~https://github.com/diyan/pywinrm/pull/160~ - implemented with https://github.com/diyan/pywinrm/pull/182
-
-~https://github.com/diyan/pywinrm/pull/138~ - implemented with https://github.com/diyan/pywinrm/pull/182
-
-https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
+- https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
+- ~https://github.com/diyan/pywinrm/pull/115~ - python-devel for Kerb (already done)
+- ~https://github.com/diyan/pywinrm/pull/122~ - don't use, set's port based on ntlm transport
+- ~https://github.com/diyan/pywinrm/pull/160~ - implemented with https://github.com/diyan/pywinrm/pull/182
+- ~https://github.com/diyan/pywinrm/pull/138~ - implemented with https://github.com/diyan/pywinrm/pull/182
+- https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
 
 ## DONE
+- Using SSH as a transport for Windows -- *jborean*
+  [#47732](https://github.com/ansible/ansible/pull/47732)
 - Create integration tests for glob-paths to determine scope of -LiteralPath issues -- *jborean93*
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-313718853)
 - Propose backup-facility for some modules -- *dagwieers*
