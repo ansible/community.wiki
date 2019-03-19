@@ -66,8 +66,6 @@ Meeting minutes and logs are available
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-303340639)
 - List new/missing facts from win_setup and make a plan --
   [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-312738930)
-- Create integration tests for glob-paths to determine scope of -LiteralPath issues
-  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-313718853)
 - Implement a solution for updating facts from modules in a more granular fashion.
 
 ## Roadmap
@@ -135,6 +133,8 @@ https://github.com/diyan/pywinrm/pull/172 - example still isn't really correct
 https://github.com/diyan/pywinrm/pull/131 - implemented with https://github.com/diyan/pywinrm/pull/189
 
 ## DONE
+- Create integration tests for glob-paths to determine scope of -LiteralPath issues -- *jborean93*
+  [#153 (comment)](https://github.com/ansible/community/issues/153#issuecomment-313718853)
 - Propose backup-facility for some modules -- *dagwieers*
   [#50033](https://github.com/ansible/ansible/pull/50033)
 - Speed up Windows CI testing using own dedicated environment -- *nitzmahone, mattclay*
