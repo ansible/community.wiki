@@ -56,7 +56,7 @@ Review all integration tests for Windows modules, add missing tests, also see th
       ~[#26464](https://github.com/ansible/ansible/issues/26464)~ +
       ~[#26612](https://github.com/ansible/ansible/issues/26612)~ +
       ~[#50033](https://github.com/ansible/ansible/pull/50033)~ +
-      [#51986](https://github.com/ansible/ansible/pull/51986)
+      ~[#51986](https://github.com/ansible/ansible/pull/51986)~
 - [ ] win_group vs group
 - [ ] win_lineinfile vs lineinfile
 - [ ] win_stat vs stat
