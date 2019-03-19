@@ -29,6 +29,7 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 |Dag Wieers             |[dagwieers](https://github.com/dagwieers) / dag         |Supporting|Independent    |
 |Fedor Vompe            |[sumkincpp](https://github.com/sumkincpp)               |Reviewer|Independent    |
 |Keiichi Kobayashi      |[kobayashi](https://github.com/kobayashi) / kkobayashi  |Reviewer|Independent    |
+|James E. King III      |[jeking3](https://github.com/jeking3)                   |Reviewer|Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
