@@ -19,6 +19,7 @@
 |Kostiantyn Nemchenko |[kostiantyn-nemchenko](https://github.com/kostiantyn-nemchenko)|Reviewer  |Independent    |
 |Thomas O'Donnell     |[andytom](https://github.com/andytom)                          |Reviewer  |Independent    |
 |Flavien Chantelot    |[Dorn-](https://github.com/Dorn-)                              |Reviewer  |Independent    |
+|Tobias Birkefeld     |[tcraxs](https://github.com/tcraxs)                            |Reviewer  |Independent    |
 |John Scalia          |[jbscalia](https://github.com/jbscalia)                        |Member    |Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
