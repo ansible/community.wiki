@@ -275,15 +275,21 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 ### Notifications
 #### Google Groups (mailing lists)
 * Beta and beyond: https://groups.google.com/forum/#!forum/ansible-devel
-    * [Example email announcemnt](#long-form-email-ml-google-groups-etc)
 * Final + servicing: https://groups.google.com/forum/#!forum/ansible-project
 * Final + servicing: https://groups.google.com/forum/#!forum/ansible-announce
 
+* Use the script `hacking/release-announcement.py --name 'Toshio Kuratomi' --version 2.7.9` to generate a sample release announcement, both short form for twitter and long form for email.  (--version can be repeated to make a unified announcement for multiple versions)
+  * You may want to edit the announcement to add additional information.
+  * Pre-releases will definitely want to edit bits about the expected next release.
+
+#### Internal email
+* Beta and beyond: ansible-releases@redhat.com
+  * You can use the template from above and add a line to say that this is an upstream/community release.
 
 #### Twitter
 * RC and beyond (mention @ansible for marketing ReTweet)
   * Example: @ansible 2.6.0 Release Candidate 4 is now available! Get it on PyPI: `pip install ansible==2.6.0rc4`, https://releases.ansible.com/ansible/ or GitHub. Happy testing!
-  * Example: @ansible 2.6.2 has been released! Get it on PyPI: `pip install ansible==2.6.2`, https://releases.ansible.com/ansible/, the Ansible PPA on Launchpad, or GitHub. Happy automating!
+* Final + servicing: Use the script in `hacking/release-announcement.py`
 
 NOTE: Copying a tweet such as the one above from the Twitter UI may result in additional space(s) being added after the URL.
 
@@ -302,9 +308,6 @@ NOTE: Copying a tweet such as the one above from the Twitter UI may result in ad
 * rc and beyond: @kaete in #marketing  Include the link to the tweet
 * Final + servicing: #ship_it
 
-
-#### Internal email
-* Beta and beyond: ansible-releases@redhat.com (specify that it's an upstream/community release, include changelog link)
 
 
 ***
