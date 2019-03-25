@@ -54,8 +54,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#31160](https://github.com/ansible/ansible/pull/31160)
 - Add missing integration tests to existing modules:
   - [postgresql_lang](https://docs.ansible.com/ansible/devel/modules/postgresql_lang_module.html) -- @Andersson007 (WIP)
-  - [postgresql_schema](https://docs.ansible.com/ansible/devel/modules/postgresql_schema_module.html) -- @tcraxs
-    [#54185](https://github.com/ansible/ansible/pull/54185)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:postgresql]]
 - Review open issues --
@@ -75,6 +73,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - postgresql_set -- @Andersson007 
   [#51875](https://github.com/ansible/ansible/pull/51875)
 - Added missing integration tests for [postgresql_ext](https://docs.ansible.com/ansible/devel/modules/postgresql_ext_module.html)
+- Added missing integration tests for [postgresql_schema](https://docs.ansible.com/ansible/devel/modules/postgresql_schema_module.html) -- @tcraxs [#54185](https://github.com/ansible/ansible/pull/54185)
 
 ### future
 - **TBD**
