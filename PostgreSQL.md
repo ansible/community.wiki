@@ -53,7 +53,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - postgresql_merge -- @tdtrask
     [#31160](https://github.com/ansible/ansible/pull/31160)
 - Add missing integration tests to existing modules:
-  - [postgresql_lang](https://docs.ansible.com/ansible/devel/modules/postgresql_lang_module.html)
+  - [postgresql_lang](https://docs.ansible.com/ansible/devel/modules/postgresql_lang_module.html) -- @Andersson007 (WIP)
   - [postgresql_schema](https://docs.ansible.com/ansible/devel/modules/postgresql_schema_module.html) -- @tcraxs
     [#54185](https://github.com/ansible/ansible/pull/54185)
 - Review open pull-requests --
