@@ -46,8 +46,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#53733](https://github.com/ansible/ansible/pull/53733)
   - postgresql_slot -- @jbscalia
     [#39902](https://github.com/ansible/ansible/pull/39902)
-  - postgresql_pg_hba -- @sebasmannem
-    [#32666](https://github.com/ansible/ansible/pull/32666)
   - postgresql_publication -- @nerzhul
     [#31939](https://github.com/ansible/ansible/pull/31939)
   - postgresql_merge -- @tdtrask
@@ -74,6 +72,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [#51875](https://github.com/ansible/ansible/pull/51875)
 - Added missing integration tests for [postgresql_ext](https://docs.ansible.com/ansible/devel/modules/postgresql_ext_module.html)
 - Added missing integration tests for [postgresql_schema](https://docs.ansible.com/ansible/devel/modules/postgresql_schema_module.html) -- @tcraxs [#54185](https://github.com/ansible/ansible/pull/54185)
+- postgresql_pg_hba -- @sebasmannem
+  [#32666](https://github.com/ansible/ansible/pull/32666)
 
 ### future
 - **TBD**
