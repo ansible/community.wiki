@@ -8,3 +8,4 @@
 | Debian | 9.8 | Does not work | 6.5 | None | akasurde | NA | | | 
 | RHEL | 7.4 | Works | 6.5 | None | akasurde | [#42678](https://github.com/ansible/ansible/pull/42678) |  | | 
 | Ubuntu | 16.04 | Works | 6.5 | None | akasurde | NA | | |
+| Windows | server 2019 | Works | 6.0 None | [Gilles Quenot](https://github.com/sputnick-dev)  | NA | | | 
