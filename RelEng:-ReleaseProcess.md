@@ -154,6 +154,7 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
   * If the Test hasn't run since the last commit, you will need to run the [Jenkins Stable Ansible Test (VPN)](https://url.corp.redhat.com/db70692) with GIT_TESTED_BRANCHES set to origin/stable-X.Y (and GIT_REFSPEC just left to its default value). This will kick off Ansible builds, Tower Installs, and the Tower compatibility tests. The test pipeline takes about 1.5 hours to complete. The final results will be available at [Jenkins Tower Compatibility Test (VPN)](https://url.corp.redhat.com/9401f8d).
 * Check https://app.shippable.com/github/ansible/ansible/runs?branchName=stable-X.Y for "Success" (devel for the alpha release)
 * Ensure no open issues/PRs tagged `tower_blocker`, https://github.com/ansible/ansible/labels/tower_blocker , or coordinate with tower QE point person and others on Tower
+* Ensure no open issues/PRs tagged `P2`, https://github.com/ansible/ansible/labels/P2 , or coordinate with core team manager about those
 * Notify members of the documentation team who have merge privileges for backports that a release is pending and they should hold off on any backport merges until the release is completed.
 
 ### Make release (2.5)
