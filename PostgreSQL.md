@@ -42,8 +42,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - New PostgreSQL modules:
   - postgresql_table -- @Andersson007 
     [#52077](https://github.com/ansible/ansible/pull/52077)
-  - postgresql_membership -- @Andersson007
-    [#53733](https://github.com/ansible/ansible/pull/53733)
   - postgresql_slot -- @jbscalia
     [#39902](https://github.com/ansible/ansible/pull/39902)
   - postgresql_publication -- @nerzhul
@@ -72,6 +70,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Added missing integration tests for [postgresql_schema](https://docs.ansible.com/ansible/devel/modules/postgresql_schema_module.html) -- @tcraxs [#54185](https://github.com/ansible/ansible/pull/54185)
 - postgresql_pg_hba -- @sebasmannem
   [#32666](https://github.com/ansible/ansible/pull/32666)
+- postgresql_membership -- @Andersson007
+  [#53733](https://github.com/ansible/ansible/pull/53733)
 
 ### future
 - **TBD**
