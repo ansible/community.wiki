@@ -35,6 +35,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add AES-256 encryption support [#41787](https://github.com/ansible/ansible/issues/41787).
 - Add new module **postgresql_copy** to implement COPY command behavior with all possible params (free).
 - Add new module **postgresql_subscription** with support PostgreSQL 10+ (free).
+- Implement more options for **postgresql_lang**, at least, "owner"
 
 ## Action plan
 
