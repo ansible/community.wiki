@@ -28,6 +28,7 @@ Currently using the Molecule agenda [Molecule Agenda](https://github.com/ansible
 * [Nick Wilburn](https://github.com/ragingpastry), nwilburn
 * [Fabian von Feilitzsch](https://github.com/fabianvf), (@fabianvf). Docker, hopefully Kubernetes soon.
 * [Sorin Sbarnea](https://github.com/ssbarnea), zbr
+* [Sviatoslav Sydorenko](https://twitter.com/webknjaz), [@webknjaz](https://github.com/webknjaz), Python packaging, testing, CI/CD, automation, deployment, integration with GitHub via Apps and Actions
 * You? Just edit this page, you have the powers :) Please detail which drivers you are interested in, this helps with reviews
 
 ## Development
