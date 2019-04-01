@@ -40,8 +40,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ### v2.8 release
 - New PostgreSQL modules:
-  - postgresql_table -- @Andersson007 
-    [#52077](https://github.com/ansible/ansible/pull/52077)
   - postgresql_slot -- @jbscalia
     [#39902](https://github.com/ansible/ansible/pull/39902)
   - postgresql_publication -- @nerzhul
@@ -72,6 +70,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [#32666](https://github.com/ansible/ansible/pull/32666)
 - postgresql_membership -- @Andersson007
   [#53733](https://github.com/ansible/ansible/pull/53733)
+- postgresql_table -- @Andersson007 
+  [#52077](https://github.com/ansible/ansible/pull/52077)
 
 ### future
 - **TBD**
