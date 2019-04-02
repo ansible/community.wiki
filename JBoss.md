@@ -16,7 +16,6 @@ JBoss module and next steps would be either to expand the module to support the 
 ## Community
 | Name                      | GitHub (+ IRC)                                    | Role     | Affiliation     |
 |:--------------------------|:--------------------------------------------------|:---------|:----------------|
-| Will Refvem               | [wbrefvem](https://github.com/wbrefvem)           | ?        | ?               |
 | Jairo Junior              | [jairojunior](https://github.com/jairojunior)     | ?        | Red Hat         |
 | Antonio Insuasti          | [Wolfant](https://github.com/Wolfant)             | ?        | Red Hat         |
 
