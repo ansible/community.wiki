@@ -52,10 +52,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#48358](https://github.com/ansible/ansible/pull/48358)~
   - **aci_maintenance_group_node** -- @sgerhart
     ~[#53094](https://github.com/ansible/ansible/pull/53094)~
-  - aci_maintenance_policy -- @sgerhart
-    [#48368](https://github.com/ansible/ansible/pull/48368)
-  - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
-    [#32571](https://github.com/ansible/ansible/pull/32571)
+  - **aci_maintenance_policy** -- @sgerhart
+    ~[#48368](https://github.com/ansible/ansible/pull/48368)~
 - New ACI MultiSite modules
   - **mso_label** -- @dagwieers
     ~[#47753](https://github.com/ansible/ansible/pull/47753)~
@@ -143,6 +141,9 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Document aci_rest payload limit
 
 ### v2.9 release
+- [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
+  - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
+    [#32571](https://github.com/ansible/ansible/pull/32571)
 - Cloud APIC support
 - **Persistent connection plugin for ACI and MSO** -- @dagwieers
   [#36100](https://github.com/ansible/ansible/pull/36100)
