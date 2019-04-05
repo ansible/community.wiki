@@ -5,59 +5,116 @@
 
 ## New module Development - [Link](https://github.com/ansible/ansible/pulls?q=is%3Aopen+is%3Apr+label%3Avmware+label%3Anew_module)
 
-| Module name   | PR Link       | Test support | Status | 
-| ------------- | ------------- | ------------ | ------------| 
-| vcenter_folder |  [#27005](https://github.com/ansible/ansible/pull/27005) | No | Closed |
-| vmware_spbm | [#36640](https://github.com/ansible/ansible/pull/36640) | No | Closed |
-| vmware_add_nic |  [#19394](https://github.com/ansible/ansible/pull/19394) | No | Closed due to contributor inactivity | 
-| vmware_register | [#31137](https://github.com/ansible/ansible/pull/31137) | No | Closed due to contributor inactivity |
-| vmware_fetch | [#31128](https://github.com/ansible/ansible/pull/31128) | No | Closed due to contributor inactivity |
-| vmware_vm_host_drs_rule | [#35300](https://github.com/ansible/ansible/pull/35300) | No | Pending on contributor |
-
-
-## Missing idempotency
-
-| Module name   | Missing functionality | Contributor Needed | 
-| ------------- | -------------  | -------------  |
-| vmware_portgroup | Update portgroup | Yes | 
-| vmware_vswitch | Update vswitch | Yes | 
-| vmware_dvswitch | Update dvswitch | Yes | 
-| vmware_dvs_portgroup | Update dvs_portgroup | Yes |
-
 ## Missing integration tests 
 
-Total: 30, In-Progress: 1, Done: 9, Exceptions: 4, Pending - 16
-
-| Module name   | Test status | Contributor Needed | comment | 
+| Module name   | Test status | Needs-contributor | comment | 
 | ------------- | -------------  | -------------  | -------- |
-| vca_fw | Missing | Yes | | 
-| vca_nat | Missing | Yes | | 
-| vca_vapp | Missing | Yes | | 
-| vmware_dns_config | Missing | Yes |   | 
-| vmware_dvs_host | Missing | Yes | | 
-| vmware_dvs_portgroup | Done - pellaert | [#32298](https://github.com/ansible/ansible/pull/32298) | | 
-| vmware_guest_snapshot | Missing | Yes | | 
-| vmware_migrate_vmk | Missing | Yes | | 
-| vmware_target_canonical_facts | Missing | Yes | | 
-| vmware_vm_shell | Missing | Yes | | 
-| vmware_vm_vss_dvs_migrate | Missing | Yes | | 
-| vmware_vmkernel_ip_config | Missing | Yes | | 
-| vmware_vmotion | Missing | Yes | | 
-| vmware_vsan_cluster | Missing | Yes | | 
-| vsphere_copy | Missing | Yes | | 
-| vsphere_guest | Missing | Yes | | 
-| vmware_cluster | Done - akasurde | [#26281](https://github.com/ansible/ansible/pull/26281) | | 
-| vmware_datacenter | Done - akasurde | [#26133](https://github.com/ansible/ansible/pull/26133) |  | 
-| vmware_dvswitch | Done - akasurde | [#26193](https://github.com/ansible/ansible/pull/26193) |  | 
-| vmware_guest |  Done - jctanner | [#26511](https://github.com/ansible/ansible/pull/26511) | | 
-| vmware_guest_facts | Done - akasurde | [#26873](https://github.com/ansible/ansible/pull/26873) |  | 
-| vmware_guest_find | Done - jctanner | [#24260](https://github.com/ansible/ansible/pull/24260)|  | 
-| vmware_vswitch | Done - akasurde | [#26076](https://github.com/ansible/ansible/pull/26076) | | 
-| vmware_vm_facts | Done - akasurde | [#26342](https://github.com/ansible/ansible/pull/26342) | | 
-| vmware_host | Done - akasurde, dag | [#26326](https://github.com/ansible/ansible/pull/26326) | | 
-| vmware_maintenancemode | Done - akasurde | [#31146](https://github.com/ansible/ansible/pull/31146) |  | 
-| vmware_resource_pool | Done - akasurde | [#26859](https://github.com/ansible/ansible/pull/26859) |  | 
-| vcenter_license | VCSIM: LicenseManager:LicenseManager does not implement: AddLicense | [vcsim#818](https://github.com/vmware/govmomi/issues/818) |  | 
-| vmware_local_user_manager | VCSIM: managed object not found: UserDirectory:UserDirectory | [vcsim#821](https://github.com/vmware/govmomi/issues/821) |  | 
-| vmware_portgroup | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | [vcsim#819](https://github.com/vmware/govmomi/issues/819) | | 
-| vmware_vmkernel | VCSIM: HostNetworkSystem:hostnetworksystem-85 does not implement: UpdateNetworkConfig | [vcsim#822](https://github.com/vmware/govmomi/issues/822) | | 
+| vca_fw | absent | Yes | |
+| vca_nat | absent | Yes | |
+| vca_vapp | absent | Yes | |
+| vcenter_extension | absent | Yes | |
+| vcenter_extension_facts | absent | Yes | |
+| vcenter_folder | present | No | |
+| vcenter_license | present | No | |
+| vmware_about_facts | present | No | |
+| vmware_category | absent | Yes | |
+| vmware_category_facts | absent | Yes | |
+| vmware_cfg_backup | absent | Yes | |
+| vmware_cluster | present | No | |
+| vmware_cluster_facts | present | No | |
+| vmware_datacenter | present | No | |
+| vmware_datastore_cluster | present | No | |
+| vmware_datastore_facts | present | No | |
+| vmware_datastore_maintenancemode | present | No | |
+| vmware_deploy_ovf | absent | Yes | |
+| vmware_dns_config | absent | Yes | |
+| vmware_drs_group | present | No | |
+| vmware_drs_group_facts | present | No | |
+| vmware_drs_rule_facts | present | No | |
+| vmware_dvs_host | absent | Yes | |
+| vmware_dvs_portgroup | present | No | |
+| vmware_dvs_portgroup_facts | present | No | |
+| vmware_dvswitch | present | No | |
+| vmware_dvswitch_lacp | absent | Yes | |
+| vmware_dvswitch_pvlans | present | No | |
+| vmware_dvswitch_uplink_pg | present | No | |
+| vmware_export_ovf | absent | Yes | |
+| vmware_guest | present | No | |
+| vmware_guest_boot_facts | present | No | |
+| vmware_guest_boot_manager | absent | Yes | |
+| vmware_guest_custom_attribute_defs | present | No | |
+| vmware_guest_custom_attributes | present | No | |
+| vmware_guest_customization_facts | present | No | |
+| vmware_guest_disk | absent | Yes | |
+| vmware_guest_disk_facts | present | No | |
+| vmware_guest_facts | present | No | |
+| vmware_guest_file_operation | absent | Yes | |
+| vmware_guest_find | present | No | |
+| vmware_guest_move | present | No | |
+| vmware_guest_powerstate | present | No | |
+| vmware_guest_snapshot | present | No | |
+| vmware_guest_snapshot_facts | present | No | |
+| vmware_guest_tools_upgrade | absent | Yes | |
+| vmware_guest_tools_wait | present | No | |
+| vmware_guest_video | absent | Yes | |
+| vmware_guest_vnc | absent | Yes | |
+| vmware_host | present | No | |
+| vmware_host_acceptance | present | No | |
+| vmware_host_active_directory | present | No | |
+| vmware_host_capability_facts | present | No | |
+| vmware_host_config_facts | present | No | |
+| vmware_host_config_manager | present | No | |
+| vmware_host_datastore | absent | Yes | |
+| vmware_host_dns_facts | present | No | |
+| vmware_host_facts | present | No | |
+| vmware_host_feature_facts | present | No | |
+| vmware_host_firewall_facts | present | No | |
+| vmware_host_firewall_manager | present | No | |
+| vmware_host_hyperthreading | present | No | |
+| vmware_host_ipv6 | present | No | |
+| vmware_host_kernel_manager | present | No | |
+| vmware_host_lockdown | absent | Yes | |
+| vmware_host_ntp | present | No | |
+| vmware_host_ntp_facts | present | No | |
+| vmware_host_package_facts | present | No | |
+| vmware_host_powermgmt_policy | present | No | |
+| vmware_host_powerstate | present | No | |
+| vmware_host_scanhba | present | No | |
+| vmware_host_service_facts | present | No | |
+| vmware_host_service_manager | present | No | |
+| vmware_host_snmp | present | No | |
+| vmware_host_ssl_facts | present | No | |
+| vmware_host_vmhba_facts | present | No | |
+| vmware_host_vmnic_facts | present | No | |
+| vmware_local_role_facts | present | No | |
+| vmware_local_role_manager | present | No | |
+| vmware_local_user_facts | present | No | |
+| vmware_local_user_manager | present | No | |
+| vmware_maintenancemode | present | No | |
+| vmware_migrate_vmk | absent | Yes | |
+| vmware_object_role_permission | absent | Yes | |
+| vmware_portgroup | absent | Yes | |
+| vmware_portgroup_facts | present | No | |
+| vmware_resource_pool | present | No | |
+| vmware_resource_pool_facts | present | No | |
+| vmware_tag | absent | Yes | |
+| vmware_tag_facts | absent | Yes | |
+| vmware_tag_manager | absent | Yes | |
+| vmware_target_canonical_facts | present | No | |
+| vmware_vcenter_settings | present | No | |
+| vmware_vcenter_statistics | present | No | |
+| vmware_vm_facts | present | No | |
+| vmware_vm_host_drs_rule | present | No | |
+| vmware_vm_shell | absent | Yes | |
+| vmware_vm_vm_drs_rule | present | No | |
+| vmware_vm_vss_dvs_migrate | absent | Yes | |
+| vmware_vmkernel | present | No | |
+| vmware_vmkernel_facts | present | No | |
+| vmware_vmkernel_ip_config | absent | Yes | |
+| vmware_vmotion | absent | Yes | |
+| vmware_vsan_cluster | absent | Yes | |
+| vmware_vspan_session | present | No | |
+| vmware_vswitch | present | No | |
+| vmware_vswitch_facts | present | No | |
+| vsphere_copy | absent | Yes | |
+| vsphere_file | present | No | |
