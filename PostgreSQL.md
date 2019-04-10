@@ -39,13 +39,12 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Move connection params (login_user, login_host, etc.) from all modules to a separate file
 - Move the connection class from postgresql_info or connection function from postgresql_owner
   to module_utils/postgres.py
+- Add missing integration tests to parameters related with SSL (ssl_mode, ca_cert, etc.)
 
 ## Action plan
 
 ### v2.8 release
 - New PostgreSQL modules:
-  - postgresql_slot -- @jbscalia
-    [#39902](https://github.com/ansible/ansible/pull/39902)
   - postgresql_publication -- @nerzhul
     [#31939](https://github.com/ansible/ansible/pull/31939)
   - postgresql_sequence -- @tcraxs [#55027](https://github.com/ansible/ansible/pull/55027)
@@ -76,6 +75,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - postgresql_table -- @Andersson007 
   [#52077](https://github.com/ansible/ansible/pull/52077)
 - Added missing integration tests for [postgresql_lang](https://docs.ansible.com/ansible/devel/modules/postgresql_lang_module.html) -- @Andersson007
+- postgresql_slot -- @jbscalia, @Andersson007
+  [#55079](https://github.com/ansible/ansible/pull/55079)
 
 ### future
 - **TBD**
