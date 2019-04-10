@@ -121,6 +121,11 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#47754](https://github.com/ansible/ansible/pull/47754)~
   - mso_role_permission
   - mso_schema_site_anp_epg_domain -- @dagwieers
+  - mso_schema_service_graph (@devarshishah3)
+  - mso_schema_preferred_group (@devarshishah3)
+  - mso_self_signed_cert (@devarshishah3)
+  - mso_log_streaming (@devarshishah3)
+  - mso_aaa_ldap (@devarshishah3)
   - mso_schema_site_anp_epg_selector
   - mso_schema_site_anp_epg_selector_expression
   - mso_schema_site_anp_epg_usegattr ??
