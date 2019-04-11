@@ -85,8 +85,8 @@
 * Create branch stable-X.Y from devel
   * git checkout -b stable-2.8 
 * in new branch lib/ansible/release.py: 
-  * verify ```__version__``` is set to 'X.Y.0a1.post0' (since we're branching after the alpha release)
   * verify ```__codename__``` is set to the selected codename for the release
+  * ```__version__``` should be right as it is updated by the release scripts.  When we branch after alpha1, it should be 'X.Y.0a1.post0'.  If we branch before alpha1 it should be 'X.Y.0.dev0'
 * in new branch docs/docsite/_themes/sphinx_rtd_theme/layout.html:
   * update DocSiteProduct-CurrentVersion to X.Y
 
