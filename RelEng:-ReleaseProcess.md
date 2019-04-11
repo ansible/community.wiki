@@ -83,6 +83,7 @@
 
 * Usually around beta 1
 * Create branch stable-X.Y from devel
+  * git checkout -b stable-2.8 
 * in new branch lib/ansible/release.py: 
   * verify ```__version__``` is set to 'X.Y.0.dev0'
   * verify ```__codename__``` is set to the selected codename for the release
