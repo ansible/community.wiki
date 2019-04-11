@@ -104,8 +104,6 @@
 * Alert @qe in #testing that the stable-X.Y branch needs to be added to jenkins for tower testing.
   * There is also a point person for tower<=>ansible core integration per release.  These are listed in #testing's topic.
 
-* Alert ansible core testing (@mattclay) that the stable-2.8 branch is ready to be tested in shippable.
-
 * Fix changelog path in porting guide like [this 2.7 example](https://github.com/ansible/ansible/commit/70f3f084ac69c2946aa76ab37177df2f8ee91be0)
 
 * Update the [Jenkins Nightly RPM](https://url.corp.redhat.com/5187b6e) job to include the new stable branch.
@@ -273,7 +271,6 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 ### Job cleanup
 
 * If this is a new major release (X.Y.0) remove the now unsupported stable branch from the [Jenkins Nightly RPM](https://url.corp.redhat.com/5187b6e) job.
-* Alert mattclay that the unsupported branch can be removed.
 * Alert tower @qe in #testing that the branch is EOL and doesn't need to be tested anymore.
 
 ***
