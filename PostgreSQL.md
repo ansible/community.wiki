@@ -41,6 +41,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   to module_utils/postgres.py
 - Add missing integration tests to parameters related with SSL (ssl_mode, ca_cert, etc.)
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
+- Add support for tablespaces in postgresql_db module [#37953](https://github.com/ansible/ansible/pull/37953) -- @m4ci3k2 ???
 
 ## Action plan
 
