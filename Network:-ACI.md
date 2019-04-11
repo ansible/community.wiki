@@ -21,11 +21,12 @@
 | Ramses Smeyers     | [rsmeyers](https://github.com/rsmeyers)           | Reviewer | Cisco         |
 | Simon Metzger      | [smnmtzgr](https://github.com/smnmtzgr)           | Reviewer | dmTECH GmbH   |
 | Mike Torelli       | [mtorelli](https://github.com/mtorelli)           | Reviewer | NetApp        |
+| Devarshi Shah      | [devarshishah3](https://github.com/devarshishah3) | Reviewer | Cisco         |
 | Bruno Calogero     | [brunocalogero](https://github.com/brunocalogero) | Member   |               |
 | Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
 | Kamlesh Koladiya   | [koladiya](https://github.com/koladiya)           | Member   | Automation    |
 | Rob Huelga         | [robw3lga](https://github.com/RobW3LGA)           | Member   | At Large      |
-| Devarshi Shah      | [devarshishah3](https://github.com/devarshishah3) | Reviewer | Cisco         |
+
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
