@@ -40,6 +40,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Move the connection class from postgresql_info or connection function from postgresql_owner
   to module_utils/postgres.py
 - Add missing integration tests to parameters related with SSL (ssl_mode, ca_cert, etc.)
+- Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 
 ## Action plan
 
