@@ -109,6 +109,7 @@
           if __name__ == '__main__':
               removed_module(removed_in='2.9')
       ```
+    * Removed modules also need to be skipped for ansible-doc tests.  Add them to ```test/sanity/ansible-doc/skip.txt``` 
   * Error E322 (example: ```test/sanity/validate-modules/ignore.txt:1:1: A102 Remove since "lib/ansible/modules/cloud/amazon/_ec2_ami_find.py" passes "E322" test```).  If this refers to a module which is being turned into a removed_module() stub, simply remove it from the specified ignore.txt as it no longer has meaning.
 * in Launchpad under the ["ansible" account](https://launchpad.net/~ansible) Click "Create a new PPA" and add one for 'ansible-X.Y'  (Consult your secret credentials for account credentials)
 
