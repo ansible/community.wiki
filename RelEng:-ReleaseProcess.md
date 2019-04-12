@@ -98,12 +98,12 @@
   * Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml with just an empty dict (```{}```)
   * Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
   * Delete changelogs/.changes.yaml which keeps state information for the changelog tool to know what releases a fragment was added for. 
-* Create a new blank porting guide and move it into place:
-  ```
-   hacking/porting_guide.py --version X.Y+1
-   mv porting-guide-X.Y+1.rst docs/docsite/rst/porting_guides/porting_guide_X.Y+1.rst
-   git add docs/docsite/rst/porting_guides/porting_guide_X.Y+1.rst
-   ```
+  * Create a new blank porting guide and move it into place:
+    ```
+     hacking/porting_guide.py --version X.Y+1
+     mv porting-guide-X.Y+1.rst docs/docsite/rst/porting_guides/porting_guide_X.Y+1.rst
+     git add docs/docsite/rst/porting_guides/porting_guide_X.Y+1.rst
+     ```
 * The PR bumping version in devel will also cause some of our checks to fail.  You'll need to create a PR to fix those as well:
   * Error E103 (example: ```lib/ansible/modules/cloud/amazon/_ec2_ami_find.py:0:0: E103 Did not find a call to removed_module()```) means that the module needs to be replaced with a removed_module() stub (so ansible-doc and documentation can say the module has been removed).
     * Change the ```status``` in ```ANSIBLE_METADATA``` to ```removed```.
