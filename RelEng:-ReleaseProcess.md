@@ -99,7 +99,16 @@
   * Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
   * Delete changelogs/.changes.yaml which keeps state information for the changelog tool to know what releases a fragment was added for. 
 * The PR bumping version in devel will also cause some of our checks to fail.  You'll need to create a PR to fix those as well:
-  * Error E103 (example: ```lib/ansible/modules/cloud/amazon/_ec2_ami_find.py:0:0: E103 Did not find a call to removed_module()```) means that the module needs to be replaced with a removed_module() stub.  grep for a module that currently has ```removed_module``` for an example.
+  * Error E103 (example: ```lib/ansible/modules/cloud/amazon/_ec2_ami_find.py:0:0: E103 Did not find a call to removed_module()```) means that the module needs to be replaced with a removed_module() stub (so ansible-doc and documentation can say the module has been removed).
+    * Change the ```status``` in ```ANSIBLE_METADATA``` to ```removed```.
+    * Replace the remaining code with:
+      ``` python
+          from ansible.module_utils.common.removed import removed_module
+
+
+          if __name__ == '__main__':
+              removed_module(removed_in='2.9')
+      ```
   * Error E322 (example: ```test/sanity/validate-modules/ignore.txt:1:1: A102 Remove since "lib/ansible/modules/cloud/amazon/_ec2_ami_find.py" passes "E322" test```).  If this refers to a module which is being turned into a removed_module() stub, simply remove it from the specified ignore.txt as it no longer has meaning.
 * in Launchpad under the ["ansible" account](https://launchpad.net/~ansible) Click "Create a new PPA" and add one for 'ansible-X.Y'  (Consult your secret credentials for account credentials)
 
