@@ -9,7 +9,7 @@
 * [During the Development Stage](#during-the-development-stage)
 * [Alpha 1](#alpha-1)
 * [Starting a new release branch](#starting-a-new-release-branch)
-   * [Reporting deprecated features](#reporting-deprecated-features)
+   * [Reporting deprecated features](#reporting-recurring-cleanups)
    * [Protecting the stable branches](#protecting-the-stable-branches)
 * [Ongoing lead up to release](#ongoing-lead-up-to-release)
 * [Release procedure](#release-procedure)
