@@ -44,6 +44,9 @@ I am *very* much looking for feedback on how you use, or would use, these module
 - [meraki_vlan](https://docs.ansible.com/ansible/latest/modules/meraki_vlan_module.html#meraki-vlan-module)
 
 ## Action Plan
+
+For details of Meraki related issues and pull request status, please see the [Ansible Meraki Trello board](https://trello.com/b/EGuIYHRI/ansible).
+
 ### 2.9
 * Develop Meraki connection plugin (uncertain)
 * Enable/disable VLANs on network
