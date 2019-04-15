@@ -7,4 +7,6 @@
 * [vmware_guest] VM won't start with connected Device/Network - [#41133](https://github.com/ansible/ansible/issues/41133) - unassigned
 * vmware_guest: Create from template - network with underscore in name does not work - [#41577](https://github.com/ansible/ansible/issues/41577) - unassigned
 * Duplicate Ethernet Entry | Cloning through vmware_guest - [#45129](https://github.com/ansible/ansible/issues/45129) - unassigned
-* - [#]() - 
+* vmware_guest - after cloning nic is not connected to network - [#45834](https://github.com/ansible/ansible/issues/45834) - unassigned
+* vmware_guest not setting ip of Centos7 template. - [#46175](https://github.com/ansible/ansible/issues/46175) - unassigned
+* VMware: vmware_guest module errors out while creating a VM (windows 2008R2) - [#47646](https://github.com/ansible/ansible/issues/47646) - unassigned
