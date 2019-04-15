@@ -58,4 +58,5 @@ This wiki consists of:
 - [[Code review guidelines| VMware:codereviewguidelines]]
 - [[Weekly issue triage| VMware:weekly_issue_triage]]
 - [[Customisation support | VMware:customisation]]
+- [[Customisation related issue | VMware:customisation_issues_tracker]]
 - [[FAQs| VMware: faqs]]
