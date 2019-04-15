@@ -44,12 +44,9 @@ I am *very* much looking for feedback on how you use, or would use, these module
 - [meraki_vlan](https://docs.ansible.com/ansible/latest/modules/meraki_vlan_module.html#meraki-vlan-module)
 
 ## Action Plan
-### 2.8
-  * Static route
-  * Syslog server configuration
-  * Enable/disable VLANs on network
-
 ### 2.9
+* Develop Meraki connection plugin (uncertain)
+* Enable/disable VLANs on network
 * Massive bugfix and code quality improvements
 * Create modules for the following categories:
   * Clients
@@ -59,7 +56,6 @@ I am *very* much looking for feedback on how you use, or would use, these module
   * Wireless health facts
 
 ### Future
-* Develop Meraki connection plugin (uncertain)
 * Support for forthcoming BulkAction API, if appropriate
 * BLE
   * Webhook HTTP configuration
