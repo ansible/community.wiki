@@ -19,7 +19,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 I am *very* much looking for feedback on how you use, or would use, these modules. Please submit issues on the [Ansible New Issues page](https://github.com/ansible/ansible/issues/new/choose) if you would like to see functionality changed or enhanced.
 
 ## Open Issues
-- Modules do not respect Meraki’s rate limiting of 5 requests per second, per organization 
+- Modules do not respect Meraki’s rate limiting of 5 requests per second, per organization. Do not use Ansible forking or async with Meraki until the rate limiting is supported.
 
 ## API Issues
 - Using HTTP (no SSL) turns PUT/POST/DELETE in to GET requests (on purpose?)
