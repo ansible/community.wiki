@@ -55,16 +55,16 @@ For details of Meraki related issues and pull request status, please see the [An
 * Massive bugfix and code quality improvements
 * Add support for check mode
 * Create modules for the following categories:
+  * MX layer 7 firewall rules
+  * MX malware protection settings
   * Clients
   * MX VPN firewall
   * MX cellular firewall
   * Network VPN settings
-  * Wireless health facts
 
 ### Future
 * Support for forthcoming BulkAction API, if appropriate
-* MX layer 7 firewall rules
-* MX malware protection settings
+* Wireless health facts
 * BLE
   * Webhook HTTP configuration
   * Service access controls
