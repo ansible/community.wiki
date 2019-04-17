@@ -63,6 +63,8 @@ For details of Meraki related issues and pull request status, please see the [An
 
 ### Future
 * Support for forthcoming BulkAction API, if appropriate
+* MX layer 7 firewall rules
+* MX malware protection settings
 * BLE
   * Webhook HTTP configuration
   * Service access controls
