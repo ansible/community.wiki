@@ -49,9 +49,11 @@ I am *very* much looking for feedback on how you use, or would use, these module
 For details of Meraki related issues and pull request status, please see the [Ansible Meraki Trello board](https://trello.com/b/EGuIYHRI/ansible).
 
 ### 2.9
+* Convert returned data from camelCase to snake_case
 * Develop Meraki connection plugin (uncertain)
 * Enable/disable VLANs on network
 * Massive bugfix and code quality improvements
+* Add support for check mode
 * Create modules for the following categories:
   * Clients
   * MX VPN firewall
