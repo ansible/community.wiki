@@ -3,10 +3,10 @@
 # Ansible modules for managing the Cisco Nexus (NXOS) platform
 
 ## Community
-## Community
 - [[Mike Wiebe|https://github.com/mikewiebe]] (mikewiebe)
 - [[Rahul Shenoy|https://github.com/rahushen]] (rahushen)
 - [[Sai Chintalapudi|https://github.com/saichint]] (saichint)
+- [[Chris Van Heuveln|https://github.com/chrisvanheuveln]] (chrisvanheuveln)
 
 ## Main repository
 - https://github.com/datacenter/Ansible-NXOS
