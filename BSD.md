@@ -21,7 +21,7 @@
 |Ross Williams   |[overhacked](https://github.com/overhacked)         |FreeBSD, pfSense, FreeNAS|Reviewer|Independent|
 |MacLemon        |[MacLemon](https://github.com/MacLemon)             |FreeBSD             |Reviewer  |Independent   |
 |Dag Wieers      |[dagwieers](https://github.com/dagwieers) / dag     |pfSense, OPNsense   |Supporting|Independent   |
-|Dave Cottlehuber|[dch]https://github.com/dch)                        |FreeBSD, maybe Open |Reviewer  |Independent   |
+|Dave Cottlehuber|[dch](https://github.com/dch)                       |FreeBSD, maybe Open |Reviewer  |Independent   |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
