@@ -1,6 +1,6 @@
 ## Here is a list of issues, we would like to target for v2.9 release and are related to Guest operating system customization
 
-* vmware_guest - Create vm from template with custom IP settings clean the DNS settings - [#32044](https://github.com/ansible/ansible/issues/32044) - unassigned
+* vmware_guest - Create vm from template with custom IP settings clean the DNS settings - [#32044](https://github.com/ansible/ansible/issues/32044) - unassigned, will add network parameters validation in vmware_guest
 * VMware: Assign network adapter in promisc mode - [#35657](https://github.com/ansible/ansible/issues/35657) - unassigned, possible candidate for close as no functionality provided by SDK (VMware guest OS customization function not support this config)
 * vmware_guest - Create VM from template with IP settings - [#37198](https://github.com/ansible/ansible/issues/37198) - unassigned
 * vmware_guest disconnect NICs when cloning from template (ref #38143) - [#40564]https://github.com/ansible/ansible/issues/40564 - Has PR 
