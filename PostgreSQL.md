@@ -43,6 +43,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 - Add support for tablespaces in **postgresql_db** module [#37953](https://github.com/ansible/ansible/pull/37953) -- @m4ci3k2 ???
 - **postgres_privs**, it uses `postgres_common_argument_spec`, though it goes on an adds `login`, `password` again
+- Think about moving kw and following checks to postgres.py/connect_to_db() when this function used
 
 ## Action plan
 
