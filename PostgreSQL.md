@@ -81,7 +81,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Added missing integration tests for [postgresql_lang](https://docs.ansible.com/ansible/devel/modules/postgresql_lang_module.html) -- @Andersson007
 - postgresql_slot -- @jbscalia, @Andersson007
   [#55079](https://github.com/ansible/ansible/pull/55079)
-- slot, membership, ext, idx, lang, owner, query, schema, tablespace, table, set: movied connection related code to connect_to_db() in module_utils/postgres.py
+- slot, membership, ext, idx, lang, owner, query, schema, tablespace, table, set: movied connection related code to connect_to_db() in module_utils/postgres.py -- @Andersson007
 
 ### future
 - **TBD**
