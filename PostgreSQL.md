@@ -42,7 +42,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add missing integration tests to parameters related with SSL (ssl_mode, ca_cert, etc.)
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 - Add support for tablespaces in **postgresql_db** module [#37953](https://github.com/ansible/ansible/pull/37953) -- @m4ci3k2 ???
-- **postgres_privs**, it uses `postgres_common_argument_spec`, though it goes on an adds `login`, `password` again
 - Move the code related with connection establishment to postgres.py/connect_to_db() for postgresql_info and postgresql_ping module (maybe for old modules: db, user, privs too)
 
 ## Action plan
@@ -82,6 +81,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - postgresql_slot -- @jbscalia, @Andersson007
   [#55079](https://github.com/ansible/ansible/pull/55079)
 - slot, membership, ext, idx, lang, owner, query, schema, tablespace, table, set: movied connection related code to connect_to_db() in module_utils/postgres.py -- @Andersson007
+- **postgres_privs**, it uses `postgres_common_argument_spec`, though it goes on an adds `login`, `password` again
 
 ### future
 - **TBD**
