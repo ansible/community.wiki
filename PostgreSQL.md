@@ -36,7 +36,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add new module **postgresql_copy** to implement COPY command behavior with all possible params (free).
 - Add new module **postgresql_subscription** with support PostgreSQL 10+ (free).
 - Implement more options for **postgresql_lang**, at least, "owner"
-- Move connection params (login_user, login_host, etc.) from all modules to a separate file
 - Move the connection class from **postgresql_info** or connection function from **postgresql_owner**
   to module_utils/postgres.py. To standardize connection methods in the modules.
 - Add missing integration tests to parameters related with SSL (ssl_mode, ca_cert, etc.)
@@ -81,7 +80,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - postgresql_slot -- @jbscalia, @Andersson007
   [#55079](https://github.com/ansible/ansible/pull/55079)
 - slot, membership, ext, idx, lang, owner, query, schema, tablespace, table, set: movied connection related code to connect_to_db() in module_utils/postgres.py -- @Andersson007
-- **postgres_privs**, it uses `postgres_common_argument_spec`, though it goes on an adds `login`, `password` again
+- **postgres_privs**, it uses `postgres_common_argument_spec`, though it goes on an adds `login`, `password` again -- @Andersson007
+- Move connection params (login_user, login_host, etc.) from all modules to a separate file -- @Andersson007
 
 ### future
 - **TBD**
