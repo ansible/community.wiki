@@ -41,11 +41,11 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add missing integration tests to parameters related with SSL (ssl_mode, ca_cert, etc.)
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 - Add support for tablespaces in **postgresql_db** module [#37953](https://github.com/ansible/ansible/pull/37953) -- @m4ci3k2 ???
-- Move the code related with connection establishment to postgres.py/connect_to_db() for postgresql_info and postgresql_ping module (maybe for old modules: db, user, privs too)
+- Move the code related with connection establishment to postgres.py/connect_to_db() for postgresql_info and postgresql_ping module (maybe for old modules: db, user, privs too) -- @Andersson007 [#55549](https://github.com/ansible/ansible/pull/55549)
 
 ## Action plan
 
-### v2.8 release
+### v2.9 release
 - New PostgreSQL modules:
   - postgresql_publication -- @nerzhul
     [#31939](https://github.com/ansible/ansible/pull/31939)
