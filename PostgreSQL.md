@@ -42,6 +42,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 - Add support for tablespaces in **postgresql_db** module [#37953](https://github.com/ansible/ansible/pull/37953) -- @m4ci3k2 ???
 - Move the code related with connection establishment to postgres.py/connect_to_db() for postgresql_info and postgresql_ping module (maybe for old modules: db, user, privs too) -- @Andersson007 [#55549](https://github.com/ansible/ansible/pull/55549)
+- **postgresql_ext** add support for a specific extension version (not finished is [here](https://github.com/ansible/ansible/pull/26737), but please, don't mix all in one PR like there)
 
 ## Action plan
 
