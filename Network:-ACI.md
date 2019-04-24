@@ -383,3 +383,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - PATCH API has some deficiencies requiring edits/deletes to be referenced by index, this can cause corruption on concurrent access
 - Undeploy schema template reports "Successfully deployed"
 - Filter entry names with spaces cause APIC issues
+- Creating schema's without a template is not possible,
+  so we cannot create a msc_schema and msc_schema_template module
+- Lookup plugins would be nice, but connection parameters are a problem
+- There is an issue when using the same template name on different schemas/tenants
