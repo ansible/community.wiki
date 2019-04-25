@@ -297,8 +297,6 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 
 ### Notifications
 
-**Ad hoc note**: Toshio, for 2.8.0rc1, remember to include an apology for including gce deprecations after beta1:
-  https://github.com/ansible/ansible/pull/55534/files
 #### Google Groups (mailing lists)
 * Beta and beyond: https://groups.google.com/forum/#!forum/ansible-devel
 * Final + servicing: https://groups.google.com/forum/#!forum/ansible-project
