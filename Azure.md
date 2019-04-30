@@ -7,12 +7,11 @@ The `#ansible-azure` IRC channel is a commonplace to collaborate. The weekly wor
 
 | Name                      | GitHub (+ IRC)                                    | Role     | Affiliation     |
 |:--------------------------|:--------------------------------------------------|:---------|:----------------|
-| **Kylie Liang**           | [kyliel](https://github.com/kyliel)               | Lead     | Microsoft       |
+| **Pui Chee Chan**         | [puicchan](https://github.com/puicchan)           | Lead     | Microsoft       |
 | **Matt Davis**            | [nitzmahone](https://github.com/nitzmahone)       | Lead     | Red Hat/Ansible |
-| **Yawei Wang**            | [yaweiw](https://github.com/dagwieers)            | Lead     | Microsoft       |
+| **Yunge Zhu**             | [yungezz](https://github.com/yungezz)             | Lead     | Microsoft       |
 | Alex Bush                 | [bushnoh](https://github.com/bushnoh)             | ?        | ?               |
 | Harold Wong               | [haroldwongms](https://github.com/haroldwongms)   | ?        | ?               |
-| Kevin Zhao                | [xscript](https://github.com/xscript)             | ?        | ?               |
 | Stuart R. Kirk            | [stuartatmicrosoft](https://github.com/stuartatmicrosoft)  / stkirk| ?     | ? |
 | Thomas Stringer           | [tstringer](https://github.com/tstringer)         | ?        | ?               |
 | Zim Kalinowski            | [zikalino](https://github.com/zikalino)           | ?        | ?               |
