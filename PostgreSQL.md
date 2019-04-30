@@ -41,7 +41,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add missing integration tests to parameters related with SSL (ssl_mode, ca_cert, etc.)
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 - Add support for tablespaces in **postgresql_db** module [#37953](https://github.com/ansible/ansible/pull/37953) -- @m4ci3k2 ???
-- Move the code related with connection establishment to postgres.py/connect_to_db() for postgresql_info and postgresql_ping module (maybe for old modules: db, user, privs too) -- @Andersson007 [#55549](https://github.com/ansible/ansible/pull/55549)
 - **postgresql_ext** add support for a specific extension version (not finished is [here](https://github.com/ansible/ansible/pull/26737), but please, don't mix all in one PR like there)
 - Completely rewrite unittests for module_utils/postgres.py (using **pytest**)
 
@@ -84,6 +83,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - slot, membership, ext, idx, lang, owner, query, schema, tablespace, table, set: movied connection related code to connect_to_db() in module_utils/postgres.py -- @Andersson007 [#55514](https://github.com/ansible/ansible/pull/55514)
 - postgres_privs, it uses `postgres_common_argument_spec`, though it goes on an adds `login`, `password` again -- @Andersson007 [#54717](https://github.com/ansible/ansible/pull/54717)
 - Move connection params (login_user, login_host, etc.) from all modules to a separate file -- @Andersson007 [#55363](https://github.com/ansible/ansible/pull/55363)
+- Move the code related with connection establishment to postgres.py/connect_to_db() for postgresql_info and postgresql_ping module (maybe for old modules: db, user, privs too) -- @Andersson007 [#55549](https://github.com/ansible/ansible/pull/55549)
 
 ### future
 - **TBD**
