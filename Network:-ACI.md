@@ -32,7 +32,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Action plan
 
-### v2.8 release
+### Ansible v2.8 release
 - [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
   - **aci_access_sub_port_block_to_access_port** -- @smnmtzgr
     ~[#51940](https://github.com/ansible/ansible/pull/51940)~
@@ -123,29 +123,13 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Make it possible **private_key** is the key, not a file -- @DerrickTJ
   [#54251](https://github.com/ansible/ansible/pull/54251)
 
-### v2.9 release
+### Ansible v2.9 release
 - [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
   - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
     [#32571](https://github.com/ansible/ansible/pull/32571)
 - Cloud APIC support
-- **Persistent connection plugin for ACI and MSO** -- @dagwieers
-  [#36100](https://github.com/ansible/ansible/pull/36100)
-  - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
-    [proposals#97](https://github.com/ansible/proposals/issues/97)
-  - Centralize connection information (credentials, proxy, settings) ?
-  - Handle HTTP errors more gracefully -- @dagwieers
-  - Write platform_aci documentation -- @dagwieers
 - An aci_rest action plugin for templating ACI payload -- @rost-d
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
-- Update aci-model role using ACI modules -- @dagwieers
-- Upstream aci_listify as a generic Jinja plugin -- @dagwieers
-- **Discuss on how we want to provide facts to users**
-  - Make a list of all operational tasks and what facts are required
-  - Integrate standard facts into ACI `gather_facts`
-  - Add specialized facts module(s) (related to ACI, APIC, etc.)
-    - Can we structure facts so it matches ACI object model ?
-    - Can we feed this back into ACI as well ?
-    - **Feedback welcome from operational teams !!**
 - Document aci_rest payload limit
 - New ACI Multi-Site modules
   - mso_role_permission
@@ -170,6 +154,24 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - mso_tenant_site
   - mso_tenant_user
   - mso_user_role
+
+### Ansible v2.10 release
+- **Persistent connection plugin for ACI and MSO** -- @dagwieers
+  [#36100](https://github.com/ansible/ansible/pull/36100)
+  - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
+    [proposals#97](https://github.com/ansible/proposals/issues/97)
+  - Centralize connection information (credentials, proxy, settings) ?
+  - Handle HTTP errors more gracefully -- @dagwieers
+  - Write platform_aci documentation -- @dagwieers
+- Update aci-model role using ACI modules -- @dagwieers
+- Upstream aci_listify as a generic Jinja plugin -- @dagwieers
+- **Discuss on how we want to provide facts to users**
+  - Make a list of all operational tasks and what facts are required
+  - Integrate standard facts into ACI `gather_facts`
+  - Add specialized facts module(s) (related to ACI, APIC, etc.)
+    - Can we structure facts so it matches ACI object model ?
+    - Can we feed this back into ACI as well ?
+    - **Feedback welcome from operational teams !!**
 
 ### Future ideas
 - **Provide an implementation for "squashing" (aggregating data)**
