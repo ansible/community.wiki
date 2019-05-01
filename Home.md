@@ -64,7 +64,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 
 ## Tooling
 - [[ansible-lint]]
-- [[AWX]]
+- [[AWX]] -- *Includes ansible-runner*
 - [[Galaxy]] -- *Includes ansible-lint*
 - [[Molecule]]
 
