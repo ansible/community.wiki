@@ -33,6 +33,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Action plan
 
 ### Ansible v2.8 release
+- Make it possible **private_key** is the key, not a file -- @DerrickTJ
+  [#54251](https://github.com/ansible/ansible/pull/54251)
 - [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
   - **aci_access_sub_port_block_to_access_port** -- @smnmtzgr
     ~[#51940](https://github.com/ansible/ansible/pull/51940)~
@@ -117,8 +119,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#47755](https://github.com/ansible/ansible/pull/47755)~
   - **mso_user** -- @dagwieers
     ~[#47754](https://github.com/ansible/ansible/pull/47754)~
-- Make it possible **private_key** is the key, not a file -- @DerrickTJ
-  [#54251](https://github.com/ansible/ansible/pull/54251)
 
 ### Ansible v2.9 release
 - Cloud APIC support
@@ -190,7 +190,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - **aci_wait_for** -- A generic module for waiting for some event to happen (e.g. fully-fit)
 
 ## DONE
-### v2.7 release
+### Ansible v2.7 release
 - Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298, @dagwieers
   ~[#45588](https://github.com/ansible/ansible/pull/45588)~
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
@@ -205,12 +205,12 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - aci_interface_policy_ospf -- @dagwieers
     ~[#42184](https://github.com/ansible/ansible/pull/42184)~
 
-### v2.6 release (maintenance release)
+### Ansible v2.6 release (maintenance release)
 - New ACI modules:
   - aci_l3out -- @rost-d
     ~[#37570](https://github.com/ansible/ansible/pull/#7570)~
 
-### v2.5 release
+### Ansible v2.5 release
 - **Signature-based authentication** -- @dagwieers
   ~[#34451](https://github.com/ansible/ansible/pull/34451)~
 - **Modules to manage users and certificates** -- @dagwieers
@@ -284,7 +284,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - **aci_vlan_pool_encap_block** -- @dagwieers
     ~[#34653](https://github.com/ansible/ansible/pull/34653)~
 
-### v2.4 release
+### Ansible v2.4 release
 - Create ACI module_utils library
    ~[#27070](https://github.com/ansible/ansible/pull/27070)~
   - Make ACI modules idempotent
