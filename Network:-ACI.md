@@ -121,14 +121,13 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [#54251](https://github.com/ansible/ansible/pull/54251)
 
 ### Ansible v2.9 release
-- [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
-  - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
-    [#32571](https://github.com/ansible/ansible/pull/32571)
 - Cloud APIC support
 - An aci_rest action plugin for templating ACI payload -- @rost-d
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Document aci_rest payload limit
-- New ACI modules
+- [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
+  - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
+    [#32571](https://github.com/ansible/ansible/pull/32571)
   - aci_domain_to_encap_pool -- @dagwieers
     ~[#34123](https://github.com/ansible/ansible/pull/34123)~
     [#36217](https://github.com/ansible/ansible/pull/36217)
