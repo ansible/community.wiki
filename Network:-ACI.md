@@ -38,9 +38,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#51940](https://github.com/ansible/ansible/pull/51940)~
   - **aci_access_port_block_to_access_port** -- @smnmtzgr
     ~[#46182](https://github.com/ansible/ansible/pull/46182)~
-  - aci_domain_to_encap_pool -- @dagwieers
-    ~[#34123](https://github.com/ansible/ansible/pull/34123)~
-    [#36217](https://github.com/ansible/ansible/pull/36217)
   - **aci_fabric_scheduler** -- @sgerhart
     ~[#48332](https://github.com/ansible/ansible/pull/48332)~
   - **aci_firmware_group** -- @sgerhart
@@ -131,6 +128,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - An aci_rest action plugin for templating ACI payload -- @rost-d
 - Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Document aci_rest payload limit
+- New ACI modules
+  - aci_domain_to_encap_pool -- @dagwieers
+    ~[#34123](https://github.com/ansible/ansible/pull/34123)~
+    [#36217](https://github.com/ansible/ansible/pull/36217)
 - New ACI Multi-Site modules
   - mso_role_permission
   - mso_schema_site_anp_epg_domain -- @dagwieers
