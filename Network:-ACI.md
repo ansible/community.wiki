@@ -122,7 +122,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#47754](https://github.com/ansible/ansible/pull/47754)~
 - Make it possible **private_key** is the key, not a file -- @DerrickTJ
   [#54251](https://github.com/ansible/ansible/pull/54251)
-- Document aci_rest payload limit
 
 ### v2.9 release
 - [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
@@ -147,6 +146,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     - Can we structure facts so it matches ACI object model ?
     - Can we feed this back into ACI as well ?
     - **Feedback welcome from operational teams !!**
+- Document aci_rest payload limit
 - New ACI Multi-Site modules
   - mso_role_permission
   - mso_schema_site_anp_epg_domain -- @dagwieers
