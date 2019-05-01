@@ -5,7 +5,7 @@
 # Ansible modules for managing Cisco ACI fabrics
 
 ## News
-- **A total of [95 ACI and ACI MultiSite modules](http://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#aci) ship with Ansible v2.8 !**
+- **A total of [95 ACI and ACI Multi-Site modules](http://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#aci) ship with Ansible v2.8 !**
 - We have [an ACI pinboard](https://github.com/ansible/community/issues/440), subscribe to it to stay informed!
 - End-user documentation in the [Cisco ACI User Guide](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)
 - Develop your own ACI modules using the [Cisco ACI Development Guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html)
@@ -55,7 +55,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#53094](https://github.com/ansible/ansible/pull/53094)~
   - **aci_maintenance_policy** -- @sgerhart
     ~[#48368](https://github.com/ansible/ansible/pull/48368)~
-- New ACI MultiSite modules
+- New ACI Multi-Site modules
   - **mso_label** -- @dagwieers
     ~[#47753](https://github.com/ansible/ansible/pull/47753)~
   - **mso_role** -- @dagwieers
@@ -147,7 +147,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     - Can we structure facts so it matches ACI object model ?
     - Can we feed this back into ACI as well ?
     - **Feedback welcome from operational teams !!**
-- New ACI MultiSite modules
+- New ACI Multi-Site modules
   - mso_role_permission
   - mso_schema_site_anp_epg_domain -- @dagwieers
   - mso_schema_service_graph (@devarshishah3)
@@ -380,7 +380,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Set up in DMZ lab
 
 ## Caveats
-### ACI MultiSite
+### ACI Multi-Site
 - PATCH API has some deficiencies requiring edits/deletes to be referenced by index, this can cause corruption on concurrent access
 - Undeploy schema template reports "Successfully deployed"
 - Filter entry names with spaces cause APIC issues
