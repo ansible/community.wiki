@@ -120,28 +120,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#47755](https://github.com/ansible/ansible/pull/47755)~
   - **mso_user** -- @dagwieers
     ~[#47754](https://github.com/ansible/ansible/pull/47754)~
-  - mso_role_permission
-  - mso_schema_site_anp_epg_domain -- @dagwieers
-  - mso_schema_service_graph (@devarshishah3)
-  - mso_schema_preferred_group (@devarshishah3)
-  - mso_self_signed_cert (@devarshishah3)
-  - mso_log_streaming (@devarshishah3)
-  - mso_aaa_ldap (@devarshishah3)
-  - mso_schema_site_anp_epg_selector
-  - mso_schema_site_anp_epg_selector_expression
-  - mso_schema_site_anp_epg_usegattr ??
-  - mso_schema_site_externalepg
-  - mso_schema_site_externalepg_subnet
-  - mso_schema_site_intersitel3out
-  - mso_schema_template_anp_epg_selector
-  - mso_schema_template_anp_epg_selector_expression
-  - mso_schema_template_anp_epg_usegattr ??
-  - mso_schema_template_contract_filter_directive
-  - mso_schema_template_externalepg_subnet
-  - mso_schema_template_vrf_contract (incl. consumer and provider)
-  - mso_tenant_site
-  - mso_tenant_user
-  - mso_user_role
 - Make it possible **private_key** is the key, not a file -- @DerrickTJ
   [#54251](https://github.com/ansible/ansible/pull/54251)
 - Document aci_rest payload limit
@@ -169,6 +147,29 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     - Can we structure facts so it matches ACI object model ?
     - Can we feed this back into ACI as well ?
     - **Feedback welcome from operational teams !!**
+- New ACI MultiSite modules
+  - mso_role_permission
+  - mso_schema_site_anp_epg_domain -- @dagwieers
+  - mso_schema_service_graph (@devarshishah3)
+  - mso_schema_preferred_group (@devarshishah3)
+  - mso_self_signed_cert (@devarshishah3)
+  - mso_log_streaming (@devarshishah3)
+  - mso_aaa_ldap (@devarshishah3)
+  - mso_schema_site_anp_epg_selector
+  - mso_schema_site_anp_epg_selector_expression
+  - mso_schema_site_anp_epg_usegattr ??
+  - mso_schema_site_externalepg
+  - mso_schema_site_externalepg_subnet
+  - mso_schema_site_intersitel3out
+  - mso_schema_template_anp_epg_selector
+  - mso_schema_template_anp_epg_selector_expression
+  - mso_schema_template_anp_epg_usegattr ??
+  - mso_schema_template_contract_filter_directive
+  - mso_schema_template_externalepg_subnet
+  - mso_schema_template_vrf_contract (incl. consumer and provider)
+  - mso_tenant_site
+  - mso_tenant_user
+  - mso_user_role
 
 ### Future ideas
 - **Provide an implementation for "squashing" (aggregating data)**
