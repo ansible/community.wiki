@@ -377,10 +377,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - aci_tenant_span_src_group_to_dst_group
    ~[#28645](https://github.com/ansible/ansible/pull/28645)~
 
-## Integration test
-- Testing for ACI version 3.2, 4.0 and 4.1
-- Set up in DMZ lab
-
 ## Caveats
 ### ACI Multi-Site
 - PATCH API has some deficiencies requiring edits/deletes to be referenced by index, this can cause corruption on concurrent access
