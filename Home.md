@@ -32,9 +32,6 @@ Ultimately, it should provide new contributors or passing users insight in how w
 
 For user and development questions about Ansible and Cloud/VM providers, an IRC channel has been created: [#ansible-cloud](https://webchat.freenode.net/?channels=ansible-cloud). This is the right place for general Cloud & VM topics, topics on a specific technology that don't have any dedicated Work Group (yet), or cross Cloud's Work Groups topics.
 
-
-
-
 ## Networking
 - [[ACI|Network: ACI]]
 - [[AVI|Network: AVI]]
