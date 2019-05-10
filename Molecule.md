@@ -20,6 +20,10 @@ Currently using the Molecule agenda [Molecule Agenda](https://github.com/ansible
 * `#ansible-molecule` on Freenode
 * [Molecule mailing list](https://groups.google.com/forum/#!forum/molecule-users)
 
+## Code Of Conduct
+
+* [Molecule CoC](https://github.com/ansible/molecule/blob/master/.github/CODE_OF_CONDUCT.md).
+
 ## Community
 * [John Gundalow Barker](https://github.com/gundalow) (@gundalow), [interim BDFL](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life)
 * [Luke Murphy](https://github.com/decentral1se), decentral1se, Linode, Hetzner Cloud
