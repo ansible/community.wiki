@@ -11,5 +11,5 @@
 * Debugging:
 * vmware_guest: Create from template - network with underscore in name does not work - [#41577](https://github.com/ansible/ansible/issues/41577) - unassigned, can not reproduce
 * Duplicate Ethernet Entry | Cloning through vmware_guest - [#45129](https://github.com/ansible/ansible/issues/45129) - unassigned
-* vmware_guest - after cloning nic is not connected to network - [#45834](https://github.com/ansible/ansible/issues/45834) - unassigned
+* vmware_guest - after cloning nic is not connected to network - [#45834](https://github.com/ansible/ansible/issues/45834) - unassigned, customization failed not Ansible related
 
