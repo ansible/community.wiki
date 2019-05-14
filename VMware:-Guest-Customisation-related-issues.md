@@ -1,6 +1,6 @@
 ## Here is a list of issues, we would like to target for v2.9 release and are related to Guest operating system customization
 * --- Ansible issue ---
-* VMware: vmware_guest module errors out while creating a VM (windows 2008R2) - [#47646](https://github.com/ansible/ansible/issues/47646) - PR submitted [#55281](https://github.com/ansible/ansible/pull/55281), merged
+* VMware: vmware_guest module errors out while creating a VM (windows 2008R2) - [#47646](https://github.com/ansible/ansible/issues/47646) - PR [#55281](https://github.com/ansible/ansible/pull/55281) merged
 * vmware_guest disconnect NICs when cloning from template (ref #38143) - [#40564](https://github.com/ansible/ansible/issues/40564） - Has PR [#55375](https://github.com/ansible/ansible/pull/55375)
 * --- Not Ansible issue ---
 * VMware: Assign network adapter in promisc mode - [#35657](https://github.com/ansible/ansible/issues/35657) - unassigned, possible candidate for close as no functionality provided by SDK (VMware guest OS customization function not support this config)
