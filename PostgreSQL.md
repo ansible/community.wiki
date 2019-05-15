@@ -36,9 +36,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add new module **postgresql_copy** to implement COPY command behavior with all possible params (free).
 - Add new module **postgresql_subscription** with support PostgreSQL 10+ (free).
 - Implement more options for **postgresql_lang**, at least, "owner"
-- Move the connection class from **postgresql_info** or connection function from **postgresql_owner**
-  to module_utils/postgres.py. To standardize connection methods in the modules.
-- Add missing integration tests to parameters related with SSL (ssl_mode, ca_cert, etc.)
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 - Add support for tablespaces in **postgresql_db** module [#37953](https://github.com/ansible/ansible/pull/37953) -- @m4ci3k2 ???
 - **postgresql_ext** add support for a specific extension version (not finished is [here](https://github.com/ansible/ansible/pull/26737), but please, don't mix all in one PR like there)
