@@ -329,7 +329,7 @@ NOTE: Copying a tweet such as the one above from the Twitter UI may result in ad
 #### Ansible Slack
 * All: #core_internal
 * Beta and beyond: #core_network
-* rc and beyond: @kaete in #marketing  Include the link to the tweet
+* rc and beyond: @mphillips in #marketing  Include the link to the tweet
 * Final + servicing: #ship_it
 
 
