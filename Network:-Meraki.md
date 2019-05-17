@@ -4,7 +4,7 @@
 
 ## News
 - Ansible 2.9 is likely to be a release with lots of changes to the Meraki modules. They may break your playbooks so keep an eye on this page for details on all changes.
-- **Ansible v2.7 now ships with [11 Meraki modules](https://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#meraki) !**
+- **Ansible v2.8 now ships with [14 Meraki modules](https://docs.ansible.com/ansible/devel/modules/list_of_network_modules.html#meraki) !**
 - Feedback is very much appreciated.
 
 ## Community
@@ -28,7 +28,7 @@ I am *very* much looking for feedback on how you use, or would use, these module
 - API idempotency issues
   - Requires POST for creating and PUT (id) for updating
   - DELETE is not idempotent, only works when exists
-- VLANs are not enabled by default on a network. Ansible 2.8 or 2.9 will have support for enabling and disabling VLANs via the API. In the meantime, a network must have VLANs enabled via the Dashboard web interface.
+- VLANs are not enabled by default on a network. Ansible 2.9 will have support for enabling and disabling VLANs via the API. In the meantime, a network must have VLANs enabled via the Dashboard web interface.
 
 ## Public Modules
 - [meraki_organization](https://docs.ansible.com/ansible/latest/modules/meraki_organization_module.html#meraki-organization-module)
@@ -43,12 +43,18 @@ I am *very* much looking for feedback on how you use, or would use, these module
 - [meraki_ssid](https://docs.ansible.com/ansible/latest/modules/meraki_ssid_module.html#meraki-ssid-module)
 - [meraki_switchport](https://docs.ansible.com/ansible/latest/modules/meraki_switchport_module.html#meraki-switchport-module)
 - [meraki_vlan](https://docs.ansible.com/ansible/latest/modules/meraki_vlan_module.html#meraki-vlan-module)
+- [meraki_syslog](https://docs.ansible.com/ansible/latest/modules/meraki_syslog_module.html)
+- [meraki_content_filtering](https://docs.ansible.com/ansible/latest/modules/meraki_content_filtering_module.html)
+- [meraki_static_route](https://docs.ansible.com/ansible/latest/modules/meraki_static_route_module.html)
 
 ## Action Plan
 
 For details of Meraki related issues and pull request status, please see the [Ansible Meraki Trello board](https://trello.com/b/EGuIYHRI/ansible).
 
 ### 2.9
+**Completed**
+* Modules always return data. Make it actually idempotent.
+**In Progress**
 * Convert returned data from camelCase to snake_case
 * Develop Meraki connection plugin (uncertain)
 * Enable/disable VLANs on network
