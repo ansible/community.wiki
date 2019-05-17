@@ -54,6 +54,7 @@ For details of Meraki related issues and pull request status, please see the [An
 ### 2.9
 **Completed**
 * Modules always return data. Make it actually idempotent.
+
 **In Progress**
 * Convert returned data from camelCase to snake_case
 * Develop Meraki connection plugin (uncertain)
