@@ -16,7 +16,6 @@
 ## Community
 | Name               | GitHub (+ IRC)                                    | Role     | Affiliation   |
 |:-------------------|:--------------------------------------------------|:---------|:--------------|
-| **Dag Wieers**     | [dagwieers](https://github.com/dagwieers) / dag   | Lead     | Independent   |
 | Jacob McGill       | [jmcgill298](https://github.com/jmcgill298)       | Reviewer | NetworkToCode |
 | Ramses Smeyers     | [rsmeyers](https://github.com/rsmeyers)           | Reviewer | Cisco         |
 | Simon Metzger      | [smnmtzgr](https://github.com/smnmtzgr)           | Reviewer | dmTECH GmbH   |
@@ -26,6 +25,7 @@
 | Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
 | Kamlesh Koladiya   | [koladiya](https://github.com/koladiya)           | Member   | Automation    |
 | Fabrizio Dall'ara  | [fadallar](https://github.com/fadallar)           | Member   | Cisco         |
+| Dag Wieers         | [dagwieers](https://github.com/dagwieers) / dag   | Member   | Independent   |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
