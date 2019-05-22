@@ -11,7 +11,6 @@
 |Name               |GitHub (+ IRC)                                    |Role      |Affiliation   |
 |:------------------|:-------------------------------------------------|:---------|:-------------|
 |**Kevin Breit**    |[kbreit](https://github.com/kbreit) / mrproper    |Lead      |              |
-|Dag Wieers         |[dagwieers](https://github.com/dagwieers) / dag   |Reviewer  |Independent   |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
