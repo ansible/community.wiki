@@ -55,85 +55,95 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - **aci_maintenance_policy** -- @sgerhart
     ~[#48368](https://github.com/ansible/ansible/pull/48368)~
 - New ACI Multi-Site modules
-  - **mso_label** -- @dagwieers
+  - **mso_label**
     ~[#47753](https://github.com/ansible/ansible/pull/47753)~
-  - **mso_role** -- @dagwieers
+  - **mso_role**
     ~[#47757](https://github.com/ansible/ansible/pull/47757)~
-  - **mso_schema** -- @dagwieers
+  - **mso_schema**
     ~[#47758](https://github.com/ansible/ansible/pull/47758)~
-  - **mso_schema_site_anp** -- @dagwieers
+  - **mso_schema_site_anp**
     ~[#53243](https://github.com/ansible/ansible/pull/53243)~
-  - **mso_schema_site_anp_epg** -- @dagwieers
+  - **mso_schema_site_anp_epg**
     ~[#53244](https://github.com/ansible/ansible/pull/53244)~
-  - **mso_schema_site_anp_epg_staticleaf** -- @dagwieers
+  - **mso_schema_site_anp_epg_staticleaf**
     ~[#53245](https://github.com/ansible/ansible/pull/53245)~
-  - **mso_schema_site_anp_epg_staticport** -- @dagwieers
+  - **mso_schema_site_anp_epg_staticport**
     ~[#53246](https://github.com/ansible/ansible/pull/53246)~
-  - **mso_schema_site_anp_epg_subnet** -- @dagwieers
+  - **mso_schema_site_anp_epg_subnet**
     ~[#53247](https://github.com/ansible/ansible/pull/53247)~
-  - **mso_schema_site_bd** -- @dagwieers
+  - **mso_schema_site_bd**
     ~[#53248](https://github.com/ansible/ansible/pull/53248)~
-  - **mso_schema_site_bd_l3out** -- @dagwieers
+  - **mso_schema_site_bd_l3out**
     ~[#53249](https://github.com/ansible/ansible/pull/53249)~
-  - **mso_schema_site_bd_subnet** -- @dagwieers
+  - **mso_schema_site_bd_subnet**
     ~[#53250](https://github.com/ansible/ansible/pull/53250)~
-  - **mso_schema_site_vrf** -- @dagwieers
+  - **mso_schema_site_vrf**
     ~[#53251](https://github.com/ansible/ansible/pull/53251)~
-  - **mso_schema_site_vrf_region** -- @dagwieers
+  - **mso_schema_site_vrf_region**
     ~[#53252](https://github.com/ansible/ansible/pull/53252)~
-  - **mso_schema_site_vrf_region_cidr** -- @dagwieers
+  - **mso_schema_site_vrf_region_cidr**
     ~[#53253](https://github.com/ansible/ansible/pull/53253)~
-  - **mso_schema_site_vrf_region_cidr_subnet** -- @dagwieers
+  - **mso_schema_site_vrf_region_cidr_subnet**
     ~[#53254](https://github.com/ansible/ansible/pull/53254)~
-  - **mso_schema_template** -- @dagwieers
+  - **mso_schema_template**
     ~[#51277](https://github.com/ansible/ansible/pull/51277)~
-  - **mso_schema_template_anp** -- @dagwieers
+  - **mso_schema_template_anp**
     ~[#51274](https://github.com/ansible/ansible/pull/51274)~
-  - **mso_schema_template_anp_epg** -- @dagwieers
+  - **mso_schema_template_anp_epg**
     ~[#51275](https://github.com/ansible/ansible/pull/51275)~
-  - **mso_schema_template_anp_epg_contract** -- @dagwieers
+  - **mso_schema_template_anp_epg_contract**
     ~[#51383](https://github.com/ansible/ansible/pull/51383)~
-  - **mso_schema_template_anp_epg_subnet** -- @dagwieers
+  - **mso_schema_template_anp_epg_subnet**
     ~[#51278](https://github.com/ansible/ansible/pull/51278)~
-  - **mso_schema_template_bd** -- @dagwieers
+  - **mso_schema_template_bd**
     ~[#51279](https://github.com/ansible/ansible/pull/51279)~
-  - **mso_schema_template_bd_subnet** -- @dagwieers
+  - **mso_schema_template_bd_subnet**
     ~[#51282](https://github.com/ansible/ansible/pull/51282)~
-  - ~mso_schema_template_contract~ -- @dagwieers
-  - **mso_schema_template_contract_filter** -- @dagwieers
+  - **mso_schema_template_contract_filter**
     ~[#51300](https://github.com/ansible/ansible/pull/51300)~
-  - **mso_schema_template_deploy** -- @dagwieers
+  - **mso_schema_template_deploy**
     ~[#51379](https://github.com/ansible/ansible/pull/51379)~
-  - **mso_schema_template_externalepg** -- @dagwieers
+  - **mso_schema_template_externalepg**
     ~[#51285](https://github.com/ansible/ansible/pull/51285)~
-  - ~mso_schema_template_filter~ -- @dagwieers
-  - **mso_schema_template_filter_entry** -- @dagwieers
+  - **mso_schema_template_filter_entry**
     ~[#51290](https://github.com/ansible/ansible/pull/51290)~
-  - **mso_schema_template_l3out** -- @dagwieers
+  - **mso_schema_template_l3out**
     ~[#51291](https://github.com/ansible/ansible/pull/51291)~
-  - **mso_schema_template_vrf** -- @dagwieers
+  - **mso_schema_template_vrf**
     ~[#51292](https://github.com/ansible/ansible/pull/51292)~
-  - **mso_site** -- @dagwieers
+  - **mso_site**
     ~[#47756](https://github.com/ansible/ansible/pull/47756)~
-  - **mso_tenant** -- @dagwieers
+  - **mso_tenant**
     ~[#47755](https://github.com/ansible/ansible/pull/47755)~
-  - **mso_user** -- @dagwieers
+  - **mso_user**
     ~[#47754](https://github.com/ansible/ansible/pull/47754)~
 
-### Ansible v2.9 release
+### Ansible future
 - Cloud APIC support
 - An aci_rest action plugin for templating ACI payload -- @rost-d
-- Reinstating `--diff` support incl. check-mode -- @dagwieers
 - Document aci_rest payload limit
+- Persistent connection plugin for ACI and MSO
+  [#36100](https://github.com/ansible/ansible/pull/36100)
+  - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
+    [proposals#97](https://github.com/ansible/proposals/issues/97)
+  - Centralize connection information (credentials, proxy, settings) ?
+  - Handle HTTP errors more gracefully
+  - Write platform_aci documentation
+- Update aci-model role using ACI modules
+- Upstream aci_listify as a generic Jinja plugin
+- **Discuss on how we want to provide facts to users**
+  - Make a list of all operational tasks and what facts are required
+  - Integrate standard facts into ACI `gather_facts`
+  - Add specialized facts module(s) (related to ACI, APIC, etc.)
+    - Can we structure facts so it matches ACI object model ?
+    - Can we feed this back into ACI as well ?
+    - **Feedback welcome from operational teams !!**
 - [New ACI modules](https://github.com/ansible/ansible/pulls?q=is:open+is:pr+label:aci+label:new_module):
   - aci_bd_dhcp_label/aci_bd_dhcp_association -- @sig9org
     [#32571](https://github.com/ansible/ansible/pull/32571)
-  - aci_domain_to_encap_pool -- @dagwieers
-    ~[#34123](https://github.com/ansible/ansible/pull/34123)~
-    [#36217](https://github.com/ansible/ansible/pull/36217)
 - New ACI Multi-Site modules
   - mso_role_permission
-  - mso_schema_site_anp_epg_domain -- @dagwieers
+  - mso_schema_site_anp_epg_domain
   - mso_schema_service_graph (@devarshishah3)
   - mso_schema_preferred_group (@devarshishah3)
   - mso_self_signed_cert (@devarshishah3)
@@ -155,24 +165,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - mso_tenant_user
   - mso_user_role
 
-### Ansible v2.10 release
-- **Persistent connection plugin for ACI and MSO** -- @dagwieers
-  [#36100](https://github.com/ansible/ansible/pull/36100)
-  - Hostname could be a list of APICs so playbooks still work if one is down or in maintenance
-    [proposals#97](https://github.com/ansible/proposals/issues/97)
-  - Centralize connection information (credentials, proxy, settings) ?
-  - Handle HTTP errors more gracefully -- @dagwieers
-  - Write platform_aci documentation -- @dagwieers
-- Update aci-model role using ACI modules -- @dagwieers
-- Upstream aci_listify as a generic Jinja plugin -- @dagwieers
-- **Discuss on how we want to provide facts to users**
-  - Make a list of all operational tasks and what facts are required
-  - Integrate standard facts into ACI `gather_facts`
-  - Add specialized facts module(s) (related to ACI, APIC, etc.)
-    - Can we structure facts so it matches ACI object model ?
-    - Can we feed this back into ACI as well ?
-    - **Feedback welcome from operational teams !!**
-
 ### Future ideas
 - **Provide an implementation for "squashing" (aggregating data)**
   [proposals#71](https://github.com/ansible/proposals/issues/71)
@@ -191,18 +183,18 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## DONE
 ### Ansible v2.7 release
-- Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298, @dagwieers
+- Create a separate [ACI development guide](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html) -- @jmcgill298
   ~[#45588](https://github.com/ansible/ansible/pull/45588)~
 - Remove old backup of aci-ansible repository -- @devarshishah3 @schunduri
   [aci-ansible#65](https://github.com/datacenter/aci-ansible/pull/65)
-- Rewrite of construct_url framework -- @dagwieers
+- Rewrite of construct_url framework
   ~[#43441](https://github.com/ansible/ansible/pull/43441)~
-- Support for filtering by object property -- @dagwieers
+- Support for filtering by object property
   ~[#45088](https://github.com/ansible/ansible/pull/45088)~
-- Clarify special feature of ACI modules running locally -- @dagwieers
+- Clarify special feature of ACI modules running locally
   ~[#43903](https://github.com/ansible/ansible/pull/43903)~
 - New ACI modules:
-  - aci_interface_policy_ospf -- @dagwieers
+  - aci_interface_policy_ospf
     ~[#42184](https://github.com/ansible/ansible/pull/42184)~
 
 ### Ansible v2.6 release (maintenance release)
@@ -211,46 +203,46 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#37570](https://github.com/ansible/ansible/pull/#7570)~
 
 ### Ansible v2.5 release
-- **Signature-based authentication** -- @dagwieers
+- **Signature-based authentication**
   ~[#34451](https://github.com/ansible/ansible/pull/34451)~
-- **Modules to manage users and certificates** -- @dagwieers
+- **Modules to manage users and certificates**
   ~[#34602](https://github.com/ansible/ansible/pull/34602)~
   ~[#35543](https://github.com/ansible/ansible/pull/35543)~
-- **Create ACI Detailed Guide in upstream documentation** -- @jmcgill298 @dagwieers
+- **Create ACI Detailed Guide in upstream documentation** -- @jmcgill298
   ~[#35364](https://github.com/ansible/ansible/pull/35364)~
   - [Ansible ACI docs](https://docs.ansible.com/ansible/devel/scenario_guides/guide_aci.html)
-- **Decide on RETURN values and document them** -- @dagwieers
+- **Decide on RETURN values and document them**
   ~[proposals#93](https://github.com/ansible/proposals/issues/93)~
   ~[#35304](https://github.com/ansible/ansible/issues/35304)~
   ~[#35617](https://github.com/ansible/ansible/pull/35617)~
-- Move development upstream -- @dagwieers
+- Move development upstream
 - Add support for ports other than 80 and 443
   ~[#35168](https://github.com/ansible/ansible/pull/35168)~
 - Deprecate *user* and *hostname* parameters ?
   ~[#35161](https://github.com/ansible/ansible/pull/35161)~
   ~[#35207](https://github.com/ansible/ansible/pull/35207)~
-- Add proper examples and integration tests for all ACI modules -- @dagwieers @brunocalogero
+- Add proper examples and integration tests for all ACI modules -- @brunocalogero
   ~[#34173](https://github.com/ansible/ansible/issues/34173)~
-- Rename the aci_intf_* modules into aci_interface_* instead -- @dagwieers
+- Rename the aci_intf_* modules into aci_interface_* instead
   ~[#35170](https://github.com/ansible/ansible/pull/35170)~
-- Implement ACI boolean handling for non-standard values -- @dagwieers
+- Implement ACI boolean handling for non-standard values
   ~[#35610](https://github.com/ansible/ansible/pull/35610)~
-- Clean up aci-ansible repository -- @dagwieers
+- Clean up aci-ansible repository
   ~[aci-ansible#184](https://github.com/datacenter/aci-ansible/pull/184)~
 - New ACI modules:
-  - **aci_aaa_user** -- @dagwieers
+  - **aci_aaa_user**
     ~[#35543](https://github.com/ansible/ansible/pull/35543)~
-  - **aci_aaa_user_certificate** -- @dagwieers
+  - **aci_aaa_user_certificate**
     ~[#34602](https://github.com/ansible/ansible/pull/34602)~
   - **aci_access_port_to_interface_policy_leaf_profile** -- @brunocalogero
     ~[#34398](https://github.com/ansible/ansible/pull/34398)~
-  - aci_aep_to_domain (infra:RsDomP) -- @dagwieers
+  - aci_aep_to_domain (infra:RsDomP)
     ~[#33942](https://github.com/ansible/ansible/pull/33942)~
     ~[#36071](https://github.com/ansible/ansible/pull/36071)~
-  - **aci_domain** -- @dagwieers
+  - **aci_domain**
     ~[#34011](https://github.com/ansible/ansible/pull/34011)~
     ~[#36051](https://github.com/ansible/ansible/pull/36051)~
-  - **aci_domain_to_vlan_pool** -- @dagwieers
+  - **aci_domain_to_vlan_pool**
     ~[#34402](https://github.com/ansible/ansible/pull/34402)~
     ~[#36079](https://github.com/ansible/ansible/pull/36079)~
   - **aci_encap_pool** -- @jmcgill289
@@ -260,7 +252,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - **aci_fabric_node** -- @brunocalogero
     ~[#35586](https://github.com/ansible/ansible/pull/35586)~
     ~[#36422](https://github.com/ansible/ansible/pull/36422)~
-  - aci_firmware_source -- @dagwieers
+  - aci_firmware_source
     ~[#34670](https://github.com/ansible/ansible/pull/34670)~
     [#36246](https://github.com/ansible/ansible/pull/36246)
   - **aci_interface_policy_leaf_policy_group** -- @brunocalogero
@@ -279,9 +271,9 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - **aci_switch_policy_vpc_protection_group** -- @brunocalogero 
     ~[#35769](https://github.com/ansible/ansible/pull/35769)~
     ~[#36448](https://github.com/ansible/ansible/pull/36448)~
-  - **aci_vlan_pool** -- @dagwieers
+  - **aci_vlan_pool**
     ~[#34650](https://github.com/ansible/ansible/pull/34650)~
-  - **aci_vlan_pool_encap_block** -- @dagwieers
+  - **aci_vlan_pool_encap_block**
     ~[#34653](https://github.com/ansible/ansible/pull/34653)~
 
 ### Ansible v2.4 release
