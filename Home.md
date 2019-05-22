@@ -18,7 +18,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 ## Cloud & VM
 - [[AWS]]
 - [[Azure]]
-- **[[Cloud & VM]]**
+- **[[Cloud & VM|Cloud and VM]]**
 - [[CloudStack]]
 - [[Container]]
 - [[Digital Ocean]]
