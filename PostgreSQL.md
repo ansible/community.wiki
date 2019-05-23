@@ -37,7 +37,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Implement more options for **postgresql_lang**, at least, "owner"
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 - **postgresql_ext** add support for a specific extension version (not finished is [here](https://github.com/ansible/ansible/pull/26737), but please, don't mix all in one PR like there)
-- Completely rewrite unittests for module_utils/postgres.py (using **pytest**)
 
 ## Action plan
 
@@ -81,6 +80,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Move connection params (login_user, login_host, etc.) from all modules to a separate file -- @Andersson007 [#55363](https://github.com/ansible/ansible/pull/55363)
 - Move the code related with connection establishment to postgres.py/connect_to_db() for postgresql_info and postgresql_ping module (maybe for old modules: db, user, privs too) -- @Andersson007 [#55549](https://github.com/ansible/ansible/pull/55549)
 - Add support for tablespaces in **postgresql_db** module [#56390](https://github.com/ansible/ansible/pull/56390) -- @Andersson007
+- Completely rewrite unittests for module_utils/postgres.py (using **pytest**) -- @Andersson007
 
 ### future
 - **TBD**
