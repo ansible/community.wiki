@@ -33,7 +33,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add "query" returned values that return the executed queries (only for modules that changes DB: to know that
   was really happened, for debug, for CI tests).
 - Add AES-256 encryption support [#41787](https://github.com/ansible/ansible/issues/41787).
-- Add new module **postgresql_copy** to implement COPY command behavior with all possible params -- @Andersson007.
 - Add new module **postgresql_subscription** with support PostgreSQL 10+ (free).
 - Implement more options for **postgresql_lang**, at least, "owner"
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
