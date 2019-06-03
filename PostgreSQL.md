@@ -42,7 +42,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ### v2.9 release
 - New PostgreSQL modules:
-  - postgresql_copy -- @Andersson007 [#56835](https://github.com/ansible/ansible/pull/56835)
   - postgresql_publication -- @nerzhul
     [#31939](https://github.com/ansible/ansible/pull/31939)
   - postgresql_sequence -- @tcraxs [#55027](https://github.com/ansible/ansible/pull/55027)
@@ -81,6 +80,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Move the code related with connection establishment to postgres.py/connect_to_db() for postgresql_info and postgresql_ping module (maybe for old modules: db, user, privs too) -- @Andersson007 [#55549](https://github.com/ansible/ansible/pull/55549)
 - Add support for tablespaces in **postgresql_db** module [#56390](https://github.com/ansible/ansible/pull/56390) -- @Andersson007
 - Completely rewrite unittests for module_utils/postgres.py (using **pytest**) -- @Andersson007
+- **postgresql_copy** -- @Andersson007 [#56835](https://github.com/ansible/ansible/pull/56835)
 
 ### future
 - **TBD**
