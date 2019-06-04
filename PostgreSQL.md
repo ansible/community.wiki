@@ -42,6 +42,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ### v2.9 release
 - New PostgreSQL modules:
+  - postgresql_vacuum -- @Andersson007
   - postgresql_publication -- @nerzhul
     [#31939](https://github.com/ansible/ansible/pull/31939)
   - postgresql_sequence -- @tcraxs [#55027](https://github.com/ansible/ansible/pull/55027)
