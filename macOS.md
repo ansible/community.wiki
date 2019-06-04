@@ -47,8 +47,12 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - [homebrew_tap](https://docs.ansible.com/ansible/devel/modules/homebrew_tap_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:macports]]
+  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:macos]]
+
 - Review open issues --
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:macports]]
+  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:macos]]
+
 
 ### future
 - **TBD**
