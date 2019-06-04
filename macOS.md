@@ -46,12 +46,12 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - [homebrew_cask](https://docs.ansible.com/ansible/devel/modules/homebrew_cask_module.html)
   - [homebrew_tap](https://docs.ansible.com/ansible/devel/modules/homebrew_tap_module.html)
 - Review open pull-requests --
-  [[open PRs macports|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:macports]]
-  [[open PRs macos|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:macos]]
+  - [[open PRs macports|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:macports]]
+  - [[open PRs macos|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:macos]]
 
 - Review open issues --
-  [[open issues macports|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:macports]]
-  [[open issues macos|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:macos]]
+  - [[open issues macports|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:macports]]
+  - [[open issues macos|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:macos]]
 
 
 ### future
