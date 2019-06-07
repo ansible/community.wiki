@@ -178,40 +178,6 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 * Ensure no open issues/PRs tagged `P2`, https://github.com/ansible/ansible/labels/P2 , or coordinate with core team manager about those
 * Notify members of the documentation team who have merge privileges for backports that a release is pending and they should hold off on any backport merges until the release is completed.
 
-### Make release (2.5)
-
-* from stable-X.Y (devel for alpha release) checkout root: 
-  ```checkout stable-X.Y from ansible/ansible remote```
-* edit lib/ansible/release.py to current version
-  * Alpha releases: X.Y.0a1
-  * Beta releases: X.Y.0b1
-  * Release candidates: X.Y.0rc1
-  * Final: X.Y.0
-* changelogs
-  * create changelogs/fragments/vX.Y.Z_catchup.yaml, scan commits for missing changelog entries, add them (**only needed for stable-2.5 for reno**)
-  * create changelogs/fragments/vX.Y.Z(pre-release identifier)_summary.yaml, include porting guide, release date, any other notes.  Sample release summary:
-```
-release_summary: |
-   | Release Date: 2018-05-17
-   | `Porting Guide <https://docs.ansible.com/ansible/devel/porting_guides.html>`__
-```
-  * If you ever have to rename a changelog fragment, be sure that you also modify it in changelogs/.changes.yaml
-
-#### Changelogs for 2.5
-
-```
-# stage all release changes:
-git commit -m "temp release vX.Y.Z commit"
-git tag vX.Y.Z
-make changelog_reno
-# Tweak any changelog fragments causing formatting/parsing issues in the RST, amend release commit if necessary. Make sure to delete and recreate the tag after making changes and then run reno again.
-# validate changelogs/CHANGELOG-vX.Y.rst in Github ("create new file", call it "bla.rst", paste in rst, sanity-check in preview)
-git tag -d vX.Y.Z
-git add changelogs/CHANGELOG-vX.Y.rst
-git commit --amend -m "New release vX.Y.Z"
-push release to stable-X.Y
-```
-
 ### Make release (2.6+)
 
 * From stable-X.Y (devel for alpha release) checkout root: 
@@ -262,20 +228,6 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
   * https://releases.ansible.com/ansible/
   * https://releases.ansible.com/ansible/rpm/
   * https://launchpad.net/~ansible/+archive/ubuntu/ansible-X.Y
-
-### Publish release (2.5)
-
-* Once packaged releases are verified working
-  ``` 
-  git tag -a vX.Y.Z -m "New release vX.Y.Z"
-  git push --tags
-  ```
-* Once released switch the version back so we can differentiate a dev release from a normal release:
-  ```
-  in stable-X.Y lib/ansible/release.py:
-  set __version__ to 'X.Y.Z.post0' (stable release)
-  set __version__ to 'X.Y.Z[a/b/rc]N.post0' (a/b/rc release)
-  ```
 
 ### Publish release (2.6+)
 
