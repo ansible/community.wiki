@@ -46,8 +46,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#57452](https://github.com/ansible/ansible/pull/57452)
   - postgresql_publication -- @nerzhul
     [#31939](https://github.com/ansible/ansible/pull/31939)
-  - postgresql_sequence -- @tcraxs [#55027](https://github.com/ansible/ansible/pull/55027)
-  - [postgresql_copy](https://github.com/ansible/ansible/pull/56835) - merged
+  - [postgresql_sequence](https://github.com/ansible/ansible/pull/55027) -- @tcraxs [#55027] - **merged**
+  - [postgresql_copy](https://github.com/ansible/ansible/pull/56835) - **merged**
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:postgresql]]
 - Review open issues --
@@ -84,6 +84,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add support for tablespaces in postgresql_db module [#56390](https://github.com/ansible/ansible/pull/56390) -- @Andersson007
 - Completely rewrite unittests for module_utils/postgres.py (using **pytest**) -- @Andersson007
 - postgresql_copy -- @Andersson007 [#56835](https://github.com/ansible/ansible/pull/56835)
+- postgresql_sequence -- @tcraxs [#55027](https://github.com/ansible/ansible/pull/55027)
 
 ### future
 - **TBD**
