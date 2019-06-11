@@ -46,7 +46,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#57452](https://github.com/ansible/ansible/pull/57452)
   - postgresql_publication -- @nerzhul
     [#31939](https://github.com/ansible/ansible/pull/31939)
-  - [postgresql_sequence](https://github.com/ansible/ansible/pull/55027) -- @tcraxs [#55027] - **merged**
+  - [postgresql_sequence](https://github.com/ansible/ansible/pull/55027) - **merged**
   - [postgresql_copy](https://github.com/ansible/ansible/pull/56835) - **merged**
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:postgresql]]
