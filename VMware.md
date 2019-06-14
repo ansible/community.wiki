@@ -59,5 +59,5 @@ This wiki consists of:
 - [[Weekly issue triage| VMware:weekly_issue_triage]]
 - [[Customisation support | VMware:customisation]]
 - [[Customisation related issue | VMware:-Guest-Customisation-related-issues]]
-- [[VMware HTTPAPI connection plugin | VMware:httpapi_plugin]]
+- [[VMware HTTPAPI connection plugin | VMware:-HTTPAPI-connection-plugin]]
 - [[FAQs| VMware: faqs]]
