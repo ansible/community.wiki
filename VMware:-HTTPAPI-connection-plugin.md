@@ -1,0 +1,9 @@
+This is landing page where we'll be listing all REST API related requirements - 
+
+* Develop a REST API infrastructure in Ansible for dealing with VMware infrastructure
+* Develop guidelines, design specifications with community to drive this effort
+* Try to target modules related to Content library, tagging etc. as part of this effort
+* Develop a role like network-engine for Ansible VMware.
+* Unit testing for VMware REST API infrastructure. Create a Mock server in Flask or something as GOVCSIM does not  support REST APIs.
+
+Feel free to edit this page
