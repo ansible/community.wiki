@@ -23,8 +23,8 @@
 
 ## Needed modules
 *What ACI functionality would you prefer to see added as modules ?*
-- aci_aaa_user_domain (aaa:UserDomain) -- @dagwieers
-- aci_aaa_user_role (aaa:UserRole) -- @dagwieers
+- aci_aaa_user_domain (aaa:UserDomain)
+- aci_aaa_user_role (aaa:UserRole)
 - aci_bd_dhcp_association
 - aci_taboo_contract_subject
 - aci_vmm_controller (vmm:CtrlrP)
