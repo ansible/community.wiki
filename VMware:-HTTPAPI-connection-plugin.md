@@ -30,13 +30,17 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_commands
   * implements all VMware ReSTful APIs
   * commands can be placed into a list to be executed in order
-  * commands are of the form [COMMAND] [OBJECT], where command is one of GET, PUT, POST, PATCH, or DELETE
+  * commands are of the form [COMMAND] [OBJECT], where command is one of GET, PATCH, POST, PUT, or DELETE
   * relevant filters and modifiers can be specified per command
   * supports all command filters and modifiers
 * vmware_category
   * implements /com/vmware/cis/tagging/category
+  * supports GET, PATCH, POST and DELETE commands
+  * supports 
 * vmware_session
   * implements /com/vmware/cis/session
+  * supports POST and DELETE commands
+  * supports the 'get' action
   * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
   * the only relevant action may be GET to retrieve the current session information
 * vmware_tag
