@@ -36,6 +36,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * implements /com/vmware/cis/tagging/category
 * vmware_session
   * implements /com/vmware/cis/session
+  * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
+  * the only relevant action may be GET to retrieve the current session information
 * vmware_tag
   * implements /com/vmware/cis/tagging/tag
 * vmware_tag_association
