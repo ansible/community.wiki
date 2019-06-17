@@ -44,12 +44,12 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * list-used-categories
     * add-to-used-by
     * removed-from-used-by
-  * uses
-    * category_id
-    * category_name
+  * params
+    * category_id or category_name
     * description
-    * cardinality
-    * associable_types
+    * cardinality ['SINGLE','MULTIPLE']
+    * associable_types {'All','Clusters','Content Libraries','Datacenters','Datastores','Datastore Clusters','Distributed Port Groups','Distributed Switches','Folders','Hosts','Library Items','Networks','Resource Pools','vApps','Virtual Machines'}
+    * used_by_entity_id or used_by_entity_name
 * vmware_session
   * implements /com/vmware/cis/session
   * commands
