@@ -21,8 +21,13 @@ This document describes the design philosophy, milestones and objectives to crea
 
 ## Library
 ### Core
-* Direct implementation of VMware ReST API commands
-* Consists of a single vmware_commands module implementing all VMware ReSTful APIs, and individual modules that map, one for one to the VMware ReST items listed in Swagger
+This section provides direct implementation of VMware ReST API commands.
+Modules
+* vmware_commands
+  * implements all VMware ReSTful APIs
+  * commands can be placed into a list to be executed in order
+  * commands are of the form <COMMAND> <OBJECT>
+  * filters and modifiers can be specified per command
 ### Access
 * Administer permissions or grant access to areas of vSphere or vCenter
 ### Alarm
