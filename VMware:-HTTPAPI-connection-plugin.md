@@ -33,7 +33,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands are of the form [COMMAND] [OBJECT], where command is one of GET, PATCH, POST, PUT, or DELETE
   * relevant filters and modifiers can be specified per command
   * supports all command filters and modifiers
-* vmware_category
+* vmware_cis_category
   * implements /com/vmware/cis/tagging/category
   * commands
     * GET
@@ -52,7 +52,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * associable_types {'All', 'Clusters', 'Content Libraries', 'Datacenters', 'Datastores', 'Datastore Clusters', 'Distributed Port Groups', 'Distributed Switches', 'Folders', 'Hosts', 'Library Items', 'Networks', 'Resource Pools', 'vApps', 'Virtual Machines'}
     * used_by_entity_id or used_by_entity_name
     * state ['present', 'absent', 'query']
-* vmware_session
+* vmware_cis_session
   * implements /com/vmware/cis/session
   * commands
     * POST
@@ -63,7 +63,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * state ['present', 'absent', 'query']
   * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
   * the only relevant action may be to retrieve the current session information
-* vmware_tag
+* vmware_cis_tag
   * implements /com/vmware/cis/tagging/tag
   * commands
     * GET
@@ -80,7 +80,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * tag_id or tag_name
     * used_by_entity_id or used_by_entity_name
     * state ['present', 'absent', 'query']
-* vmware_tag_association
+* vmware_cis_tag_association
   * implements /com/vmware/cis/tagging/tag_association
   * commands
     * POST
@@ -100,8 +100,15 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * tag_id or tag_name
     * object_id or object_name
     * object_type
-* vmware_tasks
+* vmware_cis_tasks
   * implements /cis/tasks
+  * commands
+    * GET
+    * POST
+  * actions
+    * cancel
+  * params
+    * task_id
 ### Access
 * Administer permissions or grant access to areas of vSphere or vCenter
 ### Alarm
