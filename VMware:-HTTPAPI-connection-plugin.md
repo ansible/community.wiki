@@ -40,7 +40,16 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * PATCH
     * POST
     * DELETE
-  * actions 
+  * actions
+    * list-used-categories
+    * add-to-used-by
+    * removed-from-used-by
+  * uses
+    * category_id
+    * category_name
+    * description
+    * cardinality
+    * associable_types
 * vmware_session
   * implements /com/vmware/cis/session
   * commands
