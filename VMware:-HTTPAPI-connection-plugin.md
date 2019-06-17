@@ -21,8 +21,7 @@ This document describes the design philosophy, milestones and objectives to crea
 
 ## Library
 ### Core
-This section provides direct implementation of VMware ReST API commands.
-Modules
+This section provides direct implementation of VMware ReST API commands. Modules are
 * vmware_commands
   * implements all VMware ReSTful APIs
   * commands can be placed into a list to be executed in order
