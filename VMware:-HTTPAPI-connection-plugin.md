@@ -74,7 +74,7 @@ Modules
 ## Action Items
 * ~[Akasurde]: Create a wiki page for collaboration~
 * ~[Akasurde]: Push VMware httpapi plugin upstream for review~
-* []: Start design specification document for VMware httpapi plugin
+* [Paul Knight]: Start design specification document for VMware httpapi plugin
 * [Paul Knight]: Review this doc and add comments
 
 
