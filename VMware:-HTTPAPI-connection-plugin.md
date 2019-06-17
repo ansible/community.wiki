@@ -17,7 +17,7 @@ This document describes the design philosophy, milestones and objectives to crea
 2. Any other command, such as PUT, POST, PATCH or DELETE, or any state other than query, such as 'present' or 'absent', will default to assert a single object.
 3. Should filter specs result in an operand of more objects than asserted, the command will fail.
 4. Setting 'allow_multiples' to True on a per-command basis will force that command to allow processing of multiple objects.
-5. The new module library will be divided into sections loosely based on how VMware's PowerCLI library is organized.
+5. The new module library will be divided into sections loosely based on VMware's PowerCLI library.
 6. Each section will be maintained in its own directory.
 
 ## Library
