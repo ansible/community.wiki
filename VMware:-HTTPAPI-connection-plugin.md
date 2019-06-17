@@ -39,7 +39,7 @@ Modules
 ### Inventory
 * Manipulate vCenter inventory, including metadata such as tags
 ### Library
-* Manipulate and process libraries and their items
+* Manipulate and process content libraries and their items
 * This may not be needed depending on Core coverage
 ### Licensing
 * Manage VMware licensing in vCenter
