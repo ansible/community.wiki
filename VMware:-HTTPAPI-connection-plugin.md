@@ -21,7 +21,7 @@ This document describes the design philosophy, milestones and objectives to crea
 6. Each section will be maintained in its own directory.
 7. Variables with an 'id' suffix, [OBJECT]_id, contain VMware's internal object id name, e.g. cluster_id.
 8. Variables with a 'name' suffix, [OBJECT]_name, contain the display name of the object, e.g. cluster_name.
-9. Filters are specified as Filter.[OBJECT][SUFFIX], e.g. filter.cluster_id filters on VMware's internal object id, while filter.cluster_name filters on the cluster's display name.
+9. Filters are specified as filter.[OBJECT][SUFFIX], e.g. filter.cluster_id filters on VMware's internal object id, while filter.cluster_name filters on the cluster's display name.
 
 ## Library
 ### Core
