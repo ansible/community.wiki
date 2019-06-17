@@ -35,12 +35,19 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * supports all command filters and modifiers
 * vmware_category
   * implements /com/vmware/cis/tagging/category
-  * supports GET, PATCH, POST and DELETE commands
-  * supports 
+  * commands
+    * GET
+    * PATCH
+    * POST
+    * DELETE
+  * actions 
 * vmware_session
   * implements /com/vmware/cis/session
-  * supports POST and DELETE commands
-  * supports the 'get' action
+  * commands
+    * POST
+    * DELETE
+  * actions
+    * get
   * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
   * the only relevant action may be GET to retrieve the current session information
 * vmware_tag
