@@ -15,9 +15,10 @@ This document describes the design philosophy, milestones and objectives to crea
 ## General
 1. GET or queries will default to retrieve multiple objects if the filter specs warrant it.
 2. Any other command, such as PUT, POST, PATCH or DELETE, or any state other than query, such as 'present' or 'absent', will default to assert a single object.
-    a. Should the filter specs result in an operand of more than one object, the command will fail.
-    b. This behavior can be modified by setting 'allow_multiples' to True on a per-command basis.
-3. The new module library will be divided up into sections. Each section will be maintained in its own directory   
+3. Should filter specs result in an operand of more objects than asserted, the command will fail.
+4. Setting 'allow_multiples' to True on a per-command basis will force that command to allow processing of multiple objects.
+5. The new module library will be divided into sections loosely based on how VMware's PowerCLI library is organized.
+6. Each section will be maintained in its own directory.
 
 ## Library
 ### Core
