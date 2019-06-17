@@ -1,12 +1,9 @@
-# VMware ReST API Design Specification
+# VMware ReST HTTPAPI Design Specification
 
 ## Overview
-This document describes the design philosophy, milestones and objectives to create a VMware ecosystem based on the new ReST API introduced in vSphere 6.x, using the HTTPAPI connection plugin.
+This document describes the design philosophy, milestones and objectives to create a VMware ecosystem based on the new ReST API introduced in vSphere 6.x, using the HTTPAPI connection plugin, developed by Ansible's Networking Team. We will be listing all ReST API related requirements. Feel free to edit this page.
 
 ## Requirements
-
-This is landing page where we'll be listing all REST API related requirements - 
-
 * Develop a REST API infrastructure in Ansible for dealing with VMware infrastructure
 * Develop guidelines, design specifications with community to drive this effort
 * Write documentation for installation and user scenarios for httpapi plugin
@@ -68,15 +65,9 @@ This is landing page where we'll be listing all REST API related requirements -
 ### VMHost
 
 ## Action Items
-
 * ~[Akasurde]: Create a wiki page for collaboration~
 * ~[Akasurde]: Push VMware httpapi plugin upstream for review~
 * []: Start design specification document for VMware httpapi plugin
 * [Paul Knight]: Review this doc and add comments
-
-
-
-
-Feel free to edit this page
 
 
