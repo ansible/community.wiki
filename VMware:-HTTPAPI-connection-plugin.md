@@ -17,13 +17,7 @@ This document describes the design philosophy, milestones and objectives to crea
 2. Any other command, such as PUT, POST or DELETE, or any state other than query, such as 'present' or 'absent', will default to assert a single object.
     a. Should the filter specs result in an operand of more than one object, the command will fail.
     b. This behavior can be modified by setting 'allow_multiples' to True on a per-command basis.
-3. The new module library will be divided up into sections. Each section will be maintained in its own directory
-    a. Core - direct implementation of VMware ReST API commands
-    b. Access - administer permissions or grant access to areas of vSphere or vCenter
-    c. Alarm - manipulate vCenter Alarms
-    d. Cluster - perform cluster-wide operations, such as capacity checking or rolling reboots
-    e. Event - manipulate vCenter tasks and events
-    f. Inventory - manipulate inventory, including metadata such as tags
+3. The new module library will be divided up into sections. Each section will be maintained in its own directory 
     g. Library - manipulate and process libraries and their items. This may not be needed depending on Core coverage
     h. Licensing - manage VMware licensing in vCenter
     i. Network - generic networking tasks
@@ -43,11 +37,18 @@ This document describes the design philosophy, milestones and objectives to crea
 
 ## Library
 ### Core
+* Direct implementation of VMware ReST API commands
+* Consists of a single vmware_commands module implementing all VMware ReSTful APIs, and individual modules that map, one for one to the VMware ReST items listed in Swagger
 ### Access
+* Administer permissions or grant access to areas of vSphere or vCenter
 ### Alarm
+* Manipulate vCenter Alarms
 ### Cluster
+* Perform cluster-wide operations, such as capacity checking or rolling reboots
 ### Event
+* Manipulate vCenter tasks and events
 ### Inventory
+* Manipulate vCenter inventory, including metadata such as tags
 ### Library
 ### Licensing
 ### Network
