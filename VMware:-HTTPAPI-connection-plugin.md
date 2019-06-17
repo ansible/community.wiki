@@ -17,23 +17,7 @@ This document describes the design philosophy, milestones and objectives to crea
 2. Any other command, such as PUT, POST or DELETE, or any state other than query, such as 'present' or 'absent', will default to assert a single object.
     a. Should the filter specs result in an operand of more than one object, the command will fail.
     b. This behavior can be modified by setting 'allow_multiples' to True on a per-command basis.
-3. The new module library will be divided up into sections. Each section will be maintained in its own directory 
-    g. Library - manipulate and process libraries and their items. This may not be needed depending on Core coverage
-    h. Licensing - manage VMware licensing in vCenter
-    i. Network - generic networking tasks
-    j. Network.NSX - networking tasks specific to NSX and NSX-T
-    k. PCloud - 
-    l. Session - manage vCenter sessions 
-    m. Stat - managing statistics from vCenter
-    n. SRM - modules 
-    o. Storage - generic storage tasks, working with datastores and datastore clusters
-    p. Storage.ISCSI - storage tasks specific to ISCSI
-    q. Storage.VSAN - storage tasks specific to VSAN
-    r. vApp - managing vApps
-    s. vCD - interfacing with vCloud Director
-    t. VM - management of VMs, individually or in groups
-    u. VMHost - management of ESXi hosts, individually or in groups
-    v. vRO - interfacing with vRealize Orchestrator
+3. The new module library will be divided up into sections. Each section will be maintained in its own directory   
 
 ## Library
 ### Core
@@ -50,20 +34,37 @@ This document describes the design philosophy, milestones and objectives to crea
 ### Inventory
 * Manipulate vCenter inventory, including metadata such as tags
 ### Library
+* Manipulate and process libraries and their items
+* This may not be needed depending on Core coverage
 ### Licensing
+* Manage VMware licensing in vCenter
 ### Network
+* Generic networking tasks
 ### Network.NSX
+* Networking tasks specific to NSX and NSX-T
 ### PCloud
 ### Session
+* Manage vCenter sessions
 ### Stat
+* Manage statistics from vCenter
 ### SRM
+* Interface with Site Recovery Manager
 ### Storage
+* Generic storage tasks, working with datastores and datastore clusters
 ### Storage.ISCSI
+* Storage tasks specific to ISCSI
 ### Storage.VSAN
+* Storage tasks specific to VSAN
 ### vApp
+* Managing vApps and their contents
 ### vCD
+* Interfacing with vCloud Director
 ### VM
+* Management of VMs, individually or in groups
 ### VMHost
+* Management of ESXi hosts, individually or in groups
+### vRO
+* Interfacing with vRealize Orchestrator
 
 ## Action Items
 * ~[Akasurde]: Create a wiki page for collaboration~
