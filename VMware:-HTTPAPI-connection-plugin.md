@@ -50,6 +50,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * cardinality ['SINGLE','MULTIPLE']
     * associable_types {'All','Clusters','Content Libraries','Datacenters','Datastores','Datastore Clusters','Distributed Port Groups','Distributed Switches','Folders','Hosts','Library Items','Networks','Resource Pools','vApps','Virtual Machines'}
     * used_by_entity_id or used_by_entity_name
+    * state ['present','absent','query']
 * vmware_session
   * implements /com/vmware/cis/session
   * commands
