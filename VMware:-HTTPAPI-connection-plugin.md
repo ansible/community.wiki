@@ -109,6 +109,20 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * cancel
   * params
     * task_id
+* vmware_content_configuration
+* vmware_content_library
+* vmware_content_item
+* vmware_content_download_session
+* vmware_content_download_file
+* vmware_content_item_file
+* vmware_content_item_storage
+* vmware_content_update_session
+* vmware_content_update_file
+* vmware_content_subscribed_item
+* vmware_content_subscriptions
+* vmware_content_local_library
+* vmware_content_subscribed_library
+
 ### Access
 * Administer permissions or grant access to areas of vSphere or vCenter
 ### Alarm
