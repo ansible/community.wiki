@@ -85,7 +85,21 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * POST
   * actions
+    * attach-multiple-tags-to-object
+    * detach-multiple-tags-from-object
+    * list-attachable-tags
+    * list-attached-objects-on-tags
+    * list-attached-tags
+    * list-attached-tags-on-objects
+    * attach
+    * attach-tag-to-multiple-objects
+    * detach
+    * detach-tag-from-multiple-objects
+    * list-attached-objects
   * params
+    * tag_id or tag_name
+    * object_id or object_name
+    * object_type
 * vmware_tasks
   * implements /cis/tasks
 ### Access
