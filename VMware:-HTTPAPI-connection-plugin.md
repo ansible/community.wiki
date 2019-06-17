@@ -65,7 +65,7 @@ This is landing page where we'll be listing all REST API related requirements -
 ### vApp
 ### vCD
 ### VM
-### VMHost# Introduction
+### VMHost
 
 ## Action Items
 
