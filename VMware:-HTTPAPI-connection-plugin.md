@@ -16,9 +16,12 @@ This document describes the design philosophy, milestones and objectives to crea
 1. GET or queries will default to retrieve multiple objects if the filter specs warrant it.
 2. Any other command, such as PUT, POST, PATCH or DELETE, or any state other than query, such as 'present' or 'absent', will default to assert a single object.
 3. Should filter specs result in an operand of more objects than asserted, the command will fail.
-4. Setting 'allow_multiples' to True on a per-command basis will force that command to allow processing of multiple objects.
+4. Setting 'allow_multiples' to True will force that command to allow processing of multiple objects.
 5. The new module library will be divided into sections loosely based on VMware's PowerCLI library, originally laid out in *Vmware Vsphere Powercli Reference: Automating Vsphere Administration*, second edition, January 2016, by Luc Dekens, Alan Renouf, Jonathan Medd, et al.
 6. Each section will be maintained in its own directory.
+7. Variables with an 'id' suffix, [OBJECT]_id, contain VMware's internal object id name, e.g. cluster_id.
+8. Variables with a 'name' suffix, [OBJECT]_name, contain the display name of the object, e.g. cluster_name.
+9. Filters are specified as Filter.[OBJECT][SUFFIX], e.g. filter.cluster_id filters on VMware's internal object id, while filter.cluster_name filters on the cluster's display name.
 
 ## Library
 ### Core
