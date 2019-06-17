@@ -30,12 +30,18 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * implements all VMware ReSTful APIs
   * commands can be placed into a list to be executed in order
   * commands are of the form [COMMAND] [OBJECT], where command is one of GET, PUT, POST, PATCH, or DELETE
-  * filters and modifiers can be specified per command
+  * relevant filters and modifiers can be specified per command
+  * supports all command filters and modifiers
 * vmware_category
+  * implements 
 * vmware_session
+  * implements 
 * vmware_tag
+  * implements 
 * vmware_tag_association
+  * implements 
 * vmware_tasks
+  * implements 
 ### Access
 * Administer permissions or grant access to areas of vSphere or vCenter
 ### Alarm
