@@ -33,15 +33,15 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * relevant filters and modifiers can be specified per command
   * supports all command filters and modifiers
 * vmware_category
-  * implements 
+  * implements /com/vmware/cis/tagging/category
 * vmware_session
-  * implements 
+  * implements /com/vmware/cis/session
 * vmware_tag
-  * implements 
+  * implements /com/vmware/cis/tagging/tag
 * vmware_tag_association
-  * implements 
+  * implements /com/vmware/cis/tagging/tag_association
 * vmware_tasks
-  * implements 
+  * implements /cis/tasks
 ### Access
 * Administer permissions or grant access to areas of vSphere or vCenter
 ### Alarm
