@@ -16,7 +16,7 @@ This is landing page where we'll be listing all REST API related requirements -
 ## Action Items
 
 * ~[Akasurde]: Create a wiki page for collaboration~
-* [Akasurde]: Push VMware httpapi plugin upstream for review
+* ~[Akasurde]: Push VMware httpapi plugin upstream for review~
 * []: Start design specification document for VMware httpapi plugin
 * [Paul Knight]: Review this doc and add comments
 
