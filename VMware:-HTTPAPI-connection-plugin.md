@@ -308,7 +308,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
 ## Action Items
 * ~[Akasurde]: Create a wiki page for collaboration~
 * ~[Akasurde]: Push VMware httpapi plugin upstream for review~
-* [Paul Knight]: Start design specification document for VMware httpapi plugin
+* [Paul Knight]: Start design specification document for VMware httpapi plugin - IN PROGRESS
 * [Paul Knight]: Review this doc and add comments
 
 
