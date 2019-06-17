@@ -59,9 +59,19 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * get
   * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
-  * the only relevant action may be GET to retrieve the current session information
+  * the only relevant action may be to retrieve the current session information
 * vmware_tag
   * implements /com/vmware/cis/tagging/tag
+  * commands
+    * GET
+    * PATCH
+    * POST
+    * DELETE
+  * actions
+  * params
+    * tag_id or tag_name
+    * used_by_entity_id or used_by_entity_name
+    * state ['present', 'absent', 'query']
 * vmware_tag_association
   * implements /com/vmware/cis/tagging/tag_association
 * vmware_tasks
