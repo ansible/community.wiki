@@ -43,7 +43,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * list-used-categories
     * add-to-used-by
-    * removed-from-used-by
+    * remove-from-used-by
+    * revoke-propagating-permissions
   * params
     * category_id or category_name
     * description
@@ -68,6 +69,11 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * POST
     * DELETE
   * actions
+    * list-used-tags
+    * list-tags-for-category
+    * add-to-used-by
+    * remove-from-used-by
+    * revoke-propagating-permissions
   * params
     * tag_id or tag_name
     * used_by_entity_id or used_by_entity_name
