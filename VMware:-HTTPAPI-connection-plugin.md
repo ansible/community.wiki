@@ -147,6 +147,11 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/networking/dns/hostname/test
     * /appliance/networking/dns/servers
     * /appliance/networking/dns/servers/test
+    * /appliance/networking/interfaces
+    * /appliance/networking/interfaces/ipv4
+    * /appliance/networking/interfaces/ipv6
+    * /appliance/networking/noproxy
+    * /appliance/networking/proxy
   * commands
     * PATCH
     * PUT
