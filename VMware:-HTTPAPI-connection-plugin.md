@@ -147,29 +147,41 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * POST
     * DELETE
+  * params
+    * state ['present', 'absent']
+  * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
+* vmware_cis_session_facts
+  * implements /com/vmware/cis/session
+  * commands
+    * POST
   * actions
     * get
-  * params
-    * state ['present', 'absent', 'query']
-  * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
   * the only relevant action may be to retrieve the current session information
 * vmware_cis_tag
   * implements /com/vmware/cis/tagging/tag
   * commands
-    * GET
     * PATCH
     * POST
     * DELETE
   * actions
-    * list-used-tags
-    * list-tags-for-category
     * add-to-used-by
     * remove-from-used-by
     * revoke-propagating-permissions
   * params
     * tag_id or tag_name
     * used_by_entity_id or used_by_entity_name
-    * state ['present', 'absent', 'query']
+    * state ['present', 'absent']
+* vmware_cis_tag_facts
+  * implements /com/vmware/cis/tagging/tag
+  * commands
+    * GET
+    * POST
+  * actions
+    * list-used-tags
+    * list-tags-for-category
+  * params
+    * tag_id or tag_name
+    * used_by_entity_id or used_by_entity_name
 * vmware_cis_tag_association
   * implements /com/vmware/cis/tagging/tag_association
   * commands
