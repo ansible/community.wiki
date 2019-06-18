@@ -130,8 +130,45 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * implements /appliance/logging/forwarding
   * commands
     * GET
-* vmware_appliance_monitoring
+* vmware_appliance_monitoring_facts
+  * implements
+    * /appliance/monitoring
+    * /appliance/monitoring/query
+  * commands
+    * GET
+  * params
+    * stat_id or stat_name: string
+    * query: bool
 * vmware_appliance_networking
+  * implements
+    * /appliance/networking
+    * /appliance/networking/dns/domains
+    * /appliance/networking/dns/hostname
+    * /appliance/networking/dns/hostname/test
+    * /appliance/networking/dns/servers
+    * /appliance/networking/dns/servers/test
+  * commands
+    * PATCH
+    * PUT
+    * POST
+    * DELETE
+  * actions
+    * reset
+    * test
+  * params
+    * dns_test: bool
+      * sets both hostname_test and servers_test
+    * domain: string
+    * domains: [ string ]
+    * hostname: string
+    * hostname_test: bool
+    * interface_name: string
+    * ipv6_enabled: bool
+    * server: string
+    * servers: [ string ]
+    * servers_mode: 'dhcp'
+    * servers_test: bool
+    * reset: bool
 * vmware_appliance_networking_dns_domains
 * vmware_appliance_networking_dns_hostname
 * vmware_appliance_networking_dns_servers
@@ -141,6 +178,22 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_appliance_networking_interfaces_ipv6
 * vmware_appliance_networking_no_proxy
 * vmware_appliance_networking_proxy
+* vmware_appliance_networking_facts
+  * implements
+    * /appliance/networking
+    * /appliance/networking/dns/domains
+    * /appliance/networking/dns/hostname
+    * /appliance/networking/dns/servers
+    * /appliance/networking/firewall/inbound
+    * /appliance/networking/interfaces
+    * /appliance/networking/interfaces/ipv4
+    * /appliance/networking/interfaces/ipv6
+    * /appliance/networking/noproxy
+    * /appliance/networking/proxy
+  * commands
+    * GET
+  * params
+    * proxy_protocol: string
 * vmware_appliance_ntp
 * vmware_appliance_recovery
 * vmware_appliance_recovery_backup
