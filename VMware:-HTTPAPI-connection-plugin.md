@@ -118,12 +118,10 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_cis_category
   * implements /com/vmware/cis/tagging/category
   * commands
-    * GET
     * PATCH
     * POST
     * DELETE
   * actions
-    * list-used-categories
     * add-to-used-by
     * remove-from-used-by
     * revoke-propagating-permissions
@@ -134,6 +132,16 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * associable_types {'All', 'Clusters', 'Content Libraries', 'Datacenters', 'Datastores', 'Datastore Clusters', 'Distributed Port Groups', 'Distributed Switches', 'Folders', 'Hosts', 'Library Items', 'Networks', 'Resource Pools', 'vApps', 'Virtual Machines'}
     * used_by_entity_id or used_by_entity_name
     * state ['present', 'absent', 'query']
+* vmware_cis_category_facts
+  * implements /com/vmware/cis/tagging/category
+  * commands
+    * GET
+    * POST
+  * actions
+    * list-used-categories
+  * params
+    * category_id or category_name
+    * used_by_entity_id or used_by_entity_name
 * vmware_cis_session
   * implements /com/vmware/cis/session
   * commands
