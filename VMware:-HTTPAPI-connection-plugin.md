@@ -203,6 +203,18 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * proxy_protocol: string
 * vmware_appliance_ntp
+  * implements
+    * /appliance/ntp
+    * /appliance/ntp/test
+  * commands
+    * PUT
+    * POST
+  * params
+    * servers: [ string ]
+* vmware_appliance_ntp_facts
+  * implements /appliance/ntp
+  * commands
+    * GET
 * vmware_appliance_recovery
 * vmware_appliance_recovery_backup
 * vmware_appliance_recovery_backup_job
