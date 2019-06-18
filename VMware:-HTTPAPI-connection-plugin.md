@@ -33,7 +33,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands are of the form [COMMAND] [OBJECT], where command is one of GET, PATCH, POST, PUT, or DELETE
   * relevant filters and modifiers can be specified per command
   * supports all command filters and modifiers
-* vmware_appliance_access_consolecli
+* vmware_appliance_access
   * implements
     * /appliance/access/consolecli
     * /appliance/access/dcui
