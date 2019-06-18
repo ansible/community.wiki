@@ -19,8 +19,8 @@ This document describes the design philosophy, milestones and objectives to crea
 4. Setting 'allow_multiples' to True will force that command to allow processing of multiple objects.
 5. The new module library will be divided into sections loosely based on VMware's PowerCLI library, originally laid out in *Vmware Vsphere Powercli Reference: Automating Vsphere Administration*, second edition, January 2016, by Luc Dekens, Alan Renouf, Jonathan Medd, et al.
 6. Each section will be maintained in its own directory.
-7. Variables with an 'id' suffix, [OBJECT]_id, contain VMware's internal object id name, e.g. cluster_id.
-8. Variables with a 'name' suffix, [OBJECT]_name, contain the display name of the object, e.g. cluster_name.
+7. Variables with an 'id' suffix, [OBJECT]_id, contain VMware's internal object id name, e.g. cluster_id. The value of these variables can be used directly in an API request.
+8. Variables with a 'name' suffix, [OBJECT]_name, contain the display name of the object, e.g. cluster_name. The value of these variables will usually require a lookup to obtain VMware's corresponding internal object id. Such look ups returning multiple ids is where the 'allow_multiples' assert comes into play. 
 9. Filters are specified as filter.[OBJECT][SUFFIX], e.g. filter.cluster_id filters on VMware's internal object id, while filter.cluster_name filters on the cluster's display name.
 10. Filters by name will have to make additional calls to convert name to one or more internal id's.
 
@@ -114,7 +114,22 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * implements /appliance/local-accounts/global-policy
   * commands
     * GET
-* vmware_appliance_logging_forwarding
+* vmware_appliance_logging
+  * implements /appliance/logging/forwarding
+  * commands
+    * PUT
+    * POST
+  * actions
+    * test
+  * params
+    * hostname: string
+    * port: int
+    * protocol: one of ['TLS']
+    * send_test_message: string
+* vmware_appliance_logging_facts
+  * implements /appliance/logging/forwarding
+  * commands
+    * GET
 * vmware_appliance_monitoring
 * vmware_appliance_networking
 * vmware_appliance_networking_dns_domains
