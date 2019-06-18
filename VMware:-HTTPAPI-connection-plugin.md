@@ -293,6 +293,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/system/storage
     * /appliance/system/storage/resize
     * /appliance/system/time/timezone
+    * /appliance/timesync
   * commands
     * POST
     * PUT
@@ -300,6 +301,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * resize-ex
   * params
     * timezone_name: string
+    * timesync_mode: one of ['ENABLED', 'DISABLED']
 * vmware_appliance_system_facts
   * implements
     * /appliance/system/storage
@@ -307,11 +309,11 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/system/time/timezone
     * /appliance/system/uptime
     * /appliance/system/version
+    * /appliance/timesync
   * commands
     * GET
 * vmware_appliance_techpreview_monitoring_snmp
 * vmware_appliance_techpreview_services_status
-* vmware_appliance_timesync
 * vmware_appliance_update
 * vmware_appliance_update_pending
 * vmware_appliance_update_policy
