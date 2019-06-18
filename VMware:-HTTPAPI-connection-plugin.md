@@ -124,7 +124,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * test
   * params
-    * cfg_list:
+    * cfg_list: array of
       * hostname: string
       * port: int
       * protocol: one of ['TLS']
@@ -165,30 +165,44 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * reset
     * test
   * params
-    * address: string
-    * autoconf: bool
-    * default_gateway: string
-    * dhcp: bool
+    * ipv6_enabled: bool
     * dns_test: bool
       * sets both hostname_test and servers_test
     * domain: string
     * domains: [ string ]
-    * enabled: bool
     * hostname: string
     * hostname_test: bool
     * interface_name: string
-    * ipv6_enabled: bool
-    * password: string
-    * policy: one of ['accept', 'deny', 'ignore']
-    * port: int
-    * prefix: int
+      * prefix: int
+      * address: string
+      * default_gateway: string
+      * mode: one of ['DHCP', 'STATIC']
+    * interface_name: string
+      * addresses: array of
+        * prefix: int
+        * address: string
+      * dhcp: bool
+      * default_gateway: string
+      * autoconf: bool
     * protocol: string
+      * server: string
+      * enabled: bool
+      * port: int
+      * password: string
+      * username: string
     * proxy_test: bool
+    * reset: bool
+    * rules: array of
+      * policy: one of ['accept', 'deny', 'ignore']
+      * prefix: int
+      * address: string
+      * interface_name: string
     * server: string
     * servers: [ string ]
+    * servers_config:
+      * servers: [ string ]
+      * mode: 'dhcp'
     * servers_test: bool
-    * reset: bool
-    * username: string
 * vmware_appliance_networking_facts
   * implements
     * /appliance/networking
@@ -204,7 +218,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
   * params
-    * proxy_protocol: string
+    * protocol: string
 * vmware_appliance_ntp
   * implements
     * /appliance/ntp
@@ -232,17 +246,39 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * run
   * params
-    * backup_password: string
-    * days: ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY']
-    * enable: bool
     * job_id: string
-    * location: string
-    * location_password: string
-    * location_user: string
-    * minute: int[0:59]
-    * hour: int[0:23]
-    * parts: [ string ]
+    * backup_piece:
+      * location: string
+      * parts: [ string ]
+      * location_password: string
+      * comment: string
+      * location_type: one of ['FTP']
+      * backup_password: string
+      * location_user: string
+    * reconciliation_job:
+      * ignore_warning: bool
+      * sso_admin_user_password: string
+      * sso_admin_user_name: string
+    * restore_piece:
+      * ignore_warnings: bool
+      * sso_admin_user_password: string
+      * location: string
+      * location_password: string
+      * sso_admin_user_name: string
+      * location_type: one of ['FTP']
+      * backup_password: string
+      * location_user: string
     * schedule: string
+      * location: string
+      * parts: [ string ]
+      * location_password: string
+      * max_count: int
+      * enable: bool
+      * recurrence_info:
+        * days: ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY']
+        * minute: int[0:59]
+        * hour: int[0:23]
+      * location_user: string
     * state: one of ['present', 'absent']
 * vmware_appliance_recovery_facts
   * implements
