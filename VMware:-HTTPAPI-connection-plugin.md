@@ -338,7 +338,22 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_appliance_update_pending
 * vmware_appliance_update_policy
 * vmware_appliance_update_staged
-* vmware_appliance_vmon_service
+* vmware_appliance_vmon
+  * implements /appliance/vmon/service
+  * commands
+    * PATCH
+    * POST
+  * params
+    * service_id or service_name: string
+    * startup_type: one of ['AUTOMATIC', 'MANUAL']
+    * state: one of ['present', 'absent']
+    * if service is running, send restart on 'present' or always send 'restart'
+* vmware_appliance_vmon_facts
+  * implements /appliance/vmon/service
+  * commands
+    * GET
+  * params
+    * service_id or service_name: string
 * vmware_cis_category
   * implements /com/vmware/cis/tagging/category
   * commands
