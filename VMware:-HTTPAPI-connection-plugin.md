@@ -288,6 +288,27 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * implements /appliance/shutdown
   * commands
     * GET
+* vmware_appliance_system
+  * implements
+    * /appliance/system/storage
+    * /appliance/system/storage/resize
+    * /appliance/system/time/timezone
+  * commands
+    * POST
+    * PUT
+  * actions
+    * resize-ex
+  * params
+    * timezone_name: string
+* vmware_appliance_system_facts
+  * implements
+    * /appliance/system/storage
+    * /appliance/system/time
+    * /appliance/system/time/timezone
+    * /appliance/system/uptime
+    * /appliance/system/version
+  * commands
+    * GET
 * vmware_appliance_system_storage
 * vmware_appliance_system_time
 * vmware_appliance_system_time_timezone
