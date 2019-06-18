@@ -39,6 +39,9 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/access/dcui
     * /appliance/access/shell
     * /appliance/access/ssh
+  * commands
+    * GET
+    * PUT
   * params
     * consolecli boolean
     * dcui boolean
