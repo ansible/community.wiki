@@ -164,18 +164,21 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * sets both hostname_test and servers_test
     * domain: string
     * domains: [ string ]
+    * enabled: bool
     * hostname: string
     * hostname_test: bool
     * interface_name: string
     * ipv6_enabled: bool
+    * password: string
+    * port: int
     * prefix: int
+    * protocol: string
     * server: string
     * servers: [ string ]
     * servers_test: bool
     * reset: bool
+    * username: string
 * vmware_appliance_networking_firewall_inbound
-* vmware_appliance_networking_no_proxy
-* vmware_appliance_networking_proxy
 * vmware_appliance_networking_facts
   * implements
     * /appliance/networking
