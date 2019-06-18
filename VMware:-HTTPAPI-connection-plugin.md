@@ -166,12 +166,9 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * ipv6_enabled: bool
     * server: string
     * servers: [ string ]
-    * servers_mode: 'dhcp'
+    * servers_mode: one of ['dhcp', 'static']
     * servers_test: bool
     * reset: bool
-* vmware_appliance_networking_dns_domains
-* vmware_appliance_networking_dns_hostname
-* vmware_appliance_networking_dns_servers
 * vmware_appliance_networking_firewall_inbound
 * vmware_appliance_networking_interfaces
 * vmware_appliance_networking_interfaces_ipv4
