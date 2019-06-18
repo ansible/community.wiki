@@ -309,11 +309,6 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/system/version
   * commands
     * GET
-* vmware_appliance_system_storage
-* vmware_appliance_system_time
-* vmware_appliance_system_time_timezone
-* vmware_appliance_system_uptime
-* vmware_appliance_system_version
 * vmware_appliance_techpreview_monitoring_snmp
 * vmware_appliance_techpreview_services_status
 * vmware_appliance_timesync
