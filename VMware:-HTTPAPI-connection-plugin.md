@@ -216,16 +216,52 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
 * vmware_appliance_recovery
-* vmware_appliance_recovery_backup
-* vmware_appliance_recovery_backup_job
-* vmware_appliance_recovery_backup_job_details
-* vmware_appliance_recovery_backup_parts
-* vmware_appliance_recovery_backup_schedules
-* vmware_appliance_recovery_backup_system_name
-* vmware_appliance_recovery_backup_system_name_archive
-* vmware_appliance_recovery_reconciliation_job
-* vmware_appliance_recovery_restore
-* vmware_appliance_recovery_restore_job
+  * implements
+    * /appliance/recovery/backup/job
+    * /appliance/recovery/backup/schedules
+    * /appliance/recovery/backup/schedules/update
+    * /appliance/recovery/reconciliation/job
+    * /appliance/recovery/restore/job
+  * commands
+    * PUT
+    * POST
+    * DELETE
+  * actions
+    * run
+  * params
+    * backup_password: string
+    * days: ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY']
+    * enable: bool
+    * job_id: string
+    * location: string
+    * location_password: string
+    * location_user: string
+    * minute: int[0:59]
+    * hour: int[0:23]
+    * parts: [ string ]
+    * schedule: string
+    * state: one of ['present', 'absent']
+* vmware_appliance_recovery_facts
+  * implements
+    * /appliance/recovery
+    * /appliance/recovery/backup/validate
+    * /appliance/recovery/backup/job
+    * /appliance/recovery/backup/job/details
+    * /appliance/recovery/backup/parts
+    * /appliance/recovery/backup/schedules
+    * /appliance/recovery/backup/system-name
+    * /appliance/recovery/backup/reconciliation/job
+    * /appliance/recovery/restore/validate
+    * /appliance/recovery/restore/job
+  * commands
+    * GET
+    * POST
+  * params
+    * job_id: string
+    * parts_id: string
+    * schedule: string
+    * system_name: string
+    * archive: string
 * vmware_appliance_services
 * vmware_appliance_shutdown
 * vmware_appliance_system_storage
