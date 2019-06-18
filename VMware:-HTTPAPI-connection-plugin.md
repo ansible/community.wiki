@@ -480,8 +480,11 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * revoke-propagating-permissions
   * params
     * tag_id or tag_name: string
+    * name: string
+    * category_id or category_name: string
+    * description: string
     * used_by_entity_id or used_by_entity_name: string
-    * state: one of ['present', 'absent']
+    * state: one of ['present', 'absent', 'revoked']
 * vmware_cis_tag_facts
   * implements /com/vmware/cis/tagging/tag
   * commands
@@ -500,19 +503,33 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * attach-multiple-tags-to-object
     * detach-multiple-tags-from-object
-    * list-attachable-tags
-    * list-attached-objects-on-tags
-    * list-attached-tags
-    * list-attached-tags-on-objects
     * attach
     * attach-tag-to-multiple-objects
     * detach
     * detach-tag-from-multiple-objects
+  * params
+    * tag_id or tag_name: string
+    * object_id:
+      * id: string
+      * type: string
+    * object_name: string
+* vmware_cis_tag_association_facts
+  * implements /com/vmware/cis/tagging/tag_association
+  * commands
+    * POST
+  * actions
+    * list-attachable-tags
+    * list-attached-objects-on-tags
+    * list-attached-tags
+    * list-attached-tags-on-objects
     * list-attached-objects
   * params
     * tag_id or tag_name: string
-    * object_id or object_name: string
-    * object_type: string
+    * tag_ids: [ string ]
+    * object_id:
+      * id: string
+      * type: string
+    * object_name: string
 * vmware_cis_tasks
   * implements /cis/tasks
   * commands
