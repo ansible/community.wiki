@@ -45,15 +45,22 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/access/shell
     * /appliance/access/ssh
   * commands
-    * GET
     * PUT
   * params
     * consolecli boolean
     * dcui boolean
     * shell boolean
     * ssh boolean
-    * state ['present', 'query']
-* vmware_appliance_health
+    * state ['present']
+* vmware_appliance_access_facts
+  * implements
+    * /appliance/access/consolecli
+    * /appliance/access/dcui
+    * /appliance/access/shell
+    * /appliance/access/ssh
+  * commands
+    * GET
+* vmware_appliance_health_facts
   * implements
     * /appliance/health
     * /appliance/health/applmgmt
@@ -67,8 +74,6 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/health/system/lastcheck
   * commands
     * GET
-  * params
-    * state ['query']
 * vmware_appliance_local_accounts
 * vmware_appliance_local_accounts_policy
 * vmware_appliance_logging_forwarding
