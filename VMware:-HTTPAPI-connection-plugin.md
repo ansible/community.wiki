@@ -30,7 +30,12 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_commands
   * implements all VMware ReSTful APIs
   * commands can be placed into a list to be executed in order
-  * commands are of the form [COMMAND] [OBJECT], where command is one of GET, PATCH, POST, PUT, or DELETE
+  * commands are of the form [COMMAND] [API] [OBJECT] [ACTION] [param:value]...
+    * COMMAND is one of GET, PATCH, POST, PUT, or DELETE
+    * API is one of APPLIANCE, CIS, CONTENT, VAPI, or VCENTER
+    * OBJECT is a valid API entity defined in VMware's Swagger document
+    * ACTION is an optional field usually required for a PATCH, POST or PUT
+    * Optional parameters can be specified as colon-separated name-value pairs
   * relevant filters and modifiers can be specified per command
   * supports all command filters and modifiers
 * vmware_appliance_access
