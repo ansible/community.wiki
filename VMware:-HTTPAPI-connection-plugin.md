@@ -312,8 +312,28 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/timesync
   * commands
     * GET
-* vmware_appliance_techpreview_monitoring_snmp
-* vmware_appliance_techpreview_services_status
+* vmware_appliance_techpreview
+  * implements
+    * /appliance/techpreview/monitoring/snmp
+    * /appliance/techpreview/monitoring/snmp/disable
+    * /appliance/techpreview/monitoring/snmp/enable
+    * /appliance/techpreview/monitoring/snmp/hash
+    * /appliance/techpreview/monitoring/snmp/reset
+    * /appliance/techpreview/monitoring/snmp/test
+  * commands
+    * PUT
+    * POST
+  * params
+    * snmp: one of ['DISABLE', 'ENABLE', 'HASH', 'RESET', 'TEST']
+* vmware_appliance_techpreview_facts
+  * implements
+    * /appliance/techpreview/monitoring/snmp
+    * /appliance/techpreview/monitoring/snmp/limits
+    * /appliance/techpreview/monitoring/snmp/stats
+    * /appliance/techpreview/services/status/get
+  * commands
+    * GET
+    * POST
 * vmware_appliance_update
 * vmware_appliance_update_pending
 * vmware_appliance_update_policy
