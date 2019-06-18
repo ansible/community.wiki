@@ -47,11 +47,11 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * PUT
   * params
-    * consolecli boolean
-    * dcui boolean
-    * shell boolean
-    * ssh boolean
-    * state ['present']
+    * consolecli: bool
+    * dcui: bool
+    * shell: bool
+    * ssh: bool
+    * state: 'present'
 * vmware_appliance_access_facts
   * implements
     * /appliance/access/consolecli
@@ -74,8 +74,28 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/health/system/lastcheck
   * commands
     * GET
-* vmware_appliance_local_accounts
-* vmware_appliance_local_accounts_policy
+* vmware_appliance_accounts
+  * implements /appliance/local-accounts
+  * params
+    * username: string
+    * max_days_between_password_change: int
+    * inactive_after_password_expiration: bool
+    * days_after_password_expiration: int
+    * password_expires: bool
+    * full_name: string
+    * email: string
+    * enabled: bool
+    * roles: [ string ]
+    * password: string
+    * password_expires_at: datetime
+    * old_password: string
+    * warn_days_before_password_expiration: int
+    * min_days_between_password_change: int
+* vmware_appliance_accounts_facts
+  * implements /appliance/local-accounts
+  * params
+    * username: string
+* vmware_appliance_accounts_policy
 * vmware_appliance_logging_forwarding
 * vmware_appliance_monitoring
 * vmware_appliance_networking
@@ -126,12 +146,12 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * remove-from-used-by
     * revoke-propagating-permissions
   * params
-    * category_id or category_name
-    * description
-    * cardinality ['SINGLE', 'MULTIPLE']
-    * associable_types {'All', 'Clusters', 'Content Libraries', 'Datacenters', 'Datastores', 'Datastore Clusters', 'Distributed Port Groups', 'Distributed Switches', 'Folders', 'Hosts', 'Library Items', 'Networks', 'Resource Pools', 'vApps', 'Virtual Machines'}
-    * used_by_entity_id or used_by_entity_name
-    * state ['present', 'absent', 'query']
+    * category_id or category_name: string
+    * description: string
+    * cardinality: one of ['SINGLE', 'MULTIPLE']
+    * associable_types: any of ['All', 'Clusters', 'Content Libraries', 'Datacenters', 'Datastores', 'Datastore Clusters', 'Distributed Port Groups', 'Distributed Switches', 'Folders', 'Hosts', 'Library Items', 'Networks', 'Resource Pools', 'vApps', 'Virtual Machines']
+    * used_by_entity_id or used_by_entity_name: string
+    * state: one of ['present', 'absent']
 * vmware_cis_category_facts
   * implements /com/vmware/cis/tagging/category
   * commands
@@ -140,15 +160,15 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * list-used-categories
   * params
-    * category_id or category_name
-    * used_by_entity_id or used_by_entity_name
+    * category_id or category_name: string
+    * used_by_entity_id or used_by_entity_name: string
 * vmware_cis_session
   * implements /com/vmware/cis/session
   * commands
     * POST
     * DELETE
   * params
-    * state ['present', 'absent']
+    * state: one of ['present', 'absent']
   * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
 * vmware_cis_session_facts
   * implements /com/vmware/cis/session
@@ -168,9 +188,9 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * remove-from-used-by
     * revoke-propagating-permissions
   * params
-    * tag_id or tag_name
-    * used_by_entity_id or used_by_entity_name
-    * state ['present', 'absent']
+    * tag_id or tag_name: string
+    * used_by_entity_id or used_by_entity_name: string
+    * state: one of ['present', 'absent']
 * vmware_cis_tag_facts
   * implements /com/vmware/cis/tagging/tag
   * commands
@@ -180,8 +200,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * list-used-tags
     * list-tags-for-category
   * params
-    * tag_id or tag_name
-    * used_by_entity_id or used_by_entity_name
+    * tag_id or tag_name: string
+    * used_by_entity_id or used_by_entity_name: string
 * vmware_cis_tag_association
   * implements /com/vmware/cis/tagging/tag_association
   * commands
@@ -199,9 +219,9 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * detach-tag-from-multiple-objects
     * list-attached-objects
   * params
-    * tag_id or tag_name
-    * object_id or object_name
-    * object_type
+    * tag_id or tag_name: string
+    * object_id or object_name: string
+    * object_type: string
 * vmware_cis_tasks
   * implements /cis/tasks
   * commands
@@ -209,13 +229,13 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * cancel
   * params
-    * task_id
+    * task_id: string
 * vmware_cis_tasks_facts
   * implements /cis/tasks
   * commands
     * GET
   * params
-    * task_id
+    * task_id: string
 * vmware_content_configuration
 * vmware_content_library
 * vmware_content_item
