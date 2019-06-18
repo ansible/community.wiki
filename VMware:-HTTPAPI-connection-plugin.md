@@ -81,20 +81,21 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * POST
     * DELETE
   * params
+    * config:
+      * max_days_between_password_change: int
+      * inactive_after_password_expiration: bool
+      * days_after_password_expiration: int
+      * password_expires: bool
+      * full_name: string
+      * email: string
+      * enabled: bool
+      * roles: [ string ]
+      * password: string
+      * password_expires_at: datetime
+      * old_password: string
+      * warn_days_before_password_expiration: int
+      * min_days_between_password_change: int
     * username: string
-    * max_days_between_password_change: int
-    * inactive_after_password_expiration: bool
-    * days_after_password_expiration: int
-    * password_expires: bool
-    * full_name: string
-    * email: string
-    * enabled: bool
-    * roles: [ string ]
-    * password: string
-    * password_expires_at: datetime
-    * old_password: string
-    * warn_days_before_password_expiration: int
-    * min_days_between_password_change: int
     * state: one of ['present', 'absent']
 * vmware_appliance_accounts_facts
   * implements /appliance/local-accounts
@@ -107,9 +108,10 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * PUT
   * params
-    * max_days: int
-    * warn_days: int
-    * min_days: int
+    * policy:
+      * max_days: int
+      * warn_days: int
+      * min_days: int
 * vmware_appliance_accounts_policy_facts
   * implements /appliance/local-accounts/global-policy
   * commands
@@ -122,9 +124,10 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * test
   * params
-    * hostname: string
-    * port: int
-    * protocol: one of ['TLS']
+    * cfg_list:
+      * hostname: string
+      * port: int
+      * protocol: one of ['TLS']
     * send_test_message: string
 * vmware_appliance_logging_facts
   * implements /appliance/logging/forwarding
@@ -335,9 +338,42 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * GET
     * POST
 * vmware_appliance_update
-* vmware_appliance_update_pending
-* vmware_appliance_update_policy
-* vmware_appliance_update_staged
+  * implements
+    * /appliance/update
+    * /appliance/update/pending
+  * commands
+    * POST
+    * PUT
+    * DELETE
+  * actions
+    * cancel
+    * install
+    * precheck
+    * stage
+    * stage-and-install
+    * validate
+  * params
+    * version: string
+    * user_data: [ [key]: [value] ] for 'install' action
+    * policy:
+      * custom_url: string
+      * auto_storage: bool
+      * check_schedule:
+        * day: ['MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY', 'SUNDAY']
+        * hour: int
+        * minute: int
+      * password: string
+      * username: string
+* vmware_appliance_update_facts
+  * implements
+    * /appliance/update
+    * /appliance/update/pending
+    * /appliance/update/policy
+    * /appliance/update/staged
+  * commands
+    * GET
+  * params
+    * version: string
 * vmware_appliance_vmon
   * implements /appliance/vmon/service
   * commands
