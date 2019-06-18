@@ -270,6 +270,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * service_id or service_name: string
     * state: one of ['present', 'absent']
   * if service is running and state is 'present', then restart
+  * alternatively, always restart when state is 'present'
 * vmware_appliance_services_facts
   * implements /appliance/services
   * commands
@@ -277,7 +278,16 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * service_id or service_name: string
 * vmware_appliance_shutdown
+  * implements
+    * /appliance/shutdown/cancel
+    * /appliance/shutdown/poweroff
+    * /appliance/shutdown/reboot
+  * commands
+    * POST
 * vmware_appliance_shutdown_facts
+  * implements /appliance/shutdown
+  * commands
+    * GET
 * vmware_appliance_system_storage
 * vmware_appliance_system_time
 * vmware_appliance_system_time_timezone
