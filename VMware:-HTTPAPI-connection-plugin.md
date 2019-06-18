@@ -147,6 +147,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/networking/dns/hostname/test
     * /appliance/networking/dns/servers
     * /appliance/networking/dns/servers/test
+    * /appliance/networking/firewall/inbound
     * /appliance/networking/interfaces
     * /appliance/networking/interfaces/ipv4
     * /appliance/networking/interfaces/ipv6
@@ -175,15 +176,16 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * interface_name: string
     * ipv6_enabled: bool
     * password: string
+    * policy: one of ['accept', 'deny', 'ignore']
     * port: int
     * prefix: int
     * protocol: string
+    * proxy_test: bool
     * server: string
     * servers: [ string ]
     * servers_test: bool
     * reset: bool
     * username: string
-* vmware_appliance_networking_firewall_inbound
 * vmware_appliance_networking_facts
   * implements
     * /appliance/networking
