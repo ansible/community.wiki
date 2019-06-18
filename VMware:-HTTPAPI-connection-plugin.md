@@ -205,10 +205,15 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_cis_tasks
   * implements /cis/tasks
   * commands
-    * GET
     * POST
   * actions
     * cancel
+  * params
+    * task_id
+* vmware_cis_tasks_facts
+  * implements /cis/tasks
+  * commands
+    * GET
   * params
     * task_id
 * vmware_content_configuration
