@@ -51,7 +51,6 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * dcui: bool
     * shell: bool
     * ssh: bool
-    * state: 'present'
 * vmware_appliance_access_facts
   * implements
     * /appliance/access/consolecli
@@ -76,6 +75,11 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * GET
 * vmware_appliance_accounts
   * implements /appliance/local-accounts
+  * commands
+    * PATCH
+    * PUT
+    * POST
+    * DELETE
   * params
     * username: string
     * max_days_between_password_change: int
@@ -91,11 +95,25 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * old_password: string
     * warn_days_before_password_expiration: int
     * min_days_between_password_change: int
+    * state: one of ['present', 'absent']
 * vmware_appliance_accounts_facts
   * implements /appliance/local-accounts
+  * commands
+    * GET
   * params
     * username: string
 * vmware_appliance_accounts_policy
+  * implements /appliance/local-accounts/global-policy
+  * commands
+    * PUT
+  * params
+    * max_days: int
+    * warn_days: int
+    * min_days: int
+* vmware_appliance_accounts_policy_facts
+  * implements /appliance/local-accounts/global-policy
+  * commands
+    * GET
 * vmware_appliance_logging_forwarding
 * vmware_appliance_monitoring
 * vmware_appliance_networking
@@ -149,7 +167,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * category_id or category_name: string
     * description: string
     * cardinality: one of ['SINGLE', 'MULTIPLE']
-    * associable_types: any of ['All', 'Clusters', 'Content Libraries', 'Datacenters', 'Datastores', 'Datastore Clusters', 'Distributed Port Groups', 'Distributed Switches', 'Folders', 'Hosts', 'Library Items', 'Networks', 'Resource Pools', 'vApps', 'Virtual Machines']
+    * associable_types: ['All', 'Clusters', 'Content Libraries', 'Datacenters', 'Datastores', 'Datastore Clusters', 'Distributed Port Groups', 'Distributed Switches', 'Folders', 'Hosts', 'Library Items', 'Networks', 'Resource Pools', 'vApps', 'Virtual Machines']
     * used_by_entity_id or used_by_entity_name: string
     * state: one of ['present', 'absent']
 * vmware_cis_category_facts
