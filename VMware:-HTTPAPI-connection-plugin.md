@@ -156,6 +156,10 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * reset
     * test
   * params
+    * address: string
+    * autoconf: bool
+    * default_gateway: string
+    * dhcp: bool
     * dns_test: bool
       * sets both hostname_test and servers_test
     * domain: string
@@ -164,15 +168,12 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * hostname_test: bool
     * interface_name: string
     * ipv6_enabled: bool
+    * prefix: int
     * server: string
     * servers: [ string ]
-    * servers_mode: one of ['dhcp', 'static']
     * servers_test: bool
     * reset: bool
 * vmware_appliance_networking_firewall_inbound
-* vmware_appliance_networking_interfaces
-* vmware_appliance_networking_interfaces_ipv4
-* vmware_appliance_networking_interfaces_ipv6
 * vmware_appliance_networking_no_proxy
 * vmware_appliance_networking_proxy
 * vmware_appliance_networking_facts
