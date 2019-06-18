@@ -34,9 +34,16 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * relevant filters and modifiers can be specified per command
   * supports all command filters and modifiers
 * vmware_appliance_access_consolecli
-* vmware_appliance_access_dcui
-* vmware_appliance_access_shell
-* vmware_appliance_access_ssh
+  * implements
+    * /appliance/access/consolecli
+    * /appliance/access/dcui
+    * /appliance/access/shell
+    * /appliance/access/ssh
+  * params
+    * consolecli boolean
+    * dcui boolean
+    * shell boolean
+    * ssh boolean
 * vmware_appliance_health
 * vmware_appliance_health_applmgmt
 * vmware_appliance_health_databasestorage
