@@ -45,14 +45,19 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * shell boolean
     * ssh boolean
 * vmware_appliance_health
-* vmware_appliance_health_applmgmt
-* vmware_appliance_health_databasestorage
-* vmware_appliance_health_load
-* vmware_appliance_health_mem
-* vmware_appliance_health_softwarepackages
-* vmware_appliance_health_storage
-* vmware_appliance_health_swap
-* vmware_appliance_health_system
+  * implements
+    * /appliance/health
+    * /appliance/health/applmgmt
+    * /appliance/health/databasestorage
+    * /appliance/health/load
+    * /appliance/health/mem
+    * /appliance/health/softwarepackages
+    * /appliance/health/storage
+    * /appliance/health/swap
+    * /appliance/health/system
+    * /appliance/health/system/lastcheck
+  * commands
+    * GET
 * vmware_appliance_local_accounts
 * vmware_appliance_local_accounts_policy
 * vmware_appliance_logging_forwarding
