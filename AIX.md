@@ -20,6 +20,7 @@
 |Adam Morris     |[MorrisA](https://github.com/MorrisA)                       |Reviewer  |               | yes |
 |Brian Coca      |[bcoca](https://github.com/bcoca)                           |Reviewer  |Red Hat/Ansible| no  |
 |Christian Tremel|[flynn1973](https://github.com/flynn1973)                   |Reviewer  |               | yes |
+|David Little    |[d-little](https://github.com/d-little)                     |Reviewer  |Independent    | yes |
 |Gabriel Forster |[gforster](https://github.com/gforster)                     |Reviewer  |               | yes |
 |Joris Weijters  |[molekuul](https://github.com/molekuul)                     |Reviewer  |               | yes |
 |Jurica Zrna     |[marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |               | no  |
