@@ -74,7 +74,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
 * vmware_appliance_accounts
-  * implements /appliance/local-accounts
+  * implements
+    * /appliance/local-accounts
   * commands
     * PATCH
     * PUT
@@ -98,13 +99,15 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * username: string
     * state: one of ['present', 'absent']
 * vmware_appliance_accounts_facts
-  * implements /appliance/local-accounts
+  * implements
+    * /appliance/local-accounts
   * commands
     * GET
   * params
     * username: string
 * vmware_appliance_accounts_policy
-  * implements /appliance/local-accounts/global-policy
+  * implements
+    * /appliance/local-accounts/global-policy
   * commands
     * PUT
   * params
@@ -113,11 +116,13 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * warn_days: int
       * min_days: int
 * vmware_appliance_accounts_policy_facts
-  * implements /appliance/local-accounts/global-policy
+  * implements
+    * /appliance/local-accounts/global-policy
   * commands
     * GET
 * vmware_appliance_logging
-  * implements /appliance/logging/forwarding
+  * implements
+    * /appliance/logging/forwarding
   * commands
     * PUT
     * POST
@@ -130,7 +135,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * protocol: one of ['TLS']
     * send_test_message: string
 * vmware_appliance_logging_facts
-  * implements /appliance/logging/forwarding
+  * implements
+    * /appliance/logging/forwarding
   * commands
     * GET
 * vmware_appliance_monitoring_facts
@@ -229,7 +235,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * servers: [ string ]
 * vmware_appliance_ntp_facts
-  * implements /appliance/ntp
+  * implements
+    * /appliance/ntp
   * commands
     * GET
 * vmware_appliance_recovery
@@ -302,7 +309,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * system_name: string
     * archive: string
 * vmware_appliance_services
-  * implements /appliance/services
+  * implements
+    * /appliance/services
   * commands
     * POST
   * params
@@ -311,7 +319,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * if service is running and state is 'present', then restart
   * alternatively, always restart when state is 'present'
 * vmware_appliance_services_facts
-  * implements /appliance/services
+  * implements
+    * /appliance/services
   * commands
     * GET
   * params
@@ -324,7 +333,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * POST
 * vmware_appliance_shutdown_facts
-  * implements /appliance/shutdown
+  * implements
+    * /appliance/shutdown
   * commands
     * GET
 * vmware_appliance_system
@@ -411,7 +421,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * version: string
 * vmware_appliance_vmon
-  * implements /appliance/vmon/service
+  * implements
+    * /appliance/vmon/service
   * commands
     * PATCH
     * POST
@@ -421,13 +432,15 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * state: one of ['present', 'absent']
     * if service is running, send restart on 'present' or always send 'restart'
 * vmware_appliance_vmon_facts
-  * implements /appliance/vmon/service
+  * implements
+    * /appliance/vmon/service
   * commands
     * GET
   * params
     * service_id or service_name: string
 * vmware_cis_category
-  * implements /com/vmware/cis/tagging/category
+  * implements
+    * /com/vmware/cis/tagging/category
   * commands
     * PATCH
     * POST
@@ -444,7 +457,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * used_by_entity_id or used_by_entity_name: string
     * state: one of ['present', 'absent']
 * vmware_cis_category_facts
-  * implements /com/vmware/cis/tagging/category
+  * implements
+    * /com/vmware/cis/tagging/category
   * commands
     * GET
     * POST
@@ -454,7 +468,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * category_id or category_name: string
     * used_by_entity_id or used_by_entity_name: string
 * vmware_cis_session
-  * implements /com/vmware/cis/session
+  * implements
+    * /com/vmware/cis/session
   * commands
     * POST
     * DELETE
@@ -462,14 +477,16 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * state: one of ['present', 'absent']
   * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
 * vmware_cis_session_facts
-  * implements /com/vmware/cis/session
+  * implements
+    * /com/vmware/cis/session
   * commands
     * POST
   * actions
     * get
   * the only relevant action may be to retrieve the current session information
 * vmware_cis_tag
-  * implements /com/vmware/cis/tagging/tag
+  * implements
+    * /com/vmware/cis/tagging/tag
   * commands
     * PATCH
     * POST
@@ -486,7 +503,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * used_by_entity_id or used_by_entity_name: string
     * state: one of ['present', 'absent', 'revoked']
 * vmware_cis_tag_facts
-  * implements /com/vmware/cis/tagging/tag
+  * implements
+    * /com/vmware/cis/tagging/tag
   * commands
     * GET
     * POST
@@ -497,7 +515,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * tag_id or tag_name: string
     * used_by_entity_id or used_by_entity_name: string
 * vmware_cis_tag_association
-  * implements /com/vmware/cis/tagging/tag_association
+  * implements
+    * /com/vmware/cis/tagging/tag_association
   * commands
     * POST
   * actions
@@ -514,7 +533,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * type: string
     * object_name: string
 * vmware_cis_tag_association_facts
-  * implements /com/vmware/cis/tagging/tag_association
+  * implements
+    * /com/vmware/cis/tagging/tag_association
   * commands
     * POST
   * actions
@@ -531,7 +551,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * type: string
     * object_name: string
 * vmware_cis_tasks
-  * implements /cis/tasks
+  * implements
+    * /cis/tasks
   * commands
     * POST
   * actions
@@ -539,13 +560,84 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * task_id: string
 * vmware_cis_tasks_facts
-  * implements /cis/tasks
+  * implements
+    * /cis/tasks
   * commands
     * GET
   * params
     * task_id: string
 * vmware_content_configuration
+  * implements
+    * /com/vmware/content/configuration
+  * commands
+    * PATCH
+  * params
+    * model:
+      * maximum_concurrent_item_syncs: int
+      * automatic_sync_start_hour: int
+      * automatic_sync_stop_hour: int
+      * automatic_sync_enabled: bool
+* vmware_content_configuration_facts
+  * implements
+    * /com/vmware/content/configuration
+  * commands
+    * POST
+  * actions
+    * get
 * vmware_content_library
+  * implements
+    * /com/vmware/content/library
+  * commands
+    * PATCH
+  * params
+    * library_id or library_name: string
+    * update_spec:
+      * name: string
+      * last_sync_time: datetime
+      * optimization_info:
+        * optimize_remote_publishing: true
+      * id: string
+      * type: one of ['LOCAL', 'SUBSCRIBED']
+      * storage_backings:
+        * storage_uri: string
+        * type: one of ['DATASTORE', ]
+        * datastore_id: string
+      * version
+      * server_guid: string
+      * publish_info
+        * current_password: string
+        * published: bool
+        * persist_json_enabled: bool
+        * publish_url: string
+        * authentication_method: one of ['BASIC', ]
+        * user_name: string
+        * password: string
+      * creation_time: datetime
+      * last_modified_time: datetime
+      * subscription_info:
+        * subscription_url: string
+        * on_demand: bool
+        * source_info:
+          * source_library: string
+          * subscription: string
+        * password: string
+        * user_name: string
+        * authentication_method: one of ['BASIC', ]
+        * ssl_thumbprint: string
+        * automatic_sync_enabled: bool
+      * description: string
+  * NOTE: this module needs further research into what are the actual params updated. This will not modify the publishinfo of a local library nor the subscriptioninfo of a subscribed library, so why these are specified is unclear.
+* vmware_content_library_facts
+  * implements
+    * /com/vmware/content/library
+  * commands
+    * GET
+    * POST
+  * actions
+    * find
+  * params
+    * library_id or library_name: string
+    * library_type: one of ['LOCAL', 'SUBSCRIBED']
 * vmware_content_item
 * vmware_content_download_session
 * vmware_content_download_file
