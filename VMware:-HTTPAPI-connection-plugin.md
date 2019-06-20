@@ -747,9 +747,42 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_vapi_rest_navigation_component
 * vmware_vapi_rest_navigation_options
 * vmware_vapi_vcenter_activation
-* vmware_vcenter_certificate_tls
-* vmware_vcenter_certificate_tls_csr
-* vmware_vcenter_certificate_trusted_root_chains
+* vmware_vcenter_certificate
+  * implements
+    * /vcenter/certificate-management/vcenter/tls
+    * /vcenter/certificate-management/vcenter/tls-csr
+    * /vcenter/certificate-management/vcenter/trusted-root-chains
+  * commands
+    * PUT
+    * POST
+    * DELETE
+  * actions
+    * renew
+  * params
+    * cert: string
+    * key: string
+    * duration: int
+    * csr_spec:
+      * subject_alt_name: string
+      * key_size: int
+      * country: string
+      * organization_unit: string
+      * locality: string
+      * common_name: string
+      * email_address: string
+      * organization: string
+      * state_or_province: string
+    * chain_spec:
+      * chain: string
+      * cert_chain: [ string ]
+* vmware_vcenter_certificate_facts
+  * implements
+    * /vcenter/certificate-management/vcenter/tls
+    * /vcenter/certificate-management/vcenter/trusted-root-chains
+  * commands
+    * GET
+  * params
+    * chain: string
 * vmware_vcenter_cluster
 * vmware_vcenter_datacenter
 * vmware_vcenter_datastore
@@ -861,4 +894,3 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * ~[Akasurde]: Push VMware httpapi plugin upstream for review~
 * [Paul Knight]: Start design specification document for VMware httpapi plugin - IN PROGRESS
 * [Paul Knight]: Review this doc and add comments
-
