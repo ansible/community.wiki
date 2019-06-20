@@ -783,10 +783,49 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * GET
   * params
     * chain: string
-* vmware_vcenter_cluster
+* vmware_vcenter_cluster_facts
+  * implements
+    * /vcenter/cluster
+  * commands
+    * GET
+  * params
+    * cluster_id or cluster_name: string
+    * filter.datacenters: [ string ]
+    * filter.folders: [ string ]
+    * filter.clusters: [ string ]
+    * filter.names: [ string ]
 * vmware_vcenter_datacenter
-* vmware_vcenter_datastore
-* vmware_vcenter_datastore_default_policy
+  * implements
+    * /vcenter/datacenter
+  * commands
+    * POST
+    * DELETE
+  * params
+    * datacenter_id or datacenter_name: string
+    * name: string
+    * folder: string
+* vmware_vcenter_datacenter_facts
+  * implements
+    * /vcenter/datacenter
+  * commands
+    * GET
+  * params
+    * filter.datacenters: [ string ]
+    * filter.folders: [ string ]
+    * filter.names: [ string ]
+* vmware_vcenter_datastore_facts
+  * implements
+    * /vcenter/datastore
+    * /vcenter/datastore/default-policy
+  * commands
+    * GET
+  * params
+    * datastore_id or datastore_name: string
+    * filter.datastores: [ string ]
+    * filter.datacenters: [ string ]
+    * filter.folders: [ string ]
+    * filter.types: ['', 'VMFS', 'NFS', 'NFS41', 'CIFS', 'VSAN', 'VFFS', 'VVOL']
+    * filter.names: [ string ]
 * vmware_vcenter_deployment
 * vmware_vcenter_deployment_import_history
 * vmware_vcenter_deployment_install
