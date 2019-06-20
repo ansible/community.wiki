@@ -92,7 +92,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * enabled: bool
       * roles: [ string ]
       * password: string
-      * password_expires_at: datetime
+      * password_expires_at: date-time
       * old_password: string
       * warn_days_before_password_expiration: int
       * min_days_between_password_change: int
@@ -585,15 +585,26 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * get
 * vmware_content_library
+  * NOTE: this module needs further research into what are the actual params updated. This will not modify the publishinfo of a local library nor the subscriptioninfo of a subscribed library, so why these are specified is unclear.
   * implements
     * /com/vmware/content/library
+    * /com/vmware/content/library/subscriptions
+    * /com/vmware/content/library/local-library
+    * /com/vmware/content/library/subscribed-library
   * commands
     * PATCH
+    * POST
+  * actions
+    * delete
+    * publish
+    * probe
+    * evict
+    * sync
   * params
     * library_id or library_name: string
     * update_spec:
       * name: string
-      * last_sync_time: datetime
+      * last_sync_time: date-time
       * optimization_info:
         * optimize_remote_publishing: true
       * id: string
@@ -612,8 +623,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * authentication_method: one of ['BASIC', ]
         * user_name: string
         * password: string
-      * creation_time: datetime
-      * last_modified_time: datetime
+      * creation_time: date-time
+      * last_modified_time: date-time
       * subscription_info:
         * subscription_url: string
         * on_demand: bool
@@ -626,29 +637,96 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * ssl_thumbprint: string
         * automatic_sync_enabled: bool
       * description: string
-  * NOTE: this module needs further research into what are the actual params updated. This will not modify the publishinfo of a local library nor the subscriptioninfo of a subscribed library, so why these are specified is unclear.
 * vmware_content_library_facts
   * implements
     * /com/vmware/content/library
+    * /com/vmware/content/library/subscriptions
+    * /com/vmware/content/local-library
+    * /com/vmware/content/subscribed-library
   * commands
     * GET
     * POST
   * actions
     * find
+    * get
   * params
     * library_id or library_name: string
     * library_type: one of ['LOCAL', 'SUBSCRIBED']
 * vmware_content_item
-* vmware_content_download_session
-* vmware_content_download_file
-* vmware_content_item_file
-* vmware_content_item_storage
-* vmware_content_update_session
-* vmware_content_update_file
-* vmware_content_subscribed_item
-* vmware_content_subscriptions
-* vmware_content_local_library
-* vmware_content_subscribed_library
+  * Much of the implemented APIs will be hidden from the user. The user will specify library and item names, then identify the files to download or update. Download and update sessions have a five minute life span and require keep-alive to extend them.
+  * implements
+    * /com/vmware/content/library/item
+    * /com/vmware/content/library/item/download-session
+    * /com/vmware/content/library/item/download-session/file
+    * /com/vmware/content/library/item/update-session
+    * /com/vmware/content/library/item/update-session/file
+    * /com/vmware/content/library/subscribed-item
+  * commands
+    * PATCH
+    * POST
+    * DELETE
+  * actions
+    * publish
+    * copy
+    * prepare
+    * cancel
+    * fail
+    * keep-alive
+    * complete
+    * evict
+    * sync
+  * params
+    * library_item_id or library_item_name: string
+    * item_spec: used for item_create_spec, item_update_spec, destination_create_spec
+      * name: string
+      * description: string
+      * content_version: string
+      * last_sync_time: date-time
+      * library_id: string
+      * cached: bool
+      * id: string
+      * type: string
+      * version: string
+      * size: int
+      * creation_time: date-time
+      * last_modified_time: date-time
+      * metadata_version: string
+      * source_id: string
+    * publish_spec:
+      * force_sync_content: bool
+      * subscriptions: [ subscription: string ]
+    * client_token: string
+    * client_error_message: string
+    * progress: int
+    * endpoint_type: one of ['DIRECT', 'HTTPS']
+    * file_name: string
+    * download_session_id: string
+    * update_session_id: string
+* vmware_content_item_facts
+  * implements
+    * /com/vmware/content/library/item
+    * /com/vmware/content/library/item/download-session
+    * /com/vmware/content/library/item/download-session/file
+    * /com/vmware/content/library/item/file
+    * /com/vmware/content/library/item/storage
+    * /com/vmware/content/library/item/update-session
+    * /com/vmware/content/library/item/update-session/file
+  * commands
+    * GET
+    * POST
+  * actions
+    * find
+    * get
+  * library_id or library_name: string
+  * library_item_id or library_item_name: string
+  * find_spec:
+    * name: string
+    * library_id: string
+    * cached: bool
+    * type: string
+    * source_id or source_name: string
+  * download_session_id
+  * update_session_id
 * vmware_vapi_metadata_authentication_component
 * vmware_vapi_metadata_authentication_package
 * vmware_vapi_metadata_authentication_service
@@ -783,5 +861,4 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * ~[Akasurde]: Push VMware httpapi plugin upstream for review~
 * [Paul Knight]: Start design specification document for VMware httpapi plugin - IN PROGRESS
 * [Paul Knight]: Review this doc and add comments
-
 
