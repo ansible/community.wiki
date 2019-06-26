@@ -1,6 +1,6 @@
 Status: **PLANNED**
 
-*This is an uncommitted roadmap for 2.9* 
+*This is an uncommitted roadmap for 2.9 (some things might get dropped before the final release* 
 
 Feedback welcome in `#ansible-network` on Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY)
 
@@ -37,6 +37,34 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 * ios_vlan_interfaces [[Ios_vlan_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIos_vlan_interfaces%5D)
 * ios_lacp [[Ios_lacp]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIos_lacp%5D)
 * ios_lacp_interfaces [[Ios_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIos_lacp_interfaces%5D)
+
+
+* iosxr_interfaces [[Iosxr_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIosxr_interfaces%5D)
+* iosxr_l2_interfaces [[Iosxr_l2_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIosxr_l2_interfaces%5D)
+* iosxr_l3_interfaces [[Iosxr_l3_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIosxr_l3_interfaces%5D)
+* iosxr_lag_interfaces [[Iosxr_lag_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIosxr_lag_interfaces%5D)
+* iosxr_vlan [[Iosxr_vlan]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIosxr_vlan%5D)
+* iosxr_vlan_interfaces [[Iosxr_vlan_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIosxr_vlan_interfaces%5D)
+* iosxr_lacp [[Iosxr_lacp]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIosxr_lacp%5D)
+* iosxr_lacp_interfaces [[Iosxr_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIosxr_lacp_interfaces%5D)
+
+* junos_interfaces [[Junos_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BJunos_interfaces%5D)
+* junos_l2_interfaces [[Junos_l2_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BJunos_l2_interfaces%5D)
+* junos_l3_interfaces [[Junos_l3_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BJunos_l3_interfaces%5D)
+* junos_lag_interfaces [[Junos_lag_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BJunos_lag_interfaces%5D)
+* junos_vlan [[Junos_vlan]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BJunos_vlan%5D)
+* junos_vlan_interfaces [[Junos_vlan_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BJunos_vlan_interfaces%5D)
+* junos_lacp [[Junos_lacp]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BJunos_lacp%5D)
+* junos_lacp_interfaces [[Junos_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BJunos_lacp_interfaces%5D)
+
+* eos_interfaces [[Eos_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_interfaces%5D)
+* eos_l2_interfaces [[Eos_l2_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_l2_interfaces%5D)
+* eos_l3_interfaces [[Eos_l3_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_l3_interfaces%5D)
+* eos_lag_interfaces [[Eos_lag_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_lag_interfaces%5D)
+* eos_vlan [[Eos_vlan]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_vlan%5D)
+* eos_vlan_interfaces [[Eos_vlan_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_vlan_interfaces%5D)
+* eos_lacp [[Eos_lacp]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_lacp%5D)
+* eos_lacp_interfaces [[Eos_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_lacp_interfaces%5D)
 
 
 
