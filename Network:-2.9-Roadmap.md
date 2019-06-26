@@ -16,7 +16,7 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 ## Connection plugins: (placeholder)
 
-* httpapi
+* Not major changes planned
 
 
 ## Network modules: 
@@ -26,7 +26,8 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 * vyos_lag_interfaces [[VYOS_lag_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_lag_interfaces%5D)
 * vyos_vlan [[VYOS_vlan]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_vlan%5D)
 * vyos_vlan_interfaces [[VYOS_vlan_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_vlan_interfaces%5D)
-
+* vyos_lacp [[VYOS_lacp]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_lacp%5D)
+* vyos_lacp_interfaces [[VYOS_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_lacp_interfaces%5D)
 
 
 
