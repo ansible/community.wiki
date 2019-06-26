@@ -67,3 +67,24 @@ Review all integration tests for Windows modules, add missing tests, also see th
     [#48629](https://github.com/ansible/ansible/issues/48629)
 - [ ] win_user vs user
 - [ ] win_xml vs xml
+
+## Pull requests status
+| PR | Module/element | Activity status |
+|---|---|---|
+| https://github.com/ansible/ansible/pull/38356 | - | Inactive
+| https://github.com/ansible/ansible/pull/23775 | - | Inactive
+| https://github.com/ansible/ansible/pull/43574 | - | Inactive
+| https://github.com/ansible/ansible/pull/32930 | - | Inactive
+| https://github.com/ansible/ansible/pull/32930 | - | Inactive
+| https://github.com/ansible/ansible/pull/40535 | - | Inactive
+| https://github.com/ansible/ansible/pull/41002 | - | Inactive
+| https://github.com/ansible/ansible/pull/45870 | - | Inactive
+| https://github.com/ansible/ansible/pull/41105 | - | Inactive
+| https://github.com/ansible/ansible/pull/45521 | - | Inactive
+| https://github.com/ansible/ansible/pull/33978 | - | Inactive
+| https://github.com/ansible/ansible/pull/31748 | - | Inactive
+| https://github.com/ansible/ansible/pull/29170 | - | Inactive
+| https://github.com/ansible/ansible/pull/28365 | - | Inactive
+| https://github.com/ansible/ansible/pull/34998 | - | Inactive
+| https://github.com/ansible/ansible/pull/49524 | - | Inactive
+| https://github.com/ansible/ansible/pull/52211 | - | Inactive
