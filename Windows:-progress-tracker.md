@@ -71,32 +71,32 @@ Review all integration tests for Windows modules, add missing tests, also see th
 ## Open Pull requests status
 | PR | Module/element | Activity status |
 |---|---|---|
-| https://github.com/ansible/ansible/pull/49701 | WinRM: Add read_timeout connection parameters | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/55013 | Update win_firewall_rule.py to include ICMP echo (ping) example | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/56033 | win_iis_webapplication: add authentication parameters | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/50528 | allow using --check on win_iis_webapppool module | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/45998 | Add win_iis_webhandler | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/51595 | win_disk_facts: Adds Win32_DiskDrive object to facts  | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/50864 | Add msix and appx support to win_package | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/56953 | Update win_domain_group_membership.ps1  | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/56547 | Added Link and IO C# utils | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/25902 | win_iis_website: Add integration tests, check mode and better param support | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/56677 | win_pester path behavior changed to match Pester behavior | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/52586 | Add win_blockinfile module | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/49701 | WinRM | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/55013 | win_firewall_rule.py | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/56033 | win_iis_webapplication | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/50528 | win_iis_webapppool | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/45998 | win_iis_webhandler | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/51595 | win_disk_facts | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/50864 | win_package | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/56953 | win_domain_group_membership.ps1 | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/56547 | Link and IO C# utils | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/25902 | win_iis_website | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/56677 | win_pester | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/52586 | win_blockinfile | Active after Mar 2019 |
 | https://github.com/ansible/ansible/pull/52243 | Added if for checking if the OU is existing and to avoid a cryptical  | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/43666 | windows: added Ansible.IO c# code to work on paths greater than 260  | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/52391 | Refactor win_domain_member.ps1 and change comments | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/55109 | adding group parameter for win_firewall_rule | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/54334 | win_domain_user: add retry logic for null user principal group  | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/56966 | WIP win_format - Add allocation_unit_size  | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/50417 | win_hyperv_guest: New Windows Hyper-V module | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/54759 | WIP - Windows - Add common util for web requests | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/43666 | Ansible.IO c# code | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/52391 | win_domain_member.ps1 | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/55109 | win_firewall_rule | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/54334 | win_domain_user  | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/56966 | WIP - win_format  | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/50417 | win_hyperv_guest | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/54759 | WIP - common util for web requests | Active after Mar 2019 |
 | https://github.com/ansible/ansible/pull/54965 | WIP - Add unit testing with Pester for PowerShell modules | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/53148 | [WiP] Update the win_find module | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/56475 | New Windows Module: win_compact | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/56967 | win_domain_computer module: Fix idempotence when name != sam_account_name | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/56445 | win_service recovery actions support | Active after Mar 2019 |
-| https://github.com/ansible/ansible/pull/57577 | Add full IPv6 support to win_dns_client - Fixes #55962 | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/53148 | WIP win_find | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/56475 | win_compact | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/56967 | win_domain_computer | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/56445 | win_service | Active after Mar 2019 |
+| https://github.com/ansible/ansible/pull/57577 | win_dns_client | Active after Mar 2019 |
 | https://github.com/ansible/ansible/pull/38356 | - | Inactive |
 | https://github.com/ansible/ansible/pull/23775 | - | Inactive |
 | https://github.com/ansible/ansible/pull/43574 | - | Inactive |
