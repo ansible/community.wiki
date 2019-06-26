@@ -66,6 +66,16 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 * eos_lacp [[Eos_lacp]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_lacp%5D)
 * eos_lacp_interfaces [[Eos_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BEos_lacp_interfaces%5D)
 
+* nxos_interfaces [[Nxos_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNxos_interfaces%5D)
+* nxos_l2_interfaces [[Nxos_l2_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNxos_l2_interfaces%5D)
+* nxos_l3_interfaces [[Nxos_l3_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNxos_l3_interfaces%5D)
+* nxos_lag_interfaces [[Nxos_lag_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNxos_lag_interfaces%5D)
+* nxos_vlan [[Nxos_vlan]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNxos_vlan%5D)
+* nxos_vlan_interfaces [[Nxos_vlan_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNxos_vlan_interfaces%5D)
+* nxos_lacp [[Nxos_lacp]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNxos_lacp%5D)
+* nxos_lacp_interfaces [[Nxos_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BNxos_lacp_interfaces%5D)
+
+
 
 
 
