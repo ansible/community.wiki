@@ -4,7 +4,7 @@ Status: **PLANNED**
 
 Feedback welcome in `#ansible-network` on Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY)
 
-
+[Schedule](https://docs.ansible.com/ansible/latest/roadmap/ROADMAP_2_9.html)
 
 ## Follow our progress
 
