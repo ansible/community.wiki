@@ -46,6 +46,7 @@
 ## Open Pull requests
 | Done | PR | Module/element | Activity status |
 |---|---|---|---|
+| <ul><li>[ ] </li></ul> | [58466](https://github.com/ansible/ansible/pull/58466) | win_find| |
 | <ul><li>[ ] </li></ul> | [56196](https://github.com/ansible/ansible/pull/56196) | WIP - win_uri | Active after Mar 2019 |
 | <ul><li>[ ] </li></ul> | [55862](https://github.com/ansible/ansible/pull/55862) | PSLint | Active after Mar 2019 |
 | <ul><li>[ ] </li></ul> | [57281](https://github.com/ansible/ansible/pull/57281) | win_acl | Active after Mar 2019 |
