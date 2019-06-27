@@ -886,47 +886,49 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_vcenter_vm_storage_policy_compliance
 
 ### Access
-* Administer permissions or grant access to areas of vSphere or vCenter
+Administer permissions or grant access to areas of vSphere or vCenter
 ### Alarm
-* Manipulate vCenter Alarms
+Manipulate vCenter Alarms
 ### Cluster
-* Perform cluster-wide operations, such as capacity checking or rolling reboots
+Perform operations across an entire cluster. The modules are
+* vmware_cluster_capacity
+* vmware_cluster_reboot
 ### Event
-* Manipulate vCenter tasks and events
+Manipulate vCenter tasks and events
 ### Inventory
-* Manipulate vCenter inventory, including metadata such as tags
-### Library
-* Manipulate and process content libraries and their items
-* This may not be needed depending on Core coverage
+Manipulate vCenter inventory, including metadata such as tags, attributes and folders.  Some APIs are missing critical functionality, like creating folders.  The modules are
+* vmware_inventory_backup
+* vmware_inventory_restore
 ### Licensing
-* Manage VMware licensing in vCenter
+Manage VMware licensing in vCenter
+* I cannot find any ReST APIs that manage licensing of vCenters
 ### Network
-* Generic networking tasks
+Generic networking tasks
 ### Network.NSX
-* Networking tasks specific to NSX and NSX-T
+Networking tasks specific to NSX and NSX-T
 ### PCloud
 ### Session
-* Manage vCenter sessions
+Manage vCenter sessions
 ### Stat
-* Manage statistics from vCenter
+Manage statistics from vCenter
 ### SRM
-* Interface with Site Recovery Manager
+Interface with Site Recovery Manager
 ### Storage
-* Generic storage tasks, working with datastores and datastore clusters
+Generic storage tasks, working with datastores and datastore clusters
 ### Storage.ISCSI
-* Storage tasks specific to ISCSI
+Storage tasks specific to ISCSI
 ### Storage.VSAN
-* Storage tasks specific to VSAN
+Storage tasks specific to VSAN
 ### vApp
-* Managing vApps and their contents
+Managing vApps and their contents
 ### vCD
-* Interfacing with vCloud Director
+Interfacing with vCloud Director
 ### VM
-* Management of VMs, individually or in groups
+Management of VMs, individually or in groups
 ### VMHost
-* Management of ESXi hosts, individually or in groups
+Management of ESXi hosts, individually or in groups
 ### vRO
-* Interfacing with vRealize Orchestrator
+Interfacing with vRealize Orchestrator
 
 ## Action Items
 * ~[Akasurde]: Create a wiki page for collaboration~
