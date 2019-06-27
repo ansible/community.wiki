@@ -10,7 +10,7 @@ This document describes the design philosophy, milestones and objectives to crea
 * Try to target modules related to Content library, tagging etc. as part of this effort
 * Develop a role like network-engine for Ansible VMware
 * Unit testing for VMware REST API infrastructure.
-* Create a Mock server in Flask or something as `GOVCSIM` does not  support REST APIs
+* Create a Mock server in Flask or something as `GOVCSIM` does not  support REST APIs <- Gonéri: I think it would be easier to use vcr.py here instead.
 
 ## General
 1. GET or queries will default to retrieve multiple objects if the filter specs warrant it.
