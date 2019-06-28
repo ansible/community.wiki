@@ -26,7 +26,7 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 * vyos_vlan [[VYOS_vlan]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_vlan%5D)[Possibly does not apply to this platform]
 * vyos_vlan_interfaces [[VYOS_vlan_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_vlan_interfaces%5D) [Possibly does not apply to this platform]
 * vyos_lacp [[VYOS_lacp]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_lacp%5D) [Possibly does not apply to this platform]
-* vyos_lacp_interfaces [[VYOS_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_lacp_interfaces%5D)[Possibly does not apply in this platform]
+* vyos_lacp_interfaces [[VYOS_lacp_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_lacp_interfaces%5D)[Possibly does not apply to this platform]
 
 * ios_interfaces [[Ios_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIos_interfaces%5D)
 * ios_l2_interfaces [[Ios_l2_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BIos_l2_interfaces%5D)
