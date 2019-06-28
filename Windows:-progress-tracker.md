@@ -46,6 +46,17 @@
 ## Open Pull requests
 | Done | PR | Module/element | Activity status |
 |---|---|---|---|
+| <ul><li>[ ] </li></ul> | [58383](https://github.com/ansible/ansible/pull/58383 | win_domain_user | |
+| <ul><li>[ ] </li></ul> | [58357](https://github.com/ansible/ansible/pull/58357 | win_domain_user | |
+| <ul><li>[ ] </li></ul> | [58331](https://github.com/ansible/ansible/pull/58331 | win_netbios | |
+| <ul><li>[ ] </li></ul> | [58483](https://github.com/ansible/ansible/pull/58483 | setup.ps1 | |
+| <ul><li>[ ] </li></ul> | [58259](https://github.com/ansible/ansible/pull/58259) | windows_setup.rst | |
+| <ul><li>[ ] </li></ul> | [58234](https://github.com/ansible/ansible/pull/58234) | win_domain_controller | |
+| <ul><li>[ ] </li></ul> | [58225](https://github.com/ansible/ansible/pull/58225) | win_partition | |
+| <ul><li>[ ] </li></ul> | [57918](https://github.com/ansible/ansible/pull/57918) | win_pester | |
+| <ul><li>[ ] </li></ul> | [57641](https://github.com/ansible/ansible/pull/57641) | win_domain | |
+| <ul><li>[ ] </li></ul> | [57662](https://github.com/ansible/ansible/pull/57662) | winrm, psrp | |
+| <ul><li>[ ] </li></ul> | [57804](https://github.com/ansible/ansible/pull/57804) | win_acl | |
 | <ul><li>[ ] </li></ul> | [58466](https://github.com/ansible/ansible/pull/58466) | win_find| |
 | <ul><li>[ ] </li></ul> | [56196](https://github.com/ansible/ansible/pull/56196) | WIP - win_uri | Active after Mar 2019 |
 | <ul><li>[ ] </li></ul> | [55862](https://github.com/ansible/ansible/pull/55862) | PSLint | Active after Mar 2019 |
