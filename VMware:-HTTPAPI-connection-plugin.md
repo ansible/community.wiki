@@ -10,7 +10,7 @@ This document describes the design philosophy, milestones and objectives to crea
 * Try to target modules related to Content library, tagging etc. as part of this effort
 * Develop a role like network-engine for Ansible VMware
 * Unit testing for VMware REST API infrastructure.
-* Create a Mock server in Flask or something as `GOVCSIM` does not  support REST APIs <- Gonéri: I think it would be easier to use vcr.py here instead.
+* Create a Mock server in Flask or something as `GOVCSIM` does not  support REST APIs
 
 ## General
 1. GET or queries will default to retrieve multiple objects if the filter specs warrant it.
@@ -827,17 +827,146 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * filter.types: ['', 'VMFS', 'NFS', 'NFS41', 'CIFS', 'VSAN', 'VFFS', 'VVOL']
     * filter.names: [ string ]
 * vmware_vcenter_deployment
-* vmware_vcenter_deployment_import_history
-* vmware_vcenter_deployment_install
-* vmware_vcenter_deployment_install_remote_psc_thumbprint
-* vmware_vcenter_deployment_install_psc_replicated
-* vmware_vcenter_deployment_install_psc_standalone
-* vmware_vcenter_deployment_install_remote_psc
-* vmware_vcenter_deployment_question
-* vmware_vcenter_deployment_upgrade
-* vmware_vcenter_folder
-* vmware_vcenter_guest_customization_specs
+  * implements
+    * /vcenter/deployment
+    * /vcenter/deployment/history
+    * /vcenter/deployment/install
+    * /vcenter/deployment/install/psc/replicated
+    * /vcenter/deployment/install/psc/standalone
+    * /vcenter/deployment/install/remote-psc
+    * /vcenter/deployment/question
+    * /vcenter/deployment/upgrade
+  * commands
+    * POST
+  * actions
+    * rollback
+    * cancel_import
+    * pause_import
+    * resume_import
+    * start_import
+    * cancel_install
+    * check_install
+    * start_install
+    * check_replicated_psc
+    * check_standalone_psc
+    * check_remote_psc
+    * answer
+    * cancel_upgrade
+    * check_upgrade
+    * start_upgrade
+  * params
+    * import_spec:
+      * description: string
+      * name: string
+    * install_spec:
+      * auto_answer: bool
+      * vcsa_external:
+        * ssl_thumbprint: string
+        * sso_admin_password: string
+        * ssl_verify: bool
+        * https_port: int
+        * psc_hostname: string
+      * vcsa_embedded:
+        * ceip_enabled: bool
+        * replicated:
+          * partner_hostname: string
+          * sso_admin_password: string
+          * https_port: int
+          * ssl_thumbprint: string
+          * ssl_verify: bool
+        * standalone:
+          * sso_admin_password: string
+          * sso_domain_name: string
+      * psc:
+        * ceip_enabled: bool
+        * replicated:
+          * sso_site_name: string
+          * sso_admin_password: string
+          * ssl_verify: bool
+          * partner_hostname: string
+          * https_port: int
+          * ssl_thumbprint: string
+        * standalone:
+          * sso_site_name: string
+          * sso_admin_password: string
+          * sso_domain_name: string
+    * replicated_psc_spec:
+      * sso_site_name: string
+      * sso_admin_password: string
+      * ssl_verify: bool
+      * partner_hostname: string
+      * https_port: int
+      * ssl_thumbprint: string
+    * standalone_psc_spec:
+      * sso_site_name: string
+      * sso_admin_password: string
+      * sso_domain_name: string
+    * remote_psc_spec:
+      * ssl_thumbprint: string
+      * sso_admin_password: string
+      * ssl_verify: bool
+      * https_port: int
+      * psc_hostname: string
+    * answer_spec:
+      * answer_val: string
+      * question_id: string
+    * upgrade_spec:
+      * auto_answer: bool
+      * source_appliance:
+        * ssh_verify: bool
+        * ssl_verify: bool
+        * sso_admin_username: string
+        * hostname: string
+        * ssh_thumbprint: string
+        * root_password: string
+        * sso_admin_password: string
+        * ssl_thumbprint: string
+        * https_port: int
+      * psc:
+        * ceip_enabled: bool
+      * source_location:
+        * ssl_verify: bool
+        * hostname: string
+        * username: string
+        * password: string
+        * ssl_thumbprint: string
+        * https_port: int
+      * history:
+        * data_set: one of ["EVENTS", "TASKS", "EVENTS_TASKS"]
+        * defer_import: bool
+      * vcsa_embedded:
+        ceip_enabled: bool
+* vmware_vcenter_deployment_facts
+  * implements
+    * /vcenter/deployment
+    * /vcenter/deployment/history
+    * /vcenter/deployment/install
+    * /vcenter/deployment/install/initial-config/remote-psc/thumbprint
+    * /vcenter/deployment/question
+    * /vcenter/deployment/upgrade
+  * commands
+    * GET
+* vmware_vcenter_folder_facts
+  * implements
+    * /vcenter/folder
+  * commands
+    * GET
+  * params
+    * filter.datacenters: [ string ]
+    * filter.folders: [ string ]
+    * filter.names: [ string ]
+    * filter.parent_folders: [ string ]
+    * filter.type: string
+* vmware_vcenter_guest_customization_facts
+  * implements
+    * /vcenter/guest/customization-specs
+  * commands
+    * GET
+  * params
+    * filter.names: [ string ]
+    * filter.OS_type: string
 * vmware_vcenter_host
+* vmware_vcenter_host_facts
 * vmware_vcenter_inventory_datastore
 * vmware_vcenter_inventory_network
 * vmware_vcenter_iso_image
