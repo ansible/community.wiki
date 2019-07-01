@@ -1128,18 +1128,22 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * GET
   * params
     * service_id: string
-    * filter.policies: [string]
 * vmware_vcenter_storage_policies
 * vmware_vcenter_storage_policies_facts
   * implements
     * /vcenter/storage/policies
+    * /vcenter/storage/policies/entities/compliance
   * commands
     * GET
     * POST
   * actions
     * check-compatibility
-* vmware_vcenter_storage_policies_compliance
-* vmware_vcenter_storage_policies_compliance_vm
+  * params
+    * policy_id: string
+    * datastores: [string]
+    * filter.policies: [string]
+    * filter.status: any of ['','COMPLIANT','NON_COMPLIANT','UNKNOWN','UNKNOWN_COMPLIANCE','NOT_APPLICABLE','OUT_OF_DATE']
+    * filter.vms: [string]
 * vmware_vcenter_vcha_capabilities
 * vmware_vcenter_vcha_cluster
 * vmware_vcenter_vcha_cluster_active
