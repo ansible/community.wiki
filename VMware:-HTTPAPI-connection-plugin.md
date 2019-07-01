@@ -1190,12 +1190,14 @@ This section provides direct implementation of VMware ReST API commands. Consist
 Administer permissions or grant access to areas of vSphere or vCenter
 ### Alarm
 Manipulate vCenter Alarms
+* I cannot find any ReST APIs that manage vCenter alarms
 ### Cluster
 Perform operations across an entire cluster. The modules are
 * vmware_cluster_capacity
 * vmware_cluster_reboot
 ### Event
 Manipulate vCenter tasks and events
+* I cannot find any ReST APIs that manage tasks and events
 ### Inventory
 Manipulate vCenter inventory, including metadata such as tags, attributes and folders.  Some APIs are missing critical functionality, like creating folders.  The modules are
 * vmware_inventory_backup
@@ -1212,8 +1214,10 @@ Networking tasks specific to NSX and NSX-T
 Manage vCenter sessions
 ### Stat
 Manage statistics from vCenter
+* I cannot find any ReST APIs that manage vCenter statistics
 ### SRM
 Interface with Site Recovery Manager
+* I cannot find any ReST APIs that manage Site Recovery Manager
 ### Storage
 Generic storage tasks, working with datastores and datastore clusters
 ### Storage.ISCSI
@@ -1222,14 +1226,17 @@ Storage tasks specific to ISCSI
 Storage tasks specific to VSAN
 ### vApp
 Managing vApps and their contents
+* I cannot find any ReST APIs that manage vApps
 ### vCD
 Interfacing with vCloud Director
+* I cannot find any ReST APIs that manage vCloud Director
 ### VM
 Management of VMs, individually or in groups
 ### VMHost
 Management of ESXi hosts, individually or in groups
 ### vRO
 Interfacing with vRealize Orchestrator
+* I cannot find any ReST APIs that manage vRealize Orchestrator
 
 ## Action Items
 * ~[Akasurde]: Create a wiki page for collaboration~
