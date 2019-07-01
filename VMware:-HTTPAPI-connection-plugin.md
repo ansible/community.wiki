@@ -966,11 +966,60 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * filter.names: [ string ]
     * filter.OS_type: string
 * vmware_vcenter_host
+  * implements
+    * /vcenter/host
+  * commands
+    * POST
+    * DELETE
+  * actions
+    * connect
+    * disconnect
+  * params
+    * add_spec:
+      * user_name: string
+      * thumbprint_verification: one of ['NONE']
+      * hostname: string
+      * folder: string
+      * password: string
+      * force_add: bool
+      * thumbprint: string
+      * port: int
+    * host_id or host_name: string
 * vmware_vcenter_host_facts
-* vmware_vcenter_inventory_datastore
-* vmware_vcenter_inventory_network
-* vmware_vcenter_iso_image
-* vmware_vcenter_network
+  * implements
+    * /vcenter/host
+  * commands
+    * GET
+  * params
+    * filter.clusters: [ string ]
+    * filter.names: [ string ]
+    * filter.standalone: bool
+    * filter.connection_states: any of ['', 'CONNECTED', 'DISCONNECTED', 'NOT RESPONDING']
+    * filter.folders: [ string ]
+    * filter.datacenters: [ string ]
+    * filter.hosts: [ string ]
+* vmware_vcenter_inventory_facts
+  * implements
+    * /com/vmware/vcenter/inventory/datastore
+    * /com/vmware/vcenter/inventory/network
+  * commands
+    * POST
+  * actions
+    * find
+  * params
+    * datastores: [ string ]
+    * networks: [ string ]
+* vmware_vcenter_network_facts
+  * implements
+    * /vcenter/network
+  * commands
+    * GET
+  * params
+    * filter.networks: [ string ]
+    * filter.names: [ string ]
+    * filter.folders: [ string ]
+    * filter.datacenters: [ string ]
+    * filter.types: any of ['', 'STANDARD_PORTGROUP', 'DISTRIBUTED_PORTGROUP', 'OPAQUE_NETWORK']
 * vmware_vcenter_ovf_capability
 * vmware_vcenter_ovf_export_flag
 * vmware_vcenter_ovf_import_flag
@@ -993,6 +1042,17 @@ This section provides direct implementation of VMware ReST API commands. Consist
 * vmware_vcenter_vcha_operations
 * vmware_vcenter_vcha_vc_credentials
 * vmware_vcenter_vm
+  * implements
+    * /com/vmware/vcenter/iso/image
+  * commands
+    * POST
+  * actions
+    * mount_iso
+    * unmount_iso
+  * params
+    * vm_id or vm_name: string
+    * cdrom: string
+    * library_item: string
 * vmware_vcenter_vm_template_library_items
 * vmware_vcenter_vm_guest_identity
 * vmware_vcenter_vm_guest_local_filesystem
