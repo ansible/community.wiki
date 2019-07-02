@@ -1144,14 +1144,267 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * filter.policies: [string]
     * filter.status: any of ['','COMPLIANT','NON_COMPLIANT','UNKNOWN','UNKNOWN_COMPLIANCE','NOT_APPLICABLE','OUT_OF_DATE']
     * filter.vms: [string]
-* vmware_vcenter_vcha_capabilities
-* vmware_vcenter_vcha_cluster
-* vmware_vcenter_vcha_cluster_active
-* vmware_vcenter_vcha_cluster_deployment_type
+* vmware_vcenter_vcha
+  * implements
+    * /vcenter/vcha/cluster
+    * /vcenter/vcha/cluster/mode
+    * /vcenter/vcha/cluster/passive
+    * /vcenter/vcha/cluster/witness
+  * commands
+    * POST
+    * PUT
+  * actions
+    * deploy
+    * failover
+    * undeploy
+    * mode
+    * check_passive
+    * redeploy_passive
+    * check_witness
+    * redeploy_witness
+    * validate
+  * params
+    * deploy_spec:
+      * witness:
+        * placement:
+          * name: string
+          * management_network: string
+          * resource_pool: string
+          * ha_network: string
+          * host: string
+          * ha_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+          * management_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+          * folder: string
+          * storage:
+            * datastore: string
+        * ha_ip:
+          * default_gateway: string
+          * ipv4:
+            * prefix: int
+            * address: string
+            * subnet_mask: string
+          * ipv6
+            * prefix: int
+            * address: string
+          * dns_servers: [string]
+          * ip_family: one of ['IPV4']
+      * passive:
+        * failover_ip:
+          * default_gateway: string
+          * ipv4:
+            * prefix: int
+            * address: string
+            * subnet_mask: string
+          * ipv6:
+            * prefix: int
+            * address: string
+          * dns_servers: [string]
+          * ip_family: one of ['IPV4']
+        * placement:
+          * name: string
+          * management_network: string
+          * resource_pool: string
+          * ha_network: string
+          * host: string
+          * ha_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+          * management_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+          * folder: string
+          * storage:
+            * datastore: string
+        * ha_ip:
+          * default_gateway: string
+          * ipv4:
+            * prefix: int
+            * address: string
+            * subnet_mask: string
+          * ipv6
+            * prefix: int
+            * address: string
+          * dns_servers: [string]
+          * ip_family: one of ['IPV4']
+      * deployment: one of ['AUTO']
+      * vc_spec:
+        * active_location:
+          * port: int
+          * ssl_thumbprint: string
+          * password: string
+          * hostname: string
+          * username: string
+      * active:
+        * ha_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * ha_ip:
+          * default_gateway: string
+          * ipv4:
+            * prefix: int
+            * address: string
+            * subnet_mask: string
+          * ipv6
+            * prefix: int
+            * address: string
+          * dns_servers: [string]
+          * ip_family: one of ['IPV4']
+        * ha_network: string
+    * failover_spec:
+      * planned: bool
+    * undeploy_spec:
+      * force_delete: bool
+      * vc_spec:
+        * active_location:
+          * port: int
+          * ssl_thumbprint: string
+          * password: string
+          * hostname: string
+          * username: string
+      * vms:
+        * witness:
+          * vm: string
+          * bios_uuid: string
+        * passive:
+          * vm: string
+          * bios_uuid: string
+    * mode_spec:
+      * mode: one of ['ENABLED','DISABLED','MAINTENANCE']
+    * check_passive_spec:
+      * placement:
+        * name: string
+        * management_network: string
+        * resource_pool: string
+        * ha_network: string
+        * host: string
+        * ha_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * management_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * folder: string
+        * storage:
+          * datastore: string
+      * vc_spec:
+        * active_location:
+          * port: int
+          * ssl_thumbprint: string
+          * password: string
+          * hostname: string
+          * username: string
+    * redeploy_passive_spec:
+      * failover_ip:
+        * default_gateway: string
+        * ipv4:
+          * prefix: int
+          * address: string
+          * subnet_mask: string
+        * ipv6:
+          * prefix: int
+          * address: string
+        * dns_servers: [string]
+        * ip_family: one of ['IPV4']
+      * placement:
+        * name: string
+        * management_network: string
+        * resource_pool: string
+        * ha_network: string
+        * host: string
+        * ha_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * management_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * folder: string
+        * storage:
+          * datastore: string
+      * vc_spec:
+        * active_location:
+          * port: int
+          * ssl_thumbprint: string
+          * password: string
+          * hostname: string
+          * username: string
+      * ha_ip:
+        * default_gateway: string
+        * ipv4:
+          * prefix: int
+          * address: string
+          * subnet_mask: string
+        * ipv6
+          * prefix: int
+          * address: string
+        * dns_servers: [string]
+        * ip_family: one of ['IPV4']
+    * check_witness_spec:
+      * placement:
+        * name: string
+        * management_network: string
+        * resource_pool: string
+        * ha_network: string
+        * host: string
+        * ha_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * management_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * folder: string
+        * storage:
+          * datastore: string
+      * vc_spec:
+        * active_location:
+          * port: int
+          * ssl_thumbprint: string
+          * password: string
+          * hostname: string
+          * username: string
+    * redeploy_witness_spec:
+      * placement:
+        * name: string
+        * management_network: string
+        * resource_pool: string
+        * ha_network: string
+        * host: string
+        * ha_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * management_network_type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]    
+        * folder: string
+        * storage:
+          * datastore: string
+      * vc_spec:
+        * active_location:
+          * port: int
+          * ssl_thumbprint: string
+          * password: string
+          * hostname: string
+          * username: string
+      * ha_ip:
+        * default_gateway: string
+        * ipv4:
+          * prefix: int
+          * address: string
+          * subnet_mask: string
+        * ipv6
+          * prefix: int
+          * address: string
+        * dns_servers: [string]
+        * ip_family: one of ['IPV4']
+    * validate_spec:
+      * active_location:
+        * port: int
+        * ssl_thumbprint: string
+        * password: string
+        * hostname: string
+        * username: string
+* vmware_vcenter_vcha_facts
+  * implements
+    * /vcenter/vcha/capabilities
+    * /vcenter/vcha/cluster
+    * /vcenter/vcha/cluster/active
+    * /vcenter/vcha/cluster/deployment-type
+    * /vcenter/vcha/cluster/mode
+    * /vcenter/vcha/operations
+  * commands
+    * GET
+    * POST
+  * actions
+    * get
+  * params
+    * partial: bool
+    * vc_spec:
+      * active_location:
+        * port: int
+        * ssl_thumbprint: string
+        * password: string
+        * hostname: string
+        * username: string
 * vmware_vcenter_vcha_cluster_mode
 * vmware_vcenter_vcha_cluster_passive
 * vmware_vcenter_vcha_cluster_witness
-* vmware_vcenter_vcha_operations
 * vmware_vcenter_vcha_vc_credentials
 * vmware_vcenter_vm
   * implements
