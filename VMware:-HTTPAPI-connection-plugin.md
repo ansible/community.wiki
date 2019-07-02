@@ -1402,40 +1402,212 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * password: string
         * hostname: string
         * username: string
-* vmware_vcenter_vcha_cluster_mode
-* vmware_vcenter_vcha_cluster_passive
-* vmware_vcenter_vcha_cluster_witness
-* vmware_vcenter_vcha_vc_credentials
 * vmware_vcenter_vm
   * implements
     * /com/vmware/vcenter/iso/image
+    * /vcenter/vm
+    * /vcenter/vm/vm_id/guest/power
+    * /vcenter/vm/vm_id/hardware/cdrom
+    * /vcenter/vm/vm_id/hardware/cpu
+    * /vcenter/vm/vm_id/hardware/memory
+    * /vcenter/vm/vm_id/power
   * commands
     * POST
+    * PATCH
+    * DELETE
   * actions
     * mount_iso
     * unmount_iso
+    * connect_cdrom
+    * disconnect_cdrom
+    * reboot
+    * shutdown
+    * standby
+    * reset
+    * start
+    * stop
+    * suspend
   * params
+    * state: one of ['present','absent']
     * vm_id or vm_name: string
     * cdrom: string
     * library_item: string
+    * create_spec:
+      * name: string
+      * sata_adapters: array of
+        * bus: int
+        * type: one of ['AHCI']
+        * pci_slot_number: int
+      * placement:
+        * datastore: string
+        * cluster: string
+        * folder: string
+        * resource_pool: string
+        * host: string
+      * hardware_version: one of ['VMX_O3']
+      * memory:
+        * size_MiB: int
+        * hot_add_enabled: bool
+      * storage_policy:
+        * policy: string
+      * scsi_adapter: array of
+        * bus: int
+        * type: one of ['BUSLOGIC']
+        * sharing: one of ['NONE']
+        * pci_slot_number: int
+      * disks: array of
+        * ide:
+          * master: bool
+          * primary: bool
+        * scsi:
+          * bus: int
+          * unit: int
+        * backing:
+          * vmdk_file: string
+          * type: one of ['VMDK_FILE']
+        * sata:
+          * bus: int
+          * unit: int
+        * type: one of ['IDE','SCSI','SATA']
+        * new_vmdk:
+          * storage_policy:
+            * policy: string
+          * name: string
+          * capacity: int
+      * cdroms: array of
+        * allow_guest_control: bool
+        * ide:
+          * master: bool
+          * primary: bool
+        * backing:
+          * host_device: string
+          * device_access_type: one of ['EMULATION']
+          * type: one of ['ISO_FILE']
+          * iso_file: string
+        * sata:
+          * bus: int
+          * unit: int
+        * type: one of ['IDE']
+        * start_connected: bool
+      * parallel_ports: array of
+        * allow_guest_control: bool
+        * backing:
+          * file: string
+          * type: one of ['FILE']
+          * host_device: string
+        * start_connected: bool
+      * cpu:
+        * hot_remove_enabled: bool
+        * count: int
+        * hot_add_enabled: bool
+        * cores_per_socket: int
+      * serial_ports:
+        * allow_guest_control: bool
+        * start_connected: bool
+        * backing:
+          * network_location: string
+          * no_rx_loss: bool
+          * host_device: string
+          * file: string
+          * type: one of ['FILE']
+          * pipe: string
+          * proxy: string
+        * yield_on_poll: bool
+      * guest_os: one of ['DOS']
+      * boot_devices: array of
+        * type: one of ['CDROM']
+      * nics: array of
+        * mac_address: string
+        * mac_type: one of ['MANUAL']
+        * allow_guest_control: bool
+        * pci_slot_number: int
+        * backing:
+          * distributed_port: string
+          * network: string
+          * type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]
+        * upt_compatibility_enabled: bool
+        * type: one of ['E1000']
+        * wake_on_lan_enabled: bool
+        * start_connected: bool
+      * boot:
+        * enter_setup_mode: bool
+        * retry_delay: int
+        * delay: int
+        * retry: bool
+        * efi_legacy_boot: bool
+        * type: one of ['BIOS']
+        * network_protocol: one of ['IPV4']
+      * floppies: array of
+        * allow_guest_control: bool
+        * backing:
+          * image_file: string
+          * type: one of ['IMAGE_FILE']
+          * host_device: string
+        * start_connected: bool
+    * cdrom_create_spec:
+      * allow_guest_control: bool
+      * ide:
+        * master: bool
+        * primary: bool
+      * backing:
+        * host_device: string
+        * device_access_type: one of ['EMULATION']
+        * type: one of ['ISO_FILE']
+        * iso_file: string
+      * sata:
+        * bus: int
+        * unit: int
+      * type: one of ['IDE']
+      * start_connected: bool
+    * cdrom_patch_spec:
+      * allow_guest_control: bool
+      * backing:
+        * host_device: string
+        * device_access_type: one of ['EMULATION']
+        * type: one of ['ISO_FILE']
+        * iso_file: string
+      * start_connected: bool
+    * cpu_spec:
+      * hot_remove_enabled: bool
+      * count: int
+      * hot_add_enabled: bool
+      * cores_per_socket: int
+    * memory_spec:
+      * size_MiB: int
+      * hot_add_enabled: bool
+* vmware_vcenter_vm_facts
+  * implements
+    * /vcenter/vm/vm_id/guest/power
+    * /vcenter/vm/vm_id/hardware/cdrom
+    * /vcenter/vm/vm_id/hardware/cpu
+    * /vcenter/vm/vm_id/hardware/memory
+    * /vcenter/vm/vm_id/power
+  * commands
+    * GET
+  * params
+    * vm_id or vm_name: string
+    * cdrom: string
+    * filter.names: [string]
+    * filter.hosts: [string]
+    * filter.datacenters: [string]
+    * filter.resource_pools: [string]
+    * filter.clusters: [string]
+    * filter.power_states: any of ['','POWERED_OFF','POWERED_ON','SUSPENDED']
+    * filter.folders: [string]
+    * filter.vms: [string]
 * vmware_vcenter_vm_template_library_items
 * vmware_vcenter_vm_guest_identity
 * vmware_vcenter_vm_guest_local_filesystem
-* vmware_vcenter_vm_guest_power
 * vmware_vcenter_vm_hardware
 * vmware_vcenter_vm_hardware_adapter_sata
 * vmware_vcenter_vm_hardware_adapter_scsi
 * vmware_vcenter_vm_hardware_boot
 * vmware_vcenter_vm_hardware_boot_device
-* vmware_vcenter_vm_hardware_cdrom
-* vmware_vcenter_vm_hardware_cpu
 * vmware_vcenter_vm_hardware_disk
 * vmware_vcenter_vm_hardware_ethernet
 * vmware_vcenter_vm_hardware_floppy
-* vmware_vcenter_vm_hardware_memory
 * vmware_vcenter_vm_hardware_parallel
 * vmware_vcenter_vm_hardware_serial
-* vmware_vcenter_vm_power
 * vmware_vcenter_vm_storage_policy
 * vmware_vcenter_vm_storage_policy_compliance
 
