@@ -37,7 +37,7 @@
 | <ul><li>[ ] </li></ul> | win_get_url | feature parity with python | vs get_url, **[#39587](https://github.com/ansible/ansible/issues/39587)** |
 | <ul><li>[ ] </li></ul> | win_group | feature parity with python | vs group |
 | <ul><li>[ ] </li></ul> | win_lineinfile | feature parity with python | vs lineinfile |
-| <ul><li>[ ] </li></ul> | win_stat | feature parity with python | vs stat |
+| <ul><li>[X] </li></ul> | win_stat | feature parity with python | vs stat |
 | <ul><li>[ ] </li></ul> | win_template | feature parity with python | vs template |
 | <ul><li>[ ] </li></ul> | win_uri | feature parity with python | vs uri, [#48629](https://github.com/ansible/ansible/issues/48629) |
 | <ul><li>[ ] </li></ul> | win_user | feature parity with python | vs user |
