@@ -100,7 +100,7 @@
   * Delete changelogs/.changes.yaml which keeps state information for the changelog tool to know what releases a fragment was added for. 
   * Create a new blank porting guide and move it into place:
     ```
-     hacking/porting_guide.py --version X.Y+1
+     hacking/build-ansible.py porting_guide --version X.Y+1
      mv porting-guide-X.Y+1.rst docs/docsite/rst/porting_guides/porting_guide_X.Y+1.rst
      git add docs/docsite/rst/porting_guides/porting_guide_X.Y+1.rst
      ```
@@ -254,7 +254,7 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 * Final + servicing: https://groups.google.com/forum/#!forum/ansible-project
 * Final + servicing: https://groups.google.com/forum/#!forum/ansible-announce
 
-* Use the script `hacking/release-announcement.py --name 'Toshio Kuratomi' --version 2.7.9` to generate a sample release announcement, both short form for twitter and long form for email.  (--version can be repeated to make a unified announcement for multiple versions)
+* Use the script `hacking/build-ansible.py release-announcement --name 'Toshio Kuratomi' --version 2.7.9` to generate a sample release announcement, both short form for twitter and long form for email.  (--version can be repeated to make a unified announcement for multiple versions)
   * You may want to edit the announcement to add additional information.
   * Pre-releases will definitely want to edit bits about the expected next release.
 
@@ -265,7 +265,7 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 #### Twitter
 * RC and beyond (mention @ansible for marketing ReTweet)
   * Example: @ansible 2.6.0 Release Candidate 4 is now available! Get it on PyPI: `pip install ansible==2.6.0rc4`, https://releases.ansible.com/ansible/ or GitHub. Happy testing!
-* Final + servicing: Use the script in `hacking/release-announcement.py`
+* Final + servicing: Use the script in `hacking/build-ansible.py release-announcement`
 
 NOTE: Copying a tweet such as the one above from the Twitter UI may result in additional space(s) being added after the URL.
 
