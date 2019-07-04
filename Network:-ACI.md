@@ -21,6 +21,7 @@
 | Simon Metzger      | [smnmtzgr](https://github.com/smnmtzgr)           | Reviewer | dmTECH GmbH   |
 | Mike Torelli       | [mtorelli](https://github.com/mtorelli)           | Reviewer | NetApp        |
 | Devarshi Shah      | [devarshishah3](https://github.com/devarshishah3) | Reviewer | Cisco         |
+| Derrick Johnson    | [derricktj](https://github.com/derricktj)         | Reviewer |               |
 | Bruno Calogero     | [brunocalogero](https://github.com/brunocalogero) | Member   |               |
 | Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
 | Kamlesh Koladiya   | [koladiya](https://github.com/koladiya)           | Member   | Automation    |
