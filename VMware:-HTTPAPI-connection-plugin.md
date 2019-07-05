@@ -146,7 +146,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
   * params
-    * stat_id or stat_name: string
+    * stat: string
     * query: bool
 * vmware_appliance_networking
   * implements
@@ -314,7 +314,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * POST
   * params
-    * service_id or service_name: string
+    * service: string
     * state: one of ['present','absent']
   * if service is running and state is 'present', then restart
   * alternatively, always restart when state is 'present'
@@ -324,7 +324,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
   * params
-    * service_id or service_name: string
+    * service: string
 * vmware_appliance_shutdown
   * implements
     * /appliance/shutdown/cancel
@@ -427,7 +427,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * PATCH
     * POST
   * params
-    * service_id or service_name: string
+    * service: string
     * startup_type: one of ['AUTOMATIC','MANUAL']
     * state: one of ['present','absent']
     * if service is running, send restart on 'present' or always send 'restart'
@@ -437,7 +437,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
   * params
-    * service_id or service_name: string
+    * service: string
 * vmware_cis_category
   * implements
     * /com/vmware/cis/tagging/category
@@ -450,11 +450,11 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * remove-from-used-by
     * revoke-propagating-permissions
   * params
-    * category_id or category_name: string
+    * category: string
     * description: string
     * cardinality: one of ['SINGLE', 'MULTIPLE']
     * associable_types: ['All','Clusters','Content Libraries','Datacenters','Datastores','Datastore Clusters','Distributed Port Groups','Distributed Switches','Folders','Hosts','Library Items','Networks','Resource Pools','vApps','Virtual Machines']
-    * used_by_entity_id or used_by_entity_name: string
+    * used_by_entity: string
     * state: one of ['present','absent']
 * vmware_cis_category_facts
   * implements
@@ -465,8 +465,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * list-used-categories
   * params
-    * category_id or category_name: string
-    * used_by_entity_id or used_by_entity_name: string
+    * category: string
+    * used_by_entity: string
 * vmware_cis_session
   * implements
     * /com/vmware/cis/session
@@ -496,11 +496,11 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * remove-from-used-by
     * revoke-propagating-permissions
   * params
-    * tag_id or tag_name: string
+    * tag: string
     * name: string
-    * category_id or category_name: string
+    * category: string
     * description: string
-    * used_by_entity_id or used_by_entity_name: string
+    * used_by_entity: string
     * state: one of ['present','absent','revoked']
 * vmware_cis_tag_facts
   * implements
@@ -512,8 +512,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * list-used-tags
     * list-tags-for-category
   * params
-    * tag_id or tag_name: string
-    * used_by_entity_id or used_by_entity_name: string
+    * tag: string
+    * used_by_entity: string
 * vmware_cis_tag_association
   * implements
     * /com/vmware/cis/tagging/tag_association
@@ -527,7 +527,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * detach
     * detach-tag-from-multiple-objects
   * params
-    * tag_id or tag_name: string
+    * tag: string
     * object_id:
       * id: string
       * type: string
@@ -544,7 +544,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * list-attached-tags-on-objects
     * list-attached-objects
   * params
-    * tag_id or tag_name: string
+    * tag: string
     * tag_ids: [string]
     * object_id:
       * id: string
@@ -601,7 +601,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * evict
     * sync
   * params
-    * library_id or library_name: string
+    * library: string
     * update_spec:
       * name: string
       * last_sync_time: date-time
@@ -650,7 +650,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * find
     * get
   * params
-    * library_id or library_name: string
+    * library: string
     * library_type: one of ['LOCAL','SUBSCRIBED']
 * vmware_content_item
   * Much of the implemented APIs will be hidden from the user. The user will specify library and item names, then identify the files to download or update. Download and update sessions have a five minute life span and require keep-alive to extend them.
@@ -661,6 +661,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /com/vmware/content/library/item/update-session
     * /com/vmware/content/library/item/update-session/file
     * /com/vmware/content/library/subscribed-item
+    * /vcenter/vm-template/library-items
   * commands
     * PATCH
     * POST
@@ -675,14 +676,15 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * complete
     * evict
     * sync
+    * deploy
   * params
-    * library_item_id or library_item_name: string
+    * library_item: string
     * item_spec: used for item_create_spec, item_update_spec, destination_create_spec
       * name: string
       * description: string
       * content_version: string
       * last_sync_time: date-time
-      * library_id: string
+      * library: string
       * cached: bool
       * id: string
       * type: string
@@ -695,6 +697,76 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * publish_spec:
       * force_sync_content: bool
       * subscriptions: [ subscription: string ]
+    * vm_create_spec:
+      * description: string
+      * source_vm: string
+      * library: string
+      * name: string
+      * disk_storage_overrides: array of
+        * value:
+          * storage_policy:
+            * policy: string
+            * type: one of ['USE_SPECIFIED_POLICY']
+          * datastore: string
+        * key: string
+      * placement:
+        * resource_pool: string
+        * folder: string
+        * host: string
+        * cluster: string
+      * vm_home_storage:
+        * storage_policy:
+          * policy: string
+          * type: one of ['USE_SPECIFIED_POLICY']
+        * datastore: string
+      * disk_storage:
+        * storage_policy:
+          * policy: string
+          * type: one of ['USE_SPECIFIED_POLICY']
+        * datastore: string
+    * deploy_spec:
+      * guest_customization:
+        * name: string
+      * description: string
+      * disk_storage:
+        * storage_policy:
+          * policy: string
+          * type: one of ['USE_SPECIFIED_POLICY']
+        * datastore: string
+      * name: string
+      * disk_storage_overrides: array of
+        * value:
+          * storage_policy:
+            * policy: string
+            * type: one of ['USE_SPECIFIED_POLICY']
+          * datastore: string
+        * key: string
+      * hardware_customization:
+        * disks_to_remove: [string]
+        * disks_to_update: array of
+          * value:
+            * capacity: int
+          * key: string
+        * cpu_update:
+          * num_cpus: int
+          * num_cores_per_socket: int
+        * memory_update:
+          * memory: int
+        * nics: array of
+          * value:
+            * network: string
+          * key: string
+      * vm_home_strategy:
+        * storage_policy:
+          * policy: string
+          * type: one of ['USE_SPECIFIED_POLICY']
+        * datastore: string
+      * placement:
+        * resource_pool: string
+        * folder: string
+        * host: string
+        * cluster: string
+      * powered_on: bool
     * client_token: string
     * client_error_message: string
     * progress: int
@@ -711,20 +783,21 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /com/vmware/content/library/item/storage
     * /com/vmware/content/library/item/update-session
     * /com/vmware/content/library/item/update-session/file
+    * /vcenter/vm-template/library-items
   * commands
     * GET
     * POST
   * actions
     * find
     * get
-  * library_id or library_name: string
-  * library_item_id or library_item_name: string
+  * library: string
+  * library_item: string
   * find_spec:
     * name: string
     * library_id: string
     * cached: bool
     * type: string
-    * source_id or source_name: string
+    * source: string
   * download_session_id
   * update_session_id
 * vmware_vapi_metadata_authentication_component
@@ -790,7 +863,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
   * params
-    * cluster_id or cluster_name: string
+    * cluster: string
     * filter.datacenters: [string]
     * filter.folders: [string]
     * filter.clusters: [string]
@@ -802,7 +875,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * POST
     * DELETE
   * params
-    * datacenter_id or datacenter_name: string
+    * datacenter: string
     * name: string
     * folder: string
     * state: one of ['present','absent']
@@ -822,7 +895,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
   * params
-    * datastore_id or datastore_name: string
+    * datastore: string
     * filter.datastores: [string]
     * filter.datacenters: [string]
     * filter.folders: [string]
@@ -1000,7 +1073,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * force_add: bool
       * thumbprint: string
       * port: int
-    * host_id or host_name: string
+    * host: string
     * state: one of ['present','absent','disconnected']
 * vmware_vcenter_host_facts
   * implements
@@ -1053,10 +1126,10 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * flags: [string]
       * name: string
     * create_target:
-      * library_id or library_name: string
-      * library_item_id: string
+      * library: string
+      * library_item: string
     * client_token: string
-    * ovf_library_item_id: string
+    * ovf_library_item: string
     * deployment_spec:
       * additional_parameters: [ dict ]
       * network_mappings: array of
@@ -1067,14 +1140,14 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * key: string
         * value:
           * provisioning: one of ['thick','thin']
-          * datastore_id: string
+          * datastore: string
           * type: one of ['DATASTORE']
-          * storage_profile_id: string
+          * storage_profile: string
       * annotation: string
       * storage_provisioning: one of ['thick','thin']
-      * default_datastore_id: string
+      * default_datastore: string
       * flags: [string]
-      * storage_profile_id: string
+      * storage_profile: string
       * name: string
       * locale: string
     * state: one of ['present','absent']
@@ -1090,17 +1163,17 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * filter
   * params
-    * ovf_library_item_id or ovf_library_item_name: string
-    * folder_id or folder_name: string
-    * resource_pool_id or resource_pool_name: string
-    * host_id or host_name: string
+    * ovf_library_item: string
+    * folder: string
+    * resource_pool: string
+    * host: string
 * vmware_vcenter_resource_pool_facts
   * implements
     * /vcenter/resource-pool
   * commands
     * GET
   * params
-    * resource_pool_id or resource_pool_name: string
+    * resource_pool: string
     * filter.clusters: [string]
     * filter.names: [string]
     * filter.parent_resource_pools: [string]
@@ -1118,7 +1191,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * start
     * stop
   * params
-    * service_id: string
+    * service: string
     * update_spec:
       * startup_type: one of ['MANUAL','AUTOMATIC']
 * vmware_vcenter_service_facts
@@ -1127,7 +1200,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * commands
     * GET
   * params
-    * service_id: string
+    * service: string
 * vmware_vcenter_storage_policies
 * vmware_vcenter_storage_policies_facts
   * implements
@@ -1139,7 +1212,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * actions
     * check-compatibility
   * params
-    * policy_id: string
+    * policy: string
     * datastores: [string]
     * filter.policies: [string]
     * filter.status: any of ['','COMPLIANT','NON_COMPLIANT','UNKNOWN','UNKNOWN_COMPLIANCE','NOT_APPLICABLE','OUT_OF_DATE']
@@ -1407,17 +1480,25 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /com/vmware/vcenter/iso/image
     * /vcenter/vm
     * /vcenter/vm/vm_id/guest/power
+    * /vcenter/vm/vm_id/hardware
+    * /vcenter/vm/vm_id/hardware/adapter/sata
+    * /vcenter/vm/vm_id/hardware/adapter/scsi
+    * /vcenter/vm/vm_id/hardware/boot
+    * /vcenter/vm/vm_id/hardware/boot/device
     * /vcenter/vm/vm_id/hardware/cdrom
     * /vcenter/vm/vm_id/hardware/cpu
+    * /vcenter/vm/vm_id/hardware/disk
     * /vcenter/vm/vm_id/hardware/memory
     * /vcenter/vm/vm_id/power
   * commands
     * POST
     * PATCH
+    * PUT
     * DELETE
   * actions
     * mount_iso
     * unmount_iso
+    * upgrade
     * connect_cdrom
     * disconnect_cdrom
     * reboot
@@ -1429,7 +1510,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * suspend
   * params
     * state: one of ['present','absent']
-    * vm_id or vm_name: string
+    * vm: string
+    * adapter: string
     * cdrom: string
     * library_item: string
     * create_spec:
@@ -1544,6 +1626,19 @@ This section provides direct implementation of VMware ReST API commands. Consist
           * type: one of ['IMAGE_FILE']
           * host_device: string
         * start_connected: bool
+    * boot_patch_spec:
+      * retry_delay: int
+      * enter_setup_mode: bool
+      * delay: int
+      * efi_legacy_boot: bool
+      * type: one of ['BIOS']
+      * retry: bool
+      * network_protocol: one of ['IPV4']
+    * boot_device_spec:
+      * devices: array of
+        * nic: string
+        * type: one of ['CDROM']
+        * disks: [string]
     * cdrom_create_spec:
       * allow_guest_control: bool
       * ide:
@@ -1572,21 +1667,45 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * count: int
       * hot_add_enabled: bool
       * cores_per_socket: int
+    * hardware_upgrade_spec:
+      * version: one of ['VMX_03']
+    * hardware_patch_spec:
+      * upgrade_version: one of ['VMX_03']
+      * upgrade_policy: one of ['NEVER']
     * memory_spec:
       * size_MiB: int
       * hot_add_enabled: bool
+    * sata_create_spec:
+      * type: one of ['AHCI']
+      * pci_slot_number: int
+      * bus: int
+    * scsi_create_spec:
+      * sharing: one of ['NONE']
+      * type: one of ['BUSLOGIC']
+      * pci_slot_number: int
+      * bus: int
+    * scsi_update_spec:
+      * sharing: one of ['NONE']
 * vmware_vcenter_vm_facts
   * implements
     * /vcenter/vm/vm_id/guest/power
+    * /vcenter/vm/vm_id/hardware
+    * /vcenter/vm/vm_id/hardware/adapter/sata
+    * /vcenter/vm/vm_id/hardware/adapter/scsi
+    * /vcenter/vm/vm_id/hardware/boot
+    * /vcenter/vm/vm_id/hardware/boot/device
     * /vcenter/vm/vm_id/hardware/cdrom
     * /vcenter/vm/vm_id/hardware/cpu
+    * /vcenter/vm/vm_id/hardware/disk
     * /vcenter/vm/vm_id/hardware/memory
     * /vcenter/vm/vm_id/power
   * commands
     * GET
   * params
-    * vm_id or vm_name: string
+    * vm: string
+    * adapter: string
     * cdrom: string
+    * disk: string
     * filter.names: [string]
     * filter.hosts: [string]
     * filter.datacenters: [string]
@@ -1595,14 +1714,8 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * filter.power_states: any of ['','POWERED_OFF','POWERED_ON','SUSPENDED']
     * filter.folders: [string]
     * filter.vms: [string]
-* vmware_vcenter_vm_template_library_items
 * vmware_vcenter_vm_guest_identity
 * vmware_vcenter_vm_guest_local_filesystem
-* vmware_vcenter_vm_hardware
-* vmware_vcenter_vm_hardware_adapter_sata
-* vmware_vcenter_vm_hardware_adapter_scsi
-* vmware_vcenter_vm_hardware_boot
-* vmware_vcenter_vm_hardware_boot_device
 * vmware_vcenter_vm_hardware_disk
 * vmware_vcenter_vm_hardware_ethernet
 * vmware_vcenter_vm_hardware_floppy
