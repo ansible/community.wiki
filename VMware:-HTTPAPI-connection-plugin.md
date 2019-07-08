@@ -27,14 +27,25 @@ This document describes the design philosophy, milestones and objectives to crea
 ## Library
 ### Core
 This section provides direct implementation of VMware ReST API commands. Consists of a single module that implements all APIs, and multiple modules that each implement all relevant commands for a single API entity, as specified by VMware's Swagger document. Multiple related API entities may be combined into a single module if deemed more efficient. It is recommended that the individual modules simply parse their params and pass to vmware_commands for execution to minimize redundant coding. The modules are
-* vmware_commands
+* vmware_core_commands
   * implements all VMware ReSTful APIs
   * commands can be placed into a list to be executed in order
   * commands are of the form [COMMAND] [API] [OBJECT] [ACTION] [param:value]...
-    * COMMAND is one of GET, PATCH, POST, PUT, or DELETE
+    * COMMAND is one of PATCH, POST, PUT, or DELETE
     * API is one of APPLIANCE, CIS, CONTENT, VAPI, or VCENTER
     * OBJECT is a valid API entity defined in VMware's Swagger document
     * ACTION is an optional field usually required for a PATCH, POST or PUT
+    * Optional parameters can be specified as colon-separated name-value pairs
+  * relevant filters and modifiers can be specified per command
+  * supports all command filters and modifiers
+* vmware_core_facts
+  * implements all VMware ReSTful APIs
+  * commands can be placed into a list to be executed in order
+  * commands are of the form [COMMAND] [API] [OBJECT] [ACTION]
+    * COMMAND is one of GET or POST
+    * API is one of APPLIANCE, CIS, CONTENT, VAPI or VCENTER
+    * OBJECT is a valid API entity defined in VMware's Swagger document
+    * ACTION is an optional field for the POST command
     * Optional parameters can be specified as colon-separated name-value pairs
   * relevant filters and modifiers can be specified per command
   * supports all command filters and modifiers
