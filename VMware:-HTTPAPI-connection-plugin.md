@@ -1488,8 +1488,13 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /vcenter/vm/vm_id/hardware/cdrom
     * /vcenter/vm/vm_id/hardware/cpu
     * /vcenter/vm/vm_id/hardware/disk
+    * /vcenter/vm/vm_id/hardware/ethernet
+    * /vcenter/vm/vm_id/hardware/floppy
     * /vcenter/vm/vm_id/hardware/memory
+    * /vcenter/vm/vm_id/hardware/parallel
+    * /vcenter/vm/vm_id/hardware/serial
     * /vcenter/vm/vm_id/power
+    * /vcenter/vm/vm_id/storage/policy
   * commands
     * POST
     * PATCH
@@ -1501,6 +1506,14 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * upgrade
     * connect_cdrom
     * disconnect_cdrom
+    * connect_floppy
+    * disconnect_floppy
+    * connect_nic
+    * disconnect_nic
+    * connect_parallel
+    * disconnect_parallel
+    * connect_serial
+    * disconnect_serial
     * reboot
     * shutdown
     * standby
@@ -1508,12 +1521,18 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * start
     * stop
     * suspend
+    * check
   * params
     * state: one of ['present','absent']
     * vm: string
     * adapter: string
     * cdrom: string
+    * disk: string
+    * floppy: string
     * library_item: string
+    * nic: string
+    * parallel_port: string
+    * serial_port: string
     * create_spec:
       * name: string
       * sata_adapters: array of
@@ -1662,11 +1681,44 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * type: one of ['ISO_FILE']
         * iso_file: string
       * start_connected: bool
+    * check_spec:
+      * disks: [string]
+      * vm_home: bool
     * cpu_spec:
       * hot_remove_enabled: bool
       * count: int
       * hot_add_enabled: bool
       * cores_per_socket: int
+    * disk_update_spec:
+      * backing:
+        * vmdk_file: string
+        * type: one of ['VMDK_FILE']
+    * disk_create_spec:
+      * sata:
+        * unit: int
+        * bus: int
+      * ide:
+        * primary: bool
+        * master: bool
+      * type: one of ['IDE','SATA','SCSI']
+      * new_vmdk:
+        * name: string
+        * capacity: int
+        * storage_policy:
+          * policy: string
+      * scsi:
+        * unit: int
+        * bus: int
+      * backlog:
+        * vmdk_file: string
+        * type: one of ['VMDK_FILE']
+    * floppy_spec:
+      * allow_guest_control: bool
+      * backing:
+        * image_file: string
+        * type: one of ['IMAGE_FILE']
+        * host_device: string
+      * start_connected: bool
     * hardware_upgrade_spec:
       * version: one of ['VMX_03']
     * hardware_patch_spec:
@@ -1675,6 +1727,35 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * memory_spec:
       * size_MiB: int
       * hot_add_enabled: bool
+    * nic_spec:
+      * mac_address: string
+      * mac_type: one of ['MANUAL']
+      * allow_guest_control: bool
+      * pci_slot_number: int
+      * backing:
+        * distributed_port: string
+        * network: string
+        * type: one of ['STANDARD_PORTGROUP','DISTRIBUTED_PORTGROUP','OPAQUE_NETWORK]
+      * upt_compatibility_enabled: bool
+      * type: one of ['E1000']
+      * wake_on_lan_enabled: bool
+      * start_connected: bool
+    * parallel_spec:
+      * allow_guest_control: bool
+      * backing:
+        * file: string
+        * type: one of ['FILE']
+        * host_device: string
+      * start_connected: bool
+    * policy_spec:
+      * disks: array of
+        * key: string
+        * value:
+          * policy: string
+          * type: one of ['USE_SPECIFIED_POLICY']
+      * vm_home:
+        * policy: string
+        * type: one of ['USE_SPECIFIED_POLICY']
     * sata_create_spec:
       * type: one of ['AHCI']
       * pci_slot_number: int
@@ -1686,8 +1767,22 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * bus: int
     * scsi_update_spec:
       * sharing: one of ['NONE']
+    * serial_spec:
+      * allow_guest_control: bool
+      * yield_on_poll: bool
+      * backing:
+        * network_location: string
+        * pipe: string
+        * proxy: string
+        * no_rx_loss: bool
+        * host_device: string
+        * file: string
+        * type: one of ['FILE']
+      * start_connected: bool
 * vmware_vcenter_vm_facts
   * implements
+    * /vcenter/vm/vm_id/guest/identity
+    * /vcenter/vm/vm_id/guest/local-filesystem
     * /vcenter/vm/vm_id/guest/power
     * /vcenter/vm/vm_id/hardware
     * /vcenter/vm/vm_id/hardware/adapter/sata
@@ -1697,15 +1792,18 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /vcenter/vm/vm_id/hardware/cdrom
     * /vcenter/vm/vm_id/hardware/cpu
     * /vcenter/vm/vm_id/hardware/disk
+    * /vcenter/vm/vm_id/hardware/ethernet
+    * /vcenter/vm/vm_id/hardware/floppy
     * /vcenter/vm/vm_id/hardware/memory
+    * /vcenter/vm/vm_id/hardware/parallel
+    * /vcenter/vm/vm_id/hardware/serial
     * /vcenter/vm/vm_id/power
+    * /vcenter/vm/vm_id/storage/policy
+    * /vcenter/vm/vm_id/storage/policy/compliance
   * commands
     * GET
   * params
     * vm: string
-    * adapter: string
-    * cdrom: string
-    * disk: string
     * filter.names: [string]
     * filter.hosts: [string]
     * filter.datacenters: [string]
@@ -1714,15 +1812,6 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * filter.power_states: any of ['','POWERED_OFF','POWERED_ON','SUSPENDED']
     * filter.folders: [string]
     * filter.vms: [string]
-* vmware_vcenter_vm_guest_identity
-* vmware_vcenter_vm_guest_local_filesystem
-* vmware_vcenter_vm_hardware_disk
-* vmware_vcenter_vm_hardware_ethernet
-* vmware_vcenter_vm_hardware_floppy
-* vmware_vcenter_vm_hardware_parallel
-* vmware_vcenter_vm_hardware_serial
-* vmware_vcenter_vm_storage_policy
-* vmware_vcenter_vm_storage_policy_compliance
 
 ### Access
 Administer permissions or grant access to areas of vSphere or vCenter
