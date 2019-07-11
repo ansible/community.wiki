@@ -62,7 +62,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * dcui: bool
     * shell: bool
     * ssh: bool
-* vmware_appliance_access_facts _NOTE(Gonéri): The *_facts modules should be renamed with the _info instead, to avoid module name transition._
+* vmware_appliance_access_facts _NOTE(Gonéri): The *"facts" modules should be renamed with the "info" extensio instead, this to avoid module name transition._
   * implements
     * /appliance/access/consolecli
     * /appliance/access/dcui
