@@ -26,7 +26,7 @@ Currently using the Molecule agenda [Molecule Agenda](https://github.com/ansible
 
 ## Community
 * [John Gundalow Barker](https://github.com/gundalow) (@gundalow), [interim BDFL](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life)
-* [Luke Murphy](https://github.com/decentral1se), decentral1se, Linode (implemented but not maintaining), Hetzner Cloud (implemented but not maintaining)
+* [Luke Murphy](https://github.com/decentral1se), decentral1se
 * [Fabrice Flore-Thébault](https://github.com/themr0c), themr0c
 * [Ben Watson](https://github.com/watsonb), watsonb
 * [Nick Wilburn](https://github.com/ragingpastry), nwilburn
