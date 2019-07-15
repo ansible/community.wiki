@@ -22,7 +22,7 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 
 ## Network modules: 
-* vyos_interfaces [[VYOS_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_interfaces%5D)
+* vyos_interfaces [[VYOS_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BVYOS_interfaces%5D)
 * vyos_l3_interfaces [[VYOS_l3_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_l3_interfaces%5D)
 * vyos_lag_interfaces [[VYOS_lag_interfaces]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_lag_interfaces%5D)
 * vyos_vlan [[VYOS_vlan]](https://github.com/ansible/ansible/projects/10?card_filter_query=%5BVYOS_vlan%5D)[Possibly does not apply to this platform]
