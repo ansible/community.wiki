@@ -9,7 +9,9 @@ Feedback welcome in `#ansible-network` on Freenode or on [slack](https://join.sl
 ## Follow our progress
 
 [GitHub Project Bugs](https://github.com/ansible/ansible/projects/10)
+
 [GitHub Project Features](https://github.com/orgs/ansible/projects/26)
+
 [Ansible Network Roles Project](https://github.com/orgs/ansible-network/projects/1)
 
 Note: To see which cards in our project pertain to a specific roadmap item, use the filter cards feature and filter using the keyword associated with each roadmap item e.g. [NET_CONF].
