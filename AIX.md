@@ -57,17 +57,22 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 | Module | PR # | Status |
 |-|-|-|
-| timezone | [#58838](https://github.com/ansible/ansible/pull/58838) | shipped 🚀 |
+| timezone | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58838.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58838.svg?label=%20) |
+
+
 
 **🐛 bugfixes **
 
-| Issue # | Name | PR # | Status |
+| Issue#/Status | Name | PR # | PR Status |
 |-|-|-|-|
-| [#51754](https://github.com/ansible/ansible/issues/51754) | Discover of all devices fail in aix_devices.py module | [#59112 ](https://github.com/ansible/ansible/pull/59112) | submitted 🔀 |
-| [#51755](https://github.com/ansible/ansible/issues/51755) | Removing device fail in aix_devices.py module | [#59081](https://github.com/ansible/ansible/pull/59081) | submitted 🔀 |
-| [#53366](https://github.com/ansible/ansible/issues/53366) | aix_devices doesn't handle multiple attribute instances | [#59081](https://github.com/ansible/ansible/pull/59081) | submitted 🔀 |
-| [#58522](https://github.com/ansible/ansible/issues/58522) | aix_lvg does not cleanly handle incorrect PP sizes and fails with 'OK' | [#58651](https://github.com/ansible/ansible/pull/58651) | submitted 🔀 |
-| [#58609](https://github.com/ansible/ansible/issues/58609) | aix_filesystem.py - fail_json() missing msg | [#58642](https://github.com/ansible/ansible/pull/58642) | shipped 🚀 |
+| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/51754.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/51754.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/59112.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/59112.svg?label=%20)
+| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/51755.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/51755.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/59081.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/59081.svg?label=%20)
+| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/53366.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/53366.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/59081.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/59081.svg?label=%20)
+| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58522.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58522.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58651.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58651.svg?label=%20)
+| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58609.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58609.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58642.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58642.svg?label=%20)
+
+
+
 
 ### v2.8 release notes
 *to be cleaned up*
@@ -113,9 +118,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:aix]]
 
 ### future
-- Mark everything with [[gitmoji|https://github.com/carloscuesta/gitmoji]]
-  - 🚀 - Shipped
-  - 🔀 - PR Submitted(?)
 - **TBD**
 
 ## Links
