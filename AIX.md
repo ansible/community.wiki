@@ -63,13 +63,36 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 **🐛 bugfixes **
 
-| Issue#/Status | Name | PR # | PR Status |
+| Issue#/Status | Name | PR#/Status | PR Name |
 |-|-|-|-|
-| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/51754.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/51754.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/59112.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/59112.svg?label=%20)
-| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/51755.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/51755.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/59081.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/59081.svg?label=%20)
-| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/53366.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/53366.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/59081.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/59081.svg?label=%20)
-| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58522.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58522.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58651.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58651.svg?label=%20)
-| ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58609.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58609.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/title/ansible/ansible/58642.svg) | ![GitHub issue/pull request detail](https://img.shields.io/github/issues/detail/state/ansible/ansible/58642.svg?label=%20)
+| [![InumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/51754.svg)](https://github.com/ansible/ansible/issues/51754) | [![Iname](https://img.shields.io/github/issues/detail/title/ansible/ansible/51754.svg?label=%20)](https://github.com/ansible/ansible/issues/51754) | [![PRnumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/59112.svg)](https://github.com/ansible/ansible/pull/59112) | [![PRname](https://img.shields.io/github/issues/detail/title/ansible/ansible/59112.svg?label=%20)](https://github.com/ansible/ansible/pull/59112)
+| [![InumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/51755.svg)](https://github.com/ansible/ansible/issues/51755) | [![Iname](https://img.shields.io/github/issues/detail/title/ansible/ansible/51755.svg?label=%20)](https://github.com/ansible/ansible/issues/51755) | [![PRnumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/59081.svg)](https://github.com/ansible/ansible/pull/59081) | [![PRname](https://img.shields.io/github/issues/detail/title/ansible/ansible/59081.svg?label=%20)](https://github.com/ansible/ansible/pull/59081)
+| [![InumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/53366.svg)](https://github.com/ansible/ansible/issues/53366) | [![Iname](https://img.shields.io/github/issues/detail/title/ansible/ansible/53366.svg?label=%20)](https://github.com/ansible/ansible/issues/53366) | [![PRnumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/59081.svg)](https://github.com/ansible/ansible/pull/59081) | [![PRname](https://img.shields.io/github/issues/detail/title/ansible/ansible/59081.svg?label=%20)](https://github.com/ansible/ansible/pull/59081)
+| [![InumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/58522.svg)](https://github.com/ansible/ansible/issues/58522) | [![Iname](https://img.shields.io/github/issues/detail/title/ansible/ansible/58522.svg?label=%20)](https://github.com/ansible/ansible/issues/58522) | [![PRnumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/58651.svg)](https://github.com/ansible/ansible/pull/58651) | [![PRname](https://img.shields.io/github/issues/detail/title/ansible/ansible/58651.svg?label=%20)](https://github.com/ansible/ansible/pull/58651)
+| [![InumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/58609.svg)](https://github.com/ansible/ansible/issues/58609) | [![Iname](https://img.shields.io/github/issues/detail/title/ansible/ansible/58609.svg?label=%20)](https://github.com/ansible/ansible/issues/58609) | [![PRnumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/58642.svg)](https://github.com/ansible/ansible/pull/58642) | [![PRname](https://img.shields.io/github/issues/detail/title/ansible/ansible/58642.svg?label=%20)](https://github.com/ansible/ansible/pull/58642)
+
+<!--
+<!--
+| Issue#/Status | Name | PR#/Status | PR Name |
+|-|-|-|-|
+{%- for item in items %}
+| [![InumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/{{item.issue}}.svg)](https://github.com/ansible/ansible/issues/{{item.issue}}) | [![Iname](https://img.shields.io/github/issues/detail/title/ansible/ansible/{{item.issue}}.svg?label=%20)](https://github.com/ansible/ansible/issues/{{item.issue}}) | [![PRnumStatus](https://img.shields.io/github/issues/detail/state/ansible/ansible/{{item.pr}}.svg)](https://github.com/ansible/ansible/pull/{{item.pr}}) | [![PRname](https://img.shields.io/github/issues/detail/title/ansible/ansible/{{item.pr}}.svg?label=%20)](https://github.com/ansible/ansible/pull/{{item.pr}})
+{%- endfor %}
+
+items:
+  - issue: 51754
+    pr: 59112
+  - issue: 51755
+    pr: 59081
+  - issue: 53366
+    pr: 59081
+  - issue: 58522
+    pr: 58651
+  - issue: 58609
+    pr: 58642
+-->
+-->
+
 
 
 
