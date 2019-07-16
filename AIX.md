@@ -43,7 +43,25 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Action plan
 
-### v2.8 release
+### v2.9 release goals
+
+**New AIX modules 💖**
+
+- TBD
+
+**New Support in Existing modules ✨**
+
+- timezone now supports aix - [#58838 🚀](https://github.com/ansible/ansible/pull/58838)  
+
+**bugfixes 🐛**
+
+- [#51755 Removing device fail in aix_devices.py module](https://github.com/ansible/ansible/issues/51755) - [#59081 submitted 🔀](https://github.com/ansible/ansible/pull/59081)
+- [#53366 aix_devices doesn't handle multiple attribute instances](https://github.com/ansible/ansible/issues/53366) - [#59081 submitted 🔀](https://github.com/ansible/ansible/pull/59081)
+- [#51754 Discover of all devices fail in aix_devices.py module](https://github.com/ansible/ansible/issues/51754) - [#59112 submitted 🔀](https://github.com/ansible/ansible/pull/59112)  
+- [#58522 aix_lvg does not cleanly handle incorrect PP sizes and fails with 'OK'](https://github.com/ansible/ansible/issues/58522) - [#58651 submitted 🔀](https://github.com/ansible/ansible/pull/58651)
+
+### v2.8 release notes
+*to be cleaned up*
 - New AIX modules:
   - aix_chsec -- @flynn1973
     [#49057](https://github.com/ansible/ansible/pull/49057)
@@ -86,6 +104,9 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:aix]]
 
 ### future
+- Mark everything with [[gitmoji|https://github.com/carloscuesta/gitmoji]]
+  - 🚀 - Shipped
+  - 🔀 - PR Submitted(?)
 - **TBD**
 
 ## Links
