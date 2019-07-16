@@ -43,22 +43,31 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Action plan
 
-### v2.9 release goals
+### v2.9 release goals 
 
-**New AIX modules 💖**
+*[(Ansible Roadmap)](https://docs.ansible.com/ansible/devel/roadmap/ROADMAP_2_9.html)*
 
-- TBD
+**💖 New AIX modules **
 
-**New Support in Existing modules ✨**
+| Module | PR # | Status |
+|-|-|-|
+| | | |
 
-- timezone now supports aix - [#58838 🚀](https://github.com/ansible/ansible/pull/58838)  
+**✨ New Support in Existing modules **
 
-**bugfixes 🐛**
+| Module | PR # | Status |
+|-|-|-|
+| timezone | [#58838](https://github.com/ansible/ansible/pull/58838) | shipped 🚀 |
 
-- [#51755 Removing device fail in aix_devices.py module](https://github.com/ansible/ansible/issues/51755) - [#59081 submitted 🔀](https://github.com/ansible/ansible/pull/59081)
-- [#53366 aix_devices doesn't handle multiple attribute instances](https://github.com/ansible/ansible/issues/53366) - [#59081 submitted 🔀](https://github.com/ansible/ansible/pull/59081)
-- [#51754 Discover of all devices fail in aix_devices.py module](https://github.com/ansible/ansible/issues/51754) - [#59112 submitted 🔀](https://github.com/ansible/ansible/pull/59112)  
-- [#58522 aix_lvg does not cleanly handle incorrect PP sizes and fails with 'OK'](https://github.com/ansible/ansible/issues/58522) - [#58651 submitted 🔀](https://github.com/ansible/ansible/pull/58651)
+**🐛 bugfixes **
+
+| Issue # | Name | PR # | Status |
+|-|-|-|-|
+| [#51754](https://github.com/ansible/ansible/issues/51754) | Discover of all devices fail in aix_devices.py module | [#59112 ](https://github.com/ansible/ansible/pull/59112) | submitted 🔀 |
+| [#51755](https://github.com/ansible/ansible/issues/51755) | Removing device fail in aix_devices.py module | [#59081](https://github.com/ansible/ansible/pull/59081) | submitted 🔀 |
+| [#53366](https://github.com/ansible/ansible/issues/53366) | aix_devices doesn't handle multiple attribute instances | [#59081](https://github.com/ansible/ansible/pull/59081) | submitted 🔀 |
+| [#58522](https://github.com/ansible/ansible/issues/58522) | aix_lvg does not cleanly handle incorrect PP sizes and fails with 'OK' | [#58651](https://github.com/ansible/ansible/pull/58651) | submitted 🔀 |
+| [#58609](https://github.com/ansible/ansible/issues/58609) | aix_filesystem.py - fail_json() missing msg | [#58642](https://github.com/ansible/ansible/pull/58642) | shipped 🚀 |
 
 ### v2.8 release notes
 *to be cleaned up*
