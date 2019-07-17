@@ -54,6 +54,8 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 * junos_vlan [[Junos_vlan]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BJunos_vlan%5D)
 * junos_lacp [[Junos_lacp]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BJunos_lacp%5D)
 * junos_lacp_interfaces [[Junos_lacp_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BJunos_lacp_interfaces%5D)
+* junos_lldp [[Junos_lldp]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BJunos_lldp%5D)
+* junos_lldp_interfaces [[Junos_lldlp_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BJunos_lldp_interfaces%5D)
 
 * eos_interfaces [[Eos_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BEos_interfaces%5D)
 * eos_l2_interfaces [[Eos_l2_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BEos_l2_interfaces%5D)
