@@ -21,7 +21,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Action plan
 
-1. Get first PR commited [Member (cassandra_backup)](https://github.com/ansible/ansible/pull/56332).
+1. Get first PR commited [(cassandra_backup)](https://github.com/ansible/ansible/pull/56332).
 2. Plan / schedule for remaining Cassandra modules (>10).
 
 ### future
