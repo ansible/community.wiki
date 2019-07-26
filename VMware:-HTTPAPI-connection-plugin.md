@@ -38,7 +38,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * Optional parameters can be specified as colon-separated name-value pairs
   * relevant filters and modifiers can be specified per command
   * supports all command filters and modifiers
-* vmware_core_facts
+* vmware_core_info
   * implements all VMware ReSTful APIs
   * commands can be placed into a list to be executed in order
   * commands are of the form [COMMAND] [API] [OBJECT] [ACTION]
@@ -62,7 +62,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * dcui: bool
     * shell: bool
     * ssh: bool
-* vmware_appliance_access_facts _NOTE(Gonéri): The *"facts" modules should be renamed with the "info" extensio instead, this to avoid module name transition._
+* vmware_appliance_access_info _NOTE(Gonéri): The *"facts" modules should be renamed with the "info" extensio instead, this to avoid module name transition._
   * implements
     * /appliance/access/consolecli
     * /appliance/access/dcui
@@ -70,7 +70,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/access/ssh
   * commands
     * GET
-* vmware_appliance_health_facts
+* vmware_appliance_health_info
   * implements
     * /appliance/health
     * /appliance/health/applmgmt
@@ -109,7 +109,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * min_days_between_password_change: int
     * username: string
     * state: one of ['present','absent']
-* vmware_appliance_accounts_facts
+* vmware_appliance_accounts_info
   * implements
     * /appliance/local-accounts
   * commands
@@ -126,7 +126,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * max_days: int
       * warn_days: int
       * min_days: int
-* vmware_appliance_accounts_policy_facts
+* vmware_appliance_accounts_policy_info
   * implements
     * /appliance/local-accounts/global-policy
   * commands
@@ -145,12 +145,12 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * port: int
       * protocol: one of ['TLS',]
     * send_test_message: string
-* vmware_appliance_logging_facts
+* vmware_appliance_logging_info
   * implements
     * /appliance/logging/forwarding
   * commands
     * GET
-* vmware_appliance_monitoring_facts
+* vmware_appliance_monitoring_info
   * implements
     * /appliance/monitoring
     * /appliance/monitoring/query
@@ -220,7 +220,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * servers: [string]
       * mode: 'dhcp'
     * servers_test: bool
-* vmware_appliance_networking_facts
+* vmware_appliance_networking_info
   * implements
     * /appliance/networking
     * /appliance/networking/dns/domains
@@ -245,7 +245,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * POST
   * params
     * servers: [string]
-* vmware_appliance_ntp_facts
+* vmware_appliance_ntp_info
   * implements
     * /appliance/ntp
   * commands
@@ -298,7 +298,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * hour: int[0:23]
       * location_user: string
     * state: one of ['present','absent']
-* vmware_appliance_recovery_facts
+* vmware_appliance_recovery_info
   * implements
     * /appliance/recovery
     * /appliance/recovery/backup/validate
@@ -329,7 +329,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * state: one of ['present','absent']
   * if service is running and state is 'present', then restart
   * alternatively, always restart when state is 'present'
-* vmware_appliance_services_facts
+* vmware_appliance_services_info
   * implements
     * /appliance/services
   * commands
@@ -343,7 +343,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/shutdown/reboot
   * commands
     * POST
-* vmware_appliance_shutdown_facts
+* vmware_appliance_shutdown_info
   * implements
     * /appliance/shutdown
   * commands
@@ -362,7 +362,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * timezone_name: string
     * timesync_mode: one of ['ENABLED','DISABLED']
-* vmware_appliance_system_facts
+* vmware_appliance_system_info
   * implements
     * /appliance/system/storage
     * /appliance/system/time
@@ -385,7 +385,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * POST
   * params
     * snmp: one of ['DISABLE','ENABLE','HASH','RESET','TEST']
-* vmware_appliance_techpreview_facts
+* vmware_appliance_techpreview_info
   * implements
     * /appliance/techpreview/monitoring/snmp
     * /appliance/techpreview/monitoring/snmp/limits
@@ -421,7 +421,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * minute: int
       * password: string
       * username: string
-* vmware_appliance_update_facts
+* vmware_appliance_update_info
   * implements
     * /appliance/update
     * /appliance/update/pending
@@ -442,7 +442,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * startup_type: one of ['AUTOMATIC','MANUAL']
     * state: one of ['present','absent']
     * if service is running, send restart on 'present' or always send 'restart'
-* vmware_appliance_vmon_facts
+* vmware_appliance_vmon_info
   * implements
     * /appliance/vmon/service
   * commands
@@ -467,7 +467,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * associable_types: ['All','Clusters','Content Libraries','Datacenters','Datastores','Datastore Clusters','Distributed Port Groups','Distributed Switches','Folders','Hosts','Library Items','Networks','Resource Pools','vApps','Virtual Machines']
     * used_by_entity: string
     * state: one of ['present','absent']
-* vmware_cis_category_facts
+* vmware_cis_category_info
   * implements
     * /com/vmware/cis/tagging/category
   * commands
@@ -487,7 +487,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * state: one of ['present','absent']
   * this is primarily what the VMware plugin to HTTPAPI uses to log in and out
-* vmware_cis_session_facts
+* vmware_cis_session_info
   * implements
     * /com/vmware/cis/session
   * commands
@@ -513,7 +513,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * description: string
     * used_by_entity: string
     * state: one of ['present','absent','revoked']
-* vmware_cis_tag_facts
+* vmware_cis_tag_info
   * implements
     * /com/vmware/cis/tagging/tag
   * commands
@@ -543,7 +543,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * id: string
       * type: string
     * object_name: string
-* vmware_cis_tag_association_facts
+* vmware_cis_tag_association_info
   * implements
     * /com/vmware/cis/tagging/tag_association
   * commands
@@ -570,7 +570,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * cancel
   * params
     * task_id: string
-* vmware_cis_tasks_facts
+* vmware_cis_tasks_info
   * implements
     * /cis/tasks
   * commands
@@ -588,7 +588,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * automatic_sync_start_hour: int
       * automatic_sync_stop_hour: int
       * automatic_sync_enabled: bool
-* vmware_content_configuration_facts
+* vmware_content_configuration_info
   * implements
     * /com/vmware/content/configuration
   * commands
@@ -648,7 +648,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * ssl_thumbprint: string
         * automatic_sync_enabled: bool
       * description: string
-* vmware_content_library_facts
+* vmware_content_library_info
   * implements
     * /com/vmware/content/library
     * /com/vmware/content/library/subscriptions
@@ -785,7 +785,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * file_name: string
     * download_session_id: string
     * update_session_id: string
-* vmware_content_item_facts
+* vmware_content_item_info
   * implements
     * /com/vmware/content/library/item
     * /com/vmware/content/library/item/download-session
@@ -860,7 +860,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * chain: string
       * cert_chain: [string]
     * state: one of ['present','absent']
-* vmware_vcenter_certificate_facts
+* vmware_vcenter_certificate_info
   * implements
     * /vcenter/certificate-management/vcenter/tls
     * /vcenter/certificate-management/vcenter/trusted-root-chains
@@ -868,7 +868,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * GET
   * params
     * chain: string
-* vmware_vcenter_cluster_facts
+* vmware_vcenter_cluster_info
   * implements
     * /vcenter/cluster
   * commands
@@ -890,7 +890,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * name: string
     * folder: string
     * state: one of ['present','absent']
-* vmware_vcenter_datacenter_facts
+* vmware_vcenter_datacenter_info
   * implements
     * /vcenter/datacenter
   * commands
@@ -899,7 +899,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * filter.datacenters: [string]
     * filter.folders: [string]
     * filter.names: [string]
-* vmware_vcenter_datastore_facts
+* vmware_vcenter_datastore_info
   * implements
     * /vcenter/datastore
     * /vcenter/datastore/default-policy
@@ -1034,7 +1034,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * ssl_thumbprint: string
       * ssl_verify: bool
     * only_precheck: bool
-* vmware_vcenter_deployment_facts
+* vmware_vcenter_deployment_info
   * implements
     * /vcenter/deployment
     * /vcenter/deployment/history
@@ -1046,7 +1046,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /vcenter/system-config/psc-registration
   * commands
     * GET
-* vmware_vcenter_folder_facts
+* vmware_vcenter_folder_info
   * implements
     * /vcenter/folder
   * commands
@@ -1057,7 +1057,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * filter.names: [string]
     * filter.parent_folders: [string]
     * filter.type: string
-* vmware_vcenter_guest_customization_facts
+* vmware_vcenter_guest_customization_info
   * implements
     * /vcenter/guest/customization-specs
   * commands
@@ -1086,7 +1086,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * port: int
     * host: string
     * state: one of ['present','absent','disconnected']
-* vmware_vcenter_host_facts
+* vmware_vcenter_host_info
   * implements
     * /vcenter/host
   * commands
@@ -1099,7 +1099,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * filter.folders: [string]
     * filter.datacenters: [string]
     * filter.hosts: [string]
-* vmware_vcenter_inventory_facts
+* vmware_vcenter_inventory_info
   * implements
     * /com/vmware/vcenter/inventory/datastore
     * /com/vmware/vcenter/inventory/network
@@ -1110,7 +1110,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * datastores: [string]
     * networks: [string]
-* vmware_vcenter_network_facts
+* vmware_vcenter_network_info
   * implements
     * /vcenter/network
   * commands
@@ -1162,7 +1162,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
       * name: string
       * locale: string
     * state: one of ['present','absent']
-* vmware_vcenter_ovf_facts
+* vmware_vcenter_ovf_info
   * implements
     * /com/vmware/vcenter/ovf/capability
     * /com/vmware/vcenter/ovf/export-flag
@@ -1178,7 +1178,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * folder: string
     * resource_pool: string
     * host: string
-* vmware_vcenter_resource_pool_facts
+* vmware_vcenter_resource_pool_info
   * implements
     * /vcenter/resource-pool
   * commands
@@ -1205,7 +1205,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * service: string
     * update_spec:
       * startup_type: one of ['MANUAL','AUTOMATIC']
-* vmware_vcenter_service_facts
+* vmware_vcenter_service_info
   * implements
     * /vcenter/services
   * commands
@@ -1213,7 +1213,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
   * params
     * service: string
 * vmware_vcenter_storage_policies
-* vmware_vcenter_storage_policies_facts
+* vmware_vcenter_storage_policies_info
   * implements
     * /vcenter/storage/policies
     * /vcenter/storage/policies/entities/compliance
@@ -1464,7 +1464,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * password: string
         * hostname: string
         * username: string
-* vmware_vcenter_vcha_facts
+* vmware_vcenter_vcha_info
   * implements
     * /vcenter/vcha/capabilities
     * /vcenter/vcha/cluster
@@ -1790,7 +1790,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
         * file: string
         * type: one of ['FILE']
       * start_connected: bool
-* vmware_vcenter_vm_facts
+* vmware_vcenter_vm_info
   * implements
     * /vcenter/vm/vm_id/guest/identity
     * /vcenter/vm/vm_id/guest/local-filesystem
