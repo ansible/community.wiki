@@ -11,6 +11,7 @@ This document describes the design philosophy, milestones and objectives to crea
 * Develop a role like network-engine for Ansible VMware
 * Unit testing for VMware REST API infrastructure.
 * Create a Mock server in Flask or something as `GOVCSIM` does not support REST APIs _NOTE(Gonéri): this is a "nice to have", not a requirement_
+* _facts modules will be renamed to _info modules to comply with module renaming transition.
 
 ## General
 1. GET or queries will default to retrieve multiple objects if the filter specs warrant it.
@@ -62,7 +63,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * dcui: bool
     * shell: bool
     * ssh: bool
-* vmware_appliance_access_info _NOTE(Gonéri): The *"facts" modules should be renamed with the "info" extensio instead, this to avoid module name transition._
+* vmware_appliance_access_info
   * implements
     * /appliance/access/consolecli
     * /appliance/access/dcui
