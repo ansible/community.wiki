@@ -24,6 +24,7 @@
 |Shachaf Goldstein      |[ShachafGoldstein](https://github.com/ShachafGoldstein)     |Reviewer  |Independent     |
 |Michael Eaton          |[michaeldeaton](https://github.com/michaeldeaton) / square1 |Member    |Independent     |
 |Dag Wieers             |[dagwieers](https://github.com/dagwieers) / dag             |Member    |Independent     |
+|Klaus Frank             |[agowa338](https://github.com/agowa338)                    |Member    |Independent     |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
