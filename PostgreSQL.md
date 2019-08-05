@@ -36,8 +36,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add AES-256 encryption support [#41787](https://github.com/ansible/ansible/issues/41787).
 - Add new module **postgresql_subscription** with support PostgreSQL 10+ (free).
 - Implement more options for **postgresql_lang**, at least, "owner"
-- Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
-- **postgresql_ext** add support for a specific extension version (not finished is [here](https://github.com/ansible/ansible/pull/26737), but please, don't mix all in one PR like there)
 
 ## Action plan
 
@@ -84,6 +82,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Completely rewrite unittests for module_utils/postgres.py (using **pytest**) -- @Andersson007
 - postgresql_copy -- @Andersson007 [#56835](https://github.com/ansible/ansible/pull/56835)
 - postgresql_sequence -- @tcraxs [#55027](https://github.com/ansible/ansible/pull/55027)
+- Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
+- **postgresql_ext** add support for a specific extension version (not finished is [here](https://github.com/ansible/ansible/pull/26737), but please, don't mix all in one PR like there)
 
 ### future
 - **TBD**
