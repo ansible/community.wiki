@@ -72,6 +72,7 @@ This section provides direct implementation of VMware ReST API commands. Consist
     * /appliance/access/ssh
   * commands
     * GET
+  * status: coded
 * vmware_appliance_health_info
   * implements
     * /appliance/health
