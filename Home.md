@@ -16,9 +16,9 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Testing]]
 
 ## Cloud & VM
+- **[[Cloud & VM|Cloud and VM]]** -- Meta, cross functional group
 - [[AWS]]
 - [[Azure]]
-- **[[Cloud & VM|Cloud and VM]]**
 - [[CloudStack]]
 - [[Container]]
 - [[Digital Ocean]]
@@ -32,11 +32,11 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[VMware]]
 
 ## Networking
+- **[[Network]]**  -- Parent/driving group
 - [[ACI|Network: ACI]]
 - [[AVI|Network: AVI]]
 - [[F5|Network: F5]]
 - [[Meraki|Network: Meraki]]
-- **[[Network]]**
 - [[NXOS|Network: NXOS]]
 
 ## Software
