@@ -41,8 +41,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ### v2.9 release
 - New PostgreSQL modules:
-  - postgresql_publication -- @nerzhul
-    [#31939](https://github.com/ansible/ansible/pull/31939)
+  - [postgresql_publication](https://github.com/ansible/ansible/pull/59439) - **merged**
   - [postgresql_sequence](https://github.com/ansible/ansible/pull/55027) - **merged**
   - [postgresql_copy](https://github.com/ansible/ansible/pull/56835) - **merged**
 - Review open pull-requests --
@@ -84,6 +83,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - postgresql_sequence -- @tcraxs [#55027](https://github.com/ansible/ansible/pull/55027)
 - Recheck existing tests (all options covered, etc.), improve tests for all modules, move them from main.yml to separate files
 - **postgresql_ext** add support for a specific extension version (not finished is [here](https://github.com/ansible/ansible/pull/26737), but please, don't mix all in one PR like there)
+- postgresql_publication -- @nerzhul @Andersson007 [#59439](https://github.com/ansible/ansible/pull/59439)
 
 ### future
 - **TBD**
