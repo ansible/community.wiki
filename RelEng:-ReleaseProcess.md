@@ -89,10 +89,6 @@
 * in new branch lib/ansible/release.py: 
   * verify ```__codename__``` is set to the selected codename for the release
   * ```__version__``` should be right as it is updated by the release scripts.  When we branch after alpha1, it should be 'X.Y.0a1.post0'.  If we branch before alpha1 it should be 'X.Y.0.dev0'
-* in new branch docs/docsite/_themes/sphinx_rtd_theme/layout.html:
-  * update DocSiteProduct-CurrentVersion to X.Y
-
-* After pushing the stable-X.Y branch, Ping a github admin (@mattclay, @jctanner, @jimi-c, @jmckerr) to [protect the stable branches](https://github.com/ansible/community/wiki/RelEng%3A-ReleaseProcess#protecting-the-stable-branches).
 * Open a PR against **devel** with the following changes:
   * lib/ansible/release.py:
     * set ```__version__``` to ```X.$(Y+1).0.dev0```   (If  we're releasing 2.6, ```__version__``` in devel should be ```'2.7.0.dev0'```
