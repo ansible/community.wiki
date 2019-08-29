@@ -68,6 +68,8 @@
 
 * ansible user on Launchpad: https://launchpad.net/~ansible/
 
+### Github team:
+* release manager team to push to stable branches.
 
 ## During the Development Stage
 
@@ -156,7 +158,7 @@ After pushing the stable-X.Y branch add branch protections in GitHub to match th
 
 * Protect this branch - Disables force-pushes to this branch and prevents it from being deleted.
 * Include administrators - Enforce all configured restrictions for administrators.
-* There's a github group that needs to be given access to all branches @mattclay to fill out what this is.
+* There's a github group, release manager team, that needs to be given access to all branches.
 
 ## Ongoing lead up to release
 * Review and merge backport PRs against the stable-X.Y branch
