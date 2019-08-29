@@ -82,6 +82,8 @@
 ## Starting a new release branch
 
 * Usually around beta 1
+* Tag the branchpoint in devel so people can tell what commits were made to devel during the X.Y development cycle
+  * git tag -a 'stable-X.Y-branchpoint' -m 'Branch stable-X.Y'
 * Create branch stable-X.Y from devel
   * git checkout -b stable-2.8 
 * in new branch lib/ansible/release.py: 
