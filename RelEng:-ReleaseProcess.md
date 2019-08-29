@@ -152,13 +152,13 @@ Steps:
 
 ### Protecting the stable branches
 
-Note: This is a github admin job.
-
-After pushing the stable-X.Y branch add branch protections in GitHub to match the existing stable-* branches. The protections are:
+Our github admins (mattclay, jctanner, jimi-c) can modify branch permissions:
 
 * Protect this branch - Disables force-pushes to this branch and prevents it from being deleted.
 * Include administrators - Enforce all configured restrictions for administrators.
 * There's a github group, release manager team, that needs to be given access to all branches.
+
+Any branch matching stable-2.[0-9]* is protected so only the release manager team and admins can push to them.  If you have problems pushing or the branch naming changes, talk to a github admin to figure out what is wrong.
 
 ## Ongoing lead up to release
 * Review and merge backport PRs against the stable-X.Y branch
