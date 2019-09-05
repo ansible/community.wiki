@@ -139,7 +139,7 @@ This procedure is to discover cleanups that need to be performed every release a
 
 Steps:
 
-* Remove `ansible-deprecated-version` from `test/sanity/pylint/config/default`
+* Remove `ansible-deprecated-version` from `test/lib/ansible_test/_data/sanity/pylint/config/default.cfg`
 * Remove `deprecated-config.py` from `test/sanity/code-smell/skip.txt`
 * Remove `update-bundled.py` from `test/sanity/code-smell/skip.txt`
 * Submit a pull request with this change
