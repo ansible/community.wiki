@@ -95,6 +95,7 @@
   * lib/ansible/release.py:
     * set ```__version__``` to ```X.$(Y+1).0.dev0```   (If  we're releasing 2.6, ```__version__``` in devel should be ```'2.7.0.dev0'```
     * set ```__codename__``` to the selected codename for the next release
+    * Add the new codename to ```.github/RELEASE_NAMES.yml``` so that we know that name has already been used.
   * Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml with just an empty dict (```{}```)
   * Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
   * Delete changelogs/.changes.yaml which keeps state information for the changelog tool to know what releases a fragment was added for. 
