@@ -1,5 +1,5 @@
-[![Github docker issues](https://img.shields.io/github/issues/ansible/ansible/docker.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:docker)
-[![Github docker PRs](https://img.shields.io/github/issues-pr/ansible/ansible/docker.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:docker)
+[![GitHub docker issues](https://img.shields.io/github/issues/ansible/ansible/docker.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:docker)
+[![GitHub docker PRs](https://img.shields.io/github/issues-pr/ansible/ansible/docker.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:docker)
 [![Docker agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/408.svg?label=agenda+update)](https://github.com/ansible/community/issues/408)
 
 # Docker Working Group
@@ -34,7 +34,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Action plan
 
-### v2.8 release
+### v2.9 release
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:docker]]
 - Review open issues --
@@ -44,6 +44,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - [docker_container](https://docs.ansible.com/ansible/devel/modules/docker_container_module.html)
   - [docker_login](https://docs.ansible.com/ansible/devel/modules/docker_login_module.html)
   - [docker_node](https://docs.ansible.com/ansible/devel/modules/docker_node_module.html)
+
+### v2.9 release
+
+- Prioritize remaining PRs 
 
 ### future
 - **TBD**
