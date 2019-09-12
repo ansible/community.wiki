@@ -13,6 +13,7 @@ Ansible can be the automation glue between disjoint systems and security applian
 |:----------------------|:-----------------------------------------------------------|:---------|:---------------|
 |**Adam Miller**        |[maxamillion](https://github.com/maxamillion)               |Lead      |Red Hat/Ansible |
 |**Sumit Jaiswal**      |[justjais](https://github.com/justjais)                     |Lead      |Red Hat/Ansible |
+|**James Cassell**      |[jamescassell](https://github.com/jamescassell)                     |Reviewer      | Independent  |
 
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
