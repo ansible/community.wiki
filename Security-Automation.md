@@ -17,7 +17,7 @@ Ansible can be the automation glue between disjoint systems and security applian
 
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
-or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member) and join the IRC Channel! :)*
 
 ## Where To Find Us
 We exist within the [Ansible Community](https://www.ansible.com/community) and therefore use all typical outlets you would expect us to. However, we do have our own IRC channel on freenode as our discussions would often be off-topic for other channels.
@@ -53,6 +53,7 @@ Meeting minutes and logs are available
 - [Ansible Security and Compliance Use Case](https://www.ansible.com/use-cases/security-and-compliance)
 - [[Book] Security Automation with Ansible 2](https://www.packtpub.com/virtualization-and-cloud/security-automation-ansible-2)
 - [[Udemy Course] Ansible 2 for Security Automation and Implementing DevOps](https://www.udemy.com/course/ansible-2-for-security-automation-and-implementing-devops/)
+- [Using OpenSCAP with Ansible](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sect-using_openscap_with_ansible)
 
 ## Projects Maintained by this Working Group
 |  Project | Status  |
