@@ -49,11 +49,14 @@
 [[AIX]],
 [[BSD]],
 [[HP-UX]],
-*[[Lockdown]]*,
 [[macOS]],
 *[[Remote Management]]*,
 [[Solaris]],
 [[Windows]]
+
+**Security:**<br/>
+[[Security-Automation]],
+*[[Lockdown]]*
 
 **Tooling:**<br/>
 *[[AWX]]*,
