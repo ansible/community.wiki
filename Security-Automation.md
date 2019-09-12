@@ -1,0 +1,70 @@
+# Security Automation Working Group
+*The Security Automation Working Group collaborates on Topics in Information Security Automation in Ansible.*
+
+Ansible can be the automation glue between disjoint systems and security appliances that have little to no integrations. Security Operators can utilize Ansible to be more productive, adapt to the growing demand of the modern IT landscape, ensure consistency in their IT environments, and respond to security incidents faster. Beyond that, Ansible can be utilized for automated implementation of security standards, systems hardening, and compliance. Our goal here is to help foster a cross discipline and cross functional collaborative community of Information Security Professionals through the power of automation via Ansible.
+
+## News
+- **Welcome! We're just getting started!**
+- Weekly meetings will be held starting in October 2019, meeting information below.
+
+
+## Community
+|Name                   |GitHub (+ IRC)                                              |Role      |Affiliation     |
+|:----------------------|:-----------------------------------------------------------|:---------|:---------------|
+|**Adam Miller**        |[maxamillion](https://github.com/maxamillion)               |Lead      |Red Hat/Ansible |
+|**Sumit Jaiswal**      |[justjais](https://github.com/justjais)                     |Lead      |Red Hat/Ansible |
+
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+## Where To Find Us
+We exist within the [Ansible Community](https://www.ansible.com/community) and therefore use all typical outlets you would expect us to. However, we do have our own IRC channel on freenode as our discussions would often be off-topic for other channels.
+
+IRC: `#ansible-security` on `irc.freenode.net`
+[Join with Freenode Webchat](https://webchat.freenode.net/?channels=ansible-security)
+[Join with Matrix](https://matrix.to/#/#freenode_#ansible-security:matrix.org)
+
+## Meetings
+If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/security).
+
+We have **weekly meetings on Mondays at 15:00 UTC** on IRC channel
+[#ansible-security](https://webchat.freenode.net/?channels=ansible-security).
+
+Meeting minutes and logs are available
+[by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-security) or
+[by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=security_automation_working_group).
+
+
+## Community effort (help welcome !)
+- Help foster a community of automation practitioners in Information Security
+- Collaborative development on various efforts in the community space
+- Engagement with the broader InfoSec Community (meetups, events, online communities, etc)
+- **Your idea here!**
+
+## Ongoing Work and Known Projects using Ansible for Information Security
+- [Ansible Lockdown](https://www.lockdownenterprise.com) - (**[[Lockdown]] Working Group**)
+- [Ansible Hardening](https://docs.openstack.org/ansible-hardening/latest/)
+- [Compliance As Code](https://github.com/ComplianceAsCode/content/)
+- [Dev Sec](https://dev-sec.io)
+
+## Documentation and Publications on Ansible + Security
+- [Ansible Security and Compliance Use Case](https://www.ansible.com/use-cases/security-and-compliance)
+- [[Book] Security Automation with Ansible 2](https://www.packtpub.com/virtualization-and-cloud/security-automation-ansible-2)
+- [[Udemy Course] Ansible 2 for Security Automation and Implementing DevOps](https://www.udemy.com/course/ansible-2-for-security-automation-and-implementing-devops/)
+
+## Projects Maintained by this Working Group
+|  Project | Status  |
+|---|---|
+| IBM QRadar Collection  | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/ibm_qradar.svg)](https://github.com/ansible-security/ibm_qradar/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/ibm_qradar.svg)](https://github.com/ansible-security/ibm_qradar/issues?q=is:open+is:pr)|
+| Splunk Enterprise Security Collection  | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/splunk_enterprise_security.svg)](https://github.com/ansible-security/splunk_enterprise_security/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/splunk_enterprise_security.svg)](https://github.com/ansible-security/splunk_enterprise_security/issues?q=is:open+is:pr)|
+| ids_install Role  | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/ids_install.svg)](https://github.com/ansible-security/ids_install/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/ids_install.svg)](https://github.com/ansible-security/ids_install/issues?q=is:open+is:pr)|
+| ids_config Role  | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/ids_config.svg)](https://github.com/ansible-security/ids_config/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/ids_config.svg)](https://github.com/ansible-security/ids_config/issues?q=is:open+is:pr)|
+| ids_rule Role  | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/ids_rule.svg)](https://github.com/ansible-security/ids_rule/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/ids_rule.svg)](https://github.com/ansible-security/ids_rule/issues?q=is:open+is:pr)|
+| ids_rule_facts Role  | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/ids_rule_facts.svg)](https://github.com/ansible-security/ids_rule_facts/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/ids_rule_facts.svg)](https://github.com/ansible-security/ids_rule_facts/issues?q=is:open+is:pr)|
+| log_manager Role | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/log_manager.svg)](https://github.com/ansible-security/log_manager/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/log_manager.svg)](https://github.com/ansible-security/log_manager/issues?q=is:open+is:pr)|
+| acl_manager Role | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/acl_manager.svg)](https://github.com/ansible-security/acl_manager/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/acl_manager.svg)](https://github.com/ansible-security/acl_manager/issues?q=is:open+is:pr)|
+
+
+## Roadmap
+You can find roadmaps at [Roadmaps](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/).
