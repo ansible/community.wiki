@@ -39,6 +39,10 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Meraki|Network: Meraki]]
 - [[NXOS|Network: NXOS]]
 
+## Security
+- [[Lockdown]]
+- [[Security-Automation]]
+
 ## Software
 - [[Crypto]]
 - [[Foreman]]
@@ -57,7 +61,6 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[AIX]]
 - [[BSD]]
 - [[HP-UX]]
-- [[Lockdown]]
 - [[macOS]]
 - [[Remote Management]] -- *Out-of-band management*
 - [[Solaris]]
