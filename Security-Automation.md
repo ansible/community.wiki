@@ -15,7 +15,8 @@ Ansible can be the automation glue between disjoint systems and security applian
 |**Sumit Jaiswal**      |[justjais](https://github.com/justjais)                     |Lead      |Red Hat/Ansible |
 |**James Cassell**      |[jamescassell](https://github.com/jamescassell)                     |Reviewer      | Independent  |
 |**Thomas Young**      |[tyoung2018](https://github.com/tyoung2018)                     |Reviewer      | Red Hat |
-|** Jonathan Lozada De La Matta**    |[jlozadad](https://github.com/jlozadad) |Member | Red Hat |
+|**Jonathan Lozada De La Matta**    |[jlozadad](https://github.com/jlozadad)         |Member           | Red Hat |
+
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member) and join the IRC Channel! :)*
 
