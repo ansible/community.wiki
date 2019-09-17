@@ -2,7 +2,7 @@
 [![Github docs PRs](https://img.shields.io/github/issues-pr/ansible/ansible/docs.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:docs)
 [![Docs agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/389.svg?label=agenda+update)](https://github.com/ansible/community/issues/389)
 
-# Docs Working Group
+# Docs Working Group <img width="100" height="100" alt="logo by https://www.leodurham.com/" src="https://user-images.githubusercontent.com/30267855/65052751-eb43dd00-d938-11e9-8904-a67b4eccf410.png">
 This wiki space for the Docs working group is used for group coordination. 
 
 * [Docs Project Board](https://github.com/ansible/ansible/projects/27)
