@@ -21,7 +21,8 @@
 |Flavien Chantelot    |[Dorn-](https://github.com/Dorn-)                              |Reviewer  |Independent    |
 |Tobias Birkefeld     |[tcraxs](https://github.com/tcraxs)                            |Reviewer  |Independent    |
 |John Scalia          |[jbscalia](https://github.com/jbscalia)                        |Member    |Independent    |
-|Pratik Gadiya          |[pgadiya](https://github.com/pratikgadiya12)                        |Reviewer    |Independent    |
+|Pratik Gadiya        |[pgadiya](https://github.com/pratikgadiya12)                   |Reviewer  |Independent    |
+|Alexander Popov      |[popov83](https://github.com/popov83)                          |Member    |Independent    |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
