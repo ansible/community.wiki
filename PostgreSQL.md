@@ -35,7 +35,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   was really happened, for debug, for CI tests).
 - Add AES-256 encryption support [#41787](https://github.com/ansible/ansible/issues/41787).
 - Add new module **postgresql_subscription** with support PostgreSQL 10+ (free).
-- Implement more options for **postgresql_lang**, at least, "owner"
 - Add new module **postgresql_initdb** to support initdb (create a new PostgreSQL database cluster) 
 
 ## Action plan
