@@ -20,10 +20,10 @@ Meeting minutes and logs are available
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
 |Nate Case            |[Qalthos](https://github.com/Qalthos)             |              |Reviewer  |Ansible     |
 |Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |              |Reviewer  |Ansible     |
-|Trishna Guha         |[trishnaguha](https://github.com/trishnaguha), trishna |         |Reviewer  |Ansible     |
-|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC), nilashishc|         |Reviewer  |Ansible     |
-|Daniel Mellado       |[danielmellado](https://github.com/danielmellado), danielmellado||Reviewer  |Ansible     |
-|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS), GomathiselviS||Reviewer  |Ansible     |
+|Trishna Guha         |[trishnaguha](https://github.com/trishnaguha)     |              |Reviewer  |Ansible     |
+|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |              |Reviewer  |Ansible     |
+|Daniel Mellado       |[danielmellado](https://github.com/danielmellado) |              |Reviewer  |Ansible     |
+|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |              |Reviewer  |Ansible     |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
 |Mike Wiebe           |[mikewiebe](https://github.com/mikewiebe)         |Cisco Nexus   |Reviewer  |Cisco       |
 |Carl Moberg          |[cmoberg](https://github.com/cmoberg)             |Cisco NSO     |Reviewer  |Cisco       |
