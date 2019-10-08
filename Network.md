@@ -19,10 +19,8 @@ Meeting minutes and logs are available
 |**Iftikhar Khan**    |[ikhan2010](https://github.com/ikhan2010)         |*             |**Lead**  |Ansible     |
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
 |Nate Case            |[Qalthos](https://github.com/Qalthos)             |              |Reviewer  |Ansible     |
-|Ricardo Carrillo Cruz|[rcarrillocruz](https://github.com/rcarrillocruz) |              |Reviewer  |Ansible     |
 |Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |              |Reviewer  |Ansible     |
 |Trishna Guha         |[trishnaguha](https://github.com/trishnaguha), trishna |         |Reviewer  |Ansible     |
-|Kedar Kekan          |[kedarX](https://github.com/kedarX)               |              |Reviewer  |Ansible     |
 |Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC), nilashishc|         |Reviewer  |Ansible     |
 |Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS), GomathiselviS       |              |Reviewer  |Ansible     |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
