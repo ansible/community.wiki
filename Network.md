@@ -24,7 +24,7 @@ Meeting minutes and logs are available
 |Trishna Guha         |[trishnaguha](https://github.com/trishnaguha), trishna |         |Reviewer  |Ansible     |
 |Kedar Kekan          |[kedarX](https://github.com/kedarX)               |              |Reviewer  |Ansible     |
 |Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC), nilashishc|         |Reviewer  |Ansible     |
-|Deepak Agrawal       |[gdpak](https://github.com/gdpak), dagrawal       |              |Reviewer  |Ansible     |
+|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS), GomathiselviS       |              |Reviewer  |Ansible     |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
 |Mike Wiebe           |[mikewiebe](https://github.com/mikewiebe)         |Cisco Nexus   |Reviewer  |Cisco       |
 |Carl Moberg          |[cmoberg](https://github.com/cmoberg)             |Cisco NSO     |Reviewer  |Cisco       |
