@@ -65,7 +65,7 @@ OSPF and BGP modules will be released with limited functionality in this release
 * nxos_acl_interfaces [[nxos_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_acl_interfaces%5D)
 * nxos_ospf [[nxos_ospf]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_ospf%5D)
 * nxos_bgp [[nxos_bgp]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_bgp%5D)
-
+* nxos_lldp_interfaces [[nxos_lldp_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_lldp_interfaces%5D)
 
 
 
