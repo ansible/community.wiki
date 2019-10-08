@@ -42,7 +42,7 @@ The Ansible Network Working group provides a number of subgroups focus on specif
 - **Network Core**
   - [[a list of ideas|Network:Core-community plan]]
   - [[an action plan|Network:Core-action-list]]
-  - [[a future roadmap 2.9|Network:-2.9-Roadmap]]
+  - [[Roadmap 2.9|Network:-2.9-Roadmap]]
   - [[a future roadmap 2.10|Network:-2.10-Roadmap]]
 - **Network Subgroups**
   - [[Avi|Network: Avi]]
