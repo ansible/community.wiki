@@ -18,12 +18,12 @@ Meeting minutes and logs are available
 |**Peter Sprygada**   |[privateip](https://github.com/privateip)         |*             |**Lead**  |Ansible     |
 |**Iftikhar Khan**    |[ikhan2010](https://github.com/ikhan2010)         |*             |**Lead**  |Ansible     |
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
-|Nate Case            |[Qalthos](https://github.com/Qalthos)             |              |Reviewer  |Ansible     |
-|Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |              |Reviewer  |Ansible     |
-|Trishna Guha         |[trishnaguha](https://github.com/trishnaguha)     |              |Reviewer  |Ansible     |
-|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |              |Reviewer  |Ansible     |
-|Daniel Mellado       |[danielmellado](https://github.com/danielmellado) |              |Reviewer  |Ansible     |
-|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |              |Reviewer  |Ansible     |
+|Nate Case            |[Qalthos](https://github.com/Qalthos)             |EoS           |Reviewer  |Ansible     |
+|Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |Junos         |Reviewer  |Ansible     |
+|Trishna Guha         |[trishnaguha](https://github.com/trishnaguha)     |NXOS          |Reviewer  |Ansible     |
+|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |IOS           |Reviewer  |Ansible     |
+|Daniel Mellado       |[danielmellado](https://github.com/danielmellado) |Junos         |Reviewer  |Ansible     |
+|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
 |Mike Wiebe           |[mikewiebe](https://github.com/mikewiebe)         |Cisco Nexus   |Reviewer  |Cisco       |
 |Carl Moberg          |[cmoberg](https://github.com/cmoberg)             |Cisco NSO     |Reviewer  |Cisco       |
@@ -34,7 +34,7 @@ Meeting minutes and logs are available
 |Sai Chintalapudi     |[saichint](https://github.com/saichint)           |Cisco Nexus   |Member    |Cisco       |
 |James Mighion        |[jmighion](https://github.com/jmighion)           |              |Member    |Red Hat     |
 |Thomas A. McGonagle  |[mcgonagle](https://github.com/mcgonagle)         |F5            |Member    |F5 Networks |
-|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |              |Member    |Red Hat     |
+|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IoS           |Member    |Red Hat     |
 
 The Ansible Network Working group provides a number of subgroups focus on specific technologies and/or platforms.  Please visit the subgroups for more information.  If you would like to organize a subgroup, please come visit us in the weekly IRC meeting and we will be happy to discuss it with you.
 
