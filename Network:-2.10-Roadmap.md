@@ -22,7 +22,9 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 
 ## Network modules: 
-* vyos_static_routes [[VYOS_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5BVYOS_static_routes%5D)
+* vyos_static_routes [[vyos_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_static_routes%5D)
+* vyos_acls [[vyos_acls]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_acls%5D)
+* vyos_acl_interfaces [[vyos_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_acl_interfaces%5D)
 
 * ios_static_routes [[ios_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_static_routes%5D)
 
