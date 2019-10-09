@@ -40,6 +40,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - Add support for AIX (and */etc/filesystems*) to the **mount** module,
     see [aix_mount](https://github.com/ansible/ansible/pull/49066/files)
 - Improvements to AIX-specific facts, see [aix_facts](https://github.com/ansible/ansible/pull/49062/files)
+  [aix facts ideas](https://github.com/ansible/ansible/pull/63233) 
 
 ## Action plan
 
