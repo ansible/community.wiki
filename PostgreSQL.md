@@ -48,7 +48,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Done for v2.10
 
 ### future
-- **TBD**
+- postgresql_funcs (new module to create, replace or alter functions)
 
 ## Links
 - [How to use Ansible to manage PostgreSQL](https://opensource.com/article/17/6/ansible-postgresql-operations) on opensource.com
