@@ -13,12 +13,12 @@
 |Name                     |GitHub (+ IRC)                                   |Role      |Affiliation           |
 |:------------------------|:------------------------------------------------|:---------|:---------------------|
 |**Benjamin Malynovytch** |[bmalynovytch](https://github.com/bmalynovytch)  |Lead      |AdmanTIC / Independent|
+|Andrew Klychkov          |[Andersson007](https://github.com/Andersson007)|Developer / Reviewer|Independent         |
 |Josh Bladen              |[Xyon](https://github.com/Xyon) / unacceptable   |Reviewer  |Independent           |
 |David Busby              |[oneiroi](https://github.com/oneiroi)            |Reviewer  |Percona / Independent |
 |Michael Coburn           |[michaelcoburn](https://github.com/michaelcoburn)|Reviewer  |Percona / Independent |
 |Tom Hodder               |[tolland](https://github.com/tolland)            |Reviewer  |Independent           |
 |Kovtunenko Oleksandr     |[Alexander198961](https://github.com/Alexander198961)|Reviewer|Independent         |
-|Andrew Klychkov          |[Andersson007](https://github.com/Andersson007)|Developer|Independent         |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
