@@ -242,6 +242,8 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
   git push --follow-tags
   ```
 
+* If this is a rc or beyond, the red hat release manager now needs to make rpm builds
+
 ### Job cleanup
 
 * If this is a new major release (X.Y.0) remove the now unsupported stable branch from the [Jenkins Nightly RPM](https://url.corp.redhat.com/5187b6e) job.
@@ -282,6 +284,5 @@ NOTE: Copying a tweet such as the one above from the Twitter UI may result in ad
 
 #### Ansible Slack
 * All: #core_internal
-* Beta and beyond: #core_network
 * rc and beyond: @elathram and @mphillips in #marketing  Include the link to the tweet
 * Final + servicing: #ship_it
