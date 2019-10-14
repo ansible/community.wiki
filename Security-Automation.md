@@ -23,7 +23,7 @@ Ansible can be the automation glue between disjoint systems and security applian
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member) and join the IRC Channel! :)*
 
 ## Useful Links
-[Ansible Security Use-cases Roles](https://github.com/ansible-security)
+[Ansible Security Use-case Roles](https://github.com/ansible-security)
 
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/security).
