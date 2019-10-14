@@ -22,12 +22,8 @@ Ansible can be the automation glue between disjoint systems and security applian
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member) and join the IRC Channel! :)*
 
-## Where To Find Us
-We exist within the [Ansible Community](https://www.ansible.com/community) and therefore use all typical outlets you would expect us to. However, we do have our own IRC channel on freenode as our discussions would often be off-topic for other channels.
-
-IRC: `#ansible-security` on `irc.freenode.net`
-[Join with Freenode Webchat](https://webchat.freenode.net/?channels=ansible-security)
-[Join with Matrix](https://matrix.to/#/#freenode_#ansible-security:matrix.org)
+## Useful Links
+[Ansible Security Use-cases Roles](https://github.com/ansible-security)
 
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/security).
@@ -73,3 +69,10 @@ Meeting minutes and logs are available
 
 ## Roadmap
 You can find roadmaps at [Roadmaps](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/).
+
+## Contact
+We exist within the [Ansible Community](https://www.ansible.com/community) and therefore use all typical outlets you would expect us to. However, we do have our own IRC channel on freenode as our discussions would often be off-topic for other channels.
+
+IRC: `#ansible-security` on `irc.freenode.net`
+[Join with Freenode Webchat](https://webchat.freenode.net/?channels=ansible-security)
+[Join with Matrix](https://matrix.to/#/#freenode_#ansible-security:matrix.org)
