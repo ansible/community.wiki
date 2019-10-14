@@ -22,7 +22,8 @@ Meeting minutes and logs are available
 |Nate Case            |[Qalthos](https://github.com/Qalthos)             |EoS           |Reviewer  |Ansible     |
 |Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |Junos         |Reviewer  |Ansible     |
 |Trishna Guha         |[trishnaguha](https://github.com/trishnaguha)     |NXOS          |Reviewer  |Ansible     |
-|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |IOS           |Reviewer  |Ansible     |
+|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IOS           |Member    |Ansible     |
+|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |IOS-XR        |Reviewer  |Ansible     |
 |Daniel Mellado       |[danielmellado](https://github.com/danielmellado) |Junos         |Reviewer  |Ansible     |
 |Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
@@ -35,7 +36,7 @@ Meeting minutes and logs are available
 |Sai Chintalapudi     |[saichint](https://github.com/saichint)           |Cisco Nexus   |Member    |Cisco       |
 |James Mighion        |[jmighion](https://github.com/jmighion)           |              |Member    |Red Hat     |
 |Thomas A. McGonagle  |[mcgonagle](https://github.com/mcgonagle)         |F5            |Member    |F5 Networks |
-|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IoS           |Member    |Red Hat     |
+
 
 The Ansible Network Working group provides a number of subgroups focus on specific technologies and/or platforms.  Please visit the subgroups for more information.  If you would like to organize a subgroup, please come visit us in the weekly IRC meeting and we will be happy to discuss it with you.
 
