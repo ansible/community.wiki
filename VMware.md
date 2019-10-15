@@ -32,6 +32,7 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 |James E. King III      |[jeking3](https://github.com/jeking3)                   |Reviewer|Independent    |
 |Pavan Bidkar           |[pgbidkar](https://github.com/pgbidkar)                 |Member  |VMware         |
 |Mario Lenz             |[mariolenz](https://github.com/mariolenz)               |Member  |Independent    |
+|Gonéri Le Bouder       |[goneri](https://github.com/goneri)                     |Member    |Red Hat        |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
