@@ -1,7 +1,7 @@
 [![Github azure issues](https://img.shields.io/github/issues/ansible/ansible/azure.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:azure)
 [![Github azure PRs](https://img.shields.io/github/issues-pr/ansible/ansible/azure.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:azure)
 
-The `#ansible-azure` IRC channel is a commonplace to collaborate. The weekly working group meetings are held there each Thursday at 00:00 UTC (note this is Wednesday afternoon for most of the Western hemisphere).
+The `#ansible-azure` IRC channel is a commonplace to collaborate. The weekly working group meetings are held there each Tuesday at 12:00 UTC (Note that this is the morning for most of the Western hemisphere and evening for the Eastern hemisphere).
 
 ## Community
 
