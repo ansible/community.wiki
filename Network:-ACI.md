@@ -14,7 +14,7 @@
 **HINT:** Functionality missing from the existing modules can be implemented using the idempotent **[aci_rest](http://docs.ansible.com/ansible/devel/modules/aci_rest_module.html)** module. And if you feel up to it, we made it quite easy to [create and contribute your own dedicated ACI modules](https://docs.ansible.com/ansible/devel/dev_guide/developing_modules_general_aci.html). Challenge accepted ?
 
 ## Community
-| Name               | GitHub (+ IRC)                                    | Role     | Affiliation   |
+| Name               | GitHub (/ IRC)                                    | Role     | Affiliation   |
 |:-------------------|:--------------------------------------------------|:---------|:--------------|
 | Jacob McGill       | [jmcgill298](https://github.com/jmcgill298)       | Reviewer | NetworkToCode |
 | Ramses Smeyers     | [rsmeyers](https://github.com/rsmeyers)           | Reviewer | Cisco         |
@@ -22,12 +22,12 @@
 | Mike Torelli       | [mtorelli](https://github.com/mtorelli)           | Reviewer | NetApp        |
 | Devarshi Shah      | [devarshishah3](https://github.com/devarshishah3) | Reviewer | Cisco         |
 | Derrick Johnson    | [derricktj](https://github.com/derricktj)         | Reviewer |               |
+| Thomas Renzy       | [trenzy](https://github.com/trenzy)               | Reviewer | Cisco         |
 | Bruno Calogero     | [brunocalogero](https://github.com/brunocalogero) | Member   |               |
 | Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
 | Kamlesh Koladiya   | [koladiya](https://github.com/koladiya)           | Member   | Automation    |
 | Fabrizio Dall'ara  | [fadallar](https://github.com/fadallar)           | Member   | Cisco         |
-| Dag Wieers         | [dagwieers](https://github.com/dagwieers) / dag   | Member   | Independent   |
-| Thomas Renzy       | [trenzy](https://github.com/trenzy)               | Reviewer | Cisco         |
+| Dag Wieers         | [dagwieers](https://github.com/dagwieers) / dag   | Member   |               |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
@@ -95,6 +95,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - mso_user_role
 
 ## DONE
+### Ansible v2.9 release
+- New modules:
+  - **mso_schema_site_anp_epg_domain** -- @nkatarmal-crest
+
 ### Ansible v2.8 release
 - Make it possible **private_key** is the key, not a file -- @DerrickTJ
   [#54251](https://github.com/ansible/ansible/pull/54251)
@@ -128,7 +132,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#53243](https://github.com/ansible/ansible/pull/53243)~
   - **mso_schema_site_anp_epg**
     ~[#53244](https://github.com/ansible/ansible/pull/53244)~
-  - **mso_schema_site_anp_epg_domain** -- @nkatarmal-crest
   - **mso_schema_site_anp_epg_staticleaf**
     ~[#53245](https://github.com/ansible/ansible/pull/53245)~
   - **mso_schema_site_anp_epg_staticport**
