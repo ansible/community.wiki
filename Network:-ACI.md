@@ -128,6 +128,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#53243](https://github.com/ansible/ansible/pull/53243)~
   - **mso_schema_site_anp_epg**
     ~[#53244](https://github.com/ansible/ansible/pull/53244)~
+  - **mso_schema_site_anp_epg_domain** -- @nkatarmal-crest
   - **mso_schema_site_anp_epg_staticleaf**
     ~[#53245](https://github.com/ansible/ansible/pull/53245)~
   - **mso_schema_site_anp_epg_staticport**
@@ -156,7 +157,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#51275](https://github.com/ansible/ansible/pull/51275)~
   - **mso_schema_template_anp_epg_contract**
     ~[#51383](https://github.com/ansible/ansible/pull/51383)~
-  - **mso_schema_site_anp_epg_domain**
   - **mso_schema_template_anp_epg_subnet**
     ~[#51278](https://github.com/ansible/ansible/pull/51278)~
   - **mso_schema_template_bd**
