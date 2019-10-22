@@ -73,7 +73,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     [#32571](https://github.com/ansible/ansible/pull/32571)
 - New ACI Multi-Site modules
   - mso_role_permission
-  - mso_schema_site_anp_epg_domain
   - mso_schema_service_graph (@devarshishah3)
   - mso_schema_preferred_group (@devarshishah3)
   - mso_self_signed_cert (@devarshishah3)
@@ -157,6 +156,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
     ~[#51275](https://github.com/ansible/ansible/pull/51275)~
   - **mso_schema_template_anp_epg_contract**
     ~[#51383](https://github.com/ansible/ansible/pull/51383)~
+  - **mso_schema_site_anp_epg_domain**
   - **mso_schema_template_anp_epg_subnet**
     ~[#51278](https://github.com/ansible/ansible/pull/51278)~
   - **mso_schema_template_bd**
