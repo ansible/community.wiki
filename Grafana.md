@@ -7,7 +7,7 @@
 The Grafana Working Group collaborates on Grafana in Ansible.
 
 ## News
-- Created the Module development guidelines Wiki
+- Created the [Module development guidelines Wiki](https://github.com/ansible/community/wiki/Grafana-Module-Guidelines)
 - **A total of [3 dedicated Grafana modules](https://docs.ansible.com/ansible/devel/modules/list_of_monitoring_modules.html) ship with Ansible v2.9 !**
 - We have [a Grafana pinboard](https://github.com/ansible/community/issues/498), subscribe to them to stay informed!
 
