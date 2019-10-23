@@ -36,7 +36,7 @@
 *[[Foreman]]*,
 *[[GDrive]]*,
 [[GitLab]],
-*[[Grafana]]*,
+[[Grafana]],
 *[[IPA]]*,
 [[JBoss]],
 [[MongoDB]],
