@@ -1,9 +1,34 @@
-[![Github grafana issues](https://img.shields.io/github/issues/ansible/ansible/grafana.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:grafana)
-[![Github grafana PRs](https://img.shields.io/github/issues-pr/ansible/ansible/grafana.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:grafana)
+[![GitHub grafana issues](https://img.shields.io/github/issues/ansible/ansible/grafana.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:grafana)
+[![GitHub grafana PRs](https://img.shields.io/github/issues-pr/ansible/ansible/grafana.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:grafana)
+
+[![Grafana pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/498.svg?label=pinboard+update)](https://github.com/ansible/community/issues/498)
 
 # Grafana Working Group
-*We have not started a Grafana Working Group yet.*
+The Grafana Working Group collaborates on Grafana in Ansible.
 
-If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow and @dagwieers in your comment.
+## News
+- **A total of [3 dedicated Grafana modules](https://docs.ansible.com/ansible/devel/modules/list_of_monitoring_modules.html) ship with Ansible v2.9 !**
+- We have [a Grafana pinboard](https://github.com/ansible/community/issues/498), subscribe to them to stay informed!
 
-- Information on [[how Working Groups operate|Roles]].
+## Community
+|Name                   |GitHub (+ IRC)                                          |Role      |Affiliation    |
+|:----------------------|:-------------------------------------------------------|:---------|:--------------|
+|**Rémi Rey**           |[rrey](https://github.com/rrey)                         |Lead      |Independent    |
+|**Thierry Sallé**      |[seuf](https://github.com/seuf)                         |Lead      |Independent    |
+
+*Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
+
+
+## Additional resources
+- Use this to list other bits of documentation or information that maybe useful to others.
+
+## Plans for Ansible 2.10
+
+* Review PRs:
+  * [50816](https://github.com/ansible/ansible/pull/50816) Grafana dashboard fixes. 
+  * [50763](https://github.com/ansible/ansible/pull/50763) Fix Grafana dashboard overwriting
+  * [48360](https://github.com/ansible/ansible/pull/48360) Fix grafana_datasource fails when name with spaces
+  * [48315](https://github.com/ansible/ansible/pull/48315) Add monitoring/grafana_folder module
+  * [48299](https://github.com/ansible/ansible/pull/48299) fix grafana_dashboard KeyError when create new dashboard 
+* [Full list of Grafana issues & PRs](https://github.com/ansible/ansible/labels/grafana)
