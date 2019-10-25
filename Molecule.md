@@ -4,21 +4,25 @@
 
 # Molecule  Working Group
 
-Currently using the Molecule agenda [Molecule Agenda](https://github.com/ansible/community/issues/427) for planning.
+## Code Of Conduct
+
+* [ansible/molecule/CODE_OF_CONDUCT.md](https://github.com/ansible/molecule/blob/master/.github/CODE_OF_CONDUCT.md)
+
+## Status
+
+* [Molecule project board](https://github.com/ansible/molecule/projects/)
+* [Molecule issue tracker](https://github.com/ansible/molecule/issues)
+* [Molecule agenda](https://github.com/ansible/community/issues/427)
 
 ## Meetings
 
-No meetings running at the moment. Join us on the IRC to learn more.
+No meetings running at the moment. We're on IRC regularly though!
 
 ## Join the discussion
 
 * `#ansible-molecule` on Freenode
 * [Molecule mailing list](https://groups.google.com/forum/#!forum/molecule-users)
 * [Molecule on SO](https://stackoverflow.com/questions/tagged/molecule)
-
-## Code Of Conduct
-
-* [ansible/molecule/CODE_OF_CONDUCT.md](https://github.com/ansible/molecule/blob/master/.github/CODE_OF_CONDUCT.md)
 
 ## Community
 * [John Gundalow Barker](https://github.com/gundalow) (@gundalow), [interim BDFL](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life)
@@ -29,8 +33,3 @@ No meetings running at the moment. Join us on the IRC to learn more.
 * [Fabian von Feilitzsch](https://github.com/fabianvf), (@fabianvf). Docker, hopefully Kubernetes soon.
 * [Sorin Sbarnea](https://github.com/ssbarnea), zbr
 * You? Just edit this page, you have the powers :) Please detail which drivers you are interested in, this helps with reviews
-
-## Development
-
-* See what's scheduled for the next release by looking at the [Molecule Project Board](https://github.com/ansible/molecule/projects)
-
