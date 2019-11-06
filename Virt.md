@@ -4,6 +4,6 @@
 # Virt Working Group
 *We have not started a Virt Working Group yet.*
 
-If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow and @dagwieers in your comment.
+If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow in your comment.
 
 - Information on [[how Working Groups operate|Roles]].
