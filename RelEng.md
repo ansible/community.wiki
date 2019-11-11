@@ -5,11 +5,15 @@ The wiki space for the RelEng working group is used for coordinating documentati
 ## Release Managers
 | Release                  | Release Manager                                              |
 |:-------------------------|:-------------------------------------------------------------|
-| **Ansible 2.8 (devel)**  | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
-| **Ansible 2.7 (latest)** | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
-| Ansible 2.6              | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
-| Ansible 2.5              | Matt Davis ([@nitzmahone](https://github.com/nitzmahone))    |
+| Ansible 2.10 (devel)     | Matt Davis/Matt Clay(*) ([@nitzmahone, @mattclay])           |
+| **Ansible 2.9 (latest)** | Matt Davis/Matt Clay(*) ([@nitzmahone, @mattclay])           |
+| Ansible 2.8              | Matt Davis/Matt Clay(*) ([@nitzmahone, @mattclay])           |
+| Ansible 2.7              | Matt Davis/Matt Clay(*) ([@nitzmahone, @mattclay])           |
+| Ansible 2.6 (EOL)        | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
+| Ansible 2.5 (EOL)        | Matt Davis ([@nitzmahone](https://github.com/nitzmahone))    |
 | Ansible 2.4 (EOL)        | Toshio Kuratomi ([@abadger](https://github.com/abadger))     |
+
+(*) Matt Davis and Matt Clay are temporarily splitting the release management duties until a replacement for Toshio can be found.
 
 ## Release Process
 * [Ansible 2.5 and newer](https://github.com/ansible/community/wiki/RelEng:-ReleaseProcess)
