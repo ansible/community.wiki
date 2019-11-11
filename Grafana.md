@@ -33,3 +33,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   * [48315](https://github.com/ansible/ansible/pull/48315) Add monitoring/grafana_folder module
   * [48299](https://github.com/ansible/ansible/pull/48299) fix grafana_dashboard KeyError when create new dashboard 
 * [Full list of Grafana issues & PRs](https://github.com/ansible/ansible/labels/grafana)
+
+## Plans for the future
+
+* Add integration tests coverage.
+* Improve integration tests to test multiple versions of Grafana.
+* Build a `grafana.py` library in `module_utils` to centralize the code handling interaction with Grafana.
+* Get ready for collections
