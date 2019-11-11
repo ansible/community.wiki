@@ -29,7 +29,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 * Review PRs:
   * [50816](https://github.com/ansible/ansible/pull/50816) Grafana dashboard fixes. 
   * [50763](https://github.com/ansible/ansible/pull/50763) Fix Grafana dashboard overwriting
-  * [48360](https://github.com/ansible/ansible/pull/48360) Fix grafana_datasource fails when name with spaces
   * [48315](https://github.com/ansible/ansible/pull/48315) Add monitoring/grafana_folder module
 * [Full list of Grafana issues & PRs](https://github.com/ansible/ansible/labels/grafana)
 
