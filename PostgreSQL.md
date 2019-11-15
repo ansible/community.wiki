@@ -35,7 +35,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   was really happened, for debug, for CI tests).
 - Add AES-256 encryption support [#41787](https://github.com/ansible/ansible/issues/41787).
 - Add new module **postgresql_initdb** to support initdb (create a new PostgreSQL database cluster)
-- Implement protection from SQL injections in all modules by using query params for psycopg2. See [#64148](https://github.com/ansible/ansible/pull/64148)
+- Implement protection from SQL injections in all modules by using query params for psycopg2. See [#64661](https://github.com/ansible/ansible/pull/64661)
 - Add new module **postgresql_fd_wrapper**
 - Add new module **postgresql_fd_server**
 
