@@ -22,6 +22,7 @@
 | Reza Jelveh               | [fishman](https://github.com/fishman)               | Reviewer   | Independent     |   |
 | Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag     | Supporting | Independent     |no |
 | Daniel Poggenpohl         | [danowar2k](https://github.com/danowar2k) / danowar | Supporting | Independent     |?  |
+| Jevgeni Ugolkov           | [jevgeniug](https://github.com/jevgeniug)           | Supporting | Independent     |yes|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
