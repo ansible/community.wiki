@@ -38,7 +38,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Implement protection from SQL injections in all modules by using query params for psycopg2. See [#64661](https://github.com/ansible/ansible/pull/64661)
 - Add new module **postgresql_fd_wrapper**
 - Add new module **postgresql_fd_server**
-- Change postgresql_ext module to check double quotes in passed params using pg_qoute_identifier (the schema param should be presented)
+- Change postgresql_ext module to check double quotes in passed params using module_utils.database.pg_qoute_identifier (the schema param should be presented), see other modules
 
 ## Action plan
 
