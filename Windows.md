@@ -22,7 +22,6 @@
 |John Hawkesworth       |[jhawkesworth](https://github.com/jhawkesworth)             |Reviewer  |                |
 |Trond Hindenes         |[trondhindenes](https://github.com/trondhindenes)           |Reviewer  |                |
 |Shachaf Goldstein      |[ShachafGoldstein](https://github.com/ShachafGoldstein)     |Reviewer  |Independent     |
-|Michael Eaton          |[michaeldeaton](https://github.com/michaeldeaton) / square1 |Member    |Independent     |
 |Dag Wieers             |[dagwieers](https://github.com/dagwieers) / dag             |Member    |Independent     |
 |Klaus Frank             |[agowa338](https://github.com/agowa338)                    |Member    |Independent     |
 
