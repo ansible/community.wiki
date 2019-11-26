@@ -25,7 +25,6 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 |Lloyd Parkes           |[lparkes](https://github.com/lparkes)                   |Member    |Independent    |
 |Aaron Longchamps       |[alongchamps](https://github.com/alongchamps)           |Member|Liberty Mutual Insurance|
 |Adam Robinson          |[adarobin](https://github.com/adarobin)                 |Member|University of Michigan|
-|Michael Eaton          |[if-meaton](https://github.com/michaeldeaton) / square1 |Supporting|Independent    |
 |Fedor Vompe            |[sumkincpp](https://github.com/sumkincpp)               |Reviewer|Independent    |
 |Keiichi Kobayashi      |[kobayashi](https://github.com/kobayashi) / kkobayashi  |Reviewer|Independent    |
 |James E. King III      |[jeking3](https://github.com/jeking3)                   |Reviewer|Independent    |
