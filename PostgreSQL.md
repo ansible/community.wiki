@@ -39,6 +39,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add new module **postgresql_fd_wrapper**
 - Add new module **postgresql_fd_server**
 - Change postgresql_ext module to check double quotes in passed params using module_utils.database.pg_qoute_identifier (the schema param should be presented), see other modules
+- Use pg_quote_identifier for all modules, needs to be rechecked and added where needed
 
 ## Action plan
 
