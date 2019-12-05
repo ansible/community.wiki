@@ -40,6 +40,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 - Add new module **postgresql_fd_server**
 - Change postgresql_ext module to check double quotes in passed params using module_utils.database.pg_qoute_identifier (the schema param should be presented), see other modules
 - Use pg_quote_identifier for all modules, needs to be rechecked and added where needed
+- Add new module **postgresql_funcs** (create, replace or alter functions)
 
 ## Action plan
 
@@ -52,7 +53,6 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Done for v2.10
 
 ### future
-- postgresql_funcs (new module to create, replace or alter functions)
 
 ## Links
 - [How to use Ansible to manage PostgreSQL](https://opensource.com/article/17/6/ansible-postgresql-operations) on opensource.com
