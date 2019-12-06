@@ -13,16 +13,17 @@
   This is why we need [integration tests](https://docs.ansible.com/ansible/latest/dev_guide/testing_integration.html) for every Solaris module.
 
 ## Community
-| Name                      | GitHub (+ IRC)                                      | Role       | Affiliation     |HW?|
-|:--------------------------|:----------------------------------------------------|:-----------|:----------------|---|
-| Anatoly Pugachev          | [mator](https://github.com/mator)                   | Reviewer   | Independent     |yes|
-| Brian Coca                | [bcoca](https://github.com/bcoca)                   | Reviewer   | Red Hat/Ansible |   |
-| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla)             | Reviewer   | Independent     |   |
-| Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)               | Reviewer   | Independent     |   |
-| Reza Jelveh               | [fishman](https://github.com/fishman)               | Reviewer   | Independent     |   |
-| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag     | Supporting | Independent     |no |
-| Daniel Poggenpohl         | [danowar2k](https://github.com/danowar2k) / danowar | Supporting | Independent     |?  |
-| Jevgeni Ugolkov           | [jevgeniug](https://github.com/jevgeniug)           | Supporting | Independent     |yes|
+| Name                      | GitHub (+ IRC)                                        | Role       | Affiliation     |HW?|
+|:--------------------------|:------------------------------------------------------|:-----------|:----------------|---|
+| Anatoly Pugachev          | [mator](https://github.com/mator)                     | Reviewer   | Independent     |yes|
+| Brian Coca                | [bcoca](https://github.com/bcoca)                     | Reviewer   | Red Hat/Ansible |   |
+| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla)               | Reviewer   | Independent     |   |
+| Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)                 | Reviewer   | Independent     |   |
+| Reza Jelveh               | [fishman](https://github.com/fishman)                 | Reviewer   | Independent     |   |
+| Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag       | Supporting | Independent     |no |
+| Daniel Poggenpohl         | [danowar2k](https://github.com/danowar2k) / danowar   | Supporting | Independent     |?  |
+| Jevgeni Ugolkov           | [jevgeniug](https://github.com/jevgeniug)             | Supporting | Independent     |yes| 
+| Guillermo Adrián Molina   | [guillermomolina](https://github.com/guillermomolina) | Reviewer   | Independent     |yes|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
