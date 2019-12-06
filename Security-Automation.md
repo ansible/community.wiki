@@ -5,8 +5,6 @@ Ansible can be the automation glue between disjoint systems and security applian
 
 ## News
 - **Welcome! We're just getting started!**
-- Weekly meetings will be held starting in October 2019, meeting information below.
-
 
 ## Community
 |Name                   |GitHub (+ IRC)                                              |Role      |Affiliation     |
@@ -31,9 +29,9 @@ If you want to bring up an issue, a review-request or a PR to discuss on the mee
 We have **weekly meetings on Mondays at 15:00 UTC** on IRC channel
 [#ansible-security](https://webchat.freenode.net/?channels=ansible-security).
 
-Meeting minutes and logs are available
+Meetings are managed and logged by [meetbot](https://wiki.debian.org/MeetBot), we use the [Fedora Project](https://getfedora.org/) [møte: meeting wrangler](https://meetbot.fedoraproject.org/). Meeting minutes and logs are available
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-security) or
-[by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=security_automation_working_group).
+[by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=security_automation_working_group). For community members interested in how to use meetbot or how to host an effective meeting, please consult [this guide](https://fedoraproject.org/wiki/Meeting:Guide#Running_an_effective_meeting).
 
 
 ## Community effort (help welcome !)
