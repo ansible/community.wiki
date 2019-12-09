@@ -17,7 +17,7 @@ Meeting minutes and logs are available
 |:--------------------|:-------------------------------------------------|:-------------|:---------|:-----------|
 |**Peter Sprygada**   |[privateip](https://github.com/privateip)         |*             |**Lead**  |Ansible     |
 |**Iftikhar Khan**    |[ikhan2010](https://github.com/ikhan2010)         |*             |**Lead**  |Ansible     |
-|**Brad Thronton**    |[cidrblock](https://github.com/cidrblock)         |*             |**Lead**  |Ansible     |
+|**Brad Thornton**    |[cidrblock](https://github.com/cidrblock)         |*             |**Lead**  |Ansible     |
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
 |Nate Case            |[Qalthos](https://github.com/Qalthos)             |EoS           |Reviewer  |Ansible     |
 |Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |Junos         |Reviewer  |Ansible     |
