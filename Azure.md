@@ -8,8 +8,8 @@ The `#ansible-azure` IRC channel is a commonplace to collaborate. The weekly wor
 | Name                      | GitHub (+ IRC)                                    | Role     | Affiliation     |
 |:--------------------------|:--------------------------------------------------|:---------|:----------------|
 | **Pui Chee Chan**         | [puicchan](https://github.com/puicchan)           | Lead     | Microsoft       |
-| **Anshul Behl **          | [anshulbehl](https://github.com/anshulbehl)       | Chair    | Red Hat/Ansible |
-| ** Jacob Jackson **       | [thedoubl3j](https://github.com/thedoubl3j)       | Chair    | Red Hat/Ansible | 
+| **Anshul Behl**          | [anshulbehl](https://github.com/anshulbehl)       | Chair    | Red Hat/Ansible |
+| **Jacob Jackson**       | [thedoubl3j](https://github.com/thedoubl3j)       | Chair    | Red Hat/Ansible | 
 | **Yunge Zhu**             | [yungezz](https://github.com/yungezz)             | Lead     | Microsoft       |
 | Alex Bush                 | [bushnoh](https://github.com/bushnoh)             | ?        | ?               |
 | Harold Wong               | [haroldwongms](https://github.com/haroldwongms)   | ?        | ?               |
