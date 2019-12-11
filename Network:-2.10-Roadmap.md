@@ -26,8 +26,10 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 OSPF and BGP modules will be released with limited functionality in this release due to the complexity of the modules, but we will continue to add more functionality in the future releases of Ansible
 
 * vyos_static_routes [[vyos_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_static_routes%5D)
-* vyos_acls [[vyos_acls]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_acls%5D)
-* vyos_acl_interfaces [[vyos_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_acl_interfaces%5D)
+* vyos_firewall_rules [[vyos_firewall_rules]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_firewall_rules%5D)
+* vyos_firewall_interfaces [[vyos_firewall_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_firewall_interfaces%5D)
+* vyos_firewall_global [[vyos_firewall_global]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_firewall_global%5D)
+* vyos_firewall_zone [[vyos_firewall_zone]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_firewall_zone%5D)
 * vyos_ospf [[vyos_ospf]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_ospf%5D)
 * vyos_bgp [[vyos_bgp]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_bgp%5D)
 
