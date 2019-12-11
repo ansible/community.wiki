@@ -4,13 +4,13 @@ Status: **PLANNED**
 
 Feedback welcome in `#ansible-network` on Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY)
 
-[Development Schedule](https://docs.ansible.com/ansible/latest/roadmap/ROADMAP_2_9.html)
+[Development Schedule](https://docs.ansible.com/ansible/latest/roadmap/ROADMAP_2_10.html)
 
 ## Follow our progress
 
 [GitHub Project Bugs](https://github.com/ansible/ansible/projects/10)
 
-[GitHub Project Features](https://github.com/orgs/ansible/projects/26)
+[GitHub Project Features](https://github.com/orgs/ansible/projects/37)
 
 [Ansible Network Roles Project](https://github.com/orgs/ansible-network/projects/1)
 
