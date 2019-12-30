@@ -2,8 +2,39 @@
 [![Github kubernetes PRs](https://img.shields.io/github/issues-pr/ansible/ansible/k8s.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:k8s)
 
 # Kubernetes Working Group
-*We have not started a Kubernetes Working Group yet.*
 
-If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow in your comment.
+The Kubernetes Working Group aims to improve the experience of managing Kubernetes and OpenShift clusters and resources with Ansible easier.
 
-- Information on [[how Working Groups operate|Roles]].
+The Working Group manages Kubernetes-related plugins and modules, Ansible's direct cluster management integration (e.g. via [kubespray](https://kubespray.io/)), and Ansible's [Operator SDK](https://github.com/operator-framework/operator-sdk) integration.
+
+## Active Members
+
+* [Will Thames](https://github.com/willthames), willthames
+* [Fabian von Feilitzsch](https://github.com/fabianvf), fabianvf
+* [Jeff Geerling](https://github.com/geerlingguy), geerlingguy
+* [Adam Miller](https://github.com/maxamillion), maxamillion
+* [Pierre-Louis Bonicoli](https://github.com/pilou-), pilou-
+* [Chris Short](https://github.com/chris-short), chris-short
+* [Shawn Hurley](https://github.com/shawn-hurley), shawn-hurley
+* [Timothy Appnel](https://github.com/tima), tima
+* [Mariusz Mazur](https://github.com/mmazur), mmazur
+
+## Current Initiatives
+
+TBD: See [Kubernetes Pinboard](https://github.com/ansible/community/issues/515).
+
+## Meetings
+
+TBD.
+
+## Contact
+
+TBD.
+
+## Resources
+
+  - [Kubernetes Pinboard](https://github.com/ansible/community/issues/515)
+  - [Kubernetes and OpenShift Guide](https://docs.ansible.com/ansible/latest/scenario_guides/guide_kubernetes.html) (TODO: Currently outdated)
+  - [ansible-kubernetes-modules](https://github.com/ansible/ansible-kubernetes-modules) repository (TODO: Currently deprecated)
+  - [Operator SDK with Ansible](https://github.com/operator-framework/operator-sdk)
+  - [Kubespray](https://kubespray.io/)
