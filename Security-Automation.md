@@ -16,6 +16,8 @@ Ansible can be the automation glue between disjoint systems and security applian
 |**Thomas Young**      |[tyoung2018](https://github.com/tyoung2018)                     |Reviewer      | Red Hat |
 |**Jonathan Lozada De La Matta**    |[jlozadad](https://github.com/jlozadad)         |Member           | Red Hat |
 |**Francisco Ramirez**    |[Cisco-redhat](https://github.com/Cisco-redhat)         |Member           | Red Hat 
+|
+|**Roland Wolters**    |[liquidat](https://github.com/liquidat)         |Member           | Red Hat 
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member) and join the IRC Channel! :)*
@@ -33,26 +35,41 @@ Meetings are managed and logged by [meetbot](https://wiki.debian.org/MeetBot), w
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-security) or
 [by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=security_automation_working_group). For community members interested in how to use meetbot or how to host an effective meeting, please consult [this guide](https://fedoraproject.org/wiki/Meeting:Guide#Running_an_effective_meeting).
 
+## Roadmap
+
+Feedback welcome in #ansible-security on Freenode!
+
+- Move modules from /network to security collections?
+- Improve existing collections
+- Identify missing collections/features
+- Get workshop in a shape to demo other vendors
+- Get workshop in a shape to demo more use cases
+
+You can find the general Ansible roadmaps at [Ansible Roadmaps](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/).
 
 ## Community effort (help welcome !)
+
 - Help foster a community of automation practitioners in Information Security
 - Collaborative development on various efforts in the community space
 - Engagement with the broader InfoSec Community (meetups, events, online communities, etc)
 - **Your idea here!**
 
 ## Ongoing Work and Known Projects using Ansible for Information Security
+
 - [Ansible Lockdown](https://www.lockdownenterprise.com) - (**[[Lockdown]] Working Group**)
 - [Ansible Hardening](https://docs.openstack.org/ansible-hardening/latest/)
 - [Compliance As Code](https://github.com/ComplianceAsCode/content/)
 - [Dev Sec](https://dev-sec.io)
 
 ## Documentation and Publications on Ansible + Security
+
 - [Ansible Security and Compliance Use Case](https://www.ansible.com/use-cases/security-and-compliance)
 - [[Book] Security Automation with Ansible 2](https://www.packtpub.com/virtualization-and-cloud/security-automation-ansible-2)
 - [[Udemy Course] Ansible 2 for Security Automation and Implementing DevOps](https://www.udemy.com/course/ansible-2-for-security-automation-and-implementing-devops/)
 - [Using OpenSCAP with Ansible](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sect-using_openscap_with_ansible)
 
 ## Projects Maintained by this Working Group
+
 |  Project | Status  |
 |---|---|
 | IBM QRadar Collection  | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/ansible_collections.ibm.qradar.svg)](https://github.com/ansible-security/ansible_collections.ibm.qradar/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/ansible_collections.ibm.qradar.svg)](https://github.com/ansible-security/ansible_collections.ibm.qradar/issues?q=is:open+is:pr)|
@@ -63,10 +80,6 @@ Meetings are managed and logged by [meetbot](https://wiki.debian.org/MeetBot), w
 | ids_rule_facts Role  | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/ids_rule_facts.svg)](https://github.com/ansible-security/ids_rule_facts/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/ids_rule_facts.svg)](https://github.com/ansible-security/ids_rule_facts/issues?q=is:open+is:pr)|
 | log_manager Role | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/log_manager.svg)](https://github.com/ansible-security/log_manager/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/log_manager.svg)](https://github.com/ansible-security/log_manager/issues?q=is:open+is:pr)|
 | acl_manager Role | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/acl_manager.svg)](https://github.com/ansible-security/acl_manager/issues) [![Github PRs](https://img.shields.io/github/issues-pr/ansible-security/acl_manager.svg)](https://github.com/ansible-security/acl_manager/issues?q=is:open+is:pr)|
-
-
-## Roadmap
-You can find roadmaps at [Roadmaps](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/).
 
 ## Contact
 We exist within the [Ansible Community](https://www.ansible.com/community) and therefore use all typical outlets you would expect us to. However, we do have our own IRC channel on freenode as our discussions would often be off-topic for other channels.
