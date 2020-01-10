@@ -44,6 +44,13 @@ We have **weekly meetings on Mondays at 16:00 UTC** on IRC channel
 Meeting minutes and logs are available
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-vmware).
 
+## Trello Board
+From 10 Jan 2020, we started using the Trello board for tracking VMware development. Please ping (akasurde) on #ansible-vmware IRC Freenode channel to get edit access. Here is a link to the Trello board - 
+https://trello.com/b/vOmfMmoJ/vmware-ansible-development-210
+
+We are using a custom script to add cards to list - https://github.com/Akasurde/github2trello
+
+
 ## Additional resources
 This wiki consists of:
 - [[Module development best practices|VMware: Best Practices]]
