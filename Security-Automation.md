@@ -25,7 +25,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 [Ansible Security Use-case Roles](https://github.com/ansible-security)
 
 ## Meetings
-If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/security).
+If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues/510).
 
 We have **weekly meetings on Mondays at 15:00 UTC** on IRC channel
 [#ansible-security](https://webchat.freenode.net/?channels=ansible-security).
