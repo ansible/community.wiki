@@ -33,6 +33,7 @@ TBD.
 
 ## Resources
 
+  - [Kubernetes Ansible Collection](https://github.com/ansible-collections/kubernetes)
   - [Kubernetes Pinboard](https://github.com/ansible/community/issues/515)
   - [Kubernetes and OpenShift Guide](https://docs.ansible.com/ansible/latest/scenario_guides/guide_kubernetes.html) (TODO: Currently outdated)
   - [Continuous Improvements in Ansible and Kubernetes Automation](https://www.ansible.com/blog/continuous-improvements-in-ansible-and-kubernetes-automation) (Nov 2019 update on K8s integrations)
