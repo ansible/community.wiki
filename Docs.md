@@ -20,9 +20,9 @@ This wiki space for the Docs working group is used for group coordination.
 
 ## Active Members
 
-* [Dag Wieers](https://github.com/dagwieers), dagwieers
+* [Felix Fontein](https://github.com/felixfontein), felixfontein
 * [John Barker](https://github.com/gundalow), gundalow
-* [Xaroth](https://github.com/Xaroth), Xaroth
+* [Chris Budzilowicz](https://github.com/cbudz), cbudz
 * [Aaron Longchamps](https://github.com/alongchamps), alongchamps
 
 ## Contact
