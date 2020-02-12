@@ -23,6 +23,7 @@
 | Devarshi Shah      | [devarshishah3](https://github.com/devarshishah3) | Reviewer | Cisco         |
 | Derrick Johnson    | [derricktj](https://github.com/derricktj)         | Reviewer |               |
 | Thomas Renzy       | [trenzy](https://github.com/trenzy)               | Reviewer | Cisco         |
+| Apoorva Gururaja   | [aciguru](https://github.com/aciguru)             | Reviewer | Cisco         |
 | Bruno Calogero     | [brunocalogero](https://github.com/brunocalogero) | Member   |               |
 | Swetha Chunduri    | [schunduri](https://github.com/schunduri)         | Member   | Cisco         |
 | Kamlesh Koladiya   | [koladiya](https://github.com/koladiya)           | Member   | Automation    |
