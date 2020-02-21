@@ -22,7 +22,10 @@ The Working Group manages Kubernetes-related plugins and modules, Ansible's dire
 
 ## Current Initiatives
 
-TBD: See [Kubernetes Pinboard](https://github.com/ansible/community/issues/515).
+  - Maintenance and expansion of Ansible's [Kubernetes Collection](https://github.com/ansible-collections/kubernetes)
+  - Assistance with [Operator SDK](https://github.com/operator-framework/operator-sdk)'s Ansible integration and [utils collection](https://github.com/operator-framework/operator-sdk-ansible-util)
+
+For the latest updates, see the [Kubernetes Pinboard](https://github.com/ansible/community/issues/515).
 
 ## Meetings
 
@@ -34,8 +37,9 @@ TBD.
 
 ## Resources
 
-  - [Kubernetes Ansible Collection](https://github.com/ansible-collections/kubernetes)
   - [Kubernetes Pinboard](https://github.com/ansible/community/issues/515)
+  - [Kubernetes Ansible Collection](https://github.com/ansible-collections/kubernetes)
+  - [Operator SDK Ansible Util Collection](https://github.com/operator-framework/operator-sdk-ansible-util)
   - [Kubernetes and OpenShift Guide](https://docs.ansible.com/ansible/latest/scenario_guides/guide_kubernetes.html) (TODO: Currently outdated)
   - [Continuous Improvements in Ansible and Kubernetes Automation](https://www.ansible.com/blog/continuous-improvements-in-ansible-and-kubernetes-automation) (Nov 2019 update on K8s integrations)
   - [Ansible for Kubernetes](https://www.ansibleforkubernetes.com) (in-progress book by @geerlingguy)
