@@ -50,6 +50,7 @@
 
 ### Configuration - EPGs
 - Creating EPG Subnets(adding subnets to EPG on top, NOT COMMON)
+- Add handling for EPG modules for Contract-Master functionality
 
 ### Configuration - Networking
 * L3Out creation (VERY UNCOMMON)
