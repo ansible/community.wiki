@@ -7,3 +7,6 @@ Pages here:
 
 * [[AWS: Pull Request Priorities|AWS:-Pull-Request-Priorities]]
 
+## Contact
+* [#ansible-aws](https://webchat.freenode.net/?channels=ansible-aws) channel at irc.freenode.net
+
