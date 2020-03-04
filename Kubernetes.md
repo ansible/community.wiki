@@ -47,6 +47,5 @@ TBD.
   - [Kubernetes and OpenShift Guide](https://docs.ansible.com/ansible/latest/scenario_guides/guide_kubernetes.html) (TODO: Currently outdated)
   - [Continuous Improvements in Ansible and Kubernetes Automation](https://www.ansible.com/blog/continuous-improvements-in-ansible-and-kubernetes-automation) (Nov 2019 update on K8s integrations)
   - [Ansible for Kubernetes](https://www.ansibleforkubernetes.com) (in-progress book by @geerlingguy)
-  - [ansible-kubernetes-modules](https://github.com/ansible/ansible-kubernetes-modules) repository (TODO: Currently deprecated)
   - [Operator SDK with Ansible](https://github.com/operator-framework/operator-sdk)
   - [Kubespray](https://kubespray.io/)
