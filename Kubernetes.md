@@ -1,5 +1,6 @@
-[![Github kubernetes issues](https://img.shields.io/github/issues/ansible/ansible/k8s.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:k8s)
-[![Github kubernetes PRs](https://img.shields.io/github/issues-pr/ansible/ansible/k8s.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:k8s)
+[![kubernetes issues](https://img.shields.io/github/issues/ansible-collections/kubernetes.svg?label=issues)](https://github.com/ansible-collections/kubernetes/issues)
+[![Github kubernetes PRs](https://img.shields.io/github/issues-pr/ansible-collections/kubernetes.svg?label=pull+requests)](https://github.com/ansible-collections/kubernetes/pulls) [![ansible/ansible k8s issues](https://img.shields.io/github/issues/ansible/ansible/k8s.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:k8s)
+[![ansible/ansible kubernetes PRs](https://img.shields.io/github/issues-pr/ansible/ansible/k8s.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:k8s)
 [![Kubernetes pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/515.svg?label=pinboard+update)](https://github.com/ansible/community/issues/515)
 
 # Kubernetes Working Group
@@ -29,7 +30,7 @@ For the latest updates, see the [Kubernetes Pinboard](https://github.com/ansible
 
 ## Meetings
 
-TBD.
+TBD; will be held in **#ansible-kubernetes** channel on Freenode
 
 ## Contact
 
