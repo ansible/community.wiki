@@ -33,11 +33,11 @@ For the latest updates, see the [Kubernetes Pinboard](https://github.com/ansible
 
 ## Meetings
 
-TBD; will be held in **#ansible-kubernetes** channel on Freenode
+TBD; will be held in IRC channel
 
 ## Contact
 
-TBD.
+[#ansible-kubernetes IRC channel](https://webchat.freenode.net/?channels=ansible-kubernetes) on Freenode.net
 
 ## Resources
 
