@@ -32,5 +32,5 @@ No meetings running at the moment. We're on IRC regularly though!
 * [Nick Wilburn](https://github.com/ragingpastry), nwilburn
 * [Fabian von Feilitzsch](https://github.com/fabianvf), (@fabianvf). Docker, hopefully Kubernetes soon.
 * [Sorin Sbarnea](https://github.com/ssbarnea), zbr
-* [Mohit Kumar Sharma](https://github.com/mohit-kumar-sharma-1) (@mohit-kumar-sharma-1). Ec2,Azure.
+* [Mohit Kumar Sharma](https://github.com/mohitkumarsharmaflux7) (@mohitkumarsharmaflux7). Ec2,Azure,Deligated
 * You? Just edit this page, you have the powers :) Please detail which drivers you are interested in, this helps with reviews
