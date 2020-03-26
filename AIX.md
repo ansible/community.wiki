@@ -21,7 +21,7 @@
 |Brian Coca      |[bcoca](https://github.com/bcoca)                           |Reviewer  |Red Hat/Ansible| no  |
 |Christian Tremel|[flynn1973](https://github.com/flynn1973)                   |Reviewer  |               | yes |
 |David Little    |[d-little](https://github.com/d-little)                     |Reviewer  |Independent    | yes |
-|Gabriel Forster |[gforster](https://github.com/gforster)                     |Reviewer  |               | yes |
+|Gabriel Forster |[gforster](https://github.com/gforster)                     |Reviewer  |Independent    | yes |
 |Joris Weijters  |[molekuul](https://github.com/molekuul)                     |Reviewer  |               | yes |
 |Jurica Zrna     |[marvin-sinister](https://github.com/marvin-sinister) / zem |Reviewer  |               | no  |
 |Ramoon Camacho  |[ramooncamacho](https://github.com/ramooncamacho)           |Reviewer  |               | yes |
@@ -32,6 +32,7 @@
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Ideas
+- Add modules to collections
 - Add modules from the IBM [AIXOSS community](https://github.com/aixoss/ansible-playbooks/tree/master/library)
 - Add **See Also** sections to AIX modules referring related modules and websites
 - Add AIX documentation (cfr. [intro_bsd](https://docs.ansible.com/ansible/devel/user_guide/intro_bsd.html))
