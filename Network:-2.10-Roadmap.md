@@ -23,8 +23,6 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 
 ## Network modules: 
 
-OSPF and BGP modules will be released with limited functionality in this release due to the complexity of the modules, but we will continue to add more functionality in the future releases of Ansible
-
 * vyos_static_routes [[vyos_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_static_routes%5D)
 * vyos_firewall_rules [[vyos_firewall_rules]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_firewall_rules%5D)
 * vyos_firewall_interfaces [[vyos_firewall_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_firewall_interfaces%5D)
