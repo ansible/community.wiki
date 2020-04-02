@@ -30,13 +30,13 @@ OSPF and BGP modules will be released with limited functionality in this release
 * vyos_firewall_interfaces [[vyos_firewall_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_firewall_interfaces%5D)
 * vyos_firewall_global [[vyos_firewall_global]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_firewall_global%5D)
 * vyos_ospf_v2 [[vyos_ospf_v2]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_ospf%5D)
-* vyos_ospf_v3 [[vyos_ospf_v3]]https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_bgp%5D)
+* vyos_ospf_v3 [[vyos_ospf_v3]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bvyos_bgp%5D)
 
 * ios_static_routes [[ios_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_static_routes%5D)
 * ios_acls [[ios_acls]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_acls%5D)
 * ios_acl_interfaces [[ios_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_acl_interfaces%5D)
 * ios_ospf_v2 [[ios_ospf_v2]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_ospf%5D)
-* ios_ospf_v3 [[ios_ospf_v3]]https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_bgp%5D)
+* ios_ospf_v3 [[ios_ospf_v3]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_bgp%5D)
 
 
 * iosxr_static_routes [[iosxr_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Biosxr_static_routes%5D)
