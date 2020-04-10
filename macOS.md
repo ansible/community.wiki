@@ -18,6 +18,7 @@
 |Chris Short         |[chris-short](https://github.com/chris-short) / ChrisShort|Member    |Red Hat         |
 |Martin Migasiewicz  |[martinm82](https://github.com/martinm82)                 |Reviewer  |Independent     |
 |Gijs Key            |[gmkey](https://github.com/gmkey)                         |Reviewer  |Independent     |
+|Jeff Geerling       |[geerlingguy](https://github.com/geerlingguy)             |Member    |Red Hat/Ansible |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
