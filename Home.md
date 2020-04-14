@@ -28,7 +28,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Linode]]
 - [[OpenStack]]
 - [[oVirt]]
-- [[Virt]]
+- [Virt](https://github.com/ansible-collections/libvirt)
 - [[VMware]]
 
 ## Networking
@@ -54,7 +54,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[MongoDB]]
 - [[MySQL]]
 - [[PostgreSQL]]
-- [[RabbitMQ]]
+- [RabbitMQ](https://github.com/ansible-collections/rabbitmq)
 - [[Zabbix]]
 
 ## System
