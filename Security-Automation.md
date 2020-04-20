@@ -1,10 +1,12 @@
 # Security Automation Working Group
+
 *The Security Automation Working Group collaborates on Topics in Information Security Automation in Ansible.*
 
 Ansible can be the automation glue between disjoint systems and security appliances that have little to no integrations. Security Operators can utilize Ansible to be more productive, adapt to the growing demand of the modern IT landscape, ensure consistency in their IT environments, and respond to security incidents faster. Beyond that, Ansible can be utilized for automated implementation of security standards, systems hardening, and compliance. Our goal here is to help foster a cross discipline and cross functional collaborative community of Information Security Professionals through the power of automation via Ansible.
 
 ## News
-- **Welcome! We're just getting started!**
+
+We just had a new blog post: [Getting Started with Ansible And Check Point](https://www.ansible.com/blog/getting-started-with-ansible-and-check-point) _(2020-04-13)_
 
 ## Community
 |Name                   |GitHub (+ IRC)                                              |Role      |Affiliation     |
@@ -22,7 +24,18 @@ Ansible can be the automation glue between disjoint systems and security applian
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member) and join the IRC Channel! :)*
 
 ## Useful Links
-[Ansible Security Use-case Roles](https://github.com/ansible-security)
+
+* [Ansible security on Galaxy](https://galaxy.ansible.com/ansible_security)
+* [Ansible Security Collections & Roles](https://github.com/ansible-security)
+* [What security automation is all about](https://www.ansible.com/blog/the-journey-to-security-automation)
+* [Ansible Security Workshop exercises](https://ansible.github.io/workshops/exercises/ansible_security/)
+
+## Blog posts to learn more
+
+* [GETTING STARTED WITH ANSIBLE AND CHECK POINT; April 13, 2020 by Sumit Jaiswal](https://www.ansible.com/blog/getting-started-with-ansible-and-check-point)
+* [GETTING STARTED WITH ANSIBLE SECURITY AUTOMATION: INVESTIGATION ENRICHMENT; April 6, 2020 by Roland Wolters](https://www.ansible.com/blog/getting-started-with-ansible-security-automation-investigation-enrichment)
+* [THE JOURNEY TO SECURITY AUTOMATION; October 7, 2019 by Massimo Ferrari](https://www.ansible.com/blog/the-journey-to-security-automation)
+* [ANSIBLE SECURITY AUTOMATION IS OUR ANSWER TO THE LACK OF INTEGRATION ACROSS THE IT INDUSTRY; September 20, 2019 by Alessandro Perilli](https://www.ansible.com/blog/ansible-security-automation)
 
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues/510).
@@ -52,20 +65,6 @@ You can find the general Ansible roadmaps at [Ansible Roadmaps](https://github.c
 - Collaborative development on various efforts in the community space
 - Engagement with the broader InfoSec Community (meetups, events, online communities, etc)
 - **Your idea here!**
-
-## Ongoing Work and Known Projects using Ansible for Information Security
-
-- [Ansible Lockdown](https://www.lockdownenterprise.com) - (**[[Lockdown]] Working Group**)
-- [Ansible Hardening](https://docs.openstack.org/ansible-hardening/latest/)
-- [Compliance As Code](https://github.com/ComplianceAsCode/content/)
-- [Dev Sec](https://dev-sec.io)
-
-## Documentation and Publications on Ansible + Security
-
-- [Ansible Security and Compliance Use Case](https://www.ansible.com/use-cases/security-and-compliance)
-- [[Book] Security Automation with Ansible 2](https://www.packtpub.com/virtualization-and-cloud/security-automation-ansible-2)
-- [[Udemy Course] Ansible 2 for Security Automation and Implementing DevOps](https://www.udemy.com/course/ansible-2-for-security-automation-and-implementing-devops/)
-- [Using OpenSCAP with Ansible](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/sect-using_openscap_with_ansible)
 
 ## Projects Maintained by this Working Group
 
