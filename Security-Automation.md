@@ -6,7 +6,7 @@ Ansible can be the automation glue between disjoint systems and security applian
 
 ## News
 
-We just had a new blog post: [Getting Started with Ansible And Check Point](https://www.ansible.com/blog/getting-started-with-ansible-and-check-point) _(2020-04-13)_
+We just had a new blog post: [Getting Started with Ansible and Check Point](https://www.ansible.com/blog/getting-started-with-ansible-and-check-point) _(2020-04-13)_
 
 ## Community
 |Name                   |GitHub (+ IRC)                                              |Role      |Affiliation     |
@@ -32,10 +32,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 ## Blog posts to learn more
 
-* [GETTING STARTED WITH ANSIBLE AND CHECK POINT; April 13, 2020 by Sumit Jaiswal](https://www.ansible.com/blog/getting-started-with-ansible-and-check-point)
-* [GETTING STARTED WITH ANSIBLE SECURITY AUTOMATION: INVESTIGATION ENRICHMENT; April 6, 2020 by Roland Wolters](https://www.ansible.com/blog/getting-started-with-ansible-security-automation-investigation-enrichment)
-* [THE JOURNEY TO SECURITY AUTOMATION; October 7, 2019 by Massimo Ferrari](https://www.ansible.com/blog/the-journey-to-security-automation)
-* [ANSIBLE SECURITY AUTOMATION IS OUR ANSWER TO THE LACK OF INTEGRATION ACROSS THE IT INDUSTRY; September 20, 2019 by Alessandro Perilli](https://www.ansible.com/blog/ansible-security-automation)
+* [Getting Started with Ansible and Check Point; April 13, 2020 by Sumit Jaiswal](https://www.ansible.com/blog/getting-started-with-ansible-and-check-point)
+* [Getting Started with Ansible Security Automation: Investigation Enrichment; April 6, 2020 by Roland Wolters](https://www.ansible.com/blog/getting-started-with-ansible-security-automation-investigation-enrichment)
+* [The journey to security automation; October 7, 2019 by Massimo Ferrari](https://www.ansible.com/blog/the-journey-to-security-automation)
+* [Ansible Security Automation is our Answer to the Lack of Integration across the IT Industry; September 20, 2019 by Alessandro Perilli](https://www.ansible.com/blog/ansible-security-automation)
 
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues/510).
