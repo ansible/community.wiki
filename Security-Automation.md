@@ -4,6 +4,8 @@
 
 Ansible can be the automation glue between disjoint systems and security appliances that have little to no integrations. Security Operators can utilize Ansible to be more productive, adapt to the growing demand of the modern IT landscape, ensure consistency in their IT environments, and respond to security incidents faster. Beyond that, Ansible can be utilized for automated implementation of security standards, systems hardening, and compliance. Our goal here is to help foster a cross discipline and cross functional collaborative community of Information Security Professionals through the power of automation via Ansible.
 
+Learn more about security automation challenges at [ansible.com](https://www.ansible.com/use-cases/security-automation).
+
 ## News
 
 We just had a new blog post: [Getting Started with Ansible and Check Point](https://www.ansible.com/blog/getting-started-with-ansible-and-check-point) _(2020-04-13)_
@@ -29,6 +31,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 * [Ansible Security Collections & Roles](https://github.com/ansible-security)
 * [What security automation is all about](https://www.ansible.com/blog/the-journey-to-security-automation)
 * [Ansible Security Workshop exercises](https://ansible.github.io/workshops/exercises/ansible_security/)
+* [Security Automation playlist in our Ansible youtube channel](https://www.youtube.com/playlist?list=PLdu06OJoEf2a16c43CTTaW5-GPP6KzC6L)
 
 ## Blog posts to learn more
 
