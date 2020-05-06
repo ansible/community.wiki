@@ -34,36 +34,25 @@ Note: To see which cards in our project pertain to a specific roadmap item, use 
 * ios_acls [[ios_acls]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_acls%5D)
 * ios_acl_interfaces [[ios_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_acl_interfaces%5D)
 * ios_ospf_v2 [[ios_ospf_v2]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_ospf%5D)
-* ios_ospf_v3 [[ios_ospf_v3]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bios_bgp%5D)
-
 
 * iosxr_static_routes [[iosxr_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Biosxr_static_routes%5D)
 * iosxr_acls [[iosxr_acls]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Biosxr_acls%5D)
 * iosxr_acl_interfaces [[iosxr_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Biosxr_acl_interfaces%5D)
 * iosxr_ospf_v2 [[iosxr_ospf_v2]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Biosxr_ospf%5D)
-* iosxr_ospf_v3 [[iosxr_ospf_v3]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Biosxr_bgp%5D)
-
-
 
 * junos_static_routes [[junos_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bjunos_static_routes%5D)
 * junos_acls [[junos_acls]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bjunos_acls%5D)
 * junos_acl_interfaces [[junos_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bjunos_acl_interfaces%5D)
 * junos_ospf_v2 [[junos_ospf_v2]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bjunos_ospf%5D)
-* junos_ospf_v3 [[junos_ospf_v3]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bjunos_bgp%5D)
-
 
 * eos_static_routes [[eos_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Beso_static_routes%5D)
 * eos_acls [[eos_acls]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Beos_acls%5D)
 * eos_acl_interfaces [[eos_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Beos_acl_interfaces%5D)
 * eos_ospf_v2 [[eos_ospf_v2]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Beos_ospf%5D)
-* eos_ospf_v3 [[eos_ospf_v3]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Beos_bgp%5D)
-
-
 * nxos_static_routes [[nxos_static_routes]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_static_routes%5D)
 * nxos_acls [[nxos_acls]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_acls%5D)
 * nxos_acl_interfaces [[nxos_acl_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_acl_interfaces%5D)
-* nxos_ospf_v2 [[nxos_ospf_v2]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_ospf%5D)
-* nxos_ospf_v3 [[nxos_ospf_v3]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_bgp%5D)
+* nxos_ospf_v2 [[nxos_ospf_v2]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_ospf%5D) 
 * nxos_lldp_interfaces [[nxos_lldp_interfaces]](https://github.com/orgs/ansible/projects/26?card_filter_query=%5Bnxos_lldp_interfaces%5D)
 
 
