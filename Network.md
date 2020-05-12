@@ -15,7 +15,6 @@ Meeting minutes and logs are available
 ## Members
 |Name                 |GitHub (+ IRC)                                    |Affinity      |Role      |Affiliation |
 |:--------------------|:-------------------------------------------------|:-------------|:---------|:-----------|
-|**Peter Sprygada**   |[privateip](https://github.com/privateip)         |*             |**Lead**  |Ansible     |
 |**Iftikhar Khan**    |[ikhan2010](https://github.com/ikhan2010)         |*             |**Lead**  |Ansible     |
 |**Brad Thornton**    |[cidrblock](https://github.com/cidrblock)         |*             |**Lead**  |Ansible     |
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
