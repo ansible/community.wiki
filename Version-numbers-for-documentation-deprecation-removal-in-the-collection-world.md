@@ -1,5 +1,3 @@
-## Version numbers for documentation/deprecation/removal in the collection world
-
 This is about version numbers for `version_added='xxx'` (module, option, return value documentation), `deprecation.removed_in='xxx'` (module docs), `removed_in_version='xxx'` (argspec), `deprecated_aliases.version='xxx'` (argspec) and `module.deprecate(version='xxx')` (module/module_utils code).
 
 `version_added='xxx'` for module and return value documentations can only refer to the collection version of the collection the module is part of, since these must be specified in the module code itself.
@@ -21,7 +19,7 @@ Cross-collection usage of doc_fragments and module_utils should be made only ver
 
 ## How to implement tracking
 
-For `version_added`, the fragment loader / combiner can be adjusted to keep track of where a `version_added` came from. This is work, but feasible and requires no changes to content (i.e. module_utils, docs_fragments, modules both in ansible-doc or collections).
+For `version_added`, the fragment loader / combiner can be adjusted to keep track of where a `version_added` came from. This is work, but feasible and requires no changes to content (i.e. module_utils, doc_fragments, modules both in ansible-doc or collections).
 
 For `removed_in_version` or `deprecated_aliases.version`, we could use some tagging system, i.e. if defined in ansible-base they would use `ansible-base:2.12` instead of simply `2.12`; and if defined in collection `ansible.posix` they would use `ansible.posix:3.0.0` instead of simply `3.0.0`. Leaving them away should only be allowed for content from the current collection. Since it is impossible to detect this, one could enforce that `removed_in_version` and `depreated_aliases.version` *always* need a tag.
 
