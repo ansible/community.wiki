@@ -21,7 +21,6 @@
 | Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)                 | Reviewer   | Independent     |   |
 | Reza Jelveh               | [fishman](https://github.com/fishman)                 | Reviewer   | Independent     |   |
 | Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag       | Supporting | Independent     |no |
-| Daniel Poggenpohl         | [danowar2k](https://github.com/danowar2k) / danowar   | Supporting | Independent     |?  |
 | Jevgeni Ugolkov           | [jevgeniug](https://github.com/jevgeniug)             | Supporting | Independent     |yes| 
 | Guillermo Adrián Molina   | [guillermomolina](https://github.com/guillermomolina) | Reviewer   | Independent     |yes|
 | Patrick Vander Linden     | [noengo](https://github.com/noengo)                   | Reviewer   | Independent     |yes|
