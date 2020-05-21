@@ -10,6 +10,8 @@ If a doc_fragment is extended (or changed), this affects every module using that
 
 If options are added to the argspec by code from module_utils in other collections, modifying that code might modify/add/change/remove options in modules from other collections that use this module_utils. Most importantly, this can change modules in other collections **without their collection version changing**: this is especially dramatic if changes are not backwards compatible, i.e. the meaning of options changes, or options are deprecated and finally removed.
 
+Also, it is important to note that by just updating a doc_fragment, or by just updating module_utils, this will definitely break users from other collections! When a new option is added to a doc_fragment, there *must* be code in module_utils which a) is used by all users of that doc_fragment and b) adds support for this new option. If this is not the case, the doc_fragment should *not* be updated.
+
 Cross-collection usage of doc_fragments and module_utils should be made only very carefully, if at all!
 
 # Determining origin of version numbers
@@ -41,6 +43,6 @@ This makes it impossible to add new options without breaking random modules (san
 
 ## Generalization
 
-doc_fragments such as `files` are the way to go if you want to have something that works and can evolve in collections. Deprecation/removal is still problematic, but at least new options can be added. Special care should be taken that new options added will not overwrite options of the same name in modules!
+doc_fragments such as `files` are the way to go if you want to have something that works and can evolve in collections. Deprecation/removal is still problematic, but at least new options can be added. Special care should be taken that new options added will not overwrite options of the same name in modules! Also, it is important to note that just because extending such fragments with module_utils is possible, it is not always a good idea: when these options are used by modules in other ways (like the `files` options are used by code outside `module.set_file_attributes_if_different`), it can have unintended consequences or introduce bugs.
 
-doc_fragments such as `url` should never be touched again. If they ever should be adjusted/extended, it is better to create a **new** doc_fragment (like `url2`), and this time accompany it with module_utils code to handle the argspec (so there isn't need for yet another doc_fragment `url3` later).
+doc_fragments such as `url` should *never be touched again*. If they ever should be adjusted/extended, it is better to create a **new** doc_fragment (like `url2`), and this time accompany it with module_utils code to handle the argspec (so there isn't need for yet another doc_fragment `url3` later). Also, the code in module_utils should not rely on the values of the required options to be passed explicitly, as code in other collections will not magically start doing that.
