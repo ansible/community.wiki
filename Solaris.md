@@ -24,6 +24,7 @@
 | Jevgeni Ugolkov           | [jevgeniug](https://github.com/jevgeniug)             | Supporting | Independent     |yes| 
 | Guillermo Adrián Molina   | [guillermomolina](https://github.com/guillermomolina) | Reviewer   | Independent     |yes|
 | Patrick Vander Linden     | [noengo](https://github.com/noengo)                   | Reviewer   | Independent     |yes|
+| Thomas Wagner     | [tomww](https://github.com/tomww)                   | Reviewer   | Independent     |yes|
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
