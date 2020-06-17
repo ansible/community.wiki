@@ -33,4 +33,5 @@ No meetings running at the moment. We're on IRC regularly though!
 * [Fabian von Feilitzsch](https://github.com/fabianvf), (@fabianvf). Docker, hopefully Kubernetes soon.
 * [Sorin Sbarnea](https://github.com/ssbarnea), zbr
 * [Mohit Kumar Sharma](https://github.com/mohitkumarsharmaflux7) (@mohitkumarsharmaflux7)(mohitmkspy). Ec2,Azure,Deligated
+* [Yang Liu](https://github.com/liuyangc3)(@liuyangc3) ECS
 * You? Just edit this page, you have the powers :) Please detail which drivers you are interested in, this helps with reviews
