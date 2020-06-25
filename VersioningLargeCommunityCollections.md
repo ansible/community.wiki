@@ -4,11 +4,7 @@ This can be found [in community.general](https://github.com/ansible-collections/
 
 ## Introduction
 
-This issue describes *how* and *when* community.general and community.network are released, and to announce updates to the release/versioning schedule. The next section (Next release) is always updated to contain the next version to be released. Other changes to this first post are always announced by separate posts in this issue.
-
-## Next release
-
-1.0.0 (last week of July 2020)
+This wiki entry describes *how* and *when* community.general and community.network are released. Updates are posted to the issues mentioned above.
 
 ## Releasing schedule for major and minor versions
 
