@@ -30,11 +30,48 @@ In the GitHub settings:
   * Include administrators: Enabled
   * Require linear history: Enabled
 
+### Zuul-CI
+
+If the collection has been setup as a project in Ansible Zuul you will follow a slightly modified process instead of the above.
+
+Create the new branch and push it to GitHub:
+```
+git clone git@github.com:organization/repo
+cd repo
+git branch -m master main   # Move the master branch to the main branch locally
+git push -u origin main   # Set the origin to track upstream's main branch
+```
+Once this is done, the clone in the `repo/` directory will have the main branch.  Other local clones will need to [follow these additional instructions](https://github.com/ansible/community/wiki/Changing-the-git-default-branch-to-main#updating-local-clones) after GitHub is updated.
+
+Branch settings on Github will then be managed via gitops in the project-config repo.  You need to add a `default-branch` setting to the collection's configuration in two places.
+
+```
+git clone https://github.com/ansible/project-config
+cd project-config
+github/projects.yaml:
+ - project: ansible-collections/amazon.aws
+   description: Ansible Collection for Amazon AWS
++  default-branch: main
+   options:
+     - has-projects
+
+zuul.d/projects.yaml:
+ - project:
+     name: github.com/ansible-collections/amazon.aws
++    default-branch: main
+     merge-mode: squash-merge
+     templates:
+       - system-required
+```
+
+### Update Open PRs
+
 * Go to GitHub and retarget the open PRs from master to main
   * **A basic script that works**: https://gist.github.com/jillr/3ea18312c5cef54ef07c47e8a180de6c
   * If there's a small number of PRs, this could be done manually instead.  The API to change pr base branches https://developer.github.com/changes/2016-08-23-change-base/ in case you need to extend the script.
 * Go to GitHub and delete the master branch via `https://github.com/ansible-collections/REPONAME/branches`
 * Update any config that references the master branch.  For instance, continuous integration configuration and deployment scripts may hardcode the branch name.   An example for one project: https://github.com/ansible-community/antsibull/pull/100
+
 
 ### Updating Shippable
 
@@ -54,10 +91,6 @@ In the GitHub settings:
 ### GitHub Actions
 
 Nothing Required
-
-### Zuul-CI
-
-FIXME: Various things needed?
 
 ### Updating a fork on GitHub
 _Someone please verify_
