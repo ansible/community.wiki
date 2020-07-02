@@ -31,7 +31,7 @@ In the GitHub settings:
   * Require linear history: Enabled
 
 * Go to GitHub and retarget the open PRs from master to main
-  * If there's a small number of PRs, this could be done manually.  A repo with a large number of PRs will probably need to script it via: Here's the API to change pr base branches https://developer.github.com/changes/2016-08-23-change-base/
+  * If there's a small number of PRs, this could be done manually.  A repo with a large number of PRs will probably need to script it via: Here's the API to change pr base branches https://developer.github.com/changes/2016-08-23-change-base/ A basic script that works: https://gist.github.com/jillr/3ea18312c5cef54ef07c47e8a180de6c
 * Go to GitHub and delete the master branch via `https://github.com/ansible-collections/REPONAME/branches`
 * Update any config that references the master branch.  For instance, continuous integration configuration and deployment scripts may hardcode the branch name.   An example for one project: https://github.com/ansible-community/antsibull/pull/100
 
