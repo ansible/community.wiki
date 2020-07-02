@@ -24,15 +24,15 @@ Once this is done, the clone in repo will have the main branch.  Other local clo
 
 In the GitHub settings:
 
-* Go to GitHub settings and set the default branch to main
-  * Github instructions on [changing the default branch](https://help.github.com/en/github/administering-a-repository/setting-the-default-branch).
-* Go to GitHub settings and change any branch protection rules for `master` to be for `main` instead. If rules don't exist, create them@
+* Go to GitHub settings and set the default branch to main via `https://github.com/ansible-collections/REPONAME/settings/branches`
+  * GitHub instructions on [changing the default branch](https://help.github.com/en/github/administering-a-repository/setting-the-default-branch).
+* Go to GitHub settings and change any branch protection rules for `master` to be for `main` instead. via  via `https://github.com/ansible-collections/REPONAME/settings/branches`. If rules don't exist, create them:
   * Include administrators: Enabled
   * Require linear history: Enabled
 
 * Go to GitHub and retarget the open PRs from master to main
   * If there's a small number of PRs, this could be done manually.  A repo with a large number of PRs will probably need to script it via: Here's the API to change pr base branches https://developer.github.com/changes/2016-08-23-change-base/
-* Go to GitHub and delete the master branch
+* Go to GitHub and delete the master branch via `https://github.com/ansible-collections/REPONAME/branches`
 * Update any config that references the master branch.  For instance, continuous integration configuration and deployment scripts may hardcode the branch name.   An example for one project: https://github.com/ansible-community/antsibull/pull/100
 
 ### Updating Shippable
