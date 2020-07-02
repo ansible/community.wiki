@@ -20,7 +20,7 @@ cd repo
 git branch -m master main   # Move the master branch to the main branch locally
 git push -u origin main   # Set the origin to track upstream's main branch
 ```
-Once this is done, the clone in the `repo/` directory will have the main branch.  Other local clones will need to use git 
+Once this is done, the clone in the `repo/` directory will have the main branch.  Other local clones will need to [follow these additional instructions](https://github.com/ansible/community/wiki/Changing-the-git-default-branch-to-main#updating-local-clones) after GitHub is updated.
 
 In the GitHub settings:
 
