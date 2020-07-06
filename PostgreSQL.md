@@ -50,6 +50,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   [[open issues|https://github.com/ansible-collections/community.general/issues?q=is:issue+is:open+label:postgresql]]
 
 ## Done for v2.10
+A lot:) thanks everyone!
 
 ### future
 
