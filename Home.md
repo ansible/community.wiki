@@ -14,6 +14,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Outreach]] -- *Includes Events & Meetups*
 - [[Release Engineering|RelEng]] -- *Making Ansible Releases*
 - [[Testing]]
+- [[Diversity]]
 
 ## Cloud & VM
 - **[[Cloud & VM|Cloud and VM]]** -- Meta, cross functional group
@@ -73,6 +74,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Molecule]]
 
 ### Communities
+
 ## Modules
 - [[unarchive|Module: unarchive]]
 - [[xml|Module: xml]]
