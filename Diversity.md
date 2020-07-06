@@ -1,4 +1,5 @@
 # Diversity and Inclusion Working Group
+To diversify Ansible contributors and become a more welcoming community to all.
 
 ## Related Links
 
