@@ -9,3 +9,7 @@ To diversify Ansible contributors and become a more welcoming community to all.
 
 ## Communication
 IRC: #ansible-diversity https://webchat.freenode.net/#ansible-diversity
+
+## Projects
+
+https://github.com/ansible/community/projects/2
