@@ -19,6 +19,7 @@
 |Michael Coburn           |[michaelcoburn](https://github.com/michaelcoburn)|Reviewer  |Percona / Independent |
 |Tom Hodder               |[tolland](https://github.com/tolland)            |Reviewer  |Independent           |
 |Kovtunenko Oleksandr     |[Alexander198961](https://github.com/Alexander198961)|Reviewer|Independent         |
+|Ben Mildren              |[bmildren](https://github.com/bmildren) / persysted |Reviewer |Independent         |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
