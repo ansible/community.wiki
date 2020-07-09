@@ -15,9 +15,9 @@ The Bullhorn is our newsletter for the Ansible developer community. If you have 
 
 [Outline](https://docs.google.com/document/d/1CS8Y6CpBriwyNfL5nwnQ03pQ6bJiAtLJnyqaINnE4x8/edit?usp=sharing) for upcoming issue #6.
 
-* [Issue #5](https://mailchi.mp/redhat/the-bullhorn-5) (short link: https://bit.ly/thebullhorn5)
-* [Issue #4](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=3c6fa39d18) (short link: https://bit.ly/thebullhorn4)
-* [Issue #3](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=762b3b31ec) (short link: https://bit.ly/thebullhorn3)
-* [Issue #2](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=4e29694ecc) (short link: https://bit.ly/thebullhorn2)
-* [Issue #1](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=f7ede0065a) (short link: https://bit.ly/thebullhorn1)
-* [Newsletter Archive](https://us19.campaign-archive.com/home/?u=56d874e027110e35dea0e03c1&id=d6635f5420) (short link: https://bit.ly/thebullhorn)
+* [Issue #5](https://mailchi.mp/redhat/the-bullhorn-5) (short link: [bit.ly/thebullhorn5](https://bit.ly/thebullhorn5))
+* [Issue #4](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=3c6fa39d18) (short link: [bit.ly/thebullhorn4](https://bit.ly/thebullhorn4))
+* [Issue #3](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=762b3b31ec) (short link: [bit.ly/thebullhorn3](https://bit.ly/thebullhorn3))
+* [Issue #2](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=4e29694ecc) (short link: [bit.ly/thebullhorn2](https://bit.ly/thebullhorn2))
+* [Issue #1](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=f7ede0065a) (short link: [bit.ly/thebullhorn1](https://bit.ly/thebullhorn1))
+* [Archive](https://us19.campaign-archive.com/home/?u=56d874e027110e35dea0e03c1&id=d6635f5420) (short link: [bit.ly/thebullhorn](https://bit.ly/thebullhorn))
