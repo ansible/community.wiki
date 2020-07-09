@@ -10,7 +10,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Community]]
 - [[Contributor Experience]] -- *How to make life easier for Contributors*
 - [[Docs]]
-- [[News]]
+- [[News]] -- *Includes The Bullhorn*
 - [[Outreach]] -- *Includes Events & Meetups*
 - [[Release Engineering|RelEng]] -- *Making Ansible Releases*
 - [[Testing]]
