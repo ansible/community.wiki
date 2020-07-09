@@ -15,6 +15,8 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Release Engineering|RelEng]] -- *Making Ansible Releases*
 - [[Testing]]
 - [[Diversity]]
+- [[Contributor Summit]]
+
 
 ## Cloud & VM
 - **[[Cloud & VM|Cloud and VM]]** -- Meta, cross functional group
