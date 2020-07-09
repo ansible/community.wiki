@@ -9,3 +9,15 @@ The Ansible News Working Group sources, curates, and promotes existing Ansible-r
 * Ideas
 * Roadmap / Plans
 
+## The Bullhorn
+
+The Bullhorn is our newsletter for the Ansible developer community. If you have any questions or content you’d like to share, please reach out to us at the-bullhorn@redhat.com.
+
+[Outline](https://docs.google.com/document/d/1CS8Y6CpBriwyNfL5nwnQ03pQ6bJiAtLJnyqaINnE4x8/edit?usp=sharing) for upcoming issue #6.
+
+* [Issue #5](https://mailchi.mp/redhat/the-bullhorn-5) (short link: https://bit.ly/thebullhorn5)
+* [Issue #4](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=3c6fa39d18) (short link: https://bit.ly/thebullhorn4)
+* [Issue #3](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=762b3b31ec) (short link: https://bit.ly/thebullhorn3)
+* [Issue #2](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=4e29694ecc) (short link: https://bit.ly/thebullhorn2)
+* [Issue #1](https://us19.campaign-archive.com/?u=56d874e027110e35dea0e03c1&id=f7ede0065a) (short link: https://bit.ly/thebullhorn1)
+* [Newsletter Archive](https://us19.campaign-archive.com/home/?u=56d874e027110e35dea0e03c1&id=d6635f5420) (short link: https://bit.ly/thebullhorn)
