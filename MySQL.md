@@ -15,8 +15,6 @@
 |**Benjamin Malynovytch** |[bmalynovytch](https://github.com/bmalynovytch)  |Lead      |AdmanTIC / Independent|
 |Andrew Klychkov          |[Andersson007](https://github.com/Andersson007) / andersson007_ |Developer / Reviewer|Independent         |
 |Josh Bladen              |[Xyon](https://github.com/Xyon) / unacceptable   |Reviewer  |Independent           |
-|David Busby              |[oneiroi](https://github.com/oneiroi)            |Reviewer  |Percona / Independent |
-|Michael Coburn           |[michaelcoburn](https://github.com/michaelcoburn)|Reviewer  |Percona / Independent |
 |Tom Hodder               |[tolland](https://github.com/tolland)            |Reviewer  |Independent           |
 |Kovtunenko Oleksandr     |[Alexander198961](https://github.com/Alexander198961)|Reviewer|Independent         |
 |Ben Mildren              |[bmildren](https://github.com/bmildren) / persysted |Reviewer |Independent         |
@@ -25,15 +23,13 @@
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Ideas
-- Add **See Also** sections to MySQL modules referring related modules and websites
-- Add specific MySQL and ProxySQL documentation to documentation website
-- Ensure ProxySQL modules have integration tests
+-
 
 ## Action plan
 
-### v2.8 release
+### Next release
 - Review open pull-requests --
-  [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:mysql]]
+  [community.mysql](https://github.com/ansible-collections/community.mysql/pulls), [ansible/ansible](https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:mysql)
 - Review open issues --
   [[open issues|https://github.com/ansible-collections/community.mysql/issues]]
 
