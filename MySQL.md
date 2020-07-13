@@ -32,12 +32,10 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Action plan
 
 ### v2.8 release
-- Add missing integration tests to existing modules:
-  - [mysql_replication](https://docs.ansible.com/ansible/devel/modules/mysql_replication_module.html)
 - Review open pull-requests --
   [[open PRs|https://github.com/ansible/ansible/pulls?q=is:pr+is:open+label:mysql]]
 - Review open issues --
-  [[open issues|https://github.com/ansible/ansible/issues?q=is:issue+is:open+label:mysql]]
+  [[open issues|https://github.com/ansible-collections/community.mysql/issues]]
 
 ### future
 - **TBD**
