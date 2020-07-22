@@ -3,6 +3,14 @@
 These instructions assume that publishing the collection is done via Zuul, and that antsibull-changelog is used for the changelog. Since no release branches are used, the instructions do not distinguish between releasing a major, minor or patch version.
 
 1. Make sure that `galaxy.yml` contains the correct version number. If not, update it!
+1. Add a changelog fragment `changelogs/fragments/X.Y.Z.yml` with content:
+   ```.yaml
+   release_summary: |
+     Write some text here that should appear as the release summary for this version.
+     The format is reStructuredText (but not a list as for regular changelog fragments).
+     This text will be verbatimly inserted into the changelog.
+   ```
+   Add to git and commit.
 1. Run `antsibull-changelog release`.
 1. Verify that `CHANGELOG.rst` looks good.
 1. Add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
@@ -31,6 +39,14 @@ The new version is assumed to be `X.0.0`.
    (This ensures that every major release has a changelog describing changes since the last major release.)
 1. Now switch back to the `stable-X` branch.
 1. In the `stable-X` branch, make sure that `galaxy.yml` contains the correct version number `X.0.0`. If not, update it!
+1. In the `stable-X` branch, add a changelog fragment `changelogs/fragments/X.0.0.yml` with content:
+   ```.yaml
+   release_summary: |
+     Write some text here that should appear as the release summary for this version.
+     The format is reStructuredText (but not a list as for regular changelog fragments).
+     This text will be verbatimly inserted into the changelog.
+   ```
+   Add to git and commit.
 1. In the `stable-X` branch, run `antsibull-changelog release`.
 1. In the `stable-X` branch, verify that `CHANGELOG.rst` looks good.
 1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
@@ -43,6 +59,14 @@ The new version is assumed to be `X.0.0`.
 The new version is assumed to be `X.Y.0`. All changes that should go into it are expected to be in the `stable-X` branch (cherry-picked from `main`, either manually or by bot).
 
 1. In the `stable-X` branch, make sure that `galaxy.yml` contains the correct version number `X.Y.0`. If not, update it!
+1. In the `stable-X` branch, add a changelog fragment `changelogs/fragments/X.Y.0.yml` with content:
+   ```.yaml
+   release_summary: |
+     Write some text here that should appear as the release summary for this version.
+     The format is reStructuredText (but not a list as for regular changelog fragments).
+     This text will be verbatimly inserted into the changelog.
+   ```
+   Add to git and commit.
 1. In the `stable-X` branch, run `antsibull-changelog release`.
 1. In the `stable-X` branch, verify that `CHANGELOG.rst` looks good.
 1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
@@ -60,6 +84,14 @@ This is a bit more complicated, since the `stable-X` branch potentially already 
 1. Checkout the `X.Y.z` tag.
 1. Update `galaxy.yml` so that the version is `X.Y.Z`. Add and commit.
 1. Cherry-pick all changes from `stable-X` that were added after `X.Y.z` and should go into `X.Y.Z`.
+1. Add a changelog fragment `changelogs/fragments/X.Y.Z.yml` with content:
+   ```.yaml
+   release_summary: |
+     Write some text here that should appear as the release summary for this version.
+     The format is reStructuredText (but not a list as for regular changelog fragments).
+     This text will be verbatimly inserted into the changelog.
+   ```
+   Add to git and commit.
 1. Run `antsibull-changelog release`.
 1. Verify that `CHANGELOG.rst` looks good.
 1. Add and commit changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
@@ -73,6 +105,14 @@ The data for this release is only contained in a tag, and not in a branch (in pa
 The new version is assumed to be `X.Y.Z`, and the previous patch version is assumed to be `X.Y.z` with `z < Z` (probably `z` is `0`, as patch releases should be uncommon).
 
 1. In the `stable-X` branch, make sure that `galaxy.yml` contains the correct version number `X.Y.Z`. If not, update it!
+1. In the `stable-X` branch, add a changelog fragment `changelogs/fragments/X.Y.Z.yml` with content:
+   ```.yaml
+   release_summary: |
+     Write some text here that should appear as the release summary for this version.
+     The format is reStructuredText (but not a list as for regular changelog fragments).
+     This text will be verbatimly inserted into the changelog.
+   ```
+   Add to git and commit.
 1. In the `stable-X` branch, run `antsibull-changelog release`.
 1. In the `stable-X` branch, verify that `CHANGELOG.rst` looks good.
 1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
