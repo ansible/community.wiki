@@ -285,5 +285,5 @@ NOTE: Copying a tweet such as the one above from the Twitter UI may result in ad
 
 #### Ansible Slack
 * All: #core_internal
-* rc and beyond: @elathram and @mphillips in #marketing  Include the link to the tweet
+* rc and beyond: @elathram in #marketing - Include the link to the tweet
 * Final + servicing: #ship_it
