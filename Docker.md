@@ -1,5 +1,7 @@
-[![GitHub docker issues](https://img.shields.io/github/issues/ansible/ansible/docker.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:docker)
-[![GitHub docker PRs](https://img.shields.io/github/issues-pr/ansible/ansible/docker.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:docker)
+[![GitHub docker issues](https://img.shields.io/github/issues/ansible-collections/community.general/docker.svg?label=issues)](https://github.com/ansible-collections/community.general/issues?q=is:open+is:issue+label:docker)
+[![GitHub docker issues (old)](https://img.shields.io/github/issues/ansible/ansible/docker.svg?label=old+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:docker)
+[![GitHub docker PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.general/docker.svg?label=pull+requests)](https://github.com/ansible-collections/community.general/issues?q=is:open+is:pr+label:docker)
+[![GitHub docker PRs (old)](https://img.shields.io/github/issues-pr/ansible/ansible/docker.svg?label=old+pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:docker)
 [![Docker agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/408.svg?label=agenda+update)](https://github.com/ansible/community/issues/408)
 
 # Docker Working Group
