@@ -41,8 +41,8 @@ Project status is tracked and monitored via [Lockdown GitHub Project](https://gi
 
 ## Leads
 
-* [Daniel Shepherd](https://github.com/shepdelacreme), shepdelacreme
-* [Jonathan Davila](https://github.com/defionscode), defionscode
+* [David Federlein](https://github.com/dfederlein), dfederlein
+* [George Nalen](https://github.com/georgenalen), georgenalen
 * [James Cassell](https://github.com/jamescassell), jamescassell
 
 ## Active Members
