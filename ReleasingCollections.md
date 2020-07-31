@@ -55,7 +55,7 @@ The new version is assumed to be `X.0.0`.
 1. In the `stable-X` branch, add a tag to the last commit named `X.0.0`. Pushing this tag will make Zuul publish the collection.
 1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.1.0`. Add, commit and push.
 1. Write an announcement to the corresponding issue, and update the next (expected) version there.
-1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.network/blob/stable-X/CHANGELOG.rst for all changes.`.
+1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
 
 ## Releasing Minor Versions
 
@@ -77,7 +77,7 @@ The new version is assumed to be `X.Y.0`. All changes that should go into it are
 1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.(Y+1).0`. Add, commit and push.
 1. In the `main` branch, update the version in `galaxy.yml` to `X.(Y+1).0` as well. Add, commit and push.
 1. Write an announcement to the corresponding issue, and update the next (expected) version there.
-1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.network/blob/stable-X/CHANGELOG.rst for all changes.`.
+1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
 
 ## Releasing Patch Versions (more minor versions expected)
 
@@ -101,7 +101,7 @@ This is a bit more complicated, since the `stable-X` branch potentially already 
 1. Add and commit changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
 1. Add a tag to the last commit named `X.Y.Z`. Pushing this tag will make Zuul publish the collection.
 1. Write an announcement to the corresponding issue. Do not update the next expected release.
-1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.network/blob/stable-X/CHANGELOG.rst for all changes.`.
+1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
 
 The data for this release is only contained in a tag, and not in a branch (in particular not in `stable-X`). This is intended, since the next minor release `X.(Y+1).0` already contains the changes for `X.Y.Z` as well (since these were cherry-picked from `stable-X`).
 
@@ -124,4 +124,4 @@ The new version is assumed to be `X.Y.Z`, and the previous patch version is assu
 1. In the `stable-X` branch, add a tag to the last commit named `X.Y.Z`. Pushing this tag will make Zuul publish the collection.
 1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.Y.(Z+1)`. Add, commit and push.
 1. Write an announcement to the corresponding issue. Do not update the next expected release, since this is reserved for major and minor releases.
-1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.network/blob/stable-X/CHANGELOG.rst for all changes.`.
+1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
