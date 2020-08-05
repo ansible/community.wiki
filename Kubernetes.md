@@ -1,5 +1,5 @@
-[![kubernetes issues](https://img.shields.io/github/issues/ansible-collections/kubernetes.svg?label=issues)](https://github.com/ansible-collections/kubernetes/issues)
-[![Github kubernetes PRs](https://img.shields.io/github/issues-pr/ansible-collections/kubernetes.svg?label=pull+requests)](https://github.com/ansible-collections/kubernetes/pulls)
+[![kubernetes issues](https://img.shields.io/github/issues/ansible-collections/community.kubernetes.svg?label=issues)](https://github.com/ansible-collections/community.kubernetes/issues)
+[![Github kubernetes PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.kubernetes.svg?label=pull+requests)](https://github.com/ansible-collections/community.kubernetes/pulls)
 [![Kubernetes pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/515.svg?label=pinboard+update)](https://github.com/ansible/community/issues/515)
 
 [ansible/ansible](https://github.com/ansible/ansible) issues and PRs — will be migrated after 2.10:<br>
