@@ -11,7 +11,7 @@ These instructions assume that publishing the collection is done via Zuul, and t
      This text will be verbatimly inserted into the changelog.
    ```
    Add to git and commit.
-1. Run `antsibull-changelog release`.
+1. Run `antsibull-changelog release` (should previously be installed by `pip install antsibull-changelog`).
 1. Verify that `CHANGELOG.rst` looks good.
 1. Add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
 1. Add a tag to the last commit with the collection version. Pushing this tag will make Zuul publish the collection.
