@@ -2,6 +2,8 @@
 
 These instructions assume that publishing the collection is done via Zuul, and that antsibull-changelog is used for the changelog. Since no release branches are used, the instructions do not distinguish between releasing a major, minor or patch version.
 
+Remember that all the changes from the following instructions must eventually be made in `main` branch and pushed into `upstream` (NOT into `origin` as usual). So if you male them in another branch, don't forget to merge it to main before pushing.
+
 1. Make sure that `galaxy.yml` contains the correct version number. If not, update it!
 1. Add a changelog fragment `changelogs/fragments/X.Y.Z.yml` with content:
    ```.yaml
@@ -11,6 +13,7 @@ These instructions assume that publishing the collection is done via Zuul, and t
      This text will be verbatimly inserted into the changelog.
    ```
    Add to git and commit.
+1. If the content was recently moved from another collection, be sure you have all related changelog fragments in `changelogs/fragments` directory. If not, copy them previously.
 1. Run `antsibull-changelog release` (should previously be installed by `pip install antsibull-changelog`).
 1. Verify that `CHANGELOG.rst` looks good.
 1. Add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
