@@ -19,4 +19,6 @@ ansible-galaxy collection build
 time ansible-galaxy collection publish community-NAME-VERSION.tar.gz
 ```
 
-In the future, Zuul will do this based on tagging events.  We'll document that when it is setup.
+If you configure Zuul for your project, it can do this based on tagging events:
+
+https://github.com/ansible/project-config/#on-board-new-repo-into-zuul
