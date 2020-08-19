@@ -5,7 +5,7 @@ We would like your help making sure that the ansible-2.10 release is going to go
 Report bugs in installation to the https://github.com/ansible-community/antsibull repo
 
 * If you pip install, does it work correctly?
-* Are you pip installing a clean environment or upgrading?
+* Are you pip installing a clean environment or [upgrading](https://docs.ansible.com/ansible/2.10/installation_guide/intro_installation.html#installing-ansible-with-pip)?
 * Are there system packages for ansible installed as well as pip packages?
 
 ## The Ansible Framework
