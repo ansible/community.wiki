@@ -37,9 +37,14 @@ ansible-galaxy. A workaround for this is to explicitly specify where ansible has
 
   COLLECTION_INSTALL=$(python -c 'import ansible, os.path ; print("%s/../ansible_collections" % os.path.dirname(ansible.__file__))') ansible-galaxy collection list -p"$COLLECTION_INSTALL"
 
-* A fix has been proposed but was not be merged for 2.10.0. This is being tracked in this bug report:
+  * A fix has been proposed but was not be merged for 2.10.0. This is being tracked in this bug report:
 https://github.com/ansible/ansible/issues/70147
 
 * Due to a limitation in pip, you cannot `pip install --upgrade` from ansible-2.9 or earlier to ansible-2.10 or higher. Instead, you must
 explicitly `pip uninstall ansible` before pip installing the new version. The install of the ansible package has been modified to warn
 you if you attempt to upgrade via pip with instructions to uninstall first.
+  * Attempting to `pip install --upgrade` from ansible-2.9 should give an error message with clear instructions on how to uninstall and then install the new version.
+
+* Some redirects to modules do not work yet or currently point to the wrong version
+  * Please point these out so they can be fixed in new versions of ansible-base
+  * Some will get fixed for RC1 because it requires ansible-base 2.10.1.
