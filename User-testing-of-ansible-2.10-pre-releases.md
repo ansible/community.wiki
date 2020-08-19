@@ -30,3 +30,16 @@ $ firefox https://galaxy.ansible.com/amazon/aws
 ![Screenshot of galaxy.ansible.com highlighting the Issue Tracker button](https://toshio.fedorapeople.org/ansible/galaxy-screen.png)
 
 * Did one of the modules you rely on stop working?
+
+## Known bugs
+* The individual collections that make up the ansible-2.10.0 package can be viewed independently. However, they aren't currently listed by
+ansible-galaxy. A workaround for this is to explicitly specify where ansible has installed the collections::
+
+  COLLECTION_INSTALL=$(python -c 'import ansible, os.path ; print("%s/../ansible_collections" % os.path.dirname(ansible.__file__))') ansible-galaxy collection list -p"$COLLECTION_INSTALL"
+
+* A fix has been proposed but was not be merged for 2.10.0. This is being tracked in this bug report:
+https://github.com/ansible/ansible/issues/70147
+
+* Due to a limitation in pip, you cannot `pip install --upgrade` from ansible-2.9 or earlier to ansible-2.10 or higher. Instead, you must
+explicitly `pip uninstall ansible` before pip installing the new version. The install of the ansible package has been modified to warn
+you if you attempt to upgrade via pip with instructions to uninstall first.
