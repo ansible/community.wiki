@@ -49,6 +49,6 @@ you if you attempt to upgrade via pip with instructions to uninstall first.
 * Some redirects to modules do not work yet or currently point to the wrong version
   * Please point these out so they can be fixed in new versions of ansible-base
   * Some will get fixed for RC1 because it requires ansible-base 2.10.1.
-    * https://github.com/ansible/ansible/pull/71081
-    * https://github.com/ansible/ansible/pull/71264
+    * fortimanager: https://github.com/ansible/ansible/pull/71081
+    * gluster_heal_info, gluster_heal_facts, gluster_peer, and gluster_volume: https://github.com/ansible/ansible/pull/71264
   * skydive.skydive => community.skydive: Known but needs a PR ASAP.
