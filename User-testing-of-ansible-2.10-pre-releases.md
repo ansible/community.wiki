@@ -44,6 +44,7 @@ https://github.com/ansible/ansible/issues/70147
 explicitly `pip uninstall ansible` before pip installing the new version. The install of the ansible package has been modified to warn
 you if you attempt to upgrade via pip with instructions to uninstall first.
   * Attempting to `pip install --upgrade` from ansible-2.9 should give an error message with clear instructions on how to uninstall and then install the new version.
+  * Following the instructions here: https://docs.ansible.com/ansible/2.10/installation_guide/intro_installation.html#installing-ansible-with-pip should work to install ansible-2.10.
 
 * Some redirects to modules do not work yet or currently point to the wrong version
   * Please point these out so they can be fixed in new versions of ansible-base
