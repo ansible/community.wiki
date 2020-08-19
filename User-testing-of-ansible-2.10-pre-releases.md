@@ -51,4 +51,4 @@ you if you attempt to upgrade via pip with instructions to uninstall first.
   * Some will get fixed for RC1 because it requires ansible-base 2.10.1.
     * fortimanager: https://github.com/ansible/ansible/pull/71081
     * gluster_heal_info, gluster_heal_facts, gluster_peer, and gluster_volume: https://github.com/ansible/ansible/pull/71264
-  * skydive.skydive => community.skydive: Known but needs a PR ASAP.
+  * skydive.skydive => community.skydive: https://github.com/ansible/ansible/pull/71357
