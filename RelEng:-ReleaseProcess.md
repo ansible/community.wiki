@@ -277,7 +277,8 @@ NOTE: Copying a tweet such as the one above from the Twitter UI may result in ad
 
 #### Freenode
 * Beta and beyond: #ansible, #ansible-devel
-  * Example: Release Candidate 3 of Ansible 2.6.0 is now available: https://groups.google.com/forum/#!topic/ansible-devel/dfElEFySWOY
+  * You will need to hack the URL and add `?oldui=1` to make it publicly available without Google login.
+  * Example: Release Candidate 3 of Ansible 2.6.0 is now available: https://groups.google.com/forum/?oldui=1#!topic/ansible-announce/t0leZ4_0ifQ
 
 * If the release is a stable release, update the topic on the #ansible channel.
   * Example: https://docs.ansible.com * latest releases: 2.6.0 / 2.5.5 / 2.4.5.0
