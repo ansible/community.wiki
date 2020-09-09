@@ -10,7 +10,7 @@ Due to overwhelming interest in the [AnsibleFest 2020](https://www.ansible.com/a
 
 If you are wondering what it means to "contribute" to Ansible, or if you have been using Ansible for a while and are thinking of ways to get more involved with the project and community, then Day 1 is for you!
 
-If you have already been contributing or participating in our [previous Contributor Summits](https://github.com/ansible/community/wiki/Contributor-Summit/_edit#past-events), you are still welcome to attend Day 1, however we think that Day 2 will be more interesting for you.
+If you have already been contributing or participating in our [previous Contributor Summits](https://github.com/ansible/community/wiki/Contributor-Summit#past-events), you are still welcome to attend Day 1, however we think that Day 2 will be more interesting for you.
 
 **Day 1: New Contributor Workshops (agenda TBD)**
 - Monday October 12, 2020
