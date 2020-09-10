@@ -1,9 +1,7 @@
-[![Github foreman issues](https://img.shields.io/github/issues/ansible/ansible/foreman.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:foreman)
-[![Github foreman PRs](https://img.shields.io/github/issues-pr/ansible/ansible/foreman.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:foreman)
+[![Github foreman issues](https://img.shields.io/github/issues/theforeman/foreman-ansible-modules.svg?label=issues)](https://github.com/theforeman/foreman-ansible-modules/issues?q=is:open+is:issue)
+[![Github foreman PRs](https://img.shields.io/github/issues-pr/theforeman/foreman-ansible-modules.svg?label=pull+requests)](https://github.com/theforeman/foreman-ansible-modules/pulls?q=is:open+is:pr)
 
-# Foreman Working Group
-*We have not started a Foreman Working Group yet.*
+# Foreman Ansible Collection
+[The Foreman project](https://theforeman.org/) maintains a [collection for interacting with it using Ansible](https://galaxy.ansible.com/theforeman/foreman/).
 
-If you are interested to start this Working Group, [open an issue](https://github.com/ansible/ansible/issues/new) and add @gundalow in your comment.
-
-- Information on [[how Working Groups operate|Roles]].
+Please refer to the [@theforeman/foreman-ansible-modules](https://github.com/theforeman/foreman-ansible-modules/) project if you need any assistance with that collection.
