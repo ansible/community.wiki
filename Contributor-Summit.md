@@ -43,7 +43,10 @@ EDT/UTC Time
 * 15:15/19:15 Statistics of Collections (Greg Sutcliffe)
 * 16:00/20:00 Wrap up and Q&A
 
-
+**Katacoda Training**
+1. Online lab: http://bit.ly/AnsibleTraining
+2. Feedback (after doing the lab): http://bit.ly/AnsibleTrainingFeedback
+3. Ansible Introduction: https://www.katacoda.com/rhel-labs/scenarios/ansible-introduction
 
 ## Past Events
 
