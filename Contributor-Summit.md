@@ -28,6 +28,22 @@ Note: registration for AnsibleFest is separate from the Contributor Summit. Plea
 
 We look forward to seeing you online at the Ansible Contributor Summit!
 
+### Ansible Contributor Summit Day 1 Agenda
+
+EDT/UTC Time
+* 10:00/14:00 Welcome and Introductions
+* 10:30/14:30 Make your mark (John "gundalow" Barker)
+* 11:15/15:15 Short break
+* 11:30/15:30 Importance of Testing (Tadej Borovšak)
+* 12:15/16:15 Katacoda scenario (John "gundalow" Barker)
+* 12:45/16:45 Longer "lunch" break
+* 14:00/18:00 Molecule (Sorin Sbarnea)
+* 14:30/18:30 Outreach & The Bullhorn (Carol Chen)
+* 15:00/19:00 Short break
+* 15:15/19:15 Statistics of Collections (Greg Sutcliffe)
+* 16:00/20:00 Wrap up and Q&A
+
+
 
 ## Past Events
 
