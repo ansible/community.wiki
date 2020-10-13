@@ -1,6 +1,6 @@
 Welcome to the Ansible Diversity Community Wiki!  Here are answers to some common questions you might have, and resources you can use to learn more.
 
-* Why is there so little diversity in technology?
+### Why is there so little diversity in technology?
 
 There are a number of reasons that there is so little diversity in technology. There is also the need to step back and examine the question itself.  Representation of diverse communities will vary by country or region so there's not one answer.  For example, there may be better representation of women or people of color in tech in other countries (for example, China or India). That being said, that does not mean other countries are not without their own local diversity issues.
 
@@ -13,7 +13,7 @@ A reason that many Black and Latinx folx struggle to make it in technology inclu
 Our goal is to understand the impact and importance of diversity in our own organizations as it relates to our global community.
 
 
-* What do all the letters in LGBTQIA+ mean and why are there so many letters?
+### What do all the letters in LGBTQIA+ mean and why are there so many letters?
 
 There isn’t really one standard response but a common definition includes:
 Lesbian
@@ -24,12 +24,12 @@ Queer/Questioning
 Intersex
 Asexual (Ace)
 
-* Some folks may be more familiar with the abbreviation LGBT.  So why has this acronym grown?
+### Some folks may be more familiar with the abbreviation LGBT.  So why has this acronym grown?
 
 Additions to the initialism are inclusive of other gender minorities and sexual orientations that are not specifically Lesbian, Gay, Bisexual, and/or Transgender.  As language has evolved to enable these individuals to better express themselves and their identities, new terms have been added.  This evolution is recent (within a generation or so) and ongoing, and we will likely see it continue to evolve.
 
 
-* What are pronouns and why do they matter?  How do I use them?
+### What are pronouns and why do they matter?  How do I use them?
 
 Merriam-Webster defines Pronouns as:
 any of a small set of words in a language that are used as substitutes for nouns or noun phrases and whose referents are named or understood in the context
@@ -44,7 +44,7 @@ Jamie said that they will have time to look at the pull request tomorrow, it’s
 
 
 
-* What are some reputable sources for learning more?
+### What are some reputable sources for learning more?
 
 Sites we can look to for inspiration on developing Ansible’s D&I community:
 
