@@ -12,7 +12,7 @@ If you are wondering what it means to "contribute" to Ansible, or if you have be
 
 If you have already been contributing or participating in our [previous Contributor Summits](https://github.com/ansible/community/wiki/Contributor-Summit#past-events), you are still welcome to attend Day 1, however we think that Day 2 will be more interesting for you.
 
-**Day 1: New Contributor Workshops (agenda TBD)**
+**Day 1: New Contributor Workshops (agenda [[below|Contributor-Summit#ansible-contributor-summit-day-1-agenda]])**
 - Monday October 12, 2020
 - Starting at 10:00 EDT (14:00 UTC)
 - [Registration Link](https://primetime.bluejeans.com/a2m/register/qqzhsuug)
@@ -47,6 +47,10 @@ EDT/UTC Time
 1. Online lab: http://bit.ly/AnsibleTraining
 2. Feedback (after doing the lab): http://bit.ly/AnsibleTrainingFeedback
 3. Ansible Introduction: https://www.katacoda.com/rhel-labs/scenarios/ansible-introduction
+
+### Ansible Contributor Summit Day 2 Agenda
+
+Please refer to line 77 and onwards in this [Etherpad](https://etherpad.opendev.org/p/virtual-ansible-contributor-summit-october-2020)
 
 ## Past Events
 
