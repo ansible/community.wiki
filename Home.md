@@ -24,7 +24,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Azure]]
 - [[CloudStack]]
 - [[Container]]
-- [[Digital Ocean]]
+- [[DigitalOcean]]
 - [[Docker]]
 - [[hcloud]]
 - [[Kubernetes]]
