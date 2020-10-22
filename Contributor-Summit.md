@@ -4,55 +4,34 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ## Upcoming Event
 
+### Ansible Hacktoberfest 2020
+
+Register here: https://organize.mlh.io/participants/events/3936-ansible-hacktoberfest-2020-virtual
+
+Comment here on what you'd like to hack on: https://etherpad.opendev.org/p/ansible-hacktoberfest-2020
+
+## Past Events
+
 ### Ansible Contributor Summit 10 - part of AnsibleFest 2020 Virtual Experience (October 12 & 15, 2020)
 
-Due to overwhelming interest in the [AnsibleFest 2020](https://www.ansible.com/ansiblefest) edition of the **Ansible Contributor Summit**, we are planning 2 days of program for you, depending on where you are in your contribution journey.
+**Day 1: New Contributor Workshops**
 
-If you are wondering what it means to "contribute" to Ansible, or if you have been using Ansible for a while and are thinking of ways to get more involved with the project and community, then Day 1 is for you!
+* IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2020-10-12/ansible_contributors_summit.2020-10-12-13.51.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2020-10-12/ansible_contributors_summit.2020-10-12-13.51.log.html)
 
-If you have already been contributing or participating in our [previous Contributor Summits](https://github.com/ansible/community/wiki/Contributor-Summit#past-events), you are still welcome to attend Day 1, however we think that Day 2 will be more interesting for you.
+**Day 2: Current Contributor Workshops**
 
-**Day 1: New Contributor Workshops (agenda [[below|Contributor-Summit#ansible-contributor-summit-day-1-agenda]])**
-- Monday October 12, 2020
-- Starting at 10:00 EDT (14:00 UTC)
-- [Registration Link](https://primetime.bluejeans.com/a2m/register/qqzhsuug)
+* IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2020-10-15/ansible_contributors_summit_-_general_session.2020-10-15-13.53.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2020-10-15/ansible_contributors_summit_-_general_session.2020-10-15-13.53.log.html)
+* Notes from [General session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-morning)
+* Notes from [Network breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-network)
+* Notes from [Cloud breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-cloud)
+* Notes from [Documentation breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-Docs)
+* Notes from [Security breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-security)
 
-**Day 2: Current Contributor Workshops, Unconference tracks**
-- Thursday October 15, 2020
-- Starting at 10:00 EDT (14:00 UTC)
-- [Registration Link](https://primetime.bluejeans.com/a2m/register/ufuthevw)
-
-_**Registration is required**_ for this free event via the above links. You can register for one or both days, and with your registration you will receive info and links to join the online conference.
-
-Note: registration for AnsibleFest is separate from the Contributor Summit. Please see [here](https://www.ansible.com/ansiblefest) for more information.
-
-We look forward to seeing you online at the Ansible Contributor Summit!
-
-### Ansible Contributor Summit Day 1 Agenda
-
-EDT/UTC Time
-* 10:00/14:00 Welcome and Introductions
-* 10:30/14:30 Make your mark (John "gundalow" Barker)
-* 11:15/15:15 Short break
-* 11:30/15:30 Importance of Testing (Tadej Borovšak)
-* 12:15/16:15 Katacoda scenario (John "gundalow" Barker)
-* 12:45/16:45 Longer "lunch" break
-* 14:00/18:00 Molecule (Sorin Sbarnea)
-* 14:30/18:30 Outreach & The Bullhorn (Carol Chen)
-* 15:00/19:00 Short break
-* 15:15/19:15 Statistics of Collections (Greg Sutcliffe)
-* 16:00/20:00 Wrap up and Q&A
 
 **Katacoda Training**
 1. Online lab: http://bit.ly/AnsibleTraining
 2. Feedback (after doing the lab): http://bit.ly/AnsibleTrainingFeedback
 3. Ansible Introduction: https://www.katacoda.com/rhel-labs/scenarios/ansible-introduction
-
-### Ansible Contributor Summit Day 2 Agenda
-
-Please refer to line 77 and onwards in this [Etherpad](https://etherpad.opendev.org/p/virtual-ansible-contributor-summit-october-2020)
-
-## Past Events
 
 ### Ansible Contributor Summit 9 - Virtual (July 6, 2020)
 
