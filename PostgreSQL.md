@@ -1,5 +1,5 @@
-[![Github postgresql issues](https://img.shields.io/github/issues/ansible/ansible/postgresql.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:postgresql)
-[![Github postgresql PRs](https://img.shields.io/github/issues-pr/ansible/ansible/postgresql.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:postgresql)
+[![Github postgresql issues](https://img.shields.io/github/issues/ansible/ansible/postgresql.svg?label=issues)](https://github.com/ansible-collections/community.postgresql/pulls)
+[![Github postgresql PRs](https://img.shields.io/github/issues-pr/ansible/ansible/postgresql.svg?label=pull+requests)](https://github.com/ansible-collections/community.postgresql/pulls)
 [![postgresql pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/435.svg?label=pinboard+update)](https://github.com/ansible/community/issues/435)
 
 # PostgreSQL Working Group
