@@ -17,10 +17,14 @@ Comment here on what you'd like to hack on: https://etherpad.opendev.org/p/ansib
 **Day 1: New Contributor Workshops**
 
 * IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2020-10-12/ansible_contributors_summit.2020-10-12-13.51.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2020-10-12/ansible_contributors_summit.2020-10-12-13.51.log.html)
+* Bluejeans [chat log](https://gist.github.com/cybette/3cd9847b007efbd6dfcc7d8d3fddb3b6) and [Q&A log](https://gist.github.com/cybette/97effa3dd0b59af546845072d3c3a671)
+* [Playlist](https://www.youtube.com/playlist?list=PL0FmYCf7ocrYoVe5nO52II9fbO4Y_hq8_) of video recordings
+* Etherpad [planning](https://etherpad.opendev.org/p/virtual-ansible-contributor-summit-october-2020)
 
 **Day 2: Current Contributor Workshops**
 
 * IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2020-10-15/ansible_contributors_summit_-_general_session.2020-10-15-13.53.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2020-10-15/ansible_contributors_summit_-_general_session.2020-10-15-13.53.log.html)
+* Bluejeans [chat log](https://gist.github.com/cybette/23c3039689c2f73ed9f97274e917e4ef) and [Q&A log](https://gist.github.com/cybette/f353ab0e104c54686f7f64e0d0a4406f)
 * Notes from [General session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-morning)
 * Notes from [Network breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-network)
 * Notes from [Cloud breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-cloud)
@@ -36,19 +40,34 @@ Comment here on what you'd like to hack on: https://etherpad.opendev.org/p/ansib
 ### Ansible Contributor Summit 9 - Virtual (July 6, 2020)
 
 * IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2020-07-06/ansible_contributors_summit.2020-07-06-10.57.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2020-07-06/ansible_contributors_summit.2020-07-06-10.57.log.html)
-
 * [Playlist](https://www.youtube.com/playlist?list=PL0FmYCf7ocrbmgUsXJFqJrIKQRg9hz02h) of video recordings
+* Etherpad [planning](https://etherpad.opendev.org/p/virtual-ansible-contributor-summit-july-2020)
 
 ### Ansible Contributor Summit 8 - Virtual (March 29, 2020)
 
 * IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2020-03-29/ansible_contributor_summit_2020.2020-03-29-10.50.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2020-03-29/ansible_contributor_summit_2020.2020-03-29-10.50.log.html)
-
 * [Playlist](https://www.youtube.com/playlist?list=PL0FmYCf7ocraJzcnE3-VwVozQ0Zt7vm7z) of video recordings
+* Etherpad [planning](https://etherpad.opendev.org/p/ansible-contributor-summit-gothenburg-2020)
 
 ### Ansible Contributor Summit 7 - part of AnsibleFest 2019 in Atlanta (September 23, 2019)
 
+* Etherpad [planning](https://etherpad.opendev.org/p/ansible-summit-atlanta-2019)
+
 ### Ansible Contributor Summit 6 - part of AnsibleFest 2018 in Austin (October 1 & 4, 2018)
+
+* Etherpad [planning](https://etherpad.opendev.org/p/ansible-summit-october-2018)
 
 ### Ansible Contributor Summit 5 - part of AnsibleFest 2017 in San Francisco (September 6 & 8, 2017)
 
 ### Ansible Contributor Summit 4 - part of AnsibleFest 2017 in London (June 21, 2017)
+
+### Ansible Contributor Summit 3 - part of AnsibleFest 2016 in Brooklyn (October 10, 2016)
+
+### Ansible Contributor Summit 2 - part of AnsibleFest 2016 in San Francisco (July 27, 2016)
+  
+* IRC [summary](https://meetbot.fedoraproject.org/ansible-meeting/2016-07-27/contributor_conference_sf_2016.2016-07-27-15.32.html) and [log](https://meetbot.fedoraproject.org/ansible-meeting/2016-07-27/contributor_conference_sf_2016.2016-07-27-15.32.log.html)
+
+### Ansible Contributor Summit 1 - part of AnsibleFest 2016 in London (February 17, 2016)
+
+* IRC [log](https://gist.github.com/gregdek/4ed5bd745881570a17db)
+* [Video 1](https://www.youtube.com/watch?v=l7v7RSHwGhk), [Video 2](https://www.youtube.com/watch?v=47vidc1P-ZE), [Video 3](https://www.youtube.com/watch?v=c3WNhsHW7Xc), [Video 4](https://www.youtube.com/watch?v=qPuQ-UToen0)
