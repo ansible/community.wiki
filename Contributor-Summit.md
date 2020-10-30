@@ -20,6 +20,9 @@ Comment here on what you'd like to hack on: https://etherpad.opendev.org/p/ansib
 * Bluejeans [chat log](https://gist.github.com/cybette/3cd9847b007efbd6dfcc7d8d3fddb3b6) and [Q&A log](https://gist.github.com/cybette/97effa3dd0b59af546845072d3c3a671)
 * [Playlist](https://www.youtube.com/playlist?list=PL0FmYCf7ocrYoVe5nO52II9fbO4Y_hq8_) of video recordings
 * Etherpad [planning](https://etherpad.opendev.org/p/virtual-ansible-contributor-summit-october-2020)
+* Slides: [Make your mark - Contributing to Ansible](https://ansible.github.io/community/decks/contributing-to-ansible.html)
+* Slides: [Molecule notes - not a tutorial, more of a tricks session](https://sbarnea.com/slides/molecule/)
+
 
 **Day 2: Current Contributor Workshops**
 
