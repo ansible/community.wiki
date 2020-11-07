@@ -26,6 +26,7 @@ This wiki space for the Docs working group is used for group coordination.
 * [John Barker](https://github.com/gundalow), gundalow
 * [Chris Budzilowicz](https://github.com/cbudz), cbudz
 * [Aaron Longchamps](https://github.com/alongchamps), alongchamps
+* [greet scoot](https://github.com/corserp), corserp
 * [Toshio Kuratomi](https://github.com/abadger), abadger1999
 
 ## Contact
