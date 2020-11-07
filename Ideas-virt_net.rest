@@ -19,7 +19,7 @@ From `Ansible use case configuration management <https://www.ansible.com/use-cas
 
   Ansible features an state-driven resource model that describes the desired state of computer systems and services, not the paths to get them to this state. No matter what state a system is in, Ansible understands how to transform it to the desired state (and also supports a "dry run" mode to preview needed changes). This allows reliable and repeatable IT infrastructure configuration, avoiding the potential failures from scripting and script-based solutions that describe explicit and often irreversible actions rather than the end goal."
 
-Good example from `<https://hvops.com/articles/ansible-vs-shell-scripts/>`_::
+Good example from https://hvops.com/articles/ansible-vs-shell-scripts::
 
   ---
   - hosts: all
@@ -62,7 +62,7 @@ Good example from `<https://hvops.com/articles/ansible-vs-shell-scripts/>`_::
         name=nginx
         state=started
 
-Some critical / skeptical words: `<https://regebro.wordpress.com/2014/09/17/a-script-is-not-configuration/>`_
+Some critical / skeptical words: https://regebro.wordpress.com/2014/09/17/a-script-is-not-configuration
 
 
 
@@ -171,6 +171,19 @@ Run a service in a virtual machine on a dedicated host
 TODO ...
 
 
+
+Related work
+============
+
+Similar modules are
+
+* `OpenStack subnet module <https://docs.ansible.com/ansible/latest/collections/openstack/cloud/os_subnet_module.html>`_
+* `VMware guest module <https://docs.ansible.com/ansible/2.9/modules/vmware_guest_module.html>`_
+* `Kubernetes module <https://docs.ansible.com/ansible/2.10/collections/community/kubernetes/k8s_module.html>`_
+* `Docker network module <https://docs.ansible.com/ansible/latest/collections/community/general/docker_network_module.html>`_, `Docker container module <https://docs.ansible.com/ansible/latest/collections/community/general/docker_container_module.html>`_ and `Docker compose module <https://docs.ansible.com/ansible/latest/collections/community/general/docker_compose_module.html>`_
+
+
+
 Issues with the current implementation and further design aspects
 =================================================================
 
@@ -183,6 +196,8 @@ TODO ...
 
 Templates and network / domain definition in the Ansible files
 --------------------------------------------------------------
+
+`Docker compose module`_
 
 TODO ...
 
