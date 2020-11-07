@@ -58,3 +58,104 @@ Good example from `<https://hvops.com/articles/ansible-vs-shell-scripts/>`_::
         state=started
 
 Some critical / skeptical words: `<https://regebro.wordpress.com/2014/09/17/a-script-is-not-configuration/>`_
+
+
+Operational scenarios and usage examples
+========================================
+
+I want to focus on *virt_net*, but sometimes I will draw a parallel with the domains.
+
+
+Developer using a virtual machine for testing on her own machine
+----------------------------------------------------------------
+
+An Ansible developer wants to run a virtual machine as staging environment. Could be a network of several virtual machines.
+
+Basic steps:
+
+#. Boot up a fresh virtual machine from a fresh image
+#. Bootstrap Ansible playbook
+#. Test everything
+#. Clean up in the end
+
+As part of the first step, we must ensure the virtual staging network is set up as needed.
+
+Example: Adapt the default network
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+::
+
+  ---
+  - name: Ensure the test environment is set up correctly
+    hosts: localhost
+    tasks:
+      - name: Ensure the default network defined correctly and running
+        community.libvirt.virt_net:
+          xml: '{{ lookup("template", "network_default.xml") }}'
+          persistent: yes
+          active: yes
+
+I do not define parameters here, which are already part of the XML template. Especially I avoided the parameter *name* in the example to see how it feels. The combination of *name* and *xml* has issues in the current implementation. However, the default network already exists. The user needs not specify an XML definition, if she is happy with the default definition of libvirt. In this case, she needs a parameter *name*.
+
+::
+
+  ---
+  - name: Ensure the test environment is set up correctly
+    hosts: localhost
+    tasks:
+      - name: Ensure the default network is running
+        community.libvirt.virt_net:
+          name: default
+          active: yes
+
+
+Example: Additional network
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This network can be non-persistent
+
+::
+
+  ---
+  - name: Ensure the test environment is set up correctly
+    hosts: localhost
+    tasks:
+      - name: Ensure the network *development* is defined correctly and running
+        community.libvirt.virt_net:
+          xml: '{{ lookup("template", "network_development.xml") }}'
+          persistent: no
+          active: yes
+
+After running the tests, the developer could clean up the development environment.
+
+::
+
+  ---
+  - name: Ensure a cleaned up development environment
+    hosts: localhost
+    tasks:
+      - name: Ensure the network *development* is removed
+        community.libvirt.virt_net:
+          name: development
+          persistent: no
+          active: no
+
+Having the parameter *name* sometimes in and out makes it a bit difficult, to bring the corresponding definitions together, if there are several network definitions.
+
+
+Run a service in a virtual machine on a dedicated host
+------------------------------------------------------
+
+::
+
+  ---
+  - name: Ensure the service XY is running
+    hosts: all
+    tasks:
+      - name: Ensure the network *storage* is defined correctly and running
+        community.libvirt.virt_net:
+          xml: '{{ lookup("template", "network_storage.xml") }}'
+          persistent: yes
+          active: yes
+          autostart: yes
+
