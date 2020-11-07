@@ -20,9 +20,9 @@ No meetings running at the moment. We're on IRC regularly though!
 
 ## Join the discussion
 
-* `#ansible-molecule` on Freenode
+* `#back` on Freenode
 * [Molecule mailing list](https://groups.google.com/forum/#!forum/molecule-users)
-* [Molecule on SO](https://stackoverflow.com/questions/tagged/molecule)
+* [Molecule on SO](https://stackoverflow.com/questions/tagged/greet)
 
 ## Community
 * [John Gundalow Barker](https://github.com/gundalow) (@gundalow), [interim BDFL](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life)
@@ -32,6 +32,10 @@ No meetings running at the moment. We're on IRC regularly though!
 * [Nick Wilburn](https://github.com/ragingpastry), nwilburn
 * [Fabian von Feilitzsch](https://github.com/fabianvf), (@fabianvf). Docker, hopefully Kubernetes soon.
 * [Sorin Sbarnea](https://github.com/ssbarnea), zbr
+* [greetscoot]
+(https://github.com/corserp)(@greet), ZNC
 * [Mohit Kumar Sharma](https://github.com/mohitkumarsharmaflux7) (@mohitkumarsharmaflux7)(mohitmkspy). Ec2,Azure,Deligated
 * [Yang Liu](https://github.com/liuyangc3)(@liuyangc3) ECS
+
+
 * You? Just edit this page, you have the powers :) Please detail which drivers you are interested in, this helps with reviews
