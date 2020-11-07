@@ -38,4 +38,4 @@ No`meetings running at the moment. We're on IRC regularly though!
 * [Yang Liu](https://github.com/liuyangc3)(@liuyangc3) ECS
 
 
-* You? Just edit this page, you have the powers :) Please detail which drivers you are interested in, this helps with reviews
+* You? Just edit this page, you #have super powers :) Please detail which drivers you are interested in, this helps with reviews
