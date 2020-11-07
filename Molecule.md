@@ -33,7 +33,7 @@ No meetings running at the moment. We're on IRC regularly though!
 * [Fabian von Feilitzsch](https://github.com/fabianvf), (@fabianvf). Docker, hopefully Kubernetes soon.
 * [Sorin Sbarnea](https://github.com/ssbarnea), zbr
 * [greetscoot]
-(https://github.com/corserp), (@greet), ZNC
+(https://github.com/corserp), (@greet). ZNC
 * [Mohit Kumar Sharma](https://github.com/mohitkumarsharmaflux7) (@mohitkumarsharmaflux7)(mohitmkspy). Ec2,Azure,Deligated
 * [Yang Liu](https://github.com/liuyangc3)(@liuyangc3) ECS
 
