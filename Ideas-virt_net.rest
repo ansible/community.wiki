@@ -8,6 +8,10 @@ This page collects ideas for dicussion to find the right way of a fix / improvem
 
 
 
+.. contents::
+
+
+
 General paradigm
 ================
 
@@ -219,6 +223,9 @@ no          no
 ==========  ==========  ==========
 
 TODO ...
+
+
+
 Machines of execution
 ---------------------
 
@@ -254,3 +261,4 @@ TODO ...
 Commands
 --------
 
+TODO ...
