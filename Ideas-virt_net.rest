@@ -7,6 +7,7 @@ Everything started with issues with the `virt_net <https://github.com/ansible-co
 This page collects ideas for dicussion to find the right way of a fix / improvement.
 
 
+
 General paradigm
 ================
 
@@ -60,10 +61,12 @@ Good example from `<https://hvops.com/articles/ansible-vs-shell-scripts/>`_::
 Some critical / skeptical words: `<https://regebro.wordpress.com/2014/09/17/a-script-is-not-configuration/>`_
 
 
+
 Operational scenarios and usage examples
 ========================================
 
 I want to focus on *virt_net*, but sometimes I will draw a parallel with the domains.
+
 
 
 Developer using a virtual machine for testing on her own machine
@@ -79,6 +82,7 @@ Basic steps:
 #. Clean up in the end
 
 As part of the first step, we must ensure the virtual staging network is set up as needed.
+
 
 Example: Adapt the default network
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -143,6 +147,7 @@ After running the tests, the developer could clean up the development environmen
 Having the parameter *name* sometimes in and out makes it a bit difficult, to bring the corresponding definitions together, if there are several network definitions.
 
 
+
 Run a service in a virtual machine on a dedicated host
 ------------------------------------------------------
 
@@ -158,4 +163,94 @@ Run a service in a virtual machine on a dedicated host
           persistent: yes
           active: yes
           autostart: yes
+
+TODO ...
+
+
+Issues with the current implementation and further design aspects
+=================================================================
+
+Parameter *name*
+----------------
+
+TODO ...
+
+
+
+Templates and network / domain definition in the Ansible files
+--------------------------------------------------------------
+
+TODO ...
+
+
+
+Partial definition, modification and default values
+---------------------------------------------------
+
+To simplify the definition, we could distinguish between
+
+* mandatory parameters (no simplification)
+* parameters with default values
+* optional parameters without default values that remain untouched.
+
+==========  ==============
+Parameter   Default value
+==========  ==============
+persistent  no
+active      yes
+autostart   no
+uri         qemu:///system
+==========  ==============
+
+TODO ...
+
+
+
+State, persistent, active
+-------------------------
+
+==========  ==========  ==========
+Persistent  Active      State name
+==========  ==========  ==========
+yes         yes
+yes         no
+no          yes
+no          no          
+==========  ==========  ==========
+
+TODO ...
+Machines of execution
+---------------------
+
+We can distinguish four machines to bootstrap a virtual machine with Ansible.
+
+#. Machine that executes the playbook
+#. Machine on which the *libvirt* client runs
+#. Machine the *libvirt* client connects to
+#. Instantiated and booted virtual machine that needs to be set up via Ansible
+
+TODO ...
+
+
+
+Event API or procedural API
+---------------------------
+
+TODO ...
+
+
+
+Retrieving information, gather facts
+------------------------------------
+
+Do we need the commands *info*, *facts*, *get_xml*, *status* and *net_list* all together?
+
+From VMware module: "Note that this play disables the gather_facts parameter, since you don’t want to collect facts about localhost."
+
+TODO ...
+
+
+
+Commands
+--------
 
