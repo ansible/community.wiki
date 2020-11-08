@@ -1,4 +1,4 @@
-# Schemes / Rants / Plans
+# Schema / GRAnts / Plan-s
 
 ## Existing thoughts on Linode Modules
 
