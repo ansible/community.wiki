@@ -19,7 +19,7 @@ From `Ansible use case configuration management <https://www.ansible.com/use-cas
 
   Ansible features an state-driven resource model that describes the desired state of computer systems and services, not the paths to get them to this state. No matter what state a system is in, Ansible understands how to transform it to the desired state (and also supports a "dry run" mode to preview needed changes). This allows reliable and repeatable IT infrastructure configuration, avoiding the potential failures from scripting and script-based solutions that describe explicit and often irreversible actions rather than the end goal."
 
-Good example from https://hvops.com/articles/ansible-vs-shell-scripts::
+Good example from https://hvops.com/articles/ansible-vs-shell-scripts (with slight wording improvements)::
 
   ---
   - hosts: all
@@ -36,7 +36,7 @@ Good example from https://hvops.com/articles/ansible-vs-shell-scripts::
         state=present
         pkg=apt-transport-https
 
-    - name: Ensure the passenger apt repository is added
+    - name: Ensure the passenger apt repository is configured
       apt_repository: >
         state=present
         repo='deb https://oss-binaries.phusionpassenger.com/apt/passenger raring main'
@@ -52,7 +52,7 @@ Good example from https://hvops.com/articles/ansible-vs-shell-scripts::
         pkg=passenger
         update_cache=yes
 
-    - name: Ensure the nginx configuration file is set
+    - name: Ensure the nginx configuration is correct
       copy: >
         src=/app/config/nginx.conf
         dest=/etc/nginx/nginx.conf
@@ -69,14 +69,14 @@ Some critical / skeptical words: https://regebro.wordpress.com/2014/09/17/a-scri
 Operational scenarios and usage examples
 ========================================
 
-I want to focus on *virt_net*, but sometimes I will draw a parallel with the domains.
+This section focuses on the user context, when using *virt_net*. The purpose is to understand the workflow of the user. It is insufficient to just look at libvirt network features.
 
 
 
 Developer using a virtual machine for testing on her own machine
 ----------------------------------------------------------------
 
-An Ansible developer wants to run a virtual machine as staging environment. Could be a network of several virtual machines.
+An Ansible developer wants to run a virtual machine as staging environment for her Ansible configuration. Could be a network of several virtual machines. Mainly, I assume the virtual machine runs on the local host in the user space.
 
 Basic steps:
 
@@ -89,7 +89,7 @@ As part of the first step, we must ensure the virtual staging network is set up 
 
 
 Example: Adapt the default network
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 ::
 
@@ -103,7 +103,7 @@ Example: Adapt the default network
           persistent: yes
           active: yes
 
-I do not define parameters here, which are already part of the XML template. Especially I avoided the parameter *name* in the example to see how it feels. The combination of *name* and *xml* has issues in the current implementation. However, the default network already exists. The user needs not specify an XML definition, if she is happy with the default definition of libvirt. In this case, she needs a parameter *name*.
+I do not define parameters here, which are already part of the XML template. Especially I avoided the parameter *name* in the example to see how it feels. The combination of *name* and *xml* has issues in the current implementation (see `parameter name`_). However, the default network already exists. The user needs not specify an XML definition, if she is happy with the default definition of libvirt. In this case, she needs a parameter *name*.
 
 ::
 
@@ -151,9 +151,31 @@ After running the tests, the developer could clean up the development environmen
 Having the parameter *name* sometimes in and out makes it a bit difficult, to bring the corresponding definitions together, if there are several network definitions.
 
 
+Testing virtual machines in a CI environment
+--------------------------------------------
+
+Testing systems in a continuous integration environment is basically the next step after the previous use case. The CI system might select the right test machine bootstrap the virtual machine, run test case and clean up everything in the end. Ansible can help to create the virtual machine as well as to deploy the current software in the virtual machine. Note: I think libvirt might be good for small setups. For bigger setups we have usual other suspects like OKD, OpenStack etc.
+
+The Ansible playbook is very similar to the previous use case: non-persistent setup (everything managed by Ansible), but no local host.
+
+::
+
+  ---
+  - name: Ensure the test environment is set up correctly
+    hosts: {{ staging_host }}
+    tasks:
+      - name: Ensure the network *development* is defined correctly and running
+        community.libvirt.virt_net:
+          xml: '{{ lookup("template", "network_development.xml") }}'
+          persistent: no
+          active: yes
+
+
 
 Run a service in a virtual machine on a dedicated host
 ------------------------------------------------------
+
+Run a service XY in a virtual machine. Again this is for small environments. The host could be selected by the infrastructure file or by a simple management component. In this case, we would configure the autostart option.
 
 ::
 
@@ -167,8 +189,6 @@ Run a service in a virtual machine on a dedicated host
           persistent: yes
           active: yes
           autostart: yes
-
-TODO ...
 
 
 
