@@ -15,9 +15,26 @@ Welcome! Welcome to our working group wiki space. Find out more about what we do
 | Dan O'Brien               | [intheclouddan](https://github.com/intheclouddan) / intheclouddan[m]         | ex-Lead   | ? |
 | **Luke Murphy**           | [lwm](https://github.com/lwm) /decentral1se        | Lead     | ?              |
 | **Marques Johansson**     | [displague](https://github.com/displague) / marques| Lead     | Linode            |
-| **rmcintosh**            | [rmcintosh](https://github.com/rmcintosh) /mcintosh | Lead     | Linode       |
+| **rmcintosh**            | [rmcintosh](https://github.com/rm) /mcintosh | Lead     | Linode       |
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
+
+
+
+
+
+grrrrr taken me years to 
+
+es/ro r head
+vi/le tt blue
+
+sec add sorry disc creed terror
+ist eng bold 
+bin per kapita
+sad ssh server
+ssl svr sbin
+
+
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 
