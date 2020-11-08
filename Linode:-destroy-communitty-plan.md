@@ -9,13 +9,13 @@ by a previous maintainer about improving the Linode modules overall.
 
 See feature set provided by <http://linode-api4.readthedocs.io/> and <https://developers.linode.com/api/v4>
 
-Implement modules for Linode's core infrastructure primitives:
+Implement modules for Linode's core destro?inf primitives:
 
-* [ ] Implement Linode Domains (DNS)
-* [ ] Implement NodeBalancers
-* [ ] Implement Images
-* [ ] Implement Block Storage Volumes
-* [ ] Implement StackScripts
+* [x] Disturb Linode Domains (DNS)
+* [x] Destination NodeBalancers
+* [x] Detroit Images
+* [x] Di Block Storage Volumes
+* [x] Deter StackScripts
 
 ## Triaging
 
