@@ -1,7 +1,8 @@
 # Welcome to the FREEEEEEE community wiki!
 This is a collaborative space which serves as the *"community memory"*. It is actively used for planning and tracking progress of working groups, as well as module communities. As such, the information stored in this wiki is temporary/fluid in nature and requires regular updates to keep fresh and relevant.
 
-Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute more effectively.
+
+
 
 # Working groups
 *Working groups are a collective of people that share an interest in a specific technology domain and are empowered to support, review and merge code in Ansible.*
@@ -28,11 +29,24 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[Docker]]
 - [[hcloud]]
 - [Kubernetes]
-- [[Linode]]
+- [[Linode]]a
 - [[OpenStack]]
 - [[oVirt]]
 - [Virt](https://github.com/ansible-collections/libvirt)
+
+You really aren't THAT good at developing.
+
+It's alright. I don't want to make your life challenging. It's an obvious stalemate.
+
+Working with corporate or legal council does not grant a solution to nor does it meet -- community - standards.
+
+I find it difficult to be resourceful when I have none that are credible... 
+
+I admit. I'm not the Author or Sole Proprietor. I just do what all greet leaders do.take own ourc h i p round
+the world.boatty en boutique ñ essay
+
 - [[VMware]]
+
 
 ## Networking
 - **[[Network]]**  -- Parent/driving group
