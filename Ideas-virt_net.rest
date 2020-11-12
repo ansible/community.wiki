@@ -210,7 +210,13 @@ Issues with the current implementation and further design aspects
 Parameter *name*
 ----------------
 
-TODO ...
+The current implementation allows to specify conflicting network names in the referenced XML file and the playbook. The implementation does not handle this case actively and the documentation does not mention the issue. The behaviour is undefined and leads to effects like that described in `ansible-collections/community.libvirt#47`_.
+
+`Docker compose module`_    Parameter *project_name* is taken. If absent, the base name of *project_src* is taken.
+`Kubernetes module`_        An inline definition or referenced definition overwrites the top level parameter *name*.
+`OpenStack subnet module`_  All defined inline. No parameter to reference an external source.
+
+Proposed solution: 
 
 
 
