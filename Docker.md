@@ -1,5 +1,5 @@
-[![GitHub docker issues](https://img.shields.io/github/issues/ansible-collections/community.docker/docker.svg?label=issues)](https://github.com/ansible-collections/community.docker/issues?q=is:open+is:issue)
-[![GitHub docker PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.docker/docker.svg?label=pull+requests)](https://github.com/ansible-collections/community.docker/issues?q=is:open+is:pr)
+[![GitHub docker issues](https://img.shields.io/github/issues/ansible-collections/community.docker.svg?label=issues)](https://github.com/ansible-collections/community.docker/issues?q=is:open+is:issue)
+[![GitHub docker PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.docker.svg?label=pull+requests)](https://github.com/ansible-collections/community.docker/issues?q=is:open+is:pr)
 [![Docker agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/408.svg?label=agenda+update)](https://github.com/ansible/community/issues/408)
 
 # Docker Working Group
