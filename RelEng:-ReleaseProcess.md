@@ -68,7 +68,7 @@
 
 * ansible user on Launchpad: https://launchpad.net/~ansible/
 
-### Github team:
+### GitHub team:
 * release manager team to push to stable branches.
 
 ## During the Development Stage

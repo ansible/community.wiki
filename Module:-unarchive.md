@@ -1,5 +1,5 @@
-[![Github unarchive issues](https://img.shields.io/github/issues/ansible/ansible/m:unarchive.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:m:unarchive)
-[![Github unarchive PRs](https://img.shields.io/github/issues-pr/ansible/ansible/m:unarchive.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:m:unarchive)
+[![GitHub unarchive issues](https://img.shields.io/github/issues/ansible/ansible/m:unarchive.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:m:unarchive)
+[![GitHub unarchive PRs](https://img.shields.io/github/issues-pr/ansible/ansible/m:unarchive.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:m:unarchive)
 
 # Welcome to the unarchive module community
 *This space is to collaborate on [the Ansible unarchive module](https://github.com/ansible/ansible/blob/devel/lib/ansible/modules/files/unarchive.py).

@@ -1,5 +1,5 @@
-[![Github cassandra issues](https://img.shields.io/github/issues/ansible/ansible/cassandra.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:cassandra)
-[![Github cassandra PRs](https://img.shields.io/github/issues-pr/ansible/ansible/cassandra.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:cassandra)
+[![GitHub cassandra issues](https://img.shields.io/github/issues/ansible-collections/community.cassandra.svg)](https://github.com/ansible-collections/community.cassandra/issues?q=is:open+is:issue)
+[![GitHub cassandra PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.cassandra.svg)](https://github.com/ansible-collections/community.cassandra/issues?q=is:open+is:pr)
 
 # Cassandra Working Group
 *The Cassandra Working Group collaborates on Cassandra-related functionality in Ansible.*

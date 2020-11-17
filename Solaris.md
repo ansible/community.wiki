@@ -1,5 +1,5 @@
-[![Github solaris issues](https://img.shields.io/github/issues/ansible/ansible/solaris.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:solaris)
-[![Github solaris PRs](https://img.shields.io/github/issues-pr/ansible/ansible/solaris.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:solaris)
+[![GitHub solaris issues](https://img.shields.io/github/issues/ansible/ansible/solaris.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:solaris)
+[![GitHub solaris PRs](https://img.shields.io/github/issues-pr/ansible/ansible/solaris.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:solaris)
 [![Solaris pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/422.svg?label=pinboard+update)](https://github.com/ansible/community/issues/422)
 
 # Solaris Working Group

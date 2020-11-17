@@ -1,4 +1,4 @@
-[![Github news issues](https://img.shields.io/github/issues/ansible/community/news.svg)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:news)
+[![GitHub news issues](https://img.shields.io/github/issues/ansible/community/news.svg)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:news)
 
 # News Working Group
 

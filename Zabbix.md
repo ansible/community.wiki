@@ -1,5 +1,5 @@
-[![Github zabbix issues](https://img.shields.io/github/issues/ansible/ansible/zabbix.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:zabbix)
-[![Github zabbix PRs](https://img.shields.io/github/issues-pr/ansible/ansible/zabbix.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:zabbix)
+[![GitHub zabbix issues](https://img.shields.io/github/issues/ansible-collections/community.zabbix.svg)](https://github.com/ansible-collections/community.zabbix/issues?q=is:open+is:issue)
+[![GitHub zabbix PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.zabbix.svg)](https://github.com/ansible-collections/community.zabbix/issues?q=is:open+is:pr)
 
 # Zabbix Working Group
 *We have not started a Zabbix Working Group yet.*

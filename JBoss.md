@@ -1,5 +1,5 @@
-[![Github jboss issues](https://img.shields.io/github/issues/ansible/ansible/jboss.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:jboss)
-[![Github jboss PRs](https://img.shields.io/github/issues-pr/ansible/ansible/jboss.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:jboss)
+[![GitHub jboss issues](https://img.shields.io/github/issues/ansible/ansible/jboss.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:jboss)
+[![GitHub jboss PRs](https://img.shields.io/github/issues-pr/ansible/ansible/jboss.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:jboss)
 
 # JBoss Working Group
 

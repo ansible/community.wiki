@@ -1,4 +1,4 @@
-[![Windows agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/388.svg?label=agenda+update)](https://github.com/ansible/community/issues/388)
+[![Lockdown agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/388.svg?label=agenda+update)](https://github.com/ansible/community/issues/388)
 
 # Lockdown Working Group
 
@@ -6,11 +6,11 @@ The Lockdown Working group focuses on developing out roles that automate well kn
 
 |  Project | Status  |
 |---|---|
-| RHEL7 STIG  | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/RHEL7-STIG.svg)](https://github.com/MindPointGroup/RHEL7-STIG/issues) [![Github PRs](https://img.shields.io/github/issues-pr/MindPointGroup/RHEL7-STIG.svg)](https://github.com/MindPointGroup/RHEL7-STIG/issues?q=is:open+is:pr)|
-| RHEL7 CIS  | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/RHEL7-CIS.svg)](https://github.com/MindPointGroup/RHEL7-CIS/issues) [![Github PRs](https://img.shields.io/github/issues-pr/MindPointGroup/RHEL7-CIS.svg)](https://github.com/MindPointGroup/RHEL7-CIS/issues?q=is:open+is:pr)|
-| RHEL6 STIG  | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/RHEL6-STIG.svg)](https://github.com/MindPointGroup/RHEL6-STIG/issues) [![Github PRs](https://img.shields.io/github/issues-pr/MindPointGroup/RHEL6-STIG.svg)](https://github.com/MindPointGroup/RHEL6-STIG/issues?q=is:open+is:pr)|
-| Windows 2008R2 MS  STIG | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/Windows-2008R2-Member-Server-STIG.svg)](https://github.com/MindPointGroup/Windows-2008R2-Member-Server-STIG/issues) [![Github PRs](https://img.shields.io/github/issues-pr/MindPointGroup/Windows-2008R2-Member-Server-STIG.svg)](https://github.com/MindPointGroup/Windows-2008R2-Member-Server-STIG/issues?q=is:open+is:pr)|
-| Windows 2012 MS  STIG | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/Windows-2012-Member-Server-STIG.svg)](https://github.com/MindPointGroup/Windows-2012-Member-Server-STIG/issues) [![Github PRs](https://img.shields.io/github/issues-pr/MindPointGroup/Windows-2012-Member-Server-STIG.svg)](https://github.com/MindPointGroup/Windows-2012-Member-Server-STIG/issues?q=is:open+is:pr)|
+| RHEL7 STIG  | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/RHEL7-STIG.svg)](https://github.com/MindPointGroup/RHEL7-STIG/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/MindPointGroup/RHEL7-STIG.svg)](https://github.com/MindPointGroup/RHEL7-STIG/issues?q=is:open+is:pr)|
+| RHEL7 CIS  | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/RHEL7-CIS.svg)](https://github.com/MindPointGroup/RHEL7-CIS/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/MindPointGroup/RHEL7-CIS.svg)](https://github.com/MindPointGroup/RHEL7-CIS/issues?q=is:open+is:pr)|
+| RHEL6 STIG  | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/RHEL6-STIG.svg)](https://github.com/MindPointGroup/RHEL6-STIG/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/MindPointGroup/RHEL6-STIG.svg)](https://github.com/MindPointGroup/RHEL6-STIG/issues?q=is:open+is:pr)|
+| Windows 2008R2 MS  STIG | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/Windows-2008R2-Member-Server-STIG.svg)](https://github.com/MindPointGroup/Windows-2008R2-Member-Server-STIG/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/MindPointGroup/Windows-2008R2-Member-Server-STIG.svg)](https://github.com/MindPointGroup/Windows-2008R2-Member-Server-STIG/issues?q=is:open+is:pr)|
+| Windows 2012 MS  STIG | [![GitHub issues](https://img.shields.io/github/issues/MindPointGroup/Windows-2012-Member-Server-STIG.svg)](https://github.com/MindPointGroup/Windows-2012-Member-Server-STIG/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/MindPointGroup/Windows-2012-Member-Server-STIG.svg)](https://github.com/MindPointGroup/Windows-2012-Member-Server-STIG/issues?q=is:open+is:pr)|
 
 ## Meetings
 

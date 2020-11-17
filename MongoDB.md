@@ -1,5 +1,5 @@
-[![Github mongodb issues](https://img.shields.io/github/issues/ansible/ansible/mongodb.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:mongodb)
-[![Github mongodb PRs](https://img.shields.io/github/issues-pr/ansible/ansible/mongodb.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:mongodb)
+[![GitHub mongodb issues](https://img.shields.io/github/issues/ansible-collections/community.mongodb.svg)](https://github.com/ansible-collections/community.mongodb/issues?q=is:open+is:issue)
+[![GitHub mongodb PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.mongodb.svg)](https://github.com/ansible-collections/community.mongodb/issues?q=is:open+is:pr)
 [![MongoDB pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/442.svg?label=pinboard+update)](https://github.com/ansible/community/issues/442)
 
 # MongoDB Working Group

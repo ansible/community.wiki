@@ -1,5 +1,5 @@
-[![Github aix issues](https://img.shields.io/github/issues/ansible/ansible/aix.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:aix)
-[![Github aix PRs](https://img.shields.io/github/issues-pr/ansible/ansible/aix.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:aix)
+[![GitHub aix issues](https://img.shields.io/github/issues/ansible/ansible/aix.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:aix)
+[![GitHub aix PRs](https://img.shields.io/github/issues-pr/ansible/ansible/aix.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:aix)
 [![AIX pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/421.svg?label=pinboard+update)](https://github.com/ansible/community/issues/421)
 
 # AIX Working Group

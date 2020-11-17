@@ -1,4 +1,4 @@
-[![Github community issues](https://img.shields.io/github/issues/ansible/community/cwg.svg?label=issues)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:cwg)
+[![GitHub community issues](https://img.shields.io/github/issues/ansible/community/cwg.svg?label=issues)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:cwg)
 
 # Community Working Group
 The Community Working Group is a catch-all working group that focuses on keeping the other working groups running, and on various community activities not covered by other working groups.

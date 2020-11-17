@@ -1,5 +1,5 @@
-[![Github vmware issues](https://img.shields.io/github/issues/ansible/ansible/vmware.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:vmware)
-[![Github vmware PRs](https://img.shields.io/github/issues-pr/ansible/ansible/vmware.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:vmware)
+[![GitHub vmware issues](https://img.shields.io/github/issues/ansible-collections/community.vmware.svg)](https://github.com/ansible-collections/community.vmware/issues?q=is:open+is:issue)
+[![GitHub vmware PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.vmware.svg)](https://github.com/ansible-collections/community.vmware/issues?q=is:open+is:pr)
 [![VMware agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/423.svg?label=agenda+update)](https://github.com/ansible/community/issues/423)
 [![VMware pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/207.svg?label=pinboard+update)](https://github.com/ansible/community/issues/207)
 
@@ -10,7 +10,7 @@ The VMware Working Group collaborates on VMware and vCenter-related technologies
 - **A total of [158 dedicated VMware modules](http://docs.ansible.com/ansible/devel/modules/list_of_cloud_modules.html#vmware) will ship with Ansible v2.10 !**
 - We have [a VMware meeting agenda](https://github.com/ansible/community/issues/423) and
   [a pinboard](https://github.com/ansible/community/issues/207), subscribe to them to stay informed!
-- We have [[a list of ideas|VMware: community plan]] and [[a progress tracker|VMWare: progress tracker]] on this Wiki.
+- We have [[a list of ideas|VMware: community plan]] and [[a progress tracker|VMware: progress tracker]] on this Wiki.
 
 ## Community
 |Name                   |GitHub (+ IRC)                                          |Role      |Affiliation    |

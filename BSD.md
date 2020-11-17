@@ -1,5 +1,5 @@
-[![Github bsd issues](https://img.shields.io/github/issues/ansible/ansible/bsd.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:bsd)
-[![Github bsd PRs](https://img.shields.io/github/issues-pr/ansible/ansible/bsd.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:bsd)
+[![GitHub bsd issues](https://img.shields.io/github/issues/ansible/ansible/bsd.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:bsd)
+[![GitHub bsd PRs](https://img.shields.io/github/issues-pr/ansible/ansible/bsd.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:bsd)
 [![BSD pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/430.svg?label=pinboard+update)](https://github.com/ansible/community/issues/430)
 
 # BSD Working Group

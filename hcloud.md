@@ -1,5 +1,5 @@
-[![Github hcloud issues](https://img.shields.io/github/issues/ansible/ansible/hcloud.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:hcloud)
-[![Github hcloud PRs](https://img.shields.io/github/issues-pr/ansible/ansible/hcloud.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:hcloud)
+[![GitHub hcloud issues](https://img.shields.io/github/issues/ansible-collections/hetzner.hcloud.svg)](https://github.com/ansible-collections/hetzner.hcloud/issues?q=is:open+is:issue)
+[![GitHub hcloud PRs](https://img.shields.io/github/issues-pr/ansible-collections/hetzner.hcloud.svg)](https://github.com/ansible-collections/hetzner.hcloud/issues?q=is:open+is:pr)
 
 # hcloud Working Group
 *The hcloud Working Group collaborates on Hetzner Cloud integration in Ansible.*

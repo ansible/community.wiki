@@ -43,7 +43,7 @@ git push -u origin main   # Set the origin to track upstream's main branch
 ```
 Once this is done, the clone in the `repo/` directory will have the main branch.  Other local clones will need to [follow these additional instructions](https://github.com/ansible/community/wiki/Changing-the-git-default-branch-to-main#updating-local-clones) after GitHub is updated.
 
-Branch settings on Github will then be managed via gitops in the project-config repo.  You need to add a `default-branch` setting to the collection's configuration in two places.
+Branch settings on GitHub will then be managed via gitops in the project-config repo.  You need to add a `default-branch` setting to the collection's configuration in two places.
 
 ```
 git clone https://github.com/ansible/project-config
@@ -98,7 +98,7 @@ _Someone please verify_
 If you have forked a repository on GitHub, you need to follow the same steps as for the main project's GitHub git repo in order to use main as well.  This is less critical as you are less likely to have PRs against your fork but it still does nice things like defaults to main for the working copy when you clone a fresh local copy rather than defaulting to the obsolete and non-updated master branch.
 
 ### Updating local clones
-The fresh clone you made in the Github section will now be using main but what if you have other clones (or other contributors need to sync with your changes to the canonical repository)?
+The fresh clone you made in the GitHub section will now be using main but what if you have other clones (or other contributors need to sync with your changes to the canonical repository)?
 
 ```
 git checkout master

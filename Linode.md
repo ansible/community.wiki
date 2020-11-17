@@ -1,5 +1,5 @@
-[![Github Linode issues](https://img.shields.io/github/issues/ansible/ansible/linode.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:linode)
-[![Github Linode PRs](https://img.shields.io/github/issues-pr/ansible/ansible/linode.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:linode)
+[![GitHub Linode issues](https://img.shields.io/github/issues/ansible/ansible/linode.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:linode)
+[![GitHub Linode PRs](https://img.shields.io/github/issues-pr/ansible/ansible/linode.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:linode)
 
 # Linode Working Group
 

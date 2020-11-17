@@ -3,7 +3,7 @@
 # Working Group Roles
 *While this new Ansible community thing is unfolding and we are finding better ways to collaborate, let's discuss what roles we have and what your role really means.*
 
-Most Ansible collaborators interact using Github about a specific issue or feature, in isolation with some core developers or the accidental bypasser. The main goal for having these Working Groups is to get more people involved working around specific technologies, and at the same time empowering those communities so there is a richer discussion, a better solution and a faster response with people that relate to the specific technology.
+Most Ansible collaborators interact using GitHub about a specific issue or feature, in isolation with some core developers or the accidental bypasser. The main goal for having these Working Groups is to get more people involved working around specific technologies, and at the same time empowering those communities so there is a richer discussion, a better solution and a faster response with people that relate to the specific technology.
 
 
 ## Lead

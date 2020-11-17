@@ -51,7 +51,7 @@ And every of these actions should be testing whether or not there was a change, 
 Since our CI framework may not have access to the infrastructure required for testing (e.g. HP-UX infrastructure) it is essential that we have these integration tests available so other users/reviewers can test the proper behaviour in their own environment. (In this case we label the integration test as **unsupported** so it is not being run by Shippable).
 
 ### Reporting back
-If you found issues, want to discuss architecture, found corner-cases, etc. we usually use the Github "Review changes" functionality to *Request changes*, *Comment* or *Approve* the pull-request. For general concerns you can simply add a comment to the PR itself.
+If you found issues, want to discuss architecture, found corner-cases, etc. we usually use the GitHub "Review changes" functionality to *Request changes*, *Comment* or *Approve* the pull-request. For general concerns you can simply add a comment to the PR itself.
 
 ### Approving a PR
 When you are satisfied by a PR and you have reviewed and tested the changes, you can approve the PR through the "Review changes" interface, and if you are a member of the Working Group, you can add a "shipit" in a comment to add your support. @ansibot will take those *shipits* into account and may merge the PR if sufficient *shipits* have been added.

@@ -1,5 +1,5 @@
-[![GitHub grafana issues](https://img.shields.io/github/issues/ansible/ansible/grafana.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:grafana)
-[![GitHub grafana PRs](https://img.shields.io/github/issues-pr/ansible/ansible/grafana.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:grafana)
+[![GitHub grafana issues](https://img.shields.io/github/issues/ansible-collections/community.grafana.svg)](https://github.com/ansible-collections/community.grafana/issues?q=is:open+is:issue)
+[![GitHub grafana PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.grafana.svg)](https://github.com/ansible-collections/community.grafana/issues?q=is:open+is:pr)
 
 [![Grafana pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/498.svg?label=pinboard+update)](https://github.com/ansible/community/issues/498)
 

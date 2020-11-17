@@ -1,5 +1,5 @@
-[![Github azure issues](https://img.shields.io/github/issues/ansible/ansible/azure.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:azure)
-[![Github azure PRs](https://img.shields.io/github/issues-pr/ansible/ansible/azure.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:azure)
+[![GitHub azure issues](https://img.shields.io/github/issues/ansible/ansible/azure.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:azure)
+[![GitHub azure PRs](https://img.shields.io/github/issues-pr/ansible/ansible/azure.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:azure)
 
 The `#ansible-azure` IRC channel is a commonplace to collaborate. The bi-monthly working group meetings are held there on Tuesday every two week at 13:00 UTC [ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/azure.ics) (Note that this is the morning for most of the Western hemisphere and evening for the Eastern hemisphere).
 

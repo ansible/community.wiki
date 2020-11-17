@@ -19,7 +19,7 @@ Possibilities:
 - Focused sprints
 - Fixing issues/reviewing PRs  from attendants
 - Scratching itches (helping people implementing and potentially upstreaming things they need)
-- Workshops related to development (how to use Github, ansibot, module development, ...)
+- Workshops related to development (how to use GitHub, ansibot, module development, ...)
 - Lightbulb labs (a great idea for this occasion IMO)
 - Ask the Experts sessions ?
 ...

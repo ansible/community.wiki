@@ -37,7 +37,7 @@ Here's a recommended list of topics that can be useful for this purpose:
   * Jinja2 Templates
   * Groups & inventory management
   * Integration with Hashicorp Vault for secret storage
-  * Integration with VMWare
+  * Integration with VMware
   * Integration with Docker
 * Use case/Real world
   * Ansible & Secrets (Vault, etc)

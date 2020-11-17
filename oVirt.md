@@ -1,5 +1,5 @@
-[![Github ovirt issues](https://img.shields.io/github/issues/ansible/ansible/ovirt.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:ovirt)
-[![Github ovirt PRs](https://img.shields.io/github/issues-pr/ansible/ansible/ovirt.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:ovirt)
+[![GitHub ovirt issues](https://img.shields.io/github/issues/ansible/ansible/ovirt.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:ovirt)
+[![GitHub ovirt PRs](https://img.shields.io/github/issues-pr/ansible/ansible/ovirt.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:ovirt)
 [![ovirt pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/448.svg?label=pinboard+update)](https://github.com/ansible/community/issues/448)
 
 # oVirt Working Group

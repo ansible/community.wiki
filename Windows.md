@@ -1,5 +1,13 @@
-[![Github windows issues](https://img.shields.io/github/issues/ansible/ansible/windows.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:windows)
-[![Github windows PRs](https://img.shields.io/github/issues-pr/ansible/ansible/windows.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:windows)
+## [ansible.windows](https://github.com/ansible-collections/ansible.windows/)
+
+[![GitHub ansible.windows issues](https://img.shields.io/github/issues/ansible-collections/ansible.windows.svg)](https://github.com/ansible-collections/ansible.windows/issues?q=is:open+is:issue)
+[![GitHub ansible.windows PRs](https://img.shields.io/github/issues-pr/ansible-collections/ansible.windows.svg)](https://github.com/ansible-collections/ansible.windows/issues?q=is:open+is:pr)
+
+## [community.windows](https://github.com/ansible-collections/community.windows/)
+
+[![GitHub community.windows issues](https://img.shields.io/github/issues/ansible-collections/community.windows.svg)](https://github.com/ansible-collections/community.windows/issues?q=is:open+is:issue)
+[![GitHub community.windows PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.windows.svg)](https://github.com/ansible-collections/community.windows/issues?q=is:open+is:pr)
+
 [![Windows agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/517.svg?label=agenda+update)](https://github.com/ansible/community/issues/517)
 [![Windows pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/208.svg?label=pinboard+update)](https://github.com/ansible/community/issues/208)
 

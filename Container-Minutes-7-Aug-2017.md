@@ -17,7 +17,7 @@ Minutes from last meeting: https://groups.google.com/forum/#!topic/ansible-conta
 * ttomecek joins the meeting
 
 * bcoca asks why we’re not using zoidbot in #ansible-meeting
-  * ryansb replies that VMWare WG has its meeting in #ansible-meeting at the same time slot
+  * ryansb replies that VMware WG has its meeting in #ansible-meeting at the same time slot
   * j00bar replies that noon US/Eastern is a reasonable timeslot for US/Pacific and CET as well
 
 * Buildah update from ttomecek

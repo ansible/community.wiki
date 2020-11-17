@@ -1,4 +1,4 @@
-[![Github cx issues](https://img.shields.io/github/issues/ansible/community/contributor_experience.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:aix)
+[![GitHub cx issues](https://img.shields.io/github/issues/ansible/community/contributor_experience.svg?label=issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:aix)
 [![CX agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/390.svg?label=agenda+update)](https://github.com/ansible/community/issues/390)
 
 # Contributor Experience Working Group
