@@ -1,3 +1,5 @@
+## [community.grafana](https://github.com/ansible-collections/community.grafana/)
+
 [![GitHub grafana issues](https://img.shields.io/github/issues/ansible-collections/community.grafana.svg)](https://github.com/ansible-collections/community.grafana/issues?q=is:open+is:issue)
 [![GitHub grafana PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.grafana.svg)](https://github.com/ansible-collections/community.grafana/issues?q=is:open+is:pr)
 

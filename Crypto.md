@@ -1,5 +1,7 @@
-[![GitHub crypto issues](https://img.shields.io/github/issues/ansible-collections/community.crypto.svg?label=issues)](https://github.com/ansible-collections/community.crypto/issues?q=is:open+is:issue)
-[![GitHub crypto issues (old)](https://img.shields.io/github/issues/ansible/ansible/crypto.svg?label=old+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:crypto)
+## [community.crypto](https://github.com/ansible-collections/community.crypto/)
+
+[![GitHub community.crypto issues](https://img.shields.io/github/issues/ansible-collections/community.crypto.svg?label=issues)](https://github.com/ansible-collections/community.crypto/issues?q=is:open+is:issue)
+[![GitHub community.crypto issues (old)](https://img.shields.io/github/issues/ansible/ansible/crypto.svg?label=old+issues)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:crypto)
 [![GitHub crypto PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.crypto.svg?label=pull+requests)](https://github.com/ansible-collections/community.crypto/issues?q=is:open+is:pr)
 [![GitHub crypto PRs (old)](https://img.shields.io/github/issues-pr/ansible/ansible/crypto.svg?label=old+pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:crypto)
 [![Crypto pinboard](https://img.shields.io/github/issues/detail/last-update/ansible-collections/community.crypto/24.svg?label=pinboard+update)](ansible-collections/community.crypto/issues/24)

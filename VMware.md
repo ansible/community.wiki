@@ -1,9 +1,18 @@
-[![GitHub vmware issues](https://img.shields.io/github/issues/ansible-collections/community.vmware.svg)](https://github.com/ansible-collections/community.vmware/issues?q=is:open+is:issue)
-[![GitHub vmware PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.vmware.svg)](https://github.com/ansible-collections/community.vmware/issues?q=is:open+is:pr)
+## [community.vmware](https://github.com/ansible-collections/community.vmware/)
+
+[![GitHub community.vmware issues](https://img.shields.io/github/issues/ansible-collections/community.vmware.svg)](https://github.com/ansible-collections/community.vmware/issues?q=is:open+is:issue)
+[![GitHub community.vmware PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.vmware.svg)](https://github.com/ansible-collections/community.vmware/issues?q=is:open+is:pr)
+
+## [vmware.vmware_rest](https://github.com/ansible-collections/vmware.vmware_rest/)
+
+[![GitHub vmware.vmware_rest issues](https://img.shields.io/github/issues/ansible-collections/vmware.vmware_rest.svg)](https://github.com/ansible-collections/vmware.vmware_rest/issues?q=is:open+is:issue)
+[![GitHub vmware.vmware_rest PRs](https://img.shields.io/github/issues-pr/ansible-collections/vmware.vmware_rest.svg)](https://github.com/ansible-collections/vmware.vmware_rest/issues?q=is:open+is:pr)
+
+# VMware Working Group
+
 [![VMware agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/423.svg?label=agenda+update)](https://github.com/ansible/community/issues/423)
 [![VMware pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/207.svg?label=pinboard+update)](https://github.com/ansible/community/issues/207)
 
-# VMware Working Group
 The VMware Working Group collaborates on VMware and vCenter-related technologies in Ansible.
 
 ## News

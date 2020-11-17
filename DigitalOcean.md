@@ -1,5 +1,7 @@
-[![digitalocean issues](https://img.shields.io/github/issues/ansible-collections/community.digitalocean.svg?label=issues)](https://github.com/ansible-collections/community.digitalocean/issues)
-[![GitHub digitalocean PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.digitalocean.svg?label=pull+requests)](https://github.com/ansible-collections/community.digitalocean/pulls)
+## [community.digitalocean](https://github.com/ansible-collections/community.digitalocean/)
+
+[![GitHub community.digitalocean issues](https://img.shields.io/github/issues/ansible-collections/community.digitalocean.svg?label=issues)](https://github.com/ansible-collections/community.digitalocean/issues)
+[![GitHub community.digitalocean PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.digitalocean.svg?label=pull+requests)](https://github.com/ansible-collections/community.digitalocean/pulls)
 
 # DigitalOcean Working Group
 *We have not started a DigitalOcean Working Group yet.*

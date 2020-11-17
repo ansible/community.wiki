@@ -1,3 +1,5 @@
+## [community.zabbix](https://github.com/ansible-collections/community.zabbix/)
+
 [![GitHub zabbix issues](https://img.shields.io/github/issues/ansible-collections/community.zabbix.svg)](https://github.com/ansible-collections/community.zabbix/issues?q=is:open+is:issue)
 [![GitHub zabbix PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.zabbix.svg)](https://github.com/ansible-collections/community.zabbix/issues?q=is:open+is:pr)
 
