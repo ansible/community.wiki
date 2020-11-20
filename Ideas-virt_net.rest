@@ -210,6 +210,9 @@ Issues with the current implementation and further design aspects
 Parameter *name*
 ----------------
 
+Background
+^^^^^^^^^^
+
 The current implementation allows to specify conflicting network names in the referenced XML file and the playbook. The implementation does not handle this case actively and the documentation does not mention the issue. The behaviour is undefined and leads to effects like that described in `ansible-collections/community.libvirt#47`_.
 
 ==========================  ========================================================================================
@@ -218,7 +221,8 @@ The current implementation allows to specify conflicting network names in the re
 `OpenStack subnet module`_  All defined inline. No parameter to reference an external source.
 ==========================  ========================================================================================
 
-Proposed solution: 
+Proposal
+^^^^^^^^
 
 
 
@@ -256,41 +260,43 @@ TODO ...
 State, persistent, active
 -------------------------
 
+Background
+^^^^^^^^^^
 
-`Docker compose module`_    
++--------------------------+-------------------------------------------------------------------------------------------------+
+|`Docker compose module`_  | * Parameter *state* (*absent* or *present*) defines the persistence.                            |
+|                          | * Additional parameters *restarted* and *stopped*. They can be conflicting (not defined in the  |
+|                          |   documentation) and might assume a certain precondition. From my point of view,                |
+|                          |   they easily lead to user errors without seeing the benefit.                                   |
++--------------------------+-------------------------------------------------------------------------------------------------+
+|`Kubernetes module`_      | * Parameter *state*: “Determines if an object should be created, patched, or deleted. When set  |
+|                          |   to present, an object will be created, if it does not already exist. If set to absent,        |
+|                          |   an existing object will be deleted. If set to present, an existing object will be patched,    |
+|                          |   if its attributes differ from those specified using resource_definition or src.”              |
+|                          | * No further distinction between running or not.                                                |
++--------------------------+-------------------------------------------------------------------------------------------------+
+|`OpenStack subnet module`_| * Just parameter *state* (*absent* or *present*). No further distinction between defined or not.|
++--------------------------+-------------------------------------------------------------------------------------------------+
+|Current `virt_net`_       | * Parameter *state* with the possible values *active*, *inactive*, *present*, *absent*.         |
+|                          |   Allows no clear state definition. Inconsistent with other modules.                            |
++--------------------------+-------------------------------------------------------------------------------------------------+
 
-* Parameter *state* (*absent* or *present*) defines the persistence.
-* Additional parameters *restarted* and *stopped*. They can be conflicting (not defined in the documentation) and might assume a certain precondition. From my point of view, they easily lead to user errors without seeing the benefit.
+Proposal
+^^^^^^^^
 
-`Kubernetes module`_
+Following the OpenStack subnet module, I propose: A network is available, means it is configured and running (up). If it is not running, it is not available to virtual machines; it is absent. Furthermore, I assume that for a virtual machine centrally managed by Ansible, using persistence as default is reasonable without major drawbacks. The only use case, we must support is to remove it completely.
 
-* Parameter *state*: “Determines if an object should be created, patched, or deleted. When set to present, an object will be created, if it does not already exist. If set to absent, an existing object will be deleted. If set to present, an existing object will be patched, if its attributes differ from those specified using resource_definition or src.”
-* No further distinction between running or not.
+* The parameter ``state: present`` means, the network is available to a virtual machine (i.e. active in libvirt terms). The parameter ``state: absent``, means the network is inactive.
+* If the option *autostart* is chosen, the network must be defined/persistent.
+* There is an optional parameter *persistent* with the values *yes* (default) and *no*. This way ``state: absent`` together with ``persistent: no`` stops and removes the virtual network or virtual machine.
 
-`OpenStack subnet module`_
+There is an invalid combination. I do not like invalid combinations. But I have no better idea here::
 
-* Just parameter *state* (*absent* or *present*). No further distinction between running or not.
+  persistent: no
+  autostart: yes
 
-Current documentation of `virt_net`_
+From my point of view, this should through an error.
 
-* Parameter *state* with the possible values *active*, *inactive*, *present*, *absent*. Allows no clear state definition. Inconsistent with other modules.
-
-Proposal 1
-
-* Parameter *state* (*absent* or *present*) describes the persistence.
-* Parameter *active* (*yes* or *no*) describes the running state.
-
-The combination *state = absent* and *active = yes* sounds wrong. How can it be absent but running? The naming *persistence = no* and *active = yes* would be clearer.
-
-Proposal 2
-
-* Parameter *persistence* (*absent* or *present*) describes the persistence.
-* Parameter *active* (*yes* or *no*) describes the running state.
-* No parameter *state*.
-
-Somehow inconsistent with other modules, but at least fully clear and logically.
-
-Both proposals could be somehow combined by defining state as an alias to persistence.
 
 Machines of execution
 ---------------------
