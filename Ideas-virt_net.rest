@@ -212,9 +212,11 @@ Parameter *name*
 
 The current implementation allows to specify conflicting network names in the referenced XML file and the playbook. The implementation does not handle this case actively and the documentation does not mention the issue. The behaviour is undefined and leads to effects like that described in `ansible-collections/community.libvirt#47`_.
 
+==========================  ========================================================================================
 `Docker compose module`_    Parameter *project_name* is taken. If absent, the base name of *project_src* is taken.
 `Kubernetes module`_        An inline definition or referenced definition overwrites the top level parameter *name*.
 `OpenStack subnet module`_  All defined inline. No parameter to reference an external source.
+==========================  ========================================================================================
 
 Proposed solution: 
 
@@ -254,17 +256,31 @@ TODO ...
 State, persistent, active
 -------------------------
 
-==========  ==========  ==========
-Persistent  Active      State name
-==========  ==========  ==========
-yes         yes
-yes         no
-no          yes
-no          no          
-==========  ==========  ==========
 
-TODO ...
+`Docker compose module`_    
 
+* Parameter *state* (*absent* or *present*) defines the persistence.
+* Additional parameters *restarted* and *stopped*. They can be conflicting (not defined in the documentation) and might assume a certain precondition. From my point of view, they easily lead to user errors without seeing the benefit.
+
+`Kubernetes module`_
+
+* Parameter *state*: “Determines if an object should be created, patched, or deleted. When set to present, an object will be created, if it does not already exist. If set to absent, an existing object will be deleted. If set to present, an existing object will be patched, if its attributes differ from those specified using resource_definition or src.”
+* No further distinction between running or not.
+
+`OpenStack subnet module`_
+
+* Just parameter *state* (*absent* or *present*). No further distinction between running or not.
+
+Current documentation of `virt_net`_
+
+* Parameter *state* with the possible values *active*, *inactive*, *present*, *absent*. Allows no clear state definition. Inconsistent with other modules.
+
+Proposal
+
+* Parameter *state* (*absent* or *present*) describes the persistence.
+* Parameter *active* (*yes* or *no*) describes the running state.
+
+Leads to invalid combination *state = absent* and *active = yes*.
 
 
 Machines of execution
