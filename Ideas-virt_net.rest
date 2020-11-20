@@ -275,13 +275,22 @@ Current documentation of `virt_net`_
 
 * Parameter *state* with the possible values *active*, *inactive*, *present*, *absent*. Allows no clear state definition. Inconsistent with other modules.
 
-Proposal
+Proposal 1
 
 * Parameter *state* (*absent* or *present*) describes the persistence.
 * Parameter *active* (*yes* or *no*) describes the running state.
 
-Leads to invalid combination *state = absent* and *active = yes*.
+The combination *state = absent* and *active = yes* sounds wrong. How can it be absent but running? The naming *persistence = no* and *active = yes* would be clearer.
 
+Proposal 2
+
+* Parameter *persistence* (*absent* or *present*) describes the persistence.
+* Parameter *active* (*yes* or *no*) describes the running state.
+* No parameter *state*.
+
+Somehow inconsistent with other modules, but at least fully clear and logically.
+
+Both proposals could be somehow combined by defining state as an alias to persistence.
 
 Machines of execution
 ---------------------
