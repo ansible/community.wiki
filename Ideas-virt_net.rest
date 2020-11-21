@@ -281,21 +281,35 @@ Background
 |                          |   Allows no clear state definition. Inconsistent with other modules.                            |
 +--------------------------+-------------------------------------------------------------------------------------------------+
 
-Proposal
-^^^^^^^^
 
-Following the OpenStack subnet module, I propose: A network is available, means it is configured and running (up). If it is not running, it is not available to virtual machines; it is absent. Furthermore, I assume that for a virtual machine centrally managed by Ansible, using persistence as default is reasonable without major drawbacks. The only use case, we must support is to remove it completely.
+Proposal *simple*
+^^^^^^^^^^^^^^^^^
 
-* The parameter ``state: present`` means, the network is available to a virtual machine (i.e. active in libvirt terms). The parameter ``state: absent``, means the network is inactive.
-* If the option *autostart* is chosen, the network must be defined/persistent.
-* There is an optional parameter *persistent* with the values *yes* (default) and *no*. This way ``state: absent`` together with ``persistent: no`` stops and removes the virtual network or virtual machine.
+Following the OpenStack subnet module, a network can be present or absent. This proposal considers Ansible as the main configuration source. There is no need for a separate libvirt database. If the autostart option is chosen, the network must be defined in libvirt. These considerations result in the following simple proposal.
+
+* ``state: absent``: The network is not visible in libvirt. If this is not the case, it must be *destroyed*. In the end, this network is not running and is not defined anymore.
+* ``state: present``: The network is visible and active. If this is not the case, it must be *defined* and *started*.
+
+As you can see, the proposal disregards the intermediate state of a network being defined but not active. This is an intermediate state we must see in the facts database, but not a state of practical use in an production setup with Ansible. The network is always defined in the Ansible database. It is simple to use and understand, in alignment with the OpenStack modules and avoids some pitfalls of the current *virt_net* implementation. 
+
+All other libvirt states can be relevant for development purposes to test something. For this, we have more appropriate tools / scripting languages like Python or shell. 
+
+
+
+Proposal *with two-dimensional state*
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If we still think, we need to bring the production system into this intermediate state of being defined in libvit but not active, I propose to add a paramter *persistence*.
+
+* The parameter *state* as above.
+* Optional parameter *persistent* with the values *yes* and *no* to overwrite the above behavior. This way ``state: absent`` together with ``persistent: yes`` keeps the network defined in libvirt but inactive.
 
 There is an invalid combination. I do not like invalid combinations. But I have no better idea here::
 
   persistent: no
   autostart: yes
 
-From my point of view, this should through an error.
+From my point of view, this should throw an error.
 
 
 Machines of execution
