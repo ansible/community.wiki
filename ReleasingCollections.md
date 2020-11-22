@@ -77,8 +77,14 @@ The new version is assumed to be `X.Y.0`. All changes that should go into it are
 1. In the `stable-X` branch, verify that `CHANGELOG.rst` looks good.
 1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
 1. In the `stable-X` branch, add a tag to the last commit named `X.Y.0`. Pushing this tag will make Zuul publish the collection.
-1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.(Y+1).0`. Add, commit and push.
-1. In the `main` branch, update the version in `galaxy.yml` to `X.(Y+1).0` as well. Add, commit and push.
+1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.(Y+1).0`, or `X.Y.1` if no more minor releases will be made. Add, commit and push.
+1. In the `main` branch:
+   1. If more minor versions are released before the next major version, update the version in `galaxy.yml` to `X.(Y+1).0` as well. Add, commit and push.
+   1. If the next version will be a new major version, create a PR where you update the version in `galaxy.yml` to `(X+1).0.0`. Note that the sanity tests will most likely fail since there will be deprecations with removal scheduled for `(X+1).0.0`, which are flagged by the tests.
+
+      For every such deprecation, decide whether to remove them now (makes sense if complete modules/plugins are removed, or redirects are removed), or whether to add `ignore.txt` entries and create issues (makes sense for removed features in modules/plugins). Once CI passes, merge. Make sure that this PR is merged not too much later after the release for `verison_added` sanity tests to not expect the wrong version for new feature PRs.
+
+      (It makes sense to already do some removals in the days before the release. These removals must happen in the `main` branch and **must not** be backported.)
 1. Write an announcement to the corresponding issue, and update the next (expected) version there.
 1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
 
