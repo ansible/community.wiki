@@ -99,9 +99,8 @@ Example: Adapt the default network
     tasks:
       - name: Ensure the default network defined correctly and running
         community.libvirt.virt_net:
+          state: present
           xml: '{{ lookup("template", "network_default.xml") }}'
-          persistent: yes
-          active: yes
 
 I do not define parameters here, which are already part of the XML template. Especially I avoided the parameter *name* in the example to see how it feels. The combination of *name* and *xml* has issues in the current implementation (see `parameter name`_). However, the default network already exists. The user needs not specify an XML definition, if she is happy with the default definition of libvirt. In this case, she needs a parameter *name*.
 
@@ -114,13 +113,13 @@ I do not define parameters here, which are already part of the XML template. Esp
       - name: Ensure the default network is running
         community.libvirt.virt_net:
           name: default
-          active: yes
+          state: present
 
 
 Example: Additional network
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-This network can be non-persistent
+This network can be non-persistent, but persistence would work in any case.
 
 ::
 
@@ -130,9 +129,8 @@ This network can be non-persistent
     tasks:
       - name: Ensure the network *development* is defined correctly and running
         community.libvirt.virt_net:
+          state: present
           xml: '{{ lookup("template", "network_development.xml") }}'
-          persistent: no
-          active: yes
 
 After running the tests, the developer could clean up the development environment.
 
@@ -144,9 +142,8 @@ After running the tests, the developer could clean up the development environmen
     tasks:
       - name: Ensure the network *development* is removed
         community.libvirt.virt_net:
+          state: absent
           name: development
-          persistent: no
-          active: no
 
 Having the parameter *name* sometimes in and out makes it a bit difficult, to bring the corresponding definitions together, if there are several network definitions.
 
@@ -166,9 +163,8 @@ The Ansible playbook is very similar to the previous use case: non-persistent se
     tasks:
       - name: Ensure the network *development* is defined correctly and running
         community.libvirt.virt_net:
+          state: present
           xml: '{{ lookup("template", "network_development.xml") }}'
-          persistent: no
-          active: yes
 
 
 
@@ -185,10 +181,9 @@ Run a service XY in a virtual machine. Again this is for small environments. The
     tasks:
       - name: Ensure the network *storage* is defined correctly and running
         community.libvirt.virt_net:
-          xml: '{{ lookup("template", "network_storage.xml") }}'
-          persistent: yes
-          active: yes
+          state: present
           autostart: yes
+          xml: '{{ lookup("template", "network_storage.xml") }}'
 
 
 
@@ -294,22 +289,6 @@ As you can see, the proposal disregards the intermediate state of a network bein
 
 All other libvirt states can be relevant for development purposes to test something. For this, we have more appropriate tools / scripting languages like Python or shell. 
 
-
-
-Proposal *with two-dimensional state*
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
-If we still think, we need to bring the production system into this intermediate state of being defined in libvit but not active, I propose to add a paramter *persistence*.
-
-* The parameter *state* as above.
-* Optional parameter *persistent* with the values *yes* and *no* to overwrite the above behavior. This way ``state: absent`` together with ``persistent: yes`` keeps the network defined in libvirt but inactive.
-
-There is an invalid combination. I do not like invalid combinations. But I have no better idea here::
-
-  persistent: no
-  autostart: yes
-
-From my point of view, this should throw an error.
 
 
 Machines of execution
