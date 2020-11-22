@@ -230,28 +230,6 @@ TODO ...
 
 
 
-Partial definition, modification and default values
----------------------------------------------------
-
-To simplify the definition, we could distinguish between
-
-* mandatory parameters (no simplification)
-* parameters with default values
-* optional parameters without default values that remain untouched.
-
-==========  ==============
-Parameter   Default value
-==========  ==============
-persistent  no
-active      yes
-autostart   no
-uri         qemu:///system
-==========  ==============
-
-TODO ...
-
-
-
 State, persistent, active
 -------------------------
 
