@@ -210,14 +210,22 @@ Background
 
 The current implementation allows to specify conflicting network names in the referenced XML file and the playbook. The implementation does not handle this case actively and the documentation does not mention the issue. The behaviour is undefined and leads to effects like that described in `ansible-collections/community.libvirt#47`_.
 
-==========================  ========================================================================================
-`Docker compose module`_    Parameter *project_name* is taken. If absent, the base name of *project_src* is taken.
-`Kubernetes module`_        An inline definition or referenced definition overwrites the top level parameter *name*.
-`OpenStack subnet module`_  All defined inline. No parameter to reference an external source.
-==========================  ========================================================================================
++--------------------------+-------------------------------------------------------------------------------------------------+
+|`Docker compose module`_  | * If the pod is defined inline, the parameter *project_name* is required. It is outside of the  |
+|                          |   inline definition.                                                                            |
+|                          | * If the pod is red from the file system, the project name is derived from the file system path |
+|                          |   (parameter *project_src* is required).                                                        |
++--------------------------+-------------------------------------------------------------------------------------------------+
+|`Kubernetes module`_      | An inline definition or referenced definition overwrites the top level parameter *name*.        |
++--------------------------+-------------------------------------------------------------------------------------------------+
+|`OpenStack subnet module`_| Everything is defined inline. No parameter to reference an external source. No conflicting name |
++--------------------------+-------------------------------------------------------------------------------------------------+
+
 
 Proposal
 ^^^^^^^^
+
+I consider the network name helpful in the playbook for clarity. For this reason, I would see this parameter as required and a definition in the referenced file as optional. The module should set or overwrite the name parameter after reading the referenced definition file.
 
 
 
@@ -293,7 +301,7 @@ TODO ...
 Retrieving information, gather facts
 ------------------------------------
 
-Do we need the commands *info*, *facts*, *get_xml*, *status* and *net_list* all together?
+Do we need the commands *info*, *facts*, *get_xml*, *status* and *list_nets* all together?
 
 From VMware module: "Note that this play disables the gather_facts parameter, since you don’t want to collect facts about localhost."
 
@@ -301,7 +309,34 @@ TODO ...
 
 
 
-Commands
---------
+Non-idempotent commands
+-----------------------
 
-TODO ...
+Background
+^^^^^^^^^^
+
+The current `virt_net`_ module has some commands, which are not idempotent. They describe actions, not target states of the system.
+
+* define
+* create
+* start
+* stop
+* destroy
+* undefine
+* modify
+
+Related modules do not use such commands as well.
+
+==========================  ==============================
+`Docker compose module`_    No direct commands like these.
+`Kubernetes module`_        No such commands.
+`OpenStack subnet module`_  No such commands.
+==========================  ==============================
+
+Such commands contradict the paradigm proposed in the section `general paradigm`_, too. 
+
+
+Proposal
+^^^^^^^^
+
+I propose to deprecate these commands. The user can directly use Python or shell scripting. These tools are made for scripting.
