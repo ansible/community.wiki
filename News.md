@@ -15,6 +15,7 @@ The Bullhorn is our newsletter for the Ansible developer community. If you have 
 
 Subscribe to The Bullhorn [here](http://eepurl.com/gZmiEP).
 
+* [Issue #15](https://mailchi.mp/redhat/the-bullhorn-15) (short link: [bit.ly/thebullhorn15](https://bit.ly/thebullhorn15))
 * [Issue #14](https://mailchi.mp/redhat/the-bullhorn-14) (short link: [bit.ly/thebullhorn14](https://bit.ly/thebullhorn14))
 * [Issue #13](https://mailchi.mp/redhat/the-bullhorn-13) (short link: [bit.ly/thebullhorn13](https://bit.ly/thebullhorn13))
 * [Issue #12](https://mailchi.mp/redhat/the-bullhorn-12) (short link: [bit.ly/thebullhorn12](https://bit.ly/thebullhorn12))
