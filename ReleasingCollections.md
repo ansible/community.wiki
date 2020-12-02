@@ -7,7 +7,7 @@ Remember that all the changes from the following instructions must eventually be
 1. Make sure that `galaxy.yml` contains the correct version number. If not, update it!
 1. Add a changelog fragment `changelogs/fragments/X.Y.Z.yml` with content:
    ```.yaml
-   release_summary: |
+   release_summary: |-
      Write some text here that should appear as the release summary for this version.
      The format is reStructuredText (but not a list as for regular changelog fragments).
      This text will be verbatimly inserted into the changelog.
@@ -44,7 +44,7 @@ The new version is assumed to be `X.0.0`.
 1. In the `stable-X` branch, make sure that `galaxy.yml` contains the correct version number `X.0.0`. If not, update it!
 1. In the `stable-X` branch, add a changelog fragment `changelogs/fragments/X.0.0.yml` with content:
    ```.yaml
-   release_summary: |
+   release_summary: |-
      Write some text here that should appear as the release summary for this version.
      The format is reStructuredText (but not a list as for regular changelog fragments).
      This text will be verbatimly inserted into the changelog.
@@ -67,7 +67,7 @@ The new version is assumed to be `X.Y.0`. All changes that should go into it are
 1. In the `stable-X` branch, make sure that `galaxy.yml` contains the correct version number `X.Y.0`. If not, update it!
 1. In the `stable-X` branch, add a changelog fragment `changelogs/fragments/X.Y.0.yml` with content:
    ```.yaml
-   release_summary: |
+   release_summary: |-
      Write some text here that should appear as the release summary for this version.
      The format is reStructuredText (but not a list as for regular changelog fragments).
      This text will be verbatimly inserted into the changelog.
@@ -99,7 +99,7 @@ This is a bit more complicated, since the `stable-X` branch potentially already 
 1. Cherry-pick all changes from `stable-X` that were added after `X.Y.z` and should go into `X.Y.Z`.
 1. Add a changelog fragment `changelogs/fragments/X.Y.Z.yml` with content:
    ```.yaml
-   release_summary: |
+   release_summary: |-
      Write some text here that should appear as the release summary for this version.
      The format is reStructuredText (but not a list as for regular changelog fragments).
      This text will be verbatimly inserted into the changelog.
@@ -121,7 +121,7 @@ The new version is assumed to be `X.Y.Z`, and the previous patch version is assu
 1. In the `stable-X` branch, make sure that `galaxy.yml` contains the correct version number `X.Y.Z`. If not, update it!
 1. In the `stable-X` branch, add a changelog fragment `changelogs/fragments/X.Y.Z.yml` with content:
    ```.yaml
-   release_summary: |
+   release_summary: |-
      Write some text here that should appear as the release summary for this version.
      The format is reStructuredText (but not a list as for regular changelog fragments).
      This text will be verbatimly inserted into the changelog.
