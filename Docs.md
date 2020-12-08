@@ -19,6 +19,7 @@ This wiki space for the Docs working group is used for group coordination.
 
 * [Alicia Cozine](https://github.com/acozine), acozine
 * [Sandra McCann](https://github.com/samccann), samccann
+* [Lydie Mode-Malivert](https://github.com/lmalivert), lmodemal
 
 ## Active Members
 
