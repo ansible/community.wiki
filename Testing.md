@@ -11,5 +11,6 @@ This wiki consists of:
 - [[an action plan|Testing: action list]]
 - [[a list of ideas|Testing: community plan]]
 - [[a progress trackers|Testing: progress tracker]]
+- [[Azure Pipelines|Testing: Azure Pipelines]]
 
 Feel free to discuss anything you like and dive into the wonderful world of Testing Ansible!
