@@ -10,6 +10,10 @@ To diversify Ansible contributors and become a more welcoming community to all.
 ## Communication
 IRC: #ansible-diversity https://webchat.freenode.net/#ansible-diversity
 
+## Meetings
+
+Meetings are every other Thursday (e.g; 2021/01/07, 2021/01/21) on IRC at 19:00 UTC.
+
 ## Projects
 
 https://github.com/ansible/community/projects/2
