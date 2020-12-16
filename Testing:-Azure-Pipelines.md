@@ -21,6 +21,13 @@ Need help, speak to:
 
 # Technical details
 
+## Azure DevOps Account
+
+- Either sign in with your GitHub account or sign in with your Microsoft account and link it.
+  - Verification Steps
+    - Visit https://dev.azure.com/ and confirm you are redirected to your dashboard
+    - Verify your User Settings (top right icon next to your profile picture)
+
 ## Components
 (fixme list repos)
 
