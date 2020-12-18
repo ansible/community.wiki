@@ -16,8 +16,8 @@ Remember that all the changes from the following instructions must eventually be
 1. If the content was recently moved from another collection, be sure you have all related changelog fragments in `changelogs/fragments` directory. If not, copy them previously.
 1. Run `antsibull-changelog release` (should previously be installed by `pip install antsibull-changelog`).
 1. Verify that `CHANGELOG.rst` looks good.
-1. Add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
-1. Add a tag to the last commit with the collection version. Pushing this tag will make Zuul publish the collection.
+1. Add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments to `upstream` repository.
+1. Add a tag to the last commit with the collection version. Pushing this tag to `upstream` will make Zuul publish the collection.
 1. Update the version in `galaxy.yml` to the next (expected) version. Add, commit and push.
 
 # Releasing with Release Branches (for example community.general and community.network)
