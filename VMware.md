@@ -16,7 +16,7 @@
 The VMware Working Group collaborates on VMware and vCenter-related technologies in Ansible.
 
 ## News
-- **A total of [158 dedicated VMware modules](http://docs.ansible.com/ansible/devel/modules/list_of_cloud_modules.html#vmware) will ship with Ansible v2.10 !**
+- **A total of [158 dedicated VMware modules](https://docs.ansible.com/ansible/latest/collections/community/vmware/#modules) will ship with Ansible v2.10 !**
 - We have [a VMware meeting agenda](https://github.com/ansible/community/issues/423) and
   [a pinboard](https://github.com/ansible/community/issues/207), subscribe to them to stay informed!
 - We have [[a list of ideas|VMware: community plan]] and [[a progress tracker|VMware: progress tracker]] on this Wiki.
