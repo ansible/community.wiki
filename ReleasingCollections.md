@@ -19,6 +19,7 @@ Remember that all the changes from the following instructions must eventually be
 1. Add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments to `upstream` repository.
 1. Add a tag to the last commit with the collection version. Pushing this tag to `upstream` will make Zuul publish the collection.
 1. Update the version in `galaxy.yml` to the next (expected) version. Add, commit and push.
+1. Put a note about the release in https://github.com/ansible/community/issues/546 to have it published by the Bullhorn newsletter.
 
 # Releasing with Release Branches (for example community.general and community.network)
 
