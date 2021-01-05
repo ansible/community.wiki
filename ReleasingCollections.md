@@ -19,6 +19,8 @@ Remember that all the changes from the following instructions must eventually be
 1. Add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments to `upstream` repository.
 1. Add a tag to the last commit with the collection version. Pushing this tag to `upstream` will make Zuul publish the collection.
 1. Update the version in `galaxy.yml` to the next (expected) version. Add, commit and push.
+
+   **NOTE** For repositories using AZP, only push once AZP has started for the previously pushed commit. Otherwise, due to pushing several commits in a row, AZP's batch feature might skip CI for the release commit - which violates the [requirements](https://github.com/ansible-collections/overview/blob/main/collection_requirements.rst) ([background](https://github.com/ansible-collections/overview/issues/142)).
 1. Put a note about the release in https://github.com/ansible/community/issues/546 to have it published by the Bullhorn newsletter.
 
 # Releasing with Release Branches (for example community.general and community.network)
@@ -58,6 +60,8 @@ The new version is assumed to be `X.0.0`.
 1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
 1. In the `stable-X` branch, add a tag to the last commit named `X.0.0`. Pushing this tag will make Zuul publish the collection.
 1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.1.0`. Add, commit and push.
+
+   **NOTE** For repositories using AZP, only push once AZP has started for the previously pushed commit. Otherwise, due to pushing several commits in a row, AZP's batch feature might skip CI for the release commit - which violates the [requirements](https://github.com/ansible-collections/overview/blob/main/collection_requirements.rst) ([background](https://github.com/ansible-collections/overview/issues/142)).
 1. Write an announcement to the corresponding issue, and update the next (expected) version there.
 1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
 
@@ -79,6 +83,8 @@ The new version is assumed to be `X.Y.0`. All changes that should go into it are
 1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
 1. In the `stable-X` branch, add a tag to the last commit named `X.Y.0`. Pushing this tag will make Zuul publish the collection.
 1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.(Y+1).0`, or `X.Y.1` if no more minor releases will be made. Add, commit and push.
+
+   **NOTE** For repositories using AZP, only push once AZP has started for the previously pushed commit. Otherwise, due to pushing several commits in a row, AZP's batch feature might skip CI for the release commit - which violates the [requirements](https://github.com/ansible-collections/overview/blob/main/collection_requirements.rst) ([background](https://github.com/ansible-collections/overview/issues/142)).
 1. In the `main` branch:
    1. If more minor versions are released before the next major version, update the version in `galaxy.yml` to `X.(Y+1).0` as well. Add, commit and push.
    1. If the next version will be a new major version, create a PR where you update the version in `galaxy.yml` to `(X+1).0.0`. Note that the sanity tests will most likely fail since there will be deprecations with removal scheduled for `(X+1).0.0`, which are flagged by the tests.
@@ -133,5 +139,7 @@ The new version is assumed to be `X.Y.Z`, and the previous patch version is assu
 1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
 1. In the `stable-X` branch, add a tag to the last commit named `X.Y.Z`. Pushing this tag will make Zuul publish the collection.
 1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.Y.(Z+1)`. Add, commit and push.
+
+   **NOTE** For repositories using AZP, only push once AZP has started for the previously pushed commit. Otherwise, due to pushing several commits in a row, AZP's batch feature might skip CI for the release commit - which violates the [requirements](https://github.com/ansible-collections/overview/blob/main/collection_requirements.rst) ([background](https://github.com/ansible-collections/overview/issues/142)).
 1. Write an announcement to the corresponding issue. Do not update the next expected release, since this is reserved for major and minor releases.
 1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
