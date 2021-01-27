@@ -35,12 +35,13 @@ The new version is assumed to be `X.0.0`.
 
 1. Create a branch `stable-X` and push to the repository.
 1. Update the version in `galaxy.yml` in the `main` branch to the next (expected) version. For community.general and community.network, it will be `X.1.0`. Add, commit and push. From this point on, the `main` branch is expecting changes for the next minor/major versions.
-1. If `X > 1`, replace `changelogs/changelog.yaml` with:
+1. In community.general and community.network, create new labels `backport-X` and `needs_backport_to_stable_X`. Copy the styles and descriptions from the corresponding `X-1` labels.
+1. Replace `changelogs/changelog.yaml` with:
    ```.yaml
    ancestor: X.0.0
    releases: {}
    ```
-   Add, commit and push.
+   Also remove all changelog fragments from `changelogs/fragments/`. Add, commit and push.
 
    (This ensures that every major release has a changelog describing changes since the last major release.)
 1. Now switch back to the `stable-X` branch.
@@ -54,7 +55,10 @@ The new version is assumed to be `X.0.0`.
    ```
    Add to git and commit.
 
-   Suggestion for text: ```This is release X.0.0 of ``community.xxx``, released on 2020-xx-xx.```
+   Suggestion for the fragment:
+   ```
+   release_summary: This is release 2.0.0 of `community.foo`, released on YYYY-MM-DD.
+   ```
 1. In the `stable-X` branch, run `antsibull-changelog release`.
 1. In the `stable-X` branch, verify that `CHANGELOG.rst` looks good.
 1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
