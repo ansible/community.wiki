@@ -61,7 +61,8 @@ The new version is assumed to be `X.0.0`.
    ```
 1. In the `stable-X` branch, run `antsibull-changelog release`.
 1. In the `stable-X` branch, verify that `CHANGELOG.rst` looks good.
-1. In the `stable-X` branch, add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
+1. In the `stable-X` branch, update README.md so that the changelog link points to `/tree/stable-X/` and no longer to `/tree/main/`, and add `?branchName=stable-X` to the AZP CI badge (`https://dev.azure.com/ansible/community.xxx/_apis/build/status/CI?branchName=stable-X`).
+1. In the `stable-X` branch, add, commit and push changes to `README.md`, `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
 1. In the `stable-X` branch, add a tag to the last commit named `X.0.0`. Pushing this tag will make Zuul publish the collection.
 1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.1.0`. Add, commit and push.
 
