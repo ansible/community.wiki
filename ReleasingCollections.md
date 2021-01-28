@@ -57,7 +57,7 @@ The new version is assumed to be `X.0.0`.
 
    Suggestion for the fragment:
    ```
-   release_summary: This is release 2.0.0 of `community.foo`, released on YYYY-MM-DD.
+   release_summary: This is release 2.0.0 of ``community.foo``, released on YYYY-MM-DD.
    ```
 1. In the `stable-X` branch, run `antsibull-changelog release`.
 1. In the `stable-X` branch, verify that `CHANGELOG.rst` looks good.
