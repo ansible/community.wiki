@@ -121,7 +121,7 @@ This is a bit more complicated, since the `stable-X` branch potentially already 
 1. Verify that `CHANGELOG.rst` looks good.
 1. Add and commit changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
 1. Add a tag to the last commit named `X.Y.Z`. Pushing this tag will make Zuul publish the collection.
-1. Write an announcement to the corresponding issue. Do not update the next expected release.
+1. Write an announcement to the corresponding issue. Also update the next expected release.
 1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
 
 The data for this release is only contained in a tag, and not in a branch (in particular not in `stable-X`). This is intended, since the next minor release `X.(Y+1).0` already contains the changes for `X.Y.Z` as well (since these were cherry-picked from `stable-X`).
@@ -146,5 +146,5 @@ The new version is assumed to be `X.Y.Z`, and the previous patch version is assu
 1. In the `stable-X` branch, update the version in `galaxy.yml` to the next (expected) version, i.e. `X.Y.(Z+1)`. Add, commit and push.
 
    **NOTE** For repositories using AZP, only push once AZP has started for the previously pushed commit. Otherwise, due to pushing several commits in a row, AZP's batch feature might skip CI for the release commit - which violates the [requirements](https://github.com/ansible-collections/overview/blob/main/collection_requirements.rst) ([background](https://github.com/ansible-collections/overview/issues/142)).
-1. Write an announcement to the corresponding issue. Do not update the next expected release, since this is reserved for major and minor releases.
+1. Write an announcement to the corresponding issue. Also update the next expected release.
 1. Add GitHub release for this tag. Title should be the version, and content `See https://github.com/ansible-collections/community.xxx/blob/stable-X/CHANGELOG.rst for all changes.`.
