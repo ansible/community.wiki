@@ -35,4 +35,48 @@ There's quite a lot in this Makefile, but let's start with the basics. Starting 
 * Use exclude_pattern[] to exclude network, galaxy, and scenario guides and the individual porting guides and roadmap files from the appropriate sites. 
 * Use symlinks in the Makefile to link index.rst from either ansible_index file for ansible or core_index.rst for core.
 
+## docs_build.py and the fun it has!
+
+_running notes from a session today... will need to make these more coherent later_
+
+`docs-build` from the Makefilegets saved into a [variable](https://github.com/ansible/ansible/blob/devel/docs/docsite/Makefile#L3)
+    PLUGIN_FORMATTER=../../hacking/build-ansible.py docs-build
+
+
+The build-ansible.py script is a bit non-standard. The structure  is that it's a lite wrapper script which sets up the location that the script can find its python files : https://github.com/ansible/ansible/blob/devel/hacking/build-ansible.py#L40-L41 :
+    hacking/build-ansible.py:40-41
+    sys.path.insert(0, ansible_lib_path())
+    sys.path.insert(0, build_lib_path())
+
+And then it loads the parts of the script that do actual work as plugins.  So instead having a literal import docs_build somewhere, the loading of the code is done programmatically in a loop: https://github.com/ansible/ansible/blob/devel/hacking/build-ansible.py#L64  
+      hacking/build-ansible.py:64
+          subcommands = load('build_ansible.command_plugins', subclasses=commands.Command)
+
+Then the plugin we want (docs_build) is selected in this for loop: https://github.com/ansible/ansible/blob/devel/hacking/build-ansible.py#L82 
+  hacking/build-ansible.py:82
+      for subcommand in subcommands:
+
+And we execute the plugin's main() function here: https://github.com/ansible/ansible/blob/devel/hacking/build-ansible.py#L92 (edited) 
+hacking/build-ansible.py:92
+        retval = command.main(args)
+
+Explaining load('build_ansible.command_plugins', subclasses=commands.Command)
+
+
+Okay, so load() comes from the plugin library we're using (straight.plugin).  It takes a python package as its first argument and looks inside of that location for any python files .  The second argument, subclasses=commands.Command, tells load () that valid plugins are commands.Command classes within the files its examining.
+So in our case, we added the hacking/build_library  directory to sys.path (the directories that python checks for python libraries) on Line 41.  So load finds the python package we specified in
+https://github.com/ansible/ansible/tree/devel/hacking/build_library/build_ansible/command_plugins
+
+Each of those files should have a class inside of them that inherits from build_ansible.commands.Command (example: https://github.com/ansible/ansible/blob/devel/hacking/build_library/build_ansible/command_plugins/docs_build.py#L123 ) (edited) 
+hacking/build_library/build_ansible/command_plugins/docs_build.py:123
+class CollectionPluginDocs(Command):
+
+load() finds that class in each of the files, and returns a list of all of them.
+
+So make coredocs builds ansible-core docs.  make webdocs ANSIBLE_VERSION=[2.10,3,4] builds ansible package docs.  The latter even works in devel because the package builder is selecting what the version of the collection docs are.
+
+ We will Autodetect the latest collection *.deps file and use that. 
+
+(future ) Implement building the docs for the latest version of collections on galaxy? 
+
 
