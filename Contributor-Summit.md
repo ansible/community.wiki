@@ -4,13 +4,17 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ## Upcoming Event
 
-### Ansible Hacktoberfest 2020
+### Ansible Contributor Summit 2021.03 - Virtual (March 9, 2021)
 
-Register here: https://organize.mlh.io/participants/events/3936-ansible-hacktoberfest-2020-virtual
+Info and registration: https://www.eventbrite.com/e/ansible-contributor-summit-202103-registration-141735886853?aff=github
 
-Comment here on what you'd like to hack on: https://etherpad.opendev.org/p/ansible-hacktoberfest-2020
+Add and vote on topics you'd like to hear about/discuss: https://hackmd.io/uZDSLOOdS1Kx0xfZVIATmQ
 
 ## Past Events
+
+### Ansible Hacktoberfest 2020
+
+* Etherpad [planning](https://etherpad.opendev.org/p/ansible-hacktoberfest-2020)
 
 ### Ansible Contributor Summit 10 - part of AnsibleFest 2020 Virtual Experience (October 12 & 15, 2020)
 
@@ -23,7 +27,6 @@ Comment here on what you'd like to hack on: https://etherpad.opendev.org/p/ansib
 * Slides: [Make your mark - Contributing to Ansible](https://ansible.github.io/community/decks/contributing-to-ansible.html)
 * Slides: [Molecule notes - not a tutorial, more of a tricks session](https://sbarnea.com/slides/molecule/)
 
-
 **Day 2: Current Contributor Workshops**
 
 * IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2020-10-15/ansible_contributors_summit_-_general_session.2020-10-15-13.53.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2020-10-15/ansible_contributors_summit_-_general_session.2020-10-15-13.53.log.html)
@@ -33,7 +36,6 @@ Comment here on what you'd like to hack on: https://etherpad.opendev.org/p/ansib
 * Notes from [Cloud breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-cloud)
 * Notes from [Documentation breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-Docs)
 * Notes from [Security breakout session](https://etherpad.opendev.org/p/ansible-contributor-summit-october-2020-security)
-
 
 **Katacoda Training**
 1. Online lab: http://bit.ly/AnsibleTraining
