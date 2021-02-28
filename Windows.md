@@ -15,7 +15,7 @@
 *The Windows Working Group collaborates on Windows and Windows-related technologies in Ansible.*
 
 ## News
-- **A total of [104 dedicated Windows modules](http://docs.ansible.com/ansible/devel/modules/list_of_windows_modules.html) ship with Ansible v2.8 !**
+- **A total of [104 dedicated Windows modules](https://docs.ansible.com/ansible/2.9/modules/list_of_windows_modules.html) ship with Ansible v2.8 !**
 - We have [a Windows meeting agenda](https://github.com/ansible/community/issues/517) and
   [a pinboard](https://github.com/ansible/community/issues/208), subscribe to them to stay informed!
 - We have [[a list of ideas|Windows: community plan]] and [[a progress tracker|Windows: progress tracker]] on this Wiki.
