@@ -59,7 +59,7 @@ The new version is assumed to be `X.0.0`.
    ```
    release_summary: This is release 2.0.0 of ``community.foo``, released on YYYY-MM-DD.
    ```
-1. In the `stable-X` branch, run `antsibull-changelog release`.
+1. In the `stable-X` branch, run `antsibull-changelog release --cummulative-release`.
 1. In the `stable-X` branch, verify that `CHANGELOG.rst` looks good.
 1. In the `stable-X` branch, update README.md so that the changelog link points to `/tree/stable-X/` and no longer to `/tree/main/`, and add `?branchName=stable-X` to the AZP CI badge (`https://dev.azure.com/ansible/community.xxx/_apis/build/status/CI?branchName=stable-X`).
 1. In the `stable-X` branch, add, commit and push changes to `README.md`, `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments.
