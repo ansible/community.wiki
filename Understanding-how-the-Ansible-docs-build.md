@@ -79,4 +79,9 @@ So make coredocs builds ansible-core docs.  make webdocs ANSIBLE_VERSION=[2.10,3
 
 (future ) Implement building the docs for the latest version of collections on galaxy? 
 
+# Much Ado about Redirects
+
+Starting with Ansible 2.10, we have server side redirects in place to allow the version switcher to switch between a module in 2.9 (say https://docs.ansible.com/ansible/2.9/modules/docker_image_module.html) to the same module now in 2.10 (https://docs.ansible.com/ansible/2.10/collections/community/general/docker_image_module.html). A significant (aka thousands) batch of redirects were generated for 2.9 and 2.10 to allow for the version switcher (and user bookmarks) to go to the correct new location for modules migrated to collections.
+
+* For future releases, we need to create a release based folder at https://github.com/ansible/docsite/tree/master/ansible (private repo) and copy the 2.10 redirects into that new folder (for example 3/).
 
