@@ -79,6 +79,16 @@ So make coredocs builds ansible-core docs.  make webdocs ANSIBLE_VERSION=[2.10,3
 
 (future ) Implement building the docs for the latest version of collections on galaxy? 
 
+# Jenkins builds - where the magic happens
+
+The Jenkins builds internal to Red Hat are what finally publishes all these documents. There are:
+
+* Nightly builds -for ansible-core and Ansible (in the future)
+* Manual builds - mostly for tests, but also to republish docs for a given minor release of ansible-core or Ansible.
+
+When a new release happens, We need to update the Ansible jenkins build to recognize the new release number, and update redirects (see below).
+
+
 # Much Ado about Redirects
 
 Starting with Ansible 2.10, we have server side redirects in place to allow the version switcher to switch between a module in 2.9 (say https://docs.ansible.com/ansible/2.9/modules/docker_image_module.html) to the same module now in 2.10 (https://docs.ansible.com/ansible/2.10/collections/community/general/docker_image_module.html). A significant (aka thousands) batch of redirects were generated for 2.9 and 2.10 to allow for the version switcher (and user bookmarks) to go to the correct new location for modules migrated to collections.
