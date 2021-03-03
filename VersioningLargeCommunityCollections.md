@@ -15,6 +15,7 @@ From then on:
 
 * release minor versions every two months
 * major versions every 6 months.
+  * note that the release cycle between 2.0.0 and 3.0.0 has been shortened, to re-align the major release cycle to the new major release cycle of the Ansible package.
 
 The precise dates will be announced on time. Before Ansible releases we might introduce additional minor releases to fix issues.
 
@@ -22,9 +23,9 @@ The precise dates will be announced on time. Before Ansible releases we might in
 - 2020-09-xx: 1.1.0
 - 2020-11-xx: 1.2.0
 - 2021-01-xx: 2.0.0 **major release**
-- mid of 2021: 3.0.0 **major release**
-- beginning of 2022: 4.0.0 **major release**
-- mid of 2022: 5.0.0 **major release**
+- end of April 2021: 3.0.0 **major release**
+- fall 2021: 4.0.0 **major release**
+- spring 2022: 5.0.0 **major release**
 - ...
 
 If no new commit has been merged for a minor release, it **must** be skipped. Major versions **must not** be skipped.
