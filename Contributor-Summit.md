@@ -8,7 +8,7 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 Info and registration: https://www.eventbrite.com/e/ansible-contributor-summit-202103-registration-141735886853?aff=github
 
-Add and vote on topics you'd like to hear about/discuss: https://hackmd.io/uZDSLOOdS1Kx0xfZVIATmQ
+Agenda and info on how to join: https://hackmd.io/@ansible-community/contrib-summit-202103
 
 ## Past Events
 
