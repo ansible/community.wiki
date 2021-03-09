@@ -57,6 +57,6 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 * 23 new dns, ip and network test plugins.
 * cli_parse plugin.
 
-## Ansible Network Collections
+## Ansible Network Collection
 
-* Meta Collection group installer for supported network collections.
+* Meta Collection group installer for supported network collections. (ansible.network)
