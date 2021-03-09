@@ -11,6 +11,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 ## Network Platform Collections: 
 [EOS](https://github.com/orgs/ansible-collections/eos), [NXOS](https://github.com/orgs/ansible-collections/nxos), [IOS](https://github.com/orgs/ansible-collections/ios), [IOS-XR](https://github.com/orgs/ansible-collections/iosxr), [JUNOS](https://github.com/orgs/ansible-collections/junos), [VYOS](https://github.com/orgs/ansible-collections/vyos), [OPENVSWITCH](https://github.com/orgs/ansible-collections/openvswitch.openvswitch).
 
+### New network resource modules
 * eos_bgp_global
 * eos_bgp_address_family
 * eos_route_maps
@@ -35,6 +36,8 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 * iosxr_bgp_address_family
 * iosxr_route_policy
 * iosxr_prefix_sets
+
+### Network resource module enhancements
 * Introduce ‘available_network_resources’ key in facts modules.
 * States for Resource modules: merged, replaced, overridden, deleted, gathered, rendered, parsed, purged.
 
