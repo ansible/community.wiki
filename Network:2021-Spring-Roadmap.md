@@ -9,7 +9,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 [GitHub Project Board](https://github.com/orgs/ansible-collections/projects/3).
 
 ## Network Platform Collections: 
-[EOS](https://github.com/orgs/ansible-collections/eos), [NXOS](https://github.com/orgs/ansible-collections/nxos), [IOS](https://github.com/orgs/ansible-collections/ios), [IOS-XR](https://github.com/orgs/ansible-collections/iosxr), [JUNOS](https://github.com/orgs/ansible-collections/junos), [VYOS](https://github.com/orgs/ansible-collections/vyos), [OPENVSWITCH](https://github.com/orgs/ansible-collections/openvswitch.openvswitch).
+[EOS](https://github.com/ansible-collections/eos), [NXOS](https://github.com/ansible-collections/nxos), [IOS](https://github.com/ansible-collections/ios), [IOS-XR](https://github.com/ansible-collections/iosxr), [JUNOS](https://github.com/ansible-collections/junos), [VYOS](https://github.com/ansible-collections/vyos), [OPENVSWITCH](https://github.com/ansible-collections/openvswitch.openvswitch).
 
 ### New network resource modules
 * eos_bgp_global
@@ -45,7 +45,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 
 
 ## ansible.netcommon collection:
-[NETCOMMON](https://github.com/orgs/ansible-collections/ansible.netcommon).
+[NETCOMMON](https://github.com/ansible-collections/ansible.netcommon).
 
 * Enable caching capabilities throughout a session.
 * Direct Execution - Introduce a new connection parameter ‘ansible_network_import_modules’.
@@ -54,14 +54,14 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 
  
 ## ansible-pylibssh:
-[PYLIBSSH](https://github.com/orgs/ansible/pylibssh).
+[PYLIBSSH](https://github.com/ansible/pylibssh).
 
 * SCP API library support.
 * GSSAPI based authentication support.
 
 
 ## ansible.utils collection:
-[UTILS](https://github.com/orgs/ansible-collections/ansible.utils).
+[UTILS](https://github.com/ansible-collections/ansible.utils).
 
 * Move sub_plugin to plugins/sub_plugins directory.
 * 23 new dns, ip and network test plugins.
