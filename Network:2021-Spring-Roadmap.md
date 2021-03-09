@@ -38,25 +38,25 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 * States for Resource modules: merged, replaced, overridden, deleted, gathered, rendered, parsed, purged.
 
 
-## Netcommon Collection:
+## ansible.netcommon collection:
 
 * Enable caching capabilities throughout a session
 * Direct Execution - Introduce a new connection parameter ‘ansible_network_import_modules’
 * Move sub_plugin to plugins/sub_plugins directory.
 
  
-## Libssh:
+## ansible-pylibssh:
 
 * SCP API library support
 * GSSAPI based authentication support
 
 
-## Utils Collection:
+## ansible.utils collection:
 
 * Move sub_plugin to plugins/sub_plugins directory.
 * 23 new dns, ip and network test plugins.
 * cli_parse plugin.
 
-## Ansible Network Collection
+## ansible.network collection
 
-* Meta Collection group installer for supported network collections. (ansible.network)
+* Meta Collection group installer for supported network collections.
