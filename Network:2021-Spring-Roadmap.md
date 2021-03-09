@@ -1,8 +1,8 @@
 Status: **PLANNED**
 
-*This is an uncommitted roadmap for 2.10 (some things might get dropped before the final release* 
+*This is an uncommitted roadmap for 2021 Spring Release (some things might get dropped before the final release)* 
 
-Feedback welcome in `#ansible-network` on Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY)
+Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY)
 
 ## Follow our progress
 
