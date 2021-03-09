@@ -55,6 +55,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 
 * Move sub_plugin to plugins/sub_plugins directory.
 * 23 new dns, ip and network test plugins.
+* cli_parse plugin.
 
 ## Ansible Network Collections
 
