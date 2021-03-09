@@ -4,7 +4,7 @@ Status: **PLANNED**
 
 Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY).
 
-## Networking Working Group
+## Network Working Group
 
 [Network Group](https://github.com/ansible/community/wiki/Network).
 
