@@ -19,13 +19,14 @@ Meeting minutes and logs are available
 |**Brad Thornton**    |[cidrblock](https://github.com/cidrblock)         |*             |**Lead**  |Ansible     |
 |**Ganesh Nalawade**  |[ganeshrn](https://github.com/ganeshrn)           |*             |**Lead**  |Ansible     |
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
-|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
+|Nate Case            |[Qalthos](https://github.com/Qalthos)             |Libssh        |Reviewer  |Ansible     |
 |Nate Case            |[Qalthos](https://github.com/Qalthos)             |Netcommon     |Reviewer  |Ansible     |
+|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
 |Rohit Thakur         |[ganeshrn](https://github.com/rothakur)           |Junos         |Reviewer  |Ansible     |
 |Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |NXOS          |Reviewer  |Ansible     |
 |Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IOS           |Reviewer  |Ansible     |
 |Ashwini Mhatre       |[ashwini](https://github.com/ashwini-mhatre)      |IOS-XR        |Reviewer  |Ansible     |
-|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |VyoS           |Reviewer  |Ansible     |
+|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |VyoS           |Reviewer  |Ansible    |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
 |Mike Wiebe           |[mikewiebe](https://github.com/mikewiebe)         |Cisco Nexus   |Reviewer  |Cisco       |
 |Carl Moberg          |[cmoberg](https://github.com/cmoberg)             |Cisco NSO     |Reviewer  |Cisco       |
