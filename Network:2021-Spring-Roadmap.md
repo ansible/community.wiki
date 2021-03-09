@@ -8,7 +8,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 
 [GitHub Project](https://github.com/orgs/ansible-collections/projects/3)
 
-## Network modules: 
+## Network Platform Collections: 
 
 * eos_bgp_global
 * eos_bgp_address_family
@@ -32,10 +32,10 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 * vyos_prefix_lists
 * iosxr_bgp_global
 * iosxr_bgp_address_family
-* iosxr_route_maps
-* iosxr_prefix_lists
+* iosxr_route_policy
+* iosxr_prefix_sets
 * Introduce ‘available_network_resources’ key in facts modules.
-* States merged, replaced, overridden, deleted, gathered, rendered, parsed, purged.
+* States for Resource modules: merged, replaced, overridden, deleted, gathered, rendered, parsed, purged.
 
 
 ## Netcommon Collection:
