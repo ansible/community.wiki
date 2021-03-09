@@ -18,13 +18,12 @@ Meeting minutes and logs are available
 |**Iftikhar Khan**    |[ikhan2010](https://github.com/ikhan2010)         |*             |**Lead**  |Ansible     |
 |**Brad Thornton**    |[cidrblock](https://github.com/cidrblock)         |*             |**Lead**  |Ansible     |
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
-|Nate Case            |[Qalthos](https://github.com/Qalthos)             |EoS           |Reviewer  |Ansible     |
-|Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |Junos         |Reviewer  |Ansible     |
-|Trishna Guha         |[trishnaguha](https://github.com/trishnaguha)     |NXOS          |Reviewer  |Ansible     |
-|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IOS           |Reviewer  |Ansible     |
-|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |IOS-XR        |Reviewer  |Ansible     |
-|Daniel Mellado       |[danielmellado](https://github.com/danielmellado) |Junos         |Reviewer  |Ansible     |
 |Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
+|Rohit Thakur         |[ganeshrn](https://github.com/rothakur)           |Junos         |Reviewer  |Ansible     |
+|Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |NXOS          |Reviewer  |Ansible     |
+|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IOS           |Reviewer  |Ansible     |
+|Ashwini Mhatre       |[ashwini](https://github.com/ashwini-mhatre)      |IOS-XR        |Reviewer  |Ansible     |
+|Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |VyoS           |Reviewer  |Ansible     |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
 |Mike Wiebe           |[mikewiebe](https://github.com/mikewiebe)         |Cisco Nexus   |Reviewer  |Cisco       |
 |Carl Moberg          |[cmoberg](https://github.com/cmoberg)             |Cisco NSO     |Reviewer  |Cisco       |
@@ -44,6 +43,7 @@ The Ansible Network Working group provides a number of subgroups focus on specif
   - [[an action plan|Network:Core-action-list]]
   - [[Roadmap 2.9|Network:-2.9-Roadmap]]
   - [[a future roadmap 2.10|Network:-2.10-Roadmap]]
+  - [[CY21 Spring Roadmap|Network:Spring-Roadmap]]
 - **Network Subgroups**
   - [[Avi|Network: Avi]]
   - [[Cisco ACI|Network: ACI]]
