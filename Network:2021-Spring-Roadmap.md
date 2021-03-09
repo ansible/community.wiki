@@ -13,7 +13,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 [GitHub Project Board](https://github.com/orgs/ansible-collections/projects/3).
 
 ## Network Platform Collections: 
-[EOS](https://github.com/ansible-collections/eos), [NXOS](https://github.com/ansible-collections/nxos), [IOS](https://github.com/ansible-collections/ios), [IOS-XR](https://github.com/ansible-collections/iosxr), [JUNOS](https://github.com/ansible-collections/junos), [VYOS](https://github.com/ansible-collections/vyos), [OPENVSWITCH](https://github.com/ansible-collections/openvswitch.openvswitch).
+[EOS](https://github.com/ansible-collections/eos), [NXOS](https://github.com/ansible-collections/nxos), [IOS](https://github.com/ansible-collections/ios), [IOS-XR](https://github.com/ansible-collections/iosxr), [JUNOS](https://github.com/ansible-collections/junos), [VYOS](https://github.com/ansible-collections/vyos).
 
 ### New network resource modules:
 * eos_bgp_global
