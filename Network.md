@@ -20,6 +20,7 @@ Meeting minutes and logs are available
 |**Ganesh Nalawade**  |[ganeshrn](https://github.com/ganeshrn)           |*             |**Lead**  |Ansible     |
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
 |Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
+|Nate Case            |[Qalthos](https://github.com/Qalthos)             |Netcommon     |Reviewer  |Ansible     |
 |Rohit Thakur         |[ganeshrn](https://github.com/rothakur)           |Junos         |Reviewer  |Ansible     |
 |Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |NXOS          |Reviewer  |Ansible     |
 |Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IOS           |Reviewer  |Ansible     |
