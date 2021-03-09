@@ -63,6 +63,8 @@ The Ansible Network Working group provides a number of subgroups focus on specif
 
 [Creating and extending Network tests](https://github.com/ansible/community/blob/master/group-network/network_test.rst)
 
+[community.network collection](https://github.com/ansible-collections/community.network)
+
 
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
