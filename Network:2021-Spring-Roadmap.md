@@ -1,12 +1,12 @@
 Status: **PLANNED**
 
-*This is an uncommitted roadmap for 2021 Spring Release (some things might get dropped before the final release)* 
+*This is an uncommitted roadmap for 2021 Spring Release (some things might get dropped before the final release).* 
 
-Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY)
+Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY).
 
 ## Follow our progress
 
-[GitHub Project Board](https://github.com/orgs/ansible-collections/projects/3)
+[GitHub Project Board](https://github.com/orgs/ansible-collections/projects/3).
 
 ## Network Platform Collections: 
 
@@ -40,15 +40,16 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 
 ## ansible.netcommon collection:
 
-* Enable caching capabilities throughout a session
-* Direct Execution - Introduce a new connection parameter ‘ansible_network_import_modules’
+* Enable caching capabilities throughout a session.
+* Direct Execution - Introduce a new connection parameter ‘ansible_network_import_modules’.
+* Libssh (SCP, GSSAPI) related support in the connection plugin.
 * Move sub_plugin to plugins/sub_plugins directory.
 
  
 ## ansible-pylibssh:
 
-* SCP API library support
-* GSSAPI based authentication support
+* SCP API library support.
+* GSSAPI based authentication support.
 
 
 ## ansible.utils collection:
