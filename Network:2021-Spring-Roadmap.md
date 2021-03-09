@@ -9,7 +9,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 [GitHub Project Board](https://github.com/orgs/ansible-collections/projects/3).
 
 ## Network Platform Collections: 
-[EOS](https://github.com/orgs/ansible-collections/eos), [NXOS](https://github.com/orgs/ansible-collections/nxos), [IOS](https://github.com/orgs/ansible-collections/ios), [IOS-XR](https://github.com/orgs/ansible-collections/iosxr), [JUNOS](https://github.com/orgs/ansible-collections/junos), [VYOS](https://github.com/orgs/ansible-collections/vyos), [openvswitch](https://github.com/orgs/ansible-collections/openvswitch.openvswitch).
+[EOS](https://github.com/orgs/ansible-collections/eos), [NXOS](https://github.com/orgs/ansible-collections/nxos), [IOS](https://github.com/orgs/ansible-collections/ios), [IOS-XR](https://github.com/orgs/ansible-collections/iosxr), [JUNOS](https://github.com/orgs/ansible-collections/junos), [VYOS](https://github.com/orgs/ansible-collections/vyos), [OPENVSWITCH](https://github.com/orgs/ansible-collections/openvswitch.openvswitch).
 
 * eos_bgp_global
 * eos_bgp_address_family
