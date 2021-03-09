@@ -34,3 +34,29 @@ Feedback welcome in `#ansible-network` on Freenode or on [slack](https://join.sl
 * iosxr_bgp_address_family
 * iosxr_route_maps
 * iosxr_prefix_lists
+* Introduce ‘available_network_resources’ key in facts modules.
+* States merged, replaced, overridden, deleted, gathered, rendered, parsed, purged.
+
+
+## Netcommon Collection:
+
+* Enable caching capabilities throughout a session
+* Direct Execution - Introduce a new connection parameter ‘ansible_network_import_modules’
+* Move sub_plugin to plugins/sub_plugins directory.
+
+ 
+## Libssh:
+
+* SCP API library support
+* GSSAPI library support
+
+
+## Utils Collection:
+
+* Move sub_plugin to plugins/sub_plugins directory.
+* 23 new dns, ip and network test plugins.
+
+## Ansible Network Collections
+
+* Meta Collection group installer for supported network collections.
+
