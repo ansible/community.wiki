@@ -48,7 +48,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 ## Libssh:
 
 * SCP API library support
-* GSSAPI library support
+* GSSAPI based authentication support
 
 
 ## Utils Collection:
@@ -59,4 +59,3 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 ## Ansible Network Collections
 
 * Meta Collection group installer for supported network collections.
-
