@@ -18,6 +18,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 * eos_prefix_lists
 * nxos_bgp_global
 * nxos_bgp_address_family
+* iosxr_bgp_neighbor_address_family
 * nxos_route_maps
 * nxos_prefix_lists
 * ios_bgp_global
@@ -34,6 +35,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 * vyos_prefix_lists
 * iosxr_bgp_global
 * iosxr_bgp_address_family
+* iosxr_bgp_neighbor_address_family
 * iosxr_route_policy
 * iosxr_prefix_sets
 
