@@ -6,7 +6,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 
 ## Follow our progress
 
-[GitHub Project](https://github.com/orgs/ansible-collections/projects/3)
+[GitHub Project Board](https://github.com/orgs/ansible-collections/projects/3)
 
 ## Network Platform Collections: 
 
