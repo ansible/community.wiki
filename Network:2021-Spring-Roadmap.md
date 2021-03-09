@@ -40,6 +40,7 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 
 
 ## ansible.netcommon collection:
+[NETCOMMON](https://github.com/orgs/ansible-collections/ansible.netcommon).
 
 * Enable caching capabilities throughout a session.
 * Direct Execution - Introduce a new connection parameter ‘ansible_network_import_modules’.
@@ -48,12 +49,14 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 
  
 ## ansible-pylibssh:
+[PYLIBSSH](https://github.com/orgs/ansible/pylibssh).
 
 * SCP API library support.
 * GSSAPI based authentication support.
 
 
 ## ansible.utils collection:
+[UTILS](https://github.com/orgs/ansible-collections/ansible.utils).
 
 * Move sub_plugin to plugins/sub_plugins directory.
 * 23 new dns, ip and network test plugins.
