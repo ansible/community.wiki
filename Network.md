@@ -15,8 +15,9 @@ Meeting minutes and logs are available
 ## Members
 |Name                 |GitHub (+ IRC)                                    |Affinity      |Role      |Affiliation |
 |:--------------------|:-------------------------------------------------|:-------------|:---------|:-----------|
-|**Iftikhar Khan**    |[ikhan2010](https://github.com/ikhan2010)         |*             |**Lead**  |Ansible     |
+|**Trishna Guha**     |[trishna](https://github.com/trishnaguha)         |*             |**Lead**  |Ansible     |
 |**Brad Thornton**    |[cidrblock](https://github.com/cidrblock)         |*             |**Lead**  |Ansible     |
+|**Ganesh Nalawade**  |[ganeshrn](https://github.com/ganeshrn)           |*             |**Lead**  |Ansible     |
 |Sandra McCann        |[samccann](https://github.com/samccann)           |Documentation |Reviewer  |Ansible     |
 |Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
 |Rohit Thakur         |[ganeshrn](https://github.com/rothakur)           |Junos         |Reviewer  |Ansible     |
