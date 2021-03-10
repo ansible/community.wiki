@@ -4,13 +4,20 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ## Upcoming Event
 
+## Past Events
+
 ### Ansible Contributor Summit 2021.03 - Virtual (March 9, 2021)
 
-Info and registration: https://www.eventbrite.com/e/ansible-contributor-summit-202103-registration-141735886853?aff=github
-
-Agenda and info on how to join: https://hackmd.io/@ansible-community/contrib-summit-202103
-
-## Past Events
+* IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2021-03-09/ansible_contributor_summit_2021.03.2021-03-09-11.55.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2021-03-09/ansible_contributor_summit_2021.03.2021-03-09-11.55.log.html)
+* HackMD [planning/agenda](https://hackmd.io/@ansible-community/contrib-summit-202103)
+* Presentation Slides:
+  * [Introducing Ansible Community Steering Committee](http://ansible.github.io/community/decks/contrib-summit-2021.03/Introducing-Ansible-Community-Steering-Committee.pdf)
+  * [The year in review Yay? Did Collections work?](http://ansible.github.io/community/decks/contrib-summit-2021.03/2021-03-contrib-summit-stats-collections-1yr-review.html)
+  * [3.0.0 community update](http://ansible.github.io/community/decks/contrib-summit-2021.03/3.0.0-community-update.html)
+  * [Ansible Ubuntu PPA](http://ansible.github.io/community/decks/contrib-summit-2021.03/ansible-ubuntu-ppa.html)
+  * [Documentation User Survey Results](http://ansible.github.io/community/decks/contrib-summit-2021.03/Documentation-User-Survey-Results.pdf)
+  * [Cloud Collections Update](http://ansible.github.io/community/decks/contrib-summit-2021.03/cloud-collections-update.pdf)
+  * [Collection Inclusion - Ansible 3 and 4](http://ansible.github.io/community/decks/contrib-summit-2021.03/collection-inclusion-3-4.pdf)
 
 ### Ansible Hacktoberfest 2020
 
