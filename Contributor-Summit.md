@@ -10,6 +10,7 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 * IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2021-03-09/ansible_contributor_summit_2021.03.2021-03-09-11.55.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2021-03-09/ansible_contributor_summit_2021.03.2021-03-09-11.55.log.html)
 * Google meet [chat log](https://gist.github.com/cybette/e18269214cf70f83f4bbba08e7d71307)
+* [Playlist](https://www.youtube.com/playlist?list=PL0FmYCf7ocraIwuMDD_TceUMneSiy3Hi1) of video recordings
 * HackMD [planning/agenda + meeting summary and retrospective](https://hackmd.io/@ansible-community/contrib-summit-202103)
 * Presentation Slides:
   * [Introducing Ansible Community Steering Committee](http://ansible.github.io/community/decks/contrib-summit-2021.03/Introducing-Ansible-Community-Steering-Committee.pdf)
