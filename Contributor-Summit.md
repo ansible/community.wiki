@@ -4,6 +4,8 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ## Upcoming Event
 
+* Details coming soon
+
 ## Past Events
 
 ### Ansible Contributor Summit 2021.03 - Virtual (March 9, 2021)
