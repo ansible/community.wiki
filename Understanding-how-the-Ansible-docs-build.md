@@ -79,6 +79,10 @@ So make coredocs builds ansible-core docs.  make webdocs ANSIBLE_VERSION=[2.10,3
 
 (future ) Implement building the docs for the latest version of collections on galaxy? 
 
+## But where's the collection info from?
+
+Good question!  So the plugin documentation is pulled in from collections using the [antsibull](https://github.com/ansible-community/antsibull/tree/main/antsibull) tool. It checks for the [collection build data](https://github.com/ansible-community/ansible-build-data) for  the version of Ansible we're building and pulls in the plugin docs for the version of each collection in that data file.
+
 # Jenkins builds - where the magic happens
 
 The Jenkins builds internal to Red Hat are what finally publishes all these documents. There are:
