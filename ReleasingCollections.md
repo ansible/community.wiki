@@ -4,6 +4,18 @@ These instructions assume that publishing the collection is done via [Zuul](http
 
 Remember that all the changes from the following instructions must eventually be made in `main` branch and pushed into `upstream` (NOT into `origin` as usual). So if you made them in another branch, don't forget to merge it to `main` before pushing.
 
+1. Be sure you are in a default branch in your local fork
+   ```bash
+   git checkout DEFAULT_BRANCH
+   ```
+1. Update your local fork:
+   ```bash
+   git pull --rebase upstream DEFAULT_BRANCH
+   ```
+1. Checkout a new release branch from main:
+   ```bash
+   git checkout -b release_branch
+   ```
 1. Make sure that `galaxy.yml` contains the correct version number. If not, update it!
 1. Add a changelog fragment `changelogs/fragments/X.Y.Z.yml` with content:
    ```.yaml
@@ -16,13 +28,25 @@ Remember that all the changes from the following instructions must eventually be
 1. If the content was recently moved from another collection, be sure you have all related changelog fragments in `changelogs/fragments` directory. If not, copy them previously.
 1. Run `antsibull-changelog release` (should previously be installed by `pip install antsibull-changelog`).
 1. Verify that `CHANGELOG.rst` looks good.
-1. Add, commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments to `upstream` repository.
-1. Add a tag to the last commit with the collection version. Pushing this tag to `upstream` will make Zuul publish the collection.
-1. Update the version in `galaxy.yml` to the next (expected) version. Add, commit and push.
-
+1. Commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments to `origin` repository.
+   ```bash
+   git commit -a -m "Release VERSION commit"
+   git push origin release_branch
+   ```
+1. Create a pull request in the collection repository. If CI tests pass, merge it.
+1. Checkout the default branch and pull the changes:
+   ```bash
+   git checkout DEFAULT_BRANCH
+   git pull --rebase upstream DEFAULT_BRANCH
+   ```
+1. Add an annotated tag to the release commit with the collection version. Pushing this tag to `upstream` will make Zuul publish the collection.
+   ```bash
+   git tag -n  # see current tags and their comments
+   git tag -a NEW_VERSION -m "comment here"  # comment can be, for example, "community.postgresql: 1.2.0"
+   git push upstream NEW_VERSION
+   ```
    **NOTE** For repositories using AZP, only push once AZP has started for the previously pushed commit. Otherwise, due to pushing several commits in a row, AZP's batch feature might skip CI for the release commit - which violates the [requirements](https://github.com/ansible-collections/overview/blob/main/collection_requirements.rst) ([background](https://github.com/ansible-collections/overview/issues/142)).
 1. Put a note about the release in https://github.com/ansible/community/issues/546 to have it published by the Bullhorn newsletter.
-
 # Releasing with Release Branches (for example community.general and community.network)
 
 These instructions assume that publishing the collection is done via Zuul, and that antsibull-changelog is used for the changelog.
