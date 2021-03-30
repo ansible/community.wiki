@@ -28,7 +28,7 @@ Remember that all the changes from the following instructions must eventually be
 1. If the content was recently moved from another collection, be sure you have all related changelog fragments in `changelogs/fragments` directory. If not, copy them previously.
 1. Run `antsibull-changelog release` (should previously be installed by `pip install antsibull-changelog`).
 1. Verify that `CHANGELOG.rst` looks good.
-1. Commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments to `origin` repository.
+1. Commit and push changes to `CHANGELOG.rst` and `changelogs/changelog.yaml`, and potentially deleted/archived fragments to `origin` repository's `release_branch`.
    ```bash
    git commit -a -m "Release VERSION commit"
    git push origin release_branch
@@ -45,6 +45,8 @@ Remember that all the changes from the following instructions must eventually be
    git tag -a NEW_VERSION -m "comment here"  # comment can be, for example, "community.postgresql: 1.2.0"
    git push upstream NEW_VERSION
    ```
+1. Update the version in `galaxy.yml` to the next (expected) version. Add, commit and push to `upstream`'s `main` branch.
+
    **NOTE** For repositories using AZP, only push once AZP has started for the previously pushed commit. Otherwise, due to pushing several commits in a row, AZP's batch feature might skip CI for the release commit - which violates the [requirements](https://github.com/ansible-collections/overview/blob/main/collection_requirements.rst) ([background](https://github.com/ansible-collections/overview/issues/142)).
 1. Put a note about the release in https://github.com/ansible/community/issues/546 to have it published by the Bullhorn newsletter.
 # Releasing with Release Branches (for example community.general and community.network)
