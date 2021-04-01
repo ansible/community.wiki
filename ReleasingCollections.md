@@ -2,8 +2,6 @@
 
 These instructions assume that publishing the collection is done via [Zuul](https://github.com/ansible/project-config), and that [antsibull-changelog](https://github.com/ansible-community/antsibull-changelog) is used for the changelog. Since no release branches are used, the instructions do not distinguish between releasing a major, minor or patch version.
 
-Remember that all the changes from the following instructions must eventually be made in `main` branch and pushed into `upstream` (NOT into `origin` as usual). So if you made them in another branch, don't forget to merge it to `main` before pushing.
-
 1. Be sure you are in a default branch in your local fork
    ```bash
    git checkout DEFAULT_BRANCH
