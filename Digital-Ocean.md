@@ -1,1 +1,1 @@
-Hello, World
+Join us in `#ansible-digitalocean` on Freenode IRC
