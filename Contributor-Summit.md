@@ -6,8 +6,8 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ### Ansible Contributor Summit 2021.06 - Virtual (June 8, 2021)
 
+* Info and registration: https://www.eventbrite.com/e/ansible-contributor-summit-202106-registration-152686374055?aff=github
 * Add and vote on topics you'd like to hear about/discuss: https://hackmd.io/@ansible-community/contrib-summit-202106
-* Registration info coming soon.
 
 ## Past Events
 
