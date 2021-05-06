@@ -99,3 +99,18 @@ Starting with Ansible 2.10, we have server side redirects in place to allow the 
 
 * For future releases, we need to create a release based folder at https://github.com/ansible/docsite/tree/master/ansible (private repo) and copy the 2.10 redirects into that new folder (for example 3/).
 
+# Preparing for a release
+
+Since we now have two releases - [Ansible](https://docs.ansible.com/ansible/latest/index.html) and [ansible-core](https://docs.ansible.com/ansible-core/devel/index.html), we also have two checklists for how to prepare and publish a new docset for each.
+The most recent examples are:
+* [Ansible 4 github issue](https://github.com/ansible/ansible/issues/74576)
+* [ansible-core 2.11 issue](https://github.com/ansible/ansible/issues/74422)
+
+These checklists change over time so search for a similar issue for releases that come after these two.
+
+## Updating intersphinx links
+
+We use the [intersphinx links extension](https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html) to provide easy cross-references. After each release, we need to update those links as follows from within a local copy of the devel branch:
+1. source hacking/env_setup
+2. hacking/build-ansible.py update-intersphinx-cache -o docs/docsite -c docs/docsite/sphinx_conf/all_conf.py
+3. merge and backport to the appropriate stable branch associated with the release.
