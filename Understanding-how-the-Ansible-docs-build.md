@@ -92,6 +92,11 @@ The Jenkins builds internal to Red Hat are what finally publishes all these docu
 
 When a new release happens, We need to update the Ansible jenkins build to recognize the new release number, and update redirects (see below).
 
+## Staging a PR with the Jenkins builds
+
+While this is a task that only a Red Hat person can do, here's some notes for said Red Hat person to remember ;-) 
+
+* Edit the configuration to add the repo for the person whose PR you are staging. Make sure to click 'advanced' and add their username as well.
 
 # Much Ado about Redirects
 
