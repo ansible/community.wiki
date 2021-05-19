@@ -22,7 +22,7 @@ Meeting minutes and logs are available
 |Nate Case            |[Qalthos](https://github.com/Qalthos)             |Libssh        |Reviewer  |Ansible     |
 |Nate Case            |[Qalthos](https://github.com/Qalthos)             |Netcommon     |Reviewer  |Ansible     |
 |Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
-|Rohit Thakur         |[ganeshrn](https://github.com/rothakur)           |Junos         |Reviewer  |Ansible     |
+|Rohit Thakur         |[rohitthakur2590](https://github.com/rohitthakur2590)           |Junos         |Reviewer  |Ansible     |
 |Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |NXOS          |Reviewer  |Ansible     |
 |Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IOS           |Reviewer  |Ansible     |
 |Ashwini Mhatre       |[ashwini](https://github.com/ashwini-mhatre)      |IOS-XR        |Reviewer  |Ansible     |
