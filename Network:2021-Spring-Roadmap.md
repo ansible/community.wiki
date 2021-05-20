@@ -19,12 +19,10 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 * eos_bgp_global
 * eos_bgp_address_family
 * eos_route_maps
-* eos_prefix_lists
 * nxos_bgp_global
 * nxos_bgp_address_family
 * nxos_bgp_neighbor_address_family
 * nxos_route_maps
-* nxos_prefix_lists
 * ios_bgp_global
 * ios_bgp_address_family
 * ios_route_maps
@@ -32,16 +30,12 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 * junos_bgp_global
 * junos_bgp_address_family
 * junos_route_maps
-* junos_prefix_lists
 * vyos_bgp_global
 * vyos_bgp_address_family
 * vyos_route_maps
-* vyos_prefix_lists
 * iosxr_bgp_global
 * iosxr_bgp_address_family
 * iosxr_bgp_neighbor_address_family
-* iosxr_route_policy
-* iosxr_prefix_sets
 
 ### Network resource module enhancements:
 * Introduce ‘available_network_resources’ key in facts modules.
