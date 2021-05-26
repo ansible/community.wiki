@@ -33,6 +33,6 @@ This wiki space for the Docs working group is used for group coordination.
 
 ## Contact
 
-* [#ansible-docs IRC channel](https://webchat.freenode.net/?channels=ansible-docs) on Freenode.net
+* [#ansible-docs IRC channel](https://libera.chat/guides/findingchannels) on Libera.chat
 * For security-related concerns email security@ansible.com and see our [security disclosure](https://www.ansible.com/security) for more
     information.
