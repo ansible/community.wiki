@@ -2,7 +2,7 @@ Status: **PLANNED**
 
 *This is an uncommitted roadmap for 2021 Jun-Dec (some things might get dropped or added over the period).* 
 
-Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY).
+Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY).
 
 ## Ansible Network Working Group:
 
