@@ -16,55 +16,67 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 [EOS](https://github.com/ansible-collections/eos), [NXOS](https://github.com/ansible-collections/nxos), [IOS](https://github.com/ansible-collections/ios), [IOS-XR](https://github.com/ansible-collections/iosxr), [JUNOS](https://github.com/ansible-collections/junos), [VYOS](https://github.com/ansible-collections/vyos).
 
 ### New network resource modules:
-* eos_bgp_global
-* eos_bgp_address_family
-* eos_route_maps
-* nxos_bgp_global
-* nxos_bgp_address_family
-* nxos_bgp_neighbor_address_family
-* nxos_route_maps
-* ios_bgp_global
-* ios_bgp_address_family
-* ios_route_maps
+* eos_prefix_lists
+* eos_logging_global
+* eos_ntp
+* eos_hostname
+* eos_banner_global
+* eos_snmp_servers
+* nxos_prefix_lists
+* nxos_logging_global
+* nxos_ntp
+* nxos_hostname
+* nxos_banner_global
+* nxos_snmp_servers
 * ios_prefix_lists
-* junos_bgp_global
-* junos_bgp_address_family
-* junos_route_maps
-* vyos_bgp_global
-* vyos_bgp_address_family
-* vyos_route_maps
-* iosxr_bgp_global
-* iosxr_bgp_address_family
-* iosxr_bgp_neighbor_address_family
+* ios_logging_global
+* ios_ntp
+* ios_hostname
+* ios_banner_global
+* ios_snmp_servers
+* junos_prefix_lists
+* junos_logging_global
+* junos_ntp
+* junos_hostname
+* junos_banner_global
+* junos_snmp_servers
+* vyos_prefix_lists
+* vyos_logging_global
+* vyos_ntp
+* vyos_hostname
+* vyos_banner_global
+* vyos_snmp_servers
+* iosxr_prefix_lists
+* iosxr_logging_global
+* iosxr_ntp
+* iosxr_hostname
+* iosxr_banner_global
+* iosxr_snmp_servers
+
 
 ### Network resource module enhancements:
-* Introduce ‘available_network_resources’ key in facts modules.
-* States for Resource modules: merged, replaced, overridden, deleted, gathered, rendered, parsed, purged.
+* Modify fact gathering logic into resource module code path - Gather facts ends up as an action plugin, Derive argspec from doc string
+* Refactor older resource modules that may not have used parsing engine.
 
 
 ## ansible.netcommon collection:
 [NETCOMMON](https://github.com/ansible-collections/ansible.netcommon).
 
-* Enable caching capabilities throughout a session.
-* Direct Execution - Introduce a new connection parameter ‘ansible_network_import_modules’.
-* Libssh (SCP, GSSAPI) related support in the connection plugin.
-* Move sub_plugin to plugins/sub_plugins directory.
+* GRPC Connection plugin.
+* GRPC generic modules (grpc_get/grpc_config) to use grpc connection plugin.
+* `validate_config` plugin for validating network configuration against a predefined set of rules.
 
  
 ## ansible-pylibssh:
 [PYLIBSSH](https://github.com/ansible/pylibssh).
 
-* SCP API library support.
-* GSSAPI based authentication support.
+* Improve unit testing/integration testing
+* Add tests for GSSAPI based authentication support.
+* Enhancements/Bugs
 
 
-## ansible.utils collection:
-[UTILS](https://github.com/ansible-collections/ansible.utils).
+## community.yang collection:
 
-* Move sub_plugin to plugins/sub_plugins directory.
-* 23 new dns, ip and network test plugins.
-* cli_parse plugin.
-
-## ansible.network collection:
-
-* Meta Collection group installer for supported network collections.
+* Improve unittest/integration test coverages
+* RESTCONF plugin support
+* Plugin to list yang modules dependency for a given yang module
