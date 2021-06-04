@@ -24,7 +24,7 @@ Meeting minutes and logs are available
 |Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |EoS           |Reviewer  |Ansible     |
 |Rohit Thakur         |[rohitthakur2590](https://github.com/rohitthakur2590)           |Junos         |Reviewer  |Ansible     |
 |Nilashish Chakraborty|[NilashishC](https://github.com/NilashishC)       |NXOS          |Reviewer  |Ansible     |
-|Sumit Jaiswal        |[justjais](https://github.com/justjais)           |IOS           |Reviewer  |Ansible     |
+|Sagar Paul           |[KB-perByte](https://github.com/KB-perByte)       |IOS           |Reviewer  |Ansible     |
 |Ashwini Mhatre       |[ashwini](https://github.com/ashwini-mhatre)      |IOS-XR        |Reviewer  |Ansible     |
 |Gomathi Selvi        |[GomathiselviS](https://github.com/GomathiselviS) |VyoS           |Reviewer  |Ansible    |
 |Dag Wieers           |[dagwieers](https://github.com/dagwieers), dag    |Cisco ACI, MSO|Reviewer  |Independent |
@@ -47,7 +47,7 @@ The Ansible Network Working group provides a number of subgroups focus on specif
   - [[Roadmap 2.9|Network:-2.9-Roadmap]]
   - [[a future roadmap 2.10|Network:-2.10-Roadmap]]
   - [[2021 Spring Roadmap|Network:2021-Spring-Roadmap]]
-  - [[2021 Jun-Dec Roadmap|Network:2021-Jun-Roadmap]]
+  - [[2021 Jun-Dec Roadmap|Network:2021-Till-Dec-Roadmap]]
 - **Network Subgroups**
   - [[Avi|Network: Avi]]
   - [[Cisco ACI|Network: ACI]]
