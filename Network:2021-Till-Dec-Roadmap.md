@@ -62,8 +62,17 @@ Feedback welcome in `#ansible-network` on IRC Freenode or on [slack](https://joi
 ## ansible.netcommon collection:
 [NETCOMMON](https://github.com/ansible-collections/ansible.netcommon).
 
-* GRPC Connection plugin.
+* GRPC Connection plugin - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/9).
 * GRPC generic modules (grpc_get/grpc_config) to use grpc connection plugin.
+
+
+## ansible.network collection:
+[NETWORK](https://github.com/ansible-collections/ansible.network).
+* Platform agnostic role ansible.network.resource_manager to manage network resources - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/13).
+
+
+## ansible.utils collection:
+[UTILS](https://github.com/ansible-collections/ansible.UTILS).
 * `validate_config` plugin for validating network configuration against a predefined set of rules.
 
  
