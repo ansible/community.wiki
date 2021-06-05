@@ -73,7 +73,7 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 
 ## ansible.utils collection:
 [UTILS](https://github.com/ansible-collections/ansible.UTILS).
-* `validate_config` plugin for validating network configuration against a predefined set of rules.
+* `validate_config` plugin for validating network configuration against a predefined set of rules - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/15)
 
  
 ## ansible-pylibssh:
