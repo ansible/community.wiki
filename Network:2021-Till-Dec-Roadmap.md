@@ -65,6 +65,7 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 ## ansible.netcommon collection:
 [NETCOMMON](https://github.com/ansible-collections/ansible.netcommon).
 
+* Generic network_resource plugin to ease usage of resource module and provide a single entry point for higher-order roles - [WIP](https://github.com/ansible-collections/ansible.netcommon/pull/289)(https://github.com/ansible-collections/ansible.netcommon/pull/289)
 * GRPC Connection plugin - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/9).
 * GRPC generic modules (grpc_get/grpc_config) to use grpc connection plugin.
 
@@ -82,8 +83,10 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * Enhancements/Bugs
 
 
-## community.yang -> ansible.yang collection:
+## community.yang collection:
 
+* Create and release ansible.yang collection
 * Improve unit test/integration test coverages
 * Plugin to list yang modules dependency for a given yang module
 * RESTCONF plugin support
+
