@@ -66,9 +66,9 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 [NETCOMMON](https://github.com/ansible-collections/ansible.netcommon).
 
 * Generic network_resource plugin to ease usage of resource module and provide a single entry point for higher-order roles - [PR](https://github.com/ansible-collections/ansible.netcommon/pull/289)
-* GRPC Connection plugin - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/9).
-* GRPC generic modules (grpc_get/grpc_config) to use grpc connection plugin.
-
+* gRPC Connection plugin - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/9).
+* gRPC generic modules (grpc_get/grpc_config) to use grpc connection plugin.
+* gRPC subplugin for cisco.iosxr collection (ansible_network_os: cisco.iosxr.grpc)
 
 ## ansible.utils collection:
 [UTILS](https://github.com/ansible-collections/ansible.UTILS).
