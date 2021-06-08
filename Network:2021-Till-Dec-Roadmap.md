@@ -58,17 +58,15 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * Modify fact gathering logic into resource module code path - Gather facts ends up as an action plugin, Derive argspec from doc string
 * Refactor older resource modules that may not have used parsing engine.
 
+## ansible.network collection:
+[NETWORK](https://github.com/ansible-collections/ansible.network).
+* Platform agnostic role ansible.network.resource_manager to manage network resources - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/13).
 
 ## ansible.netcommon collection:
 [NETCOMMON](https://github.com/ansible-collections/ansible.netcommon).
 
 * GRPC Connection plugin - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/9).
 * GRPC generic modules (grpc_get/grpc_config) to use grpc connection plugin.
-
-
-## ansible.network collection:
-[NETWORK](https://github.com/ansible-collections/ansible.network).
-* Platform agnostic role ansible.network.resource_manager to manage network resources - [PROPOSAL](https://github.com/ansible-collections/ansible.network/issues/13).
 
 
 ## ansible.utils collection:
