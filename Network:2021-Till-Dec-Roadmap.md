@@ -82,8 +82,8 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * Enhancements/Bugs
 
 
-## community.yang collection:
+## community.yang -> ansible.yang collection:
 
-* Improve unittest/integration test coverages
-* RESTCONF plugin support
+* Improve unit test/integration test coverages
 * Plugin to list yang modules dependency for a given yang module
+* RESTCONF plugin support
