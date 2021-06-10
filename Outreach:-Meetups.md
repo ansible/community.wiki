@@ -2,8 +2,8 @@
 
 A reminder: Red Hat can help you get your meetup off the ground. The guidelines are available on the Ansible web site [here](http://www.ansible.com/ansible-meetup-organizer).
 
-* Chat to us in `#ansible-community` on Freenode
-* Email us [ansible-outreach Google Group](https://groups.google.com/forum/#!forum/ansible-outreach)
+* Chat to us in the `#ansible-community` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
+* Email us [ansible-outreach Google Group](https://groups.google.com/forum/#!forum/ansible-outreach).
 
 ## Running a Meetup
 
