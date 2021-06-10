@@ -23,7 +23,7 @@
    * [Job cleanup](#job-cleanup)
    * [Notifications](#notifications)
       * [Google Groups (mailing lists)](#google-groups-mailing-lists)
-      * [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels)
+      * [IRC](#irc)
       * [Ansible Slack](#ansible-slack)
       * [Twitter](#twitter)
       * [Internal email](#internal-email)
@@ -275,7 +275,7 @@ NOTE: You don’t need to wait for the docs to be published unless they will be 
 NOTE: Copying a tweet such as the one above from the Twitter UI may result in additional space(s) being added after the URL.
 
 
-#### Freenode
+#### IRC
 * Beta and beyond: #ansible, #ansible-devel
   * You will need to hack the URL and add `?oldui=1` to make it publicly available without Google login.
   * Example: Release Candidate 3 of Ansible 2.6.0 is now available: https://groups.google.com/forum/?oldui=1#!topic/ansible-announce/t0leZ4_0ifQ
