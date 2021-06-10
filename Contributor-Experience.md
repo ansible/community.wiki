@@ -30,4 +30,4 @@ That said, we will look at anything else that could be considered useful to the 
 
 ## Contact
 
-* [#ansible-community IRC channel](https://webchat.freenode.net/?channels=ansible-community) on Freenode.net
+* `#ansible-community` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
