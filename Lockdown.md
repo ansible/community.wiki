@@ -22,8 +22,6 @@ Every other Thursday at 4PM UTC on #ansible-lockdown
 
 [Past Meeting Mintues and Logs](https://meetbot.fedoraproject.org/sresults/?group_id=ansible-lockdown&type=channel)
 
-[All IRC Logs](https://freenode.logbot.info/ansible-lockdown)
-
 ## Working Group Goals
 
 * Auto-gen documentation per role and aggregate them in a single portal
