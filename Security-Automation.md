@@ -43,8 +43,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues/510).
 
-We have **weekly meetings on Mondays at 15:00 UTC** on IRC channel
-[#ansible-security](https://webchat.freenode.net/?channels=ansible-security).
+We have **weekly meetings on Mondays at 15:00 UTC** in the `#ansible-security` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 
 Meetings are managed and logged by [meetbot](https://wiki.debian.org/MeetBot), we use the [Fedora Project](https://getfedora.org/) [møte: meeting wrangler](https://meetbot.fedoraproject.org/). Meeting minutes and logs are available
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-security) or
