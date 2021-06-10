@@ -5,7 +5,7 @@
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/network).
 
-We have **weekly meetings on Wednesdays at [16:00 UTC](http://www.thetimezoneconverter.com/?t=16:00&tz=UTC)** ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/network.ics)) on IRC channel #ansible-network on https://libera.chat/.
+We have **weekly meetings on Wednesdays at [16:00 UTC](http://www.thetimezoneconverter.com/?t=16:00&tz=UTC)** ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/network.ics)) on [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels) `#ansible-network`.
 
 Meeting minutes and logs are available
 [by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=network_working_group).
@@ -71,6 +71,6 @@ The Ansible Network Working group provides a number of subgroups focus on specif
 Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
 
 ## Contact
-* [Ansible Network Slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLThiYmQ3MmNkMWRmOTdjYjMxNzdlNDc4OTk5YTc1ZDBiNDAwOTZlZjE0NDliODJiMjJhMDBkZWM4Nzg2NjkzNDA)
-* #ansible-network IRC channel on https://libera.chat/
+* [Ansible Network Slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLThiYmQ3MmNkMWRmOTdjYjMxNzdlNDc4OTk5YTc1ZDBiNDAwOTZlZjE0NDliODJiMjJhMDBkZWM4Nzg2NjkzNDA).
+* #ansible-network [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 
