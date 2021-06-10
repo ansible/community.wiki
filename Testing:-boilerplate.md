@@ -2,7 +2,7 @@ We're working on enabling one new test for ansible.  In order to get there, we h
 
 ## The files needing changing
 
-When you take one of these, please put your github and irc nick by the directory that you're working on so other people know to coordinate with you if they're going to work on one.  You can also talk to abadger1999 on irc.freenode.net.
+When you take one of these, please put your github and irc nick by the directory that you're working on so other people know to coordinate with you if they're going to work on one.  You can also talk to `abadger1999` on [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 
 Ordered by approximate work, lowest to highest
 
@@ -35,7 +35,7 @@ The test for this lives in test/sanity/code-smell/boilerplate.sh
 
 ## How to do the work
 
-Ask abadger1999 for more information on irc.freenode.net (#ansible-devel is a good channel to ask him)
+Ask `abadger1999` for more information in the `#ansible-community` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 
 ## Addendum
 
