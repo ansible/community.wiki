@@ -8,7 +8,7 @@
 ## News
 - **We formed a Working Group to improve the OpenStack-specific support in Ansible.**
 - We have [an OpenStack pinboard](https://github.com/ansible/community/issues/447), subscribe to it to stay informed!
-- There is an IRC channel [#openstack-ansible-sig](https://webchat.freenode.net/?channels=openstack-ansible-sig).
+- There is an [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels) `#openstack-ansible-sig`.
 
 ## Community
 |Name                 |GitHub (+ IRC)                                             |Role      |Affiliation   |
