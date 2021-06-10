@@ -39,8 +39,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 
 
 ## Contact
-* [#ansible-linode IRC channel](https://webchat.freenode.net/?channels=ansible-linode) on Freenode.net
-* [ansible-devel mailinglist](https://groups.google.com/forum/#!forum/ansible-devel) on Google Groups
+* `#ansible-linode` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
+* [ansible-devel mailinglist](https://groups.google.com/forum/#!forum/ansible-devel) on Google Groups.
 * For security-related concerns email security@ansible.com and see our [security disclosure](https://www.ansible.com/security) for more
     information.
 
