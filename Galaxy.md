@@ -42,7 +42,7 @@ Apart from IRC, the Galaxy Working Group collaborates via tickets and pull reque
 or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member).*
 
 ## Contact
-* [#ansible-galaxy IRC channel](https://webchat.freenode.net/?channels=ansible-galaxy) on Freenode.net
-* [ansible-devel mailing list](https://groups.google.com/forum/#!forum/ansible-devel)
+* `#ansible-galaxy` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
+* [ansible-devel mailing list](https://groups.google.com/forum/#!forum/ansible-devel).
 * For security-related concerns email security@ansible.com and see our
     [security disclosure](https://www.ansible.com/security) for more information.
