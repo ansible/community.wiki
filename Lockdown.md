@@ -50,6 +50,6 @@ TBD
 
 ## Contact
 
-* [#ansible-lockdown IRC channel](https://webchat.freenode.net/?channels=ansible-lockdown) on Freenode.net
-* [ansible-lockdown mailing list](https://groups.google.com/forum/#!forum/ansible-lockdown) on Google Groups
+* `#ansible-lockdown` IRC channel (refer to the [Communication guide](https://docs.ansible.com/ansible/devel/community/communication.html) for details).
+* [ansible-lockdown mailing list](https://groups.google.com/forum/#!forum/ansible-lockdown) on Google Groups.
 * For security-related concerns email ansible@mindpointgroup.com. A security concern would be something where the content of a role leads to a vulnerability in the targeted system.
