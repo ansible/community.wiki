@@ -72,5 +72,5 @@ Feel free to discuss anything you like and dive into the wonderful world of Ansi
 
 ## Contact
 * [Ansible Network Slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLThiYmQ3MmNkMWRmOTdjYjMxNzdlNDc4OTk5YTc1ZDBiNDAwOTZlZjE0NDliODJiMjJhMDBkZWM4Nzg2NjkzNDA).
-* #ansible-network [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
+* `#ansible-network` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 
