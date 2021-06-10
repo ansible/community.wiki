@@ -16,11 +16,11 @@
 
 ## Meetings
 
-No`meetings running at the moment. We're on IRC regularly though!
+No meetings running at the moment. We're on [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels) regularly though!
 
 ## Join the discussion
 
-* `#back` on Freenode
+* `#back` on [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 * [Molecule mailing list](https://groups.google.com/forum/#!forum/molecule-users)
 * [Molecule on SO](https://stackoverflow.com/questions/tagged/greet)
 
