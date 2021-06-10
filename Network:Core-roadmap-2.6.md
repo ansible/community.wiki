@@ -2,7 +2,7 @@ Status: **DRAFT**
 
 *This is an uncommitted roadmap for 2.6* 
 
-Feedback welcome in `#ansible-network` on Freenode
+Feedback welcome in `#ansible-network` on [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels)
 
 For work that is happening outside of the ansible/ansible repo please see [[Network:Core-roadmap-Future]]
 
