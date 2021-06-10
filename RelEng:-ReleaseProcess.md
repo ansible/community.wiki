@@ -3,7 +3,7 @@
    * [Access to post to the following Google groups](#access-to-post-to-the-following-google-groups)
    * [Access to post to the following Ansible Slack channels](#access-to-post-to-the-following-ansible-slack-channels)
    * [Access to post to the following Red Hat distribution lists](#access-to-post-to-the-following-red-hat-distribution-lists)
-   * [Access to change the channel topic on freenode channels](#access-to-change-the-channel-topic-on-freenode-channels)
+   * [Access to change the channel topic on irc channels](#access-to-change-the-channel-topic-on-irc-channels)
    * [Accounts on](#accounts-on)
    * [Credentials for](#credentials-for)
 * [During the Development Stage](#during-the-development-stage)
@@ -23,7 +23,7 @@
    * [Job cleanup](#job-cleanup)
    * [Notifications](#notifications)
       * [Google Groups (mailing lists)](#google-groups-mailing-lists)
-      * [Freenode](#freenode)
+      * [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels)
       * [Ansible Slack](#ansible-slack)
       * [Twitter](#twitter)
       * [Internal email](#internal-email)
@@ -53,7 +53,7 @@
 * ansible-releases (are there even any restrictions on this?)
 
 
-### Access to change the channel topic on freenode channels:
+### Access to change the channel topic on irc channels:
 
 * #ansible
 
@@ -61,7 +61,7 @@
 ### Accounts on:
 
 * Twitter
-* freenode
+* [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels)
 
 
 ### Credentials for:
