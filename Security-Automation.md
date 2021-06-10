@@ -52,7 +52,7 @@ Meetings are managed and logged by [meetbot](https://wiki.debian.org/MeetBot), w
 
 ## Roadmap
 
-Feedback welcome in #ansible-security on Freenode!
+Feedback welcome in the `#ansible-security` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels)!
 
 - Move modules from /network to security collections?
 - Improve existing collections
@@ -84,8 +84,4 @@ You can find the general Ansible roadmaps at [Ansible Roadmaps](https://github.c
 | acl_manager Role | [![GitHub issues](https://img.shields.io/github/issues/ansible-security/acl_manager.svg)](https://github.com/ansible-security/acl_manager/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/ansible-security/acl_manager.svg)](https://github.com/ansible-security/acl_manager/issues?q=is:open+is:pr)|
 
 ## Contact
-We exist within the [Ansible Community](https://www.ansible.com/community) and therefore use all typical outlets you would expect us to. However, we do have our own IRC channel on freenode as our discussions would often be off-topic for other channels.
-
-IRC: `#ansible-security` on `irc.freenode.net`
-[Join with Freenode Webchat](https://webchat.freenode.net/?channels=ansible-security)
-[Join with Matrix](https://matrix.to/#/#freenode_#ansible-security:matrix.org)
+We exist within the [Ansible Community](https://www.ansible.com/community) and therefore use all typical outlets you would expect us to. However, we do have our own `#ansible-security` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels) as our discussions would often be off-topic for other channels.
