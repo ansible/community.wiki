@@ -8,7 +8,7 @@ the [Ansible Container](https://github.com/ansible/ansible-container) project, a
 
 ## Collaboration
 
-For Ansible and Ansible Container work, we coordinate through issues and pull requests as much as possible. If you have a question, or want to get involved, join us on the [#ansible-container](https://webchat.freenode.net/?channels=ansible-container) channel at irc.freenode.net.
+For Ansible and Ansible Container work, we coordinate through issues and pull requests as much as possible. If you have a question, or want to get involved, join us on the `#ansible-container` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 
 ## Active Members
 * [Chris Houseknecht](https://github.com/chouseknecht), house
@@ -18,7 +18,7 @@ For Ansible and Ansible Container work, we coordinate through issues and pull re
 * [Fabian von Feilitzsch](https://github.com/fabianvf), fabianvf
 
 ## Contact
-* [#ansible-container](https://webchat.freenode.net/?channels=ansible-container) channel at irc.freenode.net
+* `#ansible-container` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 
 
 
