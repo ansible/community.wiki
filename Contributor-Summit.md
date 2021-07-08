@@ -4,12 +4,20 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ## Upcoming Event
 
-### Ansible Contributor Summit 2021.06 - Virtual (June 8, 2021)
+### Ansible Contributor Summit 2021.09 - Virtual (September 28 & October 1, 2021)
 
-* Info and registration: https://www.eventbrite.com/e/ansible-contributor-summit-202106-registration-152686374055?aff=github
-* Add and vote on topics you'd like to hear about/discuss: https://hackmd.io/@ansible-community/contrib-summit-202106
+Planning: https://hackmd.io/@ansible-community/contrib-summit-202109
 
 ## Past Events
+
+### Ansible Contributor Summit 2021.06 - Virtual (June 8, 2021)
+
+* IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2021-06-08/ansible_contributors_summit.2021-06-08-07.02.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2021-06-08/ansible_contributors_summit.2021-06-08-07.02.log.html)
+* Google meet chat log
+* Playlist of video recordings
+* HackMD [planning/agenda + meeting notes](https://hackmd.io/@ansible-community/contrib-summit-202106)
+* Presentation Slides:
+
 
 ### Ansible Contributor Summit 2021.03 - Virtual (March 9, 2021)
 
