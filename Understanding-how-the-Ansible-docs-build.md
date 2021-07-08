@@ -1,3 +1,21 @@
+- [Understanding the Ansible Docs Build](#understanding-the-ansible-docs-build)
+  * [Sphinx - The workhorse of it all](#sphinx---the-workhorse-of-it-all)
+  * [make webdocs - What does it do?](#make-webdocs---what-does-it-do-)
+  * [make webdocs - How does it do it?](#make-webdocs---how-does-it-do-it-)
+    + [Makefiles](#makefiles)
+      - [Docs Makefile](#docs-makefile)
+  * [docs_build.py and the fun it has!](#docs-buildpy-and-the-fun-it-has-)
+  * [But where's the collection info from?](#but-where-s-the-collection-info-from-)
+  * [Hacking more collections into the build or - how to stress test build memory](#hacking-more-collections-into-the-build-or---how-to-stress-test-build-memory)
+- [Jenkins builds - where the magic happens](#jenkins-builds---where-the-magic-happens)
+  * [Staging a PR with the Jenkins builds](#staging-a-pr-with-the-jenkins-builds)
+- [Much Ado about Redirects](#much-ado-about-redirects)
+- [Preparing for a release](#preparing-for-a-release)
+  * [Updating intersphinx links](#updating-intersphinx-links)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Understanding the Ansible Docs Build
 
 There are many components to creating the Ansible documentation. This article attempts to start documenting some of these parts and pieces. It's a work in progress for sure, so don't take this all as proven fact just yet :-)
@@ -39,7 +57,7 @@ There's quite a lot in this Makefile, but let's start with the basics. Starting 
 
 _running notes from a session today... will need to make these more coherent later_
 
-`docs-build` from the Makefilegets saved into a [variable](https://github.com/ansible/ansible/blob/devel/docs/docsite/Makefile#L3)
+`docs-build` from the Makefile gets saved into a [variable](https://github.com/ansible/ansible/blob/devel/docs/docsite/Makefile#L3)
     PLUGIN_FORMATTER=../../hacking/build-ansible.py docs-build
 
 
@@ -82,6 +100,30 @@ So make coredocs builds ansible-core docs.  make webdocs ANSIBLE_VERSION=[2.10,3
 ## But where's the collection info from?
 
 Good question!  So the plugin documentation is pulled in from collections using the [antsibull](https://github.com/ansible-community/antsibull/tree/main/antsibull) tool. It checks for the [collection build data](https://github.com/ansible-community/ansible-build-data) for  the version of Ansible we're building and pulls in the plugin docs for the version of each collection in that data file.
+
+## Hacking more collections into the build or - how to stress test build memory
+
+Since we've had some problems with the Jenkins builds failing due to memory problems (see Jenkins general info in the next section) - we now have a way to [dummy up an Ansible package build with additional collections](https://github.com/ansible/ansible/pull/75150) to stress test things before a release. 
+
+To do this:
+
+1. Checkout ansible-build-data 
+  * git clone https://github.com/ansible-community/ansible-build-data
+2. For testing the devel tree, modify the latest ansible.in file (currently ansible-build-data/5/ansible.in)
+  * Example, this adds the community.dns collection to the collection docs that will be built:
+  * echo 'community.dns ' >> ansible-build-data/5/ansible.in
+3. For testing the stable tree, you will have to modify the latest ansible-X.Y.Z.deps file:
+  * echo 'community.dns: 1.0.1' >> ansible-build-data/4/ansible-4.2.0.deps
+4. Download the patch to ansible-core:
+  * wget https://github.com/ansible/ansible/pull/75150.patch
+5. Checkout the ansible-core code:
+  * git clone https://github.com/ansible/ansible
+6. cd ansible
+7. apply the patch to your checkout:
+  * git apply ../75150.patch
+8. Tell the docs build to use your local copy of ansible-build-data when building the ansible package devel docs:
+  * Note: the ansible-build-data path can be absolute.  If relative as in the example, it is relative to the ansible/docs/docsite directory
+  * make webdocs EXTRA_PLUGIN_FORMATTER_ARGS='--ansible-build-data=../../../ansible-build-data'
 
 # Jenkins builds - where the magic happens
 
