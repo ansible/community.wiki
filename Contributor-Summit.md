@@ -13,8 +13,8 @@ Planning: https://hackmd.io/@ansible-community/contrib-summit-202109
 ### Ansible Contributor Summit 2021.06 - Virtual (June 8, 2021)
 
 * IRC [summary](https://meetbot.fedoraproject.org/ansible-community/2021-06-08/ansible_contributors_summit.2021-06-08-07.02.html) and [log](https://meetbot.fedoraproject.org/ansible-community/2021-06-08/ansible_contributors_summit.2021-06-08-07.02.log.html)
-* Google meet chat log
-* Playlist of video recordings
+* Google meet [chat log](https://gist.github.com/cybette/85e32f607281d96d66f09b1a45a755e4)
+* [Playlist](https://www.youtube.com/playlist?list=PL0FmYCf7ocrZTR5KWFtMrQntGVBNBAyYx) of video recordings
 * HackMD [planning/agenda + meeting notes](https://hackmd.io/@ansible-community/contrib-summit-202106)
 * Presentation Slides:
 
