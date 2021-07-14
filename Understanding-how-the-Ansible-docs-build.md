@@ -108,22 +108,18 @@ Since we've had some problems with the Jenkins builds failing due to memory prob
 To do this:
 
 1. Checkout ansible-build-data 
-  * git clone https://github.com/ansible-community/ansible-build-data
+   * git clone https://github.com/ansible-community/ansible-build-data
 2. For testing the devel tree, modify the latest ansible.in file (currently ansible-build-data/5/ansible.in)
-  * Example, this adds the community.dns collection to the collection docs that will be built:
-  * echo 'community.dns ' >> ansible-build-data/5/ansible.in
+   * Example, this adds the community.dns collection to the collection docs that will be built:
+   * echo 'community.dns ' >> ansible-build-data/5/ansible.in
 3. For testing the stable tree, you will have to modify the latest ansible-X.Y.Z.deps file:
-  * echo 'community.dns: 1.0.1' >> ansible-build-data/4/ansible-4.2.0.deps
-4. Download the patch to ansible-core:
-  * wget https://github.com/ansible/ansible/pull/75150.patch
-5. Checkout the ansible-core code:
-  * git clone https://github.com/ansible/ansible
-6. cd ansible
-7. apply the patch to your checkout:
-  * git apply ../75150.patch
-8. Tell the docs build to use your local copy of ansible-build-data when building the ansible package devel docs:
-  * Note: the ansible-build-data path can be absolute.  If relative as in the example, it is relative to the ansible/docs/docsite directory
-  * make webdocs EXTRA_PLUGIN_FORMATTER_ARGS='--ansible-build-data=../../../ansible-build-data'
+   * echo 'community.dns: 1.0.1' >> ansible-build-data/4/ansible-4.2.0.deps
+4. Checkout the ansible-core code:
+   * git clone https://github.com/ansible/ansible
+5. cd ansible
+6. Tell the docs build to use your local copy of ansible-build-data when building the ansible package devel docs:
+   * Note: the ansible-build-data path can be absolute.  If relative as in the example, it is relative to the ansible/docs/docsite directory
+   * make webdocs EXTRA_PLUGIN_FORMATTER_ARGS='--ansible-build-data=../../../ansible-build-data'
 
 # Jenkins builds - where the magic happens
 
