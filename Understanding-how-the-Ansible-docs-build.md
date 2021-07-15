@@ -7,6 +7,7 @@
   * [docs_build.py and the fun it has!](#docs-buildpy-and-the-fun-it-has-)
   * [But where's the collection info from?](#but-where-s-the-collection-info-from-)
   * [Hacking more collections into the build or - how to stress test build memory](#hacking-more-collections-into-the-build-or---how-to-stress-test-build-memory)
+  * [Turning off breadcrumbs in docs build](#Turning-off-breadcrumbs)
 - [Jenkins builds - where the magic happens](#jenkins-builds---where-the-magic-happens)
   * [Staging a PR with the Jenkins builds](#staging-a-pr-with-the-jenkins-builds)
 - [Much Ado about Redirects](#much-ado-about-redirects)
@@ -120,6 +121,13 @@ To do this:
 6. Tell the docs build to use your local copy of ansible-build-data when building the ansible package devel docs:
    * Note: the ansible-build-data path can be absolute.  If relative as in the example, it is relative to the ansible/docs/docsite directory
    * make webdocs EXTRA_PLUGIN_FORMATTER_ARGS='--ansible-build-data=../../../ansible-build-data'
+
+## Turning off breadcrumbs
+
+The collection-level breadcrumbs can be a memory hog when building docs. The Jenkins builds (below) have a toggle to turn them off as needed. 
+To turn of breadcrumb generation on your local docs build:
+1. echo "breadcrumbs = false" > ~/.antsibull.cfg
+2. Build the docs (e.g. `make webdocs`).
 
 # Jenkins builds - where the magic happens
 
