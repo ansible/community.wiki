@@ -17,7 +17,9 @@ Planning: https://hackmd.io/@ansible-community/contrib-summit-202109
 * [Playlist](https://www.youtube.com/playlist?list=PL0FmYCf7ocrZTR5KWFtMrQntGVBNBAyYx) of video recordings
 * HackMD [planning/agenda + meeting notes](https://hackmd.io/@ansible-community/contrib-summit-202106)
 * Presentation Slides:
-
+  * [ansible-core 2.12 Core update](http://ansible.github.io/community/decks/contrib-summit-2021.06/core-2.12.html)
+  * [Cloud Collections Update](http://ansible.github.io/community/decks/contrib-summit-2021.06/Cloud-collections-update-June-2021.pdf)
+  * [Execution Environments (EE) with the community package](http://ansible.github.io/community/decks/contrib-summit-2021.06/Tech-Deep-Dive-Ansible-Execution-Environments.pdf)
 
 ### Ansible Contributor Summit 2021.03 - Virtual (March 9, 2021)
 
