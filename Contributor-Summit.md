@@ -16,10 +16,29 @@ Planning: https://hackmd.io/@ansible-community/contrib-summit-202109
 * Google meet [chat log](https://gist.github.com/cybette/85e32f607281d96d66f09b1a45a755e4)
 * [Playlist](https://www.youtube.com/playlist?list=PL0FmYCf7ocrZTR5KWFtMrQntGVBNBAyYx) of video recordings
 * HackMD [planning/agenda + meeting notes](https://hackmd.io/@ansible-community/contrib-summit-202106)
-* Presentation Slides:
+* Presentation Slides and shared links:
+  * [Ansible release timeline](https://ansible.github.io/community/decks/contrib-summit-2021.03/3.0.0-community-update.html#/16)
   * [ansible-core 2.12 Core update](http://ansible.github.io/community/decks/contrib-summit-2021.06/core-2.12.html)
+  * [Ansible Network Roadmap](https://github.com/ansible/community/wiki/Network%3A2021-Till-Dec-Roadmap)
+  * [Network Working Group](https://github.com/ansible/community/wiki/Network)
   * [Cloud Collections Update](http://ansible.github.io/community/decks/contrib-summit-2021.06/Cloud-collections-update-June-2021.pdf)
+  * [Ansible and Matrix](https://ansible.github.io/community/posts/matrix_and_ansible.html)
+  * [Jamboard for community future and papercuts](https://jamboard.google.com/d/1sWPBTJ6CvGVx8H737Rnb12GshMRcIfa9mAVu2jsSXnE/viewer?f=0)
+  * [Ansible Community Steering Committee](https://www.ansible.com/blog/ansible-community-steering-committee)
+  * [Instruqt scenarios](https://github.com/ansible-community/instruqt-scenarios)
+  * [Repo for Community Docsite](https://github.com/ansible/community-docs/)
+  * [Quick-start development guide](https://github.com/ansible/community-docs/blob/main/create_pr_quick_start_guide.rst)
+  * [Diversity and Inclusion Working Group](https://github.com/ansible/community/wiki/Diversity)
+  * [Ansible Community Galaxy next steps](https://www.reddit.com/r/ansible/comments/na4end/ansible_community_galaxy_next_steps_help_needed/)
+  * [Ansible Documentation](https://docs.ansible.com/ansible/devel/)
+  * [Ansible Core Documentation](https://docs.ansible.com/ansible-core/devel/)
+  * [Index of all Modules](https://docs.ansible.com/ansible/devel/collections/index_module.html)
+  * [Docs Working Group (DaWGs)](https://github.com/ansible/community/wiki/Docs)
   * [Execution Environments (EE) with the community package](http://ansible.github.io/community/decks/contrib-summit-2021.06/Tech-Deep-Dive-Ansible-Execution-Environments.pdf)
+  * [Ansible Navigator TUI](https://github.com/ansible/ansible-navigator)
+  * [ARA Records Ansible](https://ara.recordsansible.org/)
+  * [Ansible Lint Documentation](https://ansible-lint.readthedocs.io/en/latest/)
+  * [Ansible Molecule Documentation](https://molecule.readthedocs.io/en/latest/)
 
 ### Ansible Contributor Summit 2021.03 - Virtual (March 9, 2021)
 
