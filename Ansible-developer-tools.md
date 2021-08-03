@@ -3,7 +3,7 @@ The Ansible devtools Working group is responsible for the tools and overall expe
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on TBD.
 
-We have **weekly meetings on TBD at TBD on [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels) `#ansible-devtools`.
+We have **weekly meetings on TBD at TBD on [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels) `#ansible-devtools` and in the [matrix room](https://matrix.to/#/#devtools:ansible.im)
 
 Meeting minutes and logs are available TBD.
 
