@@ -38,7 +38,7 @@ The tools that the working group will focus on
 **Roadmap**
   - [[2021 Till Dec Roadmap|Devtools:2021-Till-Dec-Roadmap]]
 
-Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
+Feel free to discuss anything related to Ansible devtools!
 
 ## Contact
 * `#ansible-devtools` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
