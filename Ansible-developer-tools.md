@@ -8,17 +8,17 @@ We have **weekly meetings on TBD at TBD on [IRC channel](https://docs.ansible.co
 Meeting minutes and logs are available TBD.
 
 
-## Members (staff) (alphabeticaally)
+## Members (staff) (alphabetically)
 |Name                 |GitHub (+ IRC)                                    |Affinity      |Role      |Affiliation |
 |:--------------------|:-------------------------------------------------|:-------------|:---------|:-----------|
-|Brad Thronton        |[cidrblock](https://github.com/cidrblock)         |devtools      |**Lead**  |Ansible     |
+|Brad Thornton        |[cidrblock](https://github.com/cidrblock)         |devtools      |**Lead**  |Ansible     |
 |Ganesh Nalawade      |[ganeshrn](https://github.com/ganeshrn)           |devtools      |**Lead**  |Ansible     |
 |James Cammarata      |[jimi-c](https://github.com/jimi-c.   )           |devtools      |**Lead**  |Ansible     |
 |Priyam Sahoo         |[priyamsahoo](https://github.com/priyamsahoo)     |devtools      |Reviewer  |Ansible     |
 |Rick Elrod           |[relrod](https://github.com/relrod)               |devtools      |Reviewer  |Ansible     |
 |Sviatoslav Sydorenko |[webknjaz](https://github.com/webknjaz)           |devtools      |Reviewer  |Ansible     |
 
-## Members (community) (alphabeticaally)
+## Members (community) (alphabetically)
 |Name                 |GitHub (+ IRC)                                    |Affinity      |Role      |Affiliation |
 |:--------------------|:-------------------------------------------------|:-------------|:---------|:-----------|
 |David Moreau Simard  |[dmsimard](https://github.com/dmsimard)           |community     |Reviewer  |Ansible     |
