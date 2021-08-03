@@ -34,7 +34,8 @@ The tools that the working group will focus on
 - [molecule](https://github.com/ansible-community/molecule)
 - [vscode-ansible](https://github.com/ansible/vscode-ansible)
 
-- **Ansible devtools**
+
+**Roadmap**
   - [[2021 Till Dec Roadmap|Devtools:2021-Till-Dec-Roadmap]]
 
 Feel free to discuss anything you like and dive into the wonderful world of Ansible Networking!
