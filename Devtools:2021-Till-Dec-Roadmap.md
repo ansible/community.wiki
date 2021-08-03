@@ -6,14 +6,11 @@ Feedback welcome in `#ansible-devtools` on IRC Libera.chat.
 
 ## Ansible Devtools Working Group:
 
-[Network Group](https://github.com/ansible/community/wiki/Ansible-developer-tools).
+[Devtools Group](https://github.com/ansible/community/wiki/Ansible-developer-tools).
 
 ## Follow our progress:
 
 [GitHub Project Board](https://github.com/orgs/ansible/projects/72).
-
-## Network Platform Collections: 
-[EOS](https://github.com/ansible-collections/eos), [NXOS](https://github.com/ansible-collections/nxos), [IOS](https://github.com/ansible-collections/ios), [IOS-XR](https://github.com/ansible-collections/iosxr), [JUNOS](https://github.com/ansible-collections/junos), [VYOS](https://github.com/ansible-collections/vyos).
 
 ### Ansible Language Server:
 
