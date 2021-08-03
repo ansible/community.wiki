@@ -2,7 +2,7 @@ Status: **PLANNED**
 
 *This is an uncommitted roadmap for 2021 till Dec (some things might get dropped or added over the period).* 
 
-Feedback welcome in `#ansible-devtools` on IRC Libera.chat.
+Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix room](https://matrix.to/#/#devtools:ansible.im)
 
 ## Ansible Devtools Working Group:
 
