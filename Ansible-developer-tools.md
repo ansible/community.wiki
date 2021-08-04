@@ -42,4 +42,6 @@ Feel free to discuss anything related to Ansible devtools!
 
 ## Contact
 * `#ansible-devtools` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
+* `#ansible-devtools` [matrix room](https://matrix.to/#/#devtools:ansible.im)
+
 
