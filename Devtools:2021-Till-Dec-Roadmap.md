@@ -31,7 +31,8 @@ Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix ro
 
 ### Ansible Navigator:
 
-
+* Add subcommand to run ansible-lint with local and execution-environment support 
+* Add subcommand to run molecule with local and execution-environment support
 ### Ansible lint:
 
 
