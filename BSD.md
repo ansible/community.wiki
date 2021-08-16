@@ -60,8 +60,8 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
   - Fix mount module (missing mount(8) -T option)
   - hammer_facts / hammer2_facts (similar to community [zpool_facts](https://docs.ansible.com/ansible/latest/modules/zpool_facts_module.html))
   - hammer / hammer2 module (similar to community [zfs](https://docs.ansible.com/ansible/latest/modules/zfs_module.html))
-- **TBD**
-  - Improve [iocage module](https://github.com/fractalcells/ansible-iocage)
+- **FreeBSD**
+  - Improve and officialize [iocage module](https://github.com/fractalcells/ansible-iocage)
 
 ## Links
 - **TBD**
