@@ -133,7 +133,7 @@ To turn of breadcrumb generation on your local docs build:
 
 The Jenkins builds internal to Red Hat are what finally publishes all these documents. There are:
 
-* Nightly builds -for ansible-core and Ansible (in the future)
+* Nightly builds -for ansible-core and Ansible, based on devel.
 * Manual builds - mostly for tests, but also to republish docs for a given minor release of ansible-core or Ansible.
 
 When a new release happens, We need to update the Ansible jenkins build to recognize the new release number, and update redirects (see below).
@@ -142,7 +142,7 @@ When a new release happens, We need to update the Ansible jenkins build to recog
 
 While this is a task that only a Red Hat person can do, here's some notes for said Red Hat person to remember ;-) 
 
-* Edit the configuration to add the repo for the person whose PR you are staging. Make sure to click 'advanced' and add their username as well.
+* Fill in build parameters for the github fork (ansible or the PR owner), and branch (devel, stable-2.11, PR branch name, etc).
 
 # Much Ado about Redirects
 
