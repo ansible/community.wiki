@@ -17,7 +17,6 @@
 |:--------------------------|:------------------------------------------------------|:-----------|:----------------|---|
 | Anatoly Pugachev          | [mator](https://github.com/mator)                     | Reviewer   | Independent     |yes|
 | Brian Coca                | [bcoca](https://github.com/bcoca)                     | Reviewer   | Red Hat/Ansible |   |
-| Jasper Lievisse Adriaanse | [jasperla](https://github.com/jasperla)               | Reviewer   | Independent     |   |
 | Julian Dasmarinas         | [jpdasma](https://github.com/jpdasma)                 | Reviewer   | Independent     |   |
 | Reza Jelveh               | [fishman](https://github.com/fishman)                 | Reviewer   | Independent     |   |
 | Dag Wieers                | [dagwieers](https://github.com/dagwieers) / dag       | Supporting | Independent     |no |
