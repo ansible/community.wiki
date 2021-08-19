@@ -8,7 +8,15 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ![](https://i.imgur.com/H4PC7MK.png)
 
-Planning: https://hackmd.io/@ansible-community/contrib-summit-202109
+Join us online on **Tuesday, September 28** and **Friday, October 1** - we are planning 2 days of program for you!
+
+Which day should you attend?
+* If you are wondering what it means to "contribute" to Ansible, or if you have been using Ansible for a while and are thinking of ways to get more involved with the project and community, then Day 1 (September 28) is for you!
+* If you have already been contributing or participating in our previous Contributor Summits, you are still welcome to attend Day 1, however we think that Day 2 (October 1) will be more interesting for you.
+
+**Registration:** please register for this free event on [Eventbrite](https://ansiblecs202109.eventbrite.com/?aff=github) (one or both days), so that we can contact you with updates such as how to join the conference, possible changes, follow-up surveys/feedback etc.
+
+**Planning:** The Contributor Summit agenda is still being worked on, please take a look at the [event HackMD note](https://hackmd.io/@ansible-community/contrib-summit-202109), and bookmark it as it will be updated regularly to reflect the latest agenda.
 
 ## Past Events
 
