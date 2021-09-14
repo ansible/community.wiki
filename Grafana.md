@@ -35,6 +35,4 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Plans for the future
 
 * Add integration tests coverage.
-* Improve integration tests to test multiple versions of Grafana.
 * Build a `grafana.py` library in `module_utils` to centralize the code handling interaction with Grafana.
-* Get ready for collections
