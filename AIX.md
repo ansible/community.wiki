@@ -133,7 +133,7 @@ items:
 - Add missing integration tests to existing modules:
   - [aix_devices](https://docs.ansible.com/ansible/devel/modules/aix_devices_module.html)
   - [aix_filesystem](https://docs.ansible.com/ansible/devel/modules/aix_filesystem_module.html)
-  - [aix_inittab](https://docs.ansible.com/ansible/devel/modules/aix_inittab_module.html)
+  - [aix_inittab](https://docs.ansible.com/ansible/latest/collections/community/general/aix_inittab_module.html)
   - [aix_lvg](https://docs.ansible.com/ansible/devel/modules/aix_lvg_module.html)
   - [aix_lvol](https://docs.ansible.com/ansible/devel/modules/aix_lvol_module.html)
   - [installp](https://docs.ansible.com/ansible/devel/modules/installp_module.html)
