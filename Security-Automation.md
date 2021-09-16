@@ -30,6 +30,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 * [What security automation is all about](https://www.ansible.com/blog/the-journey-to-security-automation)
 * [Ansible Security Workshop exercises](https://ansible.github.io/workshops/exercises/ansible_security/)
 * [Security Automation playlist in our Ansible youtube channel](https://www.youtube.com/playlist?list=PLdu06OJoEf2a16c43CTTaW5-GPP6KzC6L)
+* [Security Roadmap until Dec 2021](https://github.com/ansible/community/wiki/Security:2021-Till-Dec-Roadmap)
 
 ## Latest Security Blogs
 
