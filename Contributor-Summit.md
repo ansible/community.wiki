@@ -10,6 +10,14 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 Join us online on **Tuesday, September 28** and **Friday, October 1** - we are planning 2 days of program for you!
 
+**Time:** 13:00 - 21:00 UTC (check your local time for [Tuesday](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Ansible+Contributor+Summit+2021.09&iso=20210928T13&ah=8), [Friday](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Ansible+Contributor+Summit+2021.09&iso=20211001T13&ah=8))
+
+**Matrix Chat (preferred):** [Ansible Social Room](https://matrix.to/#/#social:ansible.com), [Main Conference Room](https://matrix.to/#/#summit:ansible.com) and [Training Room](https://matrix.to/#/#workshops:ansible.com)
+
+**IRC:** [#ansible-social](https://web.libera.chat/#ansible-social), [#ansible-conf](https://web.libera.chat/#ansible-conf) and [#ansible-workshops](https://web.libera.chat/#ansible-workshops) on Libera Chat (same rooms, bridged)
+
+**YouTube live streams:** [Day 1](https://youtu.be/rk73ND-uP3A) and [Day 2](https://youtu.be/CbGMUiHpJs0) (embedded in the Main Conference Room if you're using the Element client for Matrix)
+
 Which day should you attend?
 * If you are wondering what it means to "contribute" to Ansible, or if you have been using Ansible for a while and are thinking of ways to get more involved with the project and community, then Day 1 (September 28) is for you!
 * If you have already been contributing or participating in our previous Contributor Summits, you are still welcome to attend Day 1, however we think that Day 2 (October 1) will be more interesting for you.
