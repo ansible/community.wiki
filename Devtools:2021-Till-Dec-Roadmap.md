@@ -66,7 +66,8 @@ Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix ro
 
 ### Ansible lint:
 
-*. Bug fixes [WIP]
+*. Bug fixes [WIP] 
+
 *. Supportability assessment
    1) Dependency matrix
    2) Packaging
@@ -76,6 +77,7 @@ Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix ro
 ### Molecule:
 
 *. Bug fixes [WIP]
+
 *. Supportability assessment
    1) Dependency matrix
    2) Packaging
