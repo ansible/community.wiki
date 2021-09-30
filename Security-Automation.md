@@ -13,15 +13,15 @@ Checkout all the available security vendors integration with Ansible security at
 |:----------------------|:-----------------------------------------------------------|:---------|:---------------|
 |**Sumit Jaiswal**      |[justjais](https://github.com/justjais)                     |Lead      |Red Hat/Ansible |
 |**Massimo Ferrari**    |[cross-logic](https://github.com/cross-logic)               |Lead      |Red Hat/Ansible |
-|**Abhijeet Kasurde**   | [Akasurde](https://github.com/Akasurde)                    |Member    |Red Hat/Ansible |
-|**James Cassell**      |[jamescassell](https://github.com/jamescassell)                     |Reviewer      | Independent  |
-|**Thomas Young**      |[tyoung2018](https://github.com/tyoung2018)                     |Reviewer      | Red Hat |
-|**Jonathan Lozada De La Matta**    |[jlozadad](https://github.com/jlozadad)         |Member           | Red Hat |
-|**Francisco Ramirez**    |[Cisco-redhat](https://github.com/Cisco-redhat)         |Member           | Red Hat |
-|**Craig Brandt**    |[craig-br](https://github.com/craig-br)         |Member           | Red Hat |
+|**Craig Brandt**    |[craig-br](https://github.com/craig-br)         |Member           | Red Hat/Ansible |
+|**Jamie Becke**   | [jamieb-ansible](https://github.com/jamieb-ansible)                    |Member    |Red Hat/Ansible |
+|**Nelson Hsu**      |[ndhsu](https://github.com/ndhsu)                     |Member      | Red Hat/Ansible  |
+|**Lydie Mode Malivert**      |[lmalivert](https://github.com/lmalivert)                     |Member      | Red Hat/Ansible |
+|**Iftikhar Khan**    |[ikhan2010](https://github.com/ikhan2010)         |Member           | Red Hat/Ansible |
+
 
 *Add yourself to this list as a [Reviewer (help review PRs)](https://github.com/ansible/community/wiki/Roles#reviewer)
-or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member) and join the IRC Channel! :)*
+or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/wiki/Roles#member) and join the #ansible-security Libera chat Channel! :)*
 
 ## Useful Links
 
