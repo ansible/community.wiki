@@ -5,7 +5,7 @@
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/network).
 
-We have **weekly meetings on Wednesdays at [16:00 UTC](http://www.thetimezoneconverter.com/?t=16:00&tz=UTC)** ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/network.ics)) on [matrix](https://matrix.to/#/#network:ansible.com) and (bridged) to [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels) `#ansible-network`.
+We have **weekly meetings on Wednesdays at [16:00 UTC](http://www.thetimezoneconverter.com/?t=16:00&tz=UTC)** ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/network.ics)) on [matrix](https://matrix.to/#/#network:ansible.com) and (bridged) [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels) `#ansible-network`.
 
 Meeting minutes and logs are available
 [by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=network_working_group).
