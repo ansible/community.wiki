@@ -18,15 +18,13 @@ This wiki space for the Docs working group is used for group coordination.
 
 ## Leads
 
-* [Alicia Cozine](https://github.com/acozine), acozine
 * [Sandra McCann](https://github.com/samccann), samccann
-* [Lydie Mode-Malivert](https://github.com/lmalivert), lmodemal
-
+* [Aine Riordan](https://github.com/ariordan-redhat), ariordan-redhat
 ## Active Members
 
 * [Felix Fontein](https://github.com/felixfontein), felixfontein
 * [John Barker](https://github.com/gundalow), gundalow
-* [Chris Budzilowicz](https://github.com/cbudz), cbudz
+* [Brian Scholer]https://github.com/briantist, briantist
 * [Aaron Longchamps](https://github.com/alongchamps), alongchamps
 * [greet scoot](https://github.com/corserp), corserp
 * [Toshio Kuratomi](https://github.com/abadger), abadger1999
