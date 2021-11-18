@@ -1,6 +1,6 @@
 Status: **PLANNED**
 
-*The Ansible devtools roadmap items for Ansible Automation Platfrom (AAP) are updated on regular basis in the [GitHub Project Board](https://github.com/orgs/ansible/projects/72?card_filter_query=label%3Aaap).* 
+*The Ansible devtools roadmap items are updated on regular basis in the [GitHub Project Board](https://github.com/orgs/ansible/projects/72).* 
 
 Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix room](https://matrix.to/#/#devtools:ansible.im)
 
@@ -10,7 +10,10 @@ Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix ro
 
 ## Follow our progress:
 
-[GitHub Project Board](https://github.com/orgs/ansible/projects/72?card_filter_query=label%3Aaap).
+[Overall](https://github.com/orgs/ansible/projects/72)
+
+[Ansible Automation Platform](https://github.com/orgs/ansible/projects/72?card_filter_query=label%3Aaap)
+
 
 
 
