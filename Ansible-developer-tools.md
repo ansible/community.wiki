@@ -36,7 +36,8 @@ The tools that the working group will focus on
 
 
 **Roadmap**
-  - [[2021 Till Dec Roadmap|Devtools:2021-Till-Dec-Roadmap]]
+The roadmap is updated on regular basisi
+  - [[Ansible Devtools Roadmap|Devtools:Ansible-devtools-Roadmap]]
 
 Feel free to discuss anything related to Ansible devtools!
 
