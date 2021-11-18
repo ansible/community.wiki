@@ -36,7 +36,9 @@ The tools that the working group will focus on
 
 
 **Roadmap**
-The roadmap is updated on regular basis
+
+
+The roadmap items are updated on regular basis
   - [[Ansible Devtools Roadmap|Devtools:Ansible-devtools-Roadmap]]
 
 Feel free to discuss anything related to Ansible devtools!
