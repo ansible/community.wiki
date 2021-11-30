@@ -12,5 +12,5 @@ Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix ro
 
 [Overall](https://github.com/orgs/ansible/projects/86/views/4)
 
-[Ansible Automation Platform](https://github.com/orgs/ansible/projects/86/views/4?filterQuery=labels%3Aaap)
+[Ansible Automation Platform](https://github.com/orgs/ansible/projects/86/views/7)
 
