@@ -1,6 +1,6 @@
 Status: **PLANNED**
 
-*The Ansible devtools roadmap items are updated on regular basis in the [GitHub Project Board](https://github.com/orgs/ansible/projects/72).* 
+*The Ansible devtools roadmap items are updated on regular basis in the [GitHub Project Board](https://github.com/orgs/ansible/projects/86/views/4).* 
 
 Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix room](https://matrix.to/#/#devtools:ansible.im)
 
@@ -10,7 +10,7 @@ Feedback welcome in `#ansible-devtools` on IRC Libera.chat and in the [matrix ro
 
 ## Follow our progress:
 
-[Overall](https://github.com/orgs/ansible/projects/72)
+[Overall](https://github.com/orgs/ansible/projects/86/views/4)
 
-[Ansible Automation Platform](https://github.com/orgs/ansible/projects/72?card_filter_query=label%3Aaap)
+[Ansible Automation Platform](https://github.com/orgs/ansible/projects/86/views/4?filterQuery=labels%3Aaap)
 
