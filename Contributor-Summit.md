@@ -4,29 +4,16 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ## Upcoming Event
 
-### Ansible Contributor Summit 2021.09 - Virtual (September 28 & October 1, 2021)
-
-![](https://i.imgur.com/H4PC7MK.png)
-
-Join us online on **Tuesday, September 28** and **Friday, October 1** - we are planning 2 days of program for you!
-
-**Time:** 13:00 - 21:00 UTC (check your local time for [Tuesday](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Ansible+Contributor+Summit+2021.09&iso=20210928T13&ah=8), [Friday](https://www.timeanddate.com/worldclock/fixedtime.html?msg=Ansible+Contributor+Summit+2021.09&iso=20211001T13&ah=8))
-
-**Matrix Chat (preferred):** [Ansible Social Room](https://matrix.to/#/#social:ansible.com), [Main Conference Room](https://matrix.to/#/#summit:ansible.com) and [Training Room](https://matrix.to/#/#workshops:ansible.com)
-
-**IRC:** [#ansible-social](https://web.libera.chat/#ansible-social), [#ansible-conf](https://web.libera.chat/#ansible-conf) and [#ansible-workshops](https://web.libera.chat/#ansible-workshops) on Libera Chat (same rooms, bridged)
-
-**YouTube live streams:** [Day 1](https://youtu.be/rk73ND-uP3A) and [Day 2](https://youtu.be/CbGMUiHpJs0) (embedded in the Main Conference Room if you're using the Element client for Matrix)
-
-Which day should you attend?
-* If you are wondering what it means to "contribute" to Ansible, or if you have been using Ansible for a while and are thinking of ways to get more involved with the project and community, then Day 1 (September 28) is for you!
-* If you have already been contributing or participating in our previous Contributor Summits, you are still welcome to attend Day 1, however we think that Day 2 (October 1) will be more interesting for you.
-
-**Registration:** please register for this free event on [Eventbrite](https://ansiblecs202109.eventbrite.com/?aff=github) (one or both days), so that we can contact you with updates such as how to join the conference, possible changes, follow-up surveys/feedback etc.
-
-**Planning:** The Contributor Summit agenda is still being worked on, please take a look at the [event HackMD note](https://hackmd.io/@ansible-community/contrib-summit-202109), and bookmark it as it will be updated regularly to reflect the latest agenda.
+* Details coming soon
 
 ## Past Events
+
+### Ansible Contributor Summit 2021.09 - Virtual (September 28 & October 1, 2021)
+
+* IRC [summary](https://meetbot.fedoraproject.org/ansible-conf/2021-09-28/contributor_summit_day_1.2021-09-28-13.06.html) and [log](https://meetbot.fedoraproject.org/ansible-conf/2021-09-28/contributor_summit_day_1.2021-09-28-13.06.log.html)
+* [Video recording](https://youtu.be/rk73ND-uP3A)
+* HackMD [planning/agenda + meeting notes](https://hackmd.io/@ansible-community/contrib-summit-202109)
+* [Presentation Slides](https://ansible.github.io/community/decks/contrib-summit-2021.09/)
 
 ### Ansible Contributor Summit 2021.06 - Virtual (June 8, 2021)
 
