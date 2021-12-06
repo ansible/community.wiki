@@ -162,6 +162,8 @@ These checklists change over time so search for a similar issue for releases tha
 ## Updating intersphinx links
 
 We use the [intersphinx links extension](https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html) to provide easy cross-references. After each release, we need to update those links as follows from within a local copy of the devel branch:
-1. source hacking/env_setup
-2. hacking/build-ansible.py update-intersphinx-cache -o docs/docsite -c docs/docsite/sphinx_conf/all_conf.py
-3. merge and backport to the appropriate stable branch associated with the release.
+
+1. add intersphinx_mapping for the new release to docs/docsite/sphinx_conf/all_conf.py (e.g. 'ansible_3': ('https://docs.ansible.com/ansible/3/', (None, '../ansible_3.inv')),)
+2. source hacking/env_setup
+3. hacking/build-ansible.py update-intersphinx-cache -o docs/docsite -c docs/docsite/sphinx_conf/all_conf.py
+4. merge and backport to the appropriate stable branch associated with the release.
