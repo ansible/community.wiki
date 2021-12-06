@@ -154,8 +154,8 @@ Starting with Ansible 2.10, we have server side redirects in place to allow the 
 
 Since we now have two releases - [Ansible](https://docs.ansible.com/ansible/latest/index.html) and [ansible-core](https://docs.ansible.com/ansible-core/devel/index.html), we also have two checklists for how to prepare and publish a new docset for each.
 The most recent examples are:
-* [Ansible 4 github issue](https://github.com/ansible/ansible/issues/74576)
-* [ansible-core 2.11 issue](https://github.com/ansible/ansible/issues/74422)
+* [Ansible 5 github issue](https://github.com/ansible/ansible/issues/75884)
+* [ansible-core 2.11 issue](https://github.com/ansible/ansible/issues/75883)
 
 These checklists change over time so search for a similar issue for releases that come after these two.
 
@@ -163,7 +163,7 @@ These checklists change over time so search for a similar issue for releases tha
 
 We use the [intersphinx links extension](https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html) to provide easy cross-references. After each release, we need to update those links as follows from within a local copy of the devel branch:
 
-1. add intersphinx_mapping for the new release to docs/docsite/sphinx_conf/all_conf.py (e.g. 'ansible_3': ('https://docs.ansible.com/ansible/3/', (None, '../ansible_3.inv')),)
+1. add intersphinx_mapping for the new release to each of the conf.py files except 2.10 ( eg docs/docsite/sphinx_conf/all_conf.py adds 'ansible_5': ('https://docs.ansible.com/ansible/5/', (None, '../ansible_5.inv')),)
 2. source hacking/env_setup
 3. hacking/build-ansible.py update-intersphinx-cache -o docs/docsite -c docs/docsite/sphinx_conf/all_conf.py
 4. merge and backport to the appropriate stable branch associated with the release.
