@@ -161,9 +161,14 @@ These checklists change over time so search for a similar issue for releases tha
 
 ## Updating intersphinx links
 
-We use the [intersphinx links extension](https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html) to provide easy cross-references. After each release, we need to update those links as follows from within a local copy of the devel branch:
+We use the [intersphinx links extension](https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html) to provide easy cross-references. We use this so we can link to python and jinja2 modules on other docsites, with a simple format like python:`foo_module` instead of a hard-coded url.
+We also use these so local builds of the docs will succeed despite the absence of external resources like the Python docs or older versions of our docs.
+
+After each release, we need to update those links as follows from within a local copy of the devel branch:
 
 1. add intersphinx_mapping for the new release to each of the conf.py files except 2.10 ( eg docs/docsite/sphinx_conf/all_conf.py adds 'ansible_5': ('https://docs.ansible.com/ansible/5/', (None, '../ansible_5.inv')),)
 2. source hacking/env_setup
 3. hacking/build-ansible.py update-intersphinx-cache -o docs/docsite -c docs/docsite/sphinx_conf/all_conf.py
 4. merge and backport to the appropriate stable branch associated with the release.
+
+(note - if we ever split the docsite up, we may need to reintroduce a patch that was removed here - https://github.com/ansible/ansible/pull/70826)
