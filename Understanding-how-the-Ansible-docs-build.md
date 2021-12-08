@@ -162,7 +162,7 @@ These checklists change over time so search for a similar issue for releases tha
 ## Updating intersphinx links
 
 We use the [intersphinx links extension](https://www.sphinx-doc.org/en/master/usage/extensions/intersphinx.html) to provide easy cross-references. We use this so we can link to python and jinja2 modules on other docsites, with a simple format like python:`foo_module` instead of a hard-coded url.
-We also use these so local builds of the docs will succeed despite the absence of external resources like the Python docs or older versions of our docs.
+We also use these so local builds of the docs will succeed despite the absence of external resources like the Python docs or older versions of our docs. See [this pr](https://github.com/ansible/ansible/pull/68090) for other details.
 
 After each release, we need to update those links as follows from within a local copy of the devel branch:
 
