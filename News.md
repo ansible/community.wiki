@@ -15,7 +15,7 @@ The Bullhorn is our newsletter for the Ansible developer community. If you have 
 
 Subscribe to The Bullhorn [here](http://eepurl.com/gZmiEP).
 
-* [Issue #40](https://mailchi.mp/redhat/the-bullhorn-40) (short link: [bit.ly/thebullhorn40](https://bit.ly/thebullhorn40))
+* [Issue #40](https://mailchi.mp/redhat/the-bullhorn-40) (short link: [bit.ly/thebullhorn40](https://bit.ly/thebullhorn40)) - last issue of 2021
 * [Issue #39](https://mailchi.mp/redhat/the-bullhorn-39) (short link: [bit.ly/thebullhorn39](https://bit.ly/thebullhorn39))
 * [Issue #38](https://mailchi.mp/redhat/the-bullhorn-38) (short link: [bit.ly/thebullhorn38](https://bit.ly/thebullhorn38))
 * [Issue #37](https://mailchi.mp/redhat/the-bullhorn-37) (short link: [bit.ly/thebullhorn37](https://bit.ly/thebullhorn37))
@@ -38,8 +38,8 @@ Subscribe to The Bullhorn [here](http://eepurl.com/gZmiEP).
 * [Issue #20](https://mailchi.mp/redhat/the-bullhorn-20) (short link: [bit.ly/thebullhorn20](https://bit.ly/thebullhorn20))
 * [Issue #19](https://mailchi.mp/redhat/the-bullhorn-19) (short link: [bit.ly/thebullhorn19](https://bit.ly/thebullhorn19))
 * [Issue #18](https://mailchi.mp/redhat/the-bullhorn-18) (short link: [bit.ly/thebullhorn18](https://bit.ly/thebullhorn18))
-* [Issue #17](https://mailchi.mp/redhat/the-bullhorn-17) (short link: [bit.ly/thebullhorn17](https://bit.ly/thebullhorn17))
-* [Issue #16](https://mailchi.mp/redhat/the-bullhorn-16) (short link: [bit.ly/thebullhorn16](https://bit.ly/thebullhorn16))
+* [Issue #17](https://mailchi.mp/redhat/the-bullhorn-17) (short link: [bit.ly/thebullhorn17](https://bit.ly/thebullhorn17)) - first issue of 2021
+* [Issue #16](https://mailchi.mp/redhat/the-bullhorn-16) (short link: [bit.ly/thebullhorn16](https://bit.ly/thebullhorn16)) - last issue of 2020
 * [Issue #15](https://mailchi.mp/redhat/the-bullhorn-15) (short link: [bit.ly/thebullhorn15](https://bit.ly/thebullhorn15))
 * [Issue #14](https://mailchi.mp/redhat/the-bullhorn-14) (short link: [bit.ly/thebullhorn14](https://bit.ly/thebullhorn14))
 * [Issue #13](https://mailchi.mp/redhat/the-bullhorn-13) (short link: [bit.ly/thebullhorn13](https://bit.ly/thebullhorn13))
