@@ -8,11 +8,12 @@ To diversify Ansible contributors and become a more welcoming community to all.
 [moz://a Diversity and Inclusion Slide Deck](https://docs.google.com/presentation/d/13UxBGj2lI66SLjl6sp4NE3DH2ndT0k5QM0pPyyzZXuY/edit#slide=id.g3240500814_4_109)
 
 ## Communication
+Matrix: [diversity](https://matrix.to/#/#diversity:ansible.com)
 IRC: #ansible-diversity on Libera Chat https://web.libera.chat/#ansible-diversity
 
 ## Meetings
 
-Meetings are every other Thursday (e.g; 2021/01/07, 2021/01/21) on IRC at 19:00 UTC.
+Meetings are currently on hiatus as we try a more asynchronous approach to our D&I discussions and planning. See the communications channels above and our project board below to participate. We would love your ideas and help in driving this initiative in the Ansible community.
 
 ## Projects
 
