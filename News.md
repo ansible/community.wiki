@@ -11,7 +11,15 @@ The Ansible News Working Group sources, curates, and promotes existing Ansible-r
 
 ## The Bullhorn
 
-The Bullhorn is our newsletter for the Ansible developer community. If you have any questions or content you’d like to share, please reach out to us at the-bullhorn@redhat.com, or directly [contribute/suggest content](https://github.com/ansible/community/issues/546) for upcoming issues.
+![image](https://user-images.githubusercontent.com/2913667/87582216-c51ad500-c6e2-11ea-8107-1c708cb9c27c.png)
+
+The Bullhorn is our newsletter for the Ansible developer community.
+
+If you have _anything_ to share about what you've been up to with Ansible lately, at any time, simply hop into [#social:ansible.com](https://matrix.to/#/#social:ansible.com) (the Ansible Social room on Matrix) and leave a message, tagging [newsbot](https://matrix.to/#/@newsbot:ansible.im). Your update will then be included in the next edition of the Bullhorn (pending editor approval, of course).
+
+If you're on IRC, you can join the [#ansible-social](https://web.libera.chat/#ansible-social) channel on Libera.Chat and mention `newsbot[m]` with your update, which will achieve the same.
+
+Don't hesitate to ping us ([cybette](https://matrix.to/#/@cybette:ansible.im)/[gwmngilfen](https://matrix.to/#/@gwmngilfen:ansible.im)) on Matrix/IRC if you have any questions!
 
 Subscribe to The Bullhorn [here](http://eepurl.com/gZmiEP).
 
