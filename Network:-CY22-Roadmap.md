@@ -19,27 +19,21 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * eos_snmp_server
 * eos_hostname
 * eos_banner_global
-* eos_spanning_tree
 * ios_snmp_server
 * ios_hostname
 * ios_banner_global
-* ios_spanning_tree
 * nxos_snmp_server
 * nxos_hostname
 * nxos_banner_global
-* nxos_spanning_tree
 * junos_snmp_server
 * junos_hostname
 * junos_banner_global
-* junos_spanning_tree
 * iosxr_snmp_server
 * iosxr_hostname
 * iosxr_banner_global
-* iosxr_spanning_tree
 * vyos_snmp_server
 * vyos_hostname
 * vyos_banner_global
-* vyos_spanning_tree
 
 ### Network resource module enhancements:
 * Modify fact gathering logic into resource module code path - Gather facts ends up as an action plugin, Derive argspec from doc string
