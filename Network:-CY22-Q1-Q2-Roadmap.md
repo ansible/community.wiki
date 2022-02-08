@@ -64,10 +64,10 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * Make libssh default connection plugin
 
 ## ansible_plugin_builder collection:
-[ansible_plugin_builder] (https://github.com/ansible-collections/ansible.plugin_builder)
+[ansible_plugin_builder](https://github.com/ansible-collections/ansible.plugin_builder)
 
 ## community.yang collection:
-[yang] (https://github.com/ansible-collections/community.yang)
+[yang](https://github.com/ansible-collections/community.yang)
 
 * Create and release ansible.yang collection
 * Improve unit test/integration test coverages
