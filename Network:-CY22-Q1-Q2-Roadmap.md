@@ -6,11 +6,11 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 
 ## Ansible Network Working Group:
 
-[Network Group](https://github.com/ansible/community/wiki/Network).
+[Network Group](https://github.com/ansible/community/wiki/Network)
 
 ## Follow our progress:
 
-[GitHub Project Board](https://github.com/orgs/ansible-collections/projects/3).
+[GitHub Project Board](https://github.com/orgs/ansible-collections/projects/3)
 
 ## Network Platform Collections: 
 [EOS](https://github.com/ansible-collections/eos), [NXOS](https://github.com/ansible-collections/nxos), [IOS](https://github.com/ansible-collections/ios), [IOS-XR](https://github.com/ansible-collections/iosxr), [JUNOS](https://github.com/ansible-collections/junos), [VYOS](https://github.com/ansible-collections/vyos).
@@ -39,9 +39,9 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * Modify fact gathering logic into resource module code path - Gather facts ends up as an action plugin, Derive argspec from doc string
 
 ## ansible.netcommon collection:
-[NETCOMMON](https://github.com/ansible-collections/ansible.netcommon).
+[NETCOMMON](https://github.com/ansible-collections/ansible.netcommon)
 
-* Move Base terminal/cliconf plugin to netcommon from core.
+* Move Base terminal/cliconf plugin to netcommon from core
 * Make libssh default connection plugin
 * Enable “import modules” default
 * GRPC connection plugin work
@@ -51,7 +51,7 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 
 
 ## ansible.utils collection:
-[UTILS](https://github.com/ansible-collections/ansible.UTILS).
+[UTILS](https://github.com/ansible-collections/ansible.UTILS)
 
 * validate config action plugin
 * ip filter test plugins
@@ -59,7 +59,7 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * fact_diff as filter/lookup plugin
 
 ## ansible-pylibssh:
-[PYLIBSSH](https://github.com/ansible/pylibssh).
+[PYLIBSSH](https://github.com/ansible/pylibssh)
 
 * Make libssh default connection plugin
 
