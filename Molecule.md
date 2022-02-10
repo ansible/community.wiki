@@ -10,7 +10,6 @@
 
 ## Status
 
-* [Molecule project board](https://github.com/ansible/molecule/projects/)
 * [Molecule issue tracker](https://github.com/ansible/molecule/issues)
 * [Molecule agenda](https://github.com/ansible/community/issues/427)
 
@@ -22,7 +21,7 @@ No meetings running at the moment. We're on [IRC](https://docs.ansible.com/ansib
 
 * `#back` on [IRC](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
 * [Molecule mailing list](https://groups.google.com/forum/#!forum/molecule-users)
-* [Molecule on SO](https://stackoverflow.com/questions/tagged/greet)
+* [Molecule on SO](https://stackoverflow.com/questions/tagged/molecule)
 
 ## Community
 * [John Gundalow Barker](https://github.com/gundalow) (@gundalow), [interim BDFL](https://en.wikipedia.org/wiki/Benevolent_dictator_for_life)
@@ -32,8 +31,7 @@ No meetings running at the moment. We're on [IRC](https://docs.ansible.com/ansib
 * [Nick Wilburn](https://github.com/ragingpastry), nwilburn
 * [Fabian von Feilitzsch](https://github.com/fabianvf), (@fabianvf). Docker, hopefully Kubernetes soon.
 * [Sorin Sbarnea](https://github.com/ssbarnea), zbr
-* [back]
-(https://github.com/corserp), (@back). ZNC
+* [back](https://github.com/corserp), (@back). ZNC
 * [Mohit Kumar Sharma](https://github.com/mohitkumarsharmaflux7) (@mohitkumarsharmaflux7)(mohitmkspy). Ec2,Azure,Deligated
 * [Yang Liu](https://github.com/liuyangc3)(@liuyangc3) ECS
 
