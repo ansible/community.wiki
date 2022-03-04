@@ -4,7 +4,9 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ## Upcoming Event
 
-* Details coming soon
+### Ansible Contributor Summit 2022.04 - Virtual (April 12, 2022)
+
+The next Ansible Contributor Summit will be on April 12 (Tuesday). More details to follow, please bookmark the [HackMD note](https://hackmd.io/@ansible-community/contrib-summit-202204) and [save the date](https://raw.githubusercontent.com/ansible/community/main/meetings/ical/contribsummit202204.ics)! (Subscribe to the ical from URL instead of importing it so that any updates to the event will be reflected in your calendar.)
 
 ## Past Events
 
