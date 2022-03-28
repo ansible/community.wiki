@@ -7,7 +7,7 @@
    * [Accounts on](#accounts-on)
    * [Credentials for](#credentials-for)
 * [During the Development Stage](#during-the-development-stage)
-* [Alpha 1](#alpha-1)
+* [Before code freeze](#before-code-freeze)
 * [Starting a new release branch](#starting-a-new-release-branch)
    * [Reporting deprecated features](#reporting-recurring-cleanups)
    * [Protecting the stable branches](#protecting-the-stable-branches)
@@ -77,55 +77,42 @@
   * This lets others see the status of each feature
   * Can link to proposal, PR, issue, project board depending on the feature
 
-## Alpha 1
+## Before code freeze
 * Check in with developers whether features are merged
 * Remove features that are going to be punted from the roadmap for the release.
 
 ## Starting a new release branch
 
-* Usually around beta 1
-* Tag the branchpoint in devel so people can tell what commits were made to devel during the X.Y development cycle
-  * git tag -a 'stable-X.Y-branchpoint' -m 'Branch stable-X.Y'
-* Create branch stable-X.Y from devel
-  * git checkout -b stable-2.8 
-* in new branch lib/ansible/release.py: 
-  * verify ```__codename__``` is set to the selected codename for the release
-  * ```__version__``` should be right as it is updated by the release scripts.  When we branch after alpha1, it should be 'X.Y.0a1.post0'.  If we branch before alpha1 it should be 'X.Y.0.dev0'
+This is done at code freeze, usually 2 weeks before beta 1 is released.
+
+* Create branch ```stable-X.Y``` from devel:
+  * ```git checkout -b stable-X.Y```
 * Open a PR against **devel** with the following changes:
-  * lib/ansible/release.py:
-    * set ```__version__``` to ```X.$(Y+1).0.dev0```   (If  we're releasing 2.6, ```__version__``` in devel should be ```'2.7.0.dev0'```
-    * set ```__codename__``` to the selected codename for the next release
-    * Add the new codename to ```.github/RELEASE_NAMES.yml``` so that we know that name has already been used.
-  * Delete everything under changelogs/fragments. This allows the next release to accumulate its changelog fragments without duplication, since the fragments are sorted into releases by tags that aren't applied to devel). Then create a stub changelog fragment for the new branch as changelogs/fragments/vX.Y+1.0-initial-commit.yaml with just an empty dict (```{}```)
-  * Delete any generated changelogs from any “in place” releases under changelogs/CHANGELOG-*.rst.
-  * Delete changelogs/.changes.yaml which keeps state information for the changelog tool to know what releases a fragment was added for. 
-  * Create a new blank porting guide and move it into place:
+  * Delete everything under ```changelogs/fragments/``` so the fragments won't be duplicated in the $(Y+1) release.
+  * Create a stub fragment for the new branch as ```changelogs/fragments/vX.$(Y+1).0-initial-commit.yaml``` with an empty dict (```{}```).
+  * Create a new blank porting guide:
     ```
-     hacking/build-ansible.py porting_guide --version X.Y+1
-     mv porting-guide-X.Y+1.rst docs/docsite/rst/porting_guides/porting_guide_X.Y+1.rst
-     git add docs/docsite/rst/porting_guides/porting_guide_X.Y+1.rst
-     ```
-  * The PR bumping version in devel will also cause some of our checks to fail.  You'll need to create a PR to fix those as well:
-    * Error E103 (example: ```lib/ansible/modules/cloud/amazon/_ec2_ami_find.py:0:0: E103 Did not find a call to removed_module()```) means that the module needs to be replaced with a removed_module() stub (so ansible-doc and documentation can say the module has been removed).
-      * Change the ```status``` in ```ANSIBLE_METADATA``` to ```removed```.
-      * Replace the remaining code with:
-        ``` python
-            from ansible.module_utils.common.removed import removed_module
+     hacking/build-ansible.py porting-guide --version X.$(Y+1)
+     git add docs/docsite/rst/porting_guides/porting_guide_core_X.$(Y+1).rst
+    ```
+  * Add the porting guide to the top of the list in ```docs/docsite/rst/porting_guides/core_porting_guides.rst```.
+  * In ```lib/ansible/release.py```:
+    * set ```__version__``` to ```X.$(Y+1).0.dev0```.
+    * set ```__codename__``` to the selected codename for the next release.
+  * Add the new codename to ```.github/RELEASE_NAMES.yml``` so that we know that name has already been used.
+  * Update ``changelogs/changelog.yaml`` setting `ancestor` to ```X.Y.0```.
+  * Verify that a full sanity test run passes without warnings (other than for "base branch"):
+    * ```ansible-test sanity --docker -v --allow-disabled```
+    * The PR will require temporary ignore entries in ```test/sanity/ignore.txt``` for deprecation related sanity test failures.
 
+## After a new release branch is created
 
-            if __name__ == '__main__':
-                removed_module(removed_in='2.9')
-        ```
-      * Removed modules also need to be skipped for ansible-doc tests.  Add them to ```test/sanity/ansible-doc/skip.txt```
-      * Add the removed modules to the porting-guide-X.Y.rst that you created above (Modules removed section)
-      * You may also have to touch up previous porting guides which linked to the removed modules.  The docs no longer exist so they can no longer be links
-    * Error E322 (example: ```test/sanity/validate-modules/ignore.txt:1:1: A102 Remove since "lib/ansible/modules/cloud/amazon/_ec2_ami_find.py" passes "E322" test```).  If this refers to a module which is being turned into a removed_module() stub, simply remove it from the specified ignore.txt as it no longer has meaning.
-* in Launchpad under the ["ansible" account](https://launchpad.net/~ansible) Click "Create a new PPA" and add one for 'ansible-X.Y'  (Consult your secret credentials for account credentials)
+These steps were previously performed as part of the release branch creation and may be out-of-date or obsolete.
 
-* Alert @qe in #testing that the stable-X.Y branch needs to be added to jenkins for tower testing.
+* In Launchpad under the ["ansible" account](https://launchpad.net/~ansible) Click "Create a new PPA" and add one for 'ansible-X.Y'  (Consult your secret credentials for account credentials)
+
+* Alert @qe in #testing that the stable-X.Y branch needs to be added to Jenkins for Tower testing.
   * There is also a point person for tower<=>ansible core integration per release.  These are listed in #testing's topic.
-
-* Fix changelog path in porting guide like [this 2.7 example](https://github.com/ansible/ansible/commit/70f3f084ac69c2946aa76ab37177df2f8ee91be0)
 
 * Update the [Jenkins Nightly RPM](https://url.corp.redhat.com/5187b6e) job to include the new stable branch.
 
