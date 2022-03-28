@@ -105,17 +105,6 @@ This is done at code freeze, usually 2 weeks before beta 1 is released.
     * ```ansible-test sanity --docker -v --allow-disabled```
     * The PR will require temporary ignore entries in ```test/sanity/ignore.txt``` for deprecation related sanity test failures.
 
-## After a new release branch is created
-
-These steps were previously performed as part of the release branch creation and may be out-of-date or obsolete.
-
-* In Launchpad under the ["ansible" account](https://launchpad.net/~ansible) Click "Create a new PPA" and add one for 'ansible-X.Y'  (Consult your secret credentials for account credentials)
-
-* Alert @qe in #testing that the stable-X.Y branch needs to be added to Jenkins for Tower testing.
-  * There is also a point person for tower<=>ansible core integration per release.  These are listed in #testing's topic.
-
-* Update the [Jenkins Nightly RPM](https://url.corp.redhat.com/5187b6e) job to include the new stable branch.
-
 ### Reporting Recurring Cleanups
 
 This procedure is to discover cleanups that need to be performed every release and get them assigned to Core Team members for fixing every release.  Currently reported cleanups are:
