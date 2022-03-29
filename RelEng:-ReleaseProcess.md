@@ -69,7 +69,7 @@
 * ansible user on Launchpad: https://launchpad.net/~ansible/
 
 ### GitHub team:
-* release manager team to push to stable branches.
+* release manager team to push to stabe branches.
 
 ## During the Development Stage
 
@@ -115,7 +115,6 @@ This procedure is to discover cleanups that need to be performed every release a
 
 Steps:
 
-* Remove `ansible-deprecated-version` from `test/lib/ansible_test/_data/sanity/pylint/config/default.cfg`
 * Remove `deprecated-config.py` from `test/sanity/code-smell/skip.txt`
 * Remove `update-bundled.py` from `test/sanity/code-smell/skip.txt`
 * Submit a pull request with this change
