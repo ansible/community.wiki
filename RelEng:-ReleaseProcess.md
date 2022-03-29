@@ -113,19 +113,18 @@ This procedure is to discover cleanups that need to be performed every release a
 * deprecated features in config
 * bundled libraries that need updating
 
-Steps:
+First, make sure an `ansible-core X.Y` project has been created to track the issues.
 
-* Remove `deprecated-config.py` from `test/sanity/code-smell/skip.txt`
-* Remove `update-bundled.py` from `test/sanity/code-smell/skip.txt`
-* Submit a pull request with this change
-* Once CI has completed, if there are any cleanups to be performed, CI should fail and give a list of those failures. You can wait for the bot to comment providing this list.
-* Create issues for all scheduled code deprecations. This can be done using the `hacking/create_deprecated_issues.py` script (This script does not work for deprecated-config currently).
-  * Create a file with the `ansible-deprecated-version` issues discovered by pylint in the pylint standard output. (can copy-paste the output from shippable's pylint test)
-  * Execute `hacking/build-ansible.py file-deprecation-tickets deprecated.txt  --template hacking/deprecated_issue_template.md --project-name 'ansible 2.10'`
-    * The `project-name` is the name of a github project for the next release to add the issues to.  You may omit this if you don't want to track them.
-* Create issues for `deprecated-config`
-* Create issues for `update-bundled`
-* Close the meta-pull request enabling the tests once you've opened the new issues.
+Steps to create issues for `deprecated-config` and `update-bundled` sanity tests:
+
+* Run `hacking/create_deprecation_bug_reports.py` to see what issues need to be created.
+* If the output looks acceptable, run again with the `--create` option.
+
+Steps to create issues for `pylint` reported deprecations:
+
+* Create issues for all scheduled code deprecations. This can be done using the `hacking/create_deprecated_issues.py` script:
+  * Create a file with the `ansible-deprecated-version` issues discovered by `pylint` when running `ansible-test sanity --test pylint`.
+  * Execute `hacking/build-ansible.py file-deprecation-tickets deprecated.txt --template hacking/deprecated_issue_template.md --project-name 'ansible-core $(X.Y)'` with the correct version substituted.
 
 ### Protecting the stable branches
 
