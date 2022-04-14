@@ -23,6 +23,7 @@ Don't hesitate to ping us ([cybette](https://matrix.to/#/@cybette:ansible.im)/[g
 
 Subscribe to The Bullhorn [here](http://eepurl.com/gZmiEP).
 
+* [Issue #54](https://mailchi.mp/redhat/the-bullhorn-54) (short link: [bit.ly/thebullhorn54](https://bit.ly/thebullhorn54))
 * [Issue #53](https://mailchi.mp/redhat/the-bullhorn-53) (short link: [bit.ly/thebullhorn53](https://bit.ly/thebullhorn53))
 * [Issue #52](https://mailchi.mp/redhat/the-bullhorn-52) (short link: [bit.ly/thebullhorn52](https://bit.ly/thebullhorn52))
 * [Issue #51](https://mailchi.mp/redhat/the-bullhorn-51) (short link: [bit.ly/thebullhorn51](https://bit.ly/thebullhorn51))
