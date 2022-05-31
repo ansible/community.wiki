@@ -6,6 +6,7 @@
 This wiki space for the Docs working group is used for group coordination. 
 
 * [Docs Project Board](https://github.com/ansible/ansible/projects/27)
+* [Requests for documentation help](https://github.com/orgs/ansible-community/projects/3/views/1)
 * [Ansible Writing Style Guide](https://docs.ansible.com/ansible/latest/dev_guide/style_guide/index.html)
 * [Writing Tips and Tricks](https://github.com/ansible/community/wiki/Writing-Tips-and-Tricks)
 * [Understanding the Ansible docs build](https://github.com/ansible/community/wiki/Understanding-how-the-Ansible-docs-build)
