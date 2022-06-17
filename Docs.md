@@ -25,13 +25,12 @@ This wiki space for the Docs working group is used for group coordination.
 
 * [Felix Fontein](https://github.com/felixfontein), felixfontein
 * [John Barker](https://github.com/gundalow), gundalow
-* [Brian Scholer]https://github.com/briantist, briantist
+* [Brian Scholer](https://github.com/briantist), briantist
 * [Aaron Longchamps](https://github.com/alongchamps), alongchamps
 * [greet scoot](https://github.com/corserp), corserp
-* [Toshio Kuratomi](https://github.com/abadger), abadger1999
 
 ## Contact
 
-* [#ansible-docs IRC channel](https://libera.chat/guides/findingchannels) on Libera.chat
+* [#docs:ansible.im](https://matrix.to/#/#docs:ansible.im) on Matrix
 * For security-related concerns email security@ansible.com and see our [security disclosure](https://www.ansible.com/security) for more
     information.
