@@ -21,4 +21,4 @@ time ansible-galaxy collection publish community-NAME-VERSION.tar.gz
 
 If you configure Zuul for your project, it can do this based on tagging events:
 
-https://github.com/ansible/project-config/#on-board-new-repo-into-zuul
+https://github.com/ansible/zuul-config#on-board-new-repo-into-zuul
