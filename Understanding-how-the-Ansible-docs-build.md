@@ -154,8 +154,8 @@ Starting with Ansible 2.10, we have server side redirects in place to allow the 
 
 Since we now have two releases - [Ansible](https://docs.ansible.com/ansible/latest/index.html) and [ansible-core](https://docs.ansible.com/ansible-core/devel/index.html), we also have two checklists for how to prepare and publish a new docset for each.
 The most recent examples are:
-* [Ansible 5 github issue](https://github.com/ansible/ansible/issues/75884)
-* [ansible-core 2.11 issue](https://github.com/ansible/ansible/issues/75883)
+* [Ansible 6 github issue](https://github.com/ansible/ansible/pull/78127)
+* [ansible-core 2.13 issue](https://github.com/ansible/ansible/issues/77574)
 
 These checklists change over time so search for a similar issue for releases that come after these two.
 
