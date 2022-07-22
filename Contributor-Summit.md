@@ -4,30 +4,37 @@ The Ansible Contributor Summit is a full day working session especially for comm
 
 ## Upcoming Event
 
-### Ansible Contributor Summit 2022.04 - Virtual (April 12, 2022)
+### Ansible Contributor Summit 2022.10 - part of AnsibleFest 2022 in Chicago (October 17, 2022)
 
-We are happy to announce the next [Ansible Contributor Summit](https://hackmd.io/@ansible-community/contrib-summit-202204/)!
+We are happy to announce the next [Ansible Contributor Summit](https://ansiblecs202210.eventbrite.com/?aff=github)!
 
 ##### Why
 * This is a great opportunity for interested people to meet, discuss related topics, share their stories and opinions, get the latest important updates and just to hang out together.
 * There will be different announcements & presentations by Community, Core, Cloud, Network, and other teams.
 * Current contributors will be happy to share their stories and experiences with newcomers.
-* There will be links to interactive self-paced instruqt scenarios shared during the event that help newcomers learn different aspects of development.
+
+#### Who should attend
+* If you are one of the many community members, Red Hatters, partners, and more contributing to the open source Ansible project and ecosystem
+* Contribution areas can include (but not limited to) being a maintainer, collection author, reviewer/tester, documentation, meetup organizer/speaker, fixing bugs, creating content, teaching/supporting Ansible users
+* If you have already been contributing or participating in our previous Contributor Summits
+* If you are new to contributing to Ansible but will like to learn how to get more involved
 
 ##### Where/when
-Online on Matrix and Youtube. Tuesday, April 12, 2022, 12:00 - 20:00 UTC.
+In Chicago and Online (Matrix/Youtube). Monday, October 17, 2022, Time TBD (based on Central Daylight Time in the US).
 
 ##### How to join
-* Add the event to your calendar. Use the [ical URL](https://raw.githubusercontent.com/ansible/community/main/meetings/ical/contribsummit202204.ics) (for example, in Google Calendar "Add other calendars" > "Import from URL") instead of importing the .ics file so that any updates to the event will be reflected in your calendar.
-* Check out the [Summit page](https://hackmd.io/@ansible-community/contrib-summit-202204/):
-  * Add you name to [attendees](https://hackmd.io/@ansible-community/contrib-summit-202204/%2F-JfWR98UTgOEKL7IDIXbKQ).
-  * Suggest summit [topics](https://hackmd.io/@ansible-community/contrib-summit-202204/%2FzxOZe_FzR7a9-pw6r6_Ypg) that would be interesting to you to hear about.
-  * Vote on and propose changes to [topics](https://hackmd.io/@ansible-community/contrib-summit-202204/%2FzxOZe_FzR7a9-pw6r6_Ypg) suggested by others.
-  * If you want to be a presenter, please contact the Ansible Community team via [ansible-community@redhat.com](mailto:ansible-community@redhat.com).
+* [Pre-register](https://ansiblecs202210.eventbrite.com/?aff=github) for Contributor Summit earliest possible!
+* Also register for [AnsibleFest](https://www.ansible.com/ansiblefest?intcmp=7013a000002i5g8AAA) if you are attending **in person** in Chicago (not needed if you're joining online)
+* Take a look at the [potential topics](https://hackmd.io/@ansible-community/cs202210-planning) and suggest your own
 
 We are looking forward to seeing you! :)
 
 ## Past Events
+
+### Ansible Contributor Summit 2022.04 - Virtual (April 12, 2022)
+
+* [Video recording](https://www.youtube.com/watch?v=mili3ax3V4o)
+* HackMD [planning/agenda + meeting notes](https://hackmd.io/@ansible-community/contrib-summit-202204/)
 
 ### Ansible Contributor Summit 2021.09 - Virtual (September 28 & October 1, 2021)
 
