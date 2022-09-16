@@ -4,9 +4,9 @@ This page shows which tickets should be prioritized by the Ansible AWS Working G
 
 No more than 3 high priority tasks wo are working on as an agreed primary goal for the AWS Working Group.  N.B. we might group together multiple pull requests as one priority task if they area all needed together.  
 
-
-1. [New RDS Module PRs ![current CI status](https://img.shields.io/github/status/s/pulls/ansible/ansible/30746.svg)](https://github.com/ansible/ansible/pull/30746)
-2. [snake <-> camel improvements ready for 2.5 ![current CI status](https://img.shields.io/github/status/s/pulls/ansible/ansible/31400.svg)](https://github.com/ansible/ansible/pull/31400)
+1.
+2.
+3.
 
 ## 1) Top Priority:Need Merge List
 
@@ -44,8 +44,7 @@ These are our current principles for prioritisation of tickets.  Since we are al
 * work that is further into the process should get higher priority
 * bug fixes should get higher priority over new features
 * pull requests which deliver full test cases will be prioritized
-* pull requests without test cases will typically not be prioritized.  To accellerate write test cases. 
-* due to recent difficulties with boto, PRs which replace boto with boto3 or botocore are a priority
+* pull requests without test cases will typically not be prioritized.  To accelerate write test cases. 
 * test cases come in at very high priority
 * features which have a clear maintainer / active engagement should get high priority.
 
