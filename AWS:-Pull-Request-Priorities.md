@@ -13,17 +13,20 @@ No more than 3 high priority tasks wo are working on as an agreed primary goal f
 PR has gone green on CI
 PR has positively been reviewed and approved
 
-[is:pr is:open label:aws  -label:needs_revision sort:updated-desc review:approved ](https://github.com/ansible/ansible/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20label%3Aaws%20%20-label%3Aneeds_revision%20sort%3Aupdated-desc%20review%3Aapproved)
+[is:pr is:open sort:updated-desc -label:needs_revision review:approved (amazon.aws)](https://github.com/ansible-collections/amazon.aws/pulls?q=is%3Apr+is%3Aopen+-label%3Aneeds_revision+sort%3Aupdated-desc+review%3Aapproved)
+[is:pr is:open sort:updated-desc -label:needs_revision review:approved (community.aws)](https://github.com/ansible-collections/community.aws/pulls?q=is%3Apr+is%3Aopen+-label%3Aneeds_revision+sort%3Aupdated-desc+review%3Aapproved)
 
 ## 2) Priority - bug fixes ready to review
 
-[is:pr is:open label:aws label:bugfix_pull_request -label:needs_revision sort:updated-desc ](https://github.com/ansible/ansible/pulls?q=is%3Apr+is%3Aopen+label%3Aaws+label%3Abugfix_pull_request+-label%3Aneeds_revision+sort%3Aupdated-desc)
+[is:pr is:open sort:updated-desc -label:needs_revision label:bug (amazon.aws)](https://github.com/ansible-collections/amazon.aws/pulls?q=is%3Aopen+is%3Apr+-label%3Aneeds_revision+label%3Abug)
+[is:pr is:open sort:updated-desc -label:needs_revision label:bug (community.aws)](https://github.com/ansible-collections/community.aws/pulls?q=is%3Aopen+is%3Apr+-label%3Aneeds_revision+label%3Abug)
 
 ## 3) Priority - tickets ready for community review
 
 these tickets are a good place to start for community members since they can directly get code improvements in quickly.  
 
-[is:pr is:open label:aws sort:updated-desc label:community_review ](https://github.com/ansible/ansible/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20label%3Aaws%20sort%3Aupdated-desc%20label%3Acommunity_review%20)
+[is:pr is:open sort:updated-desc label:community_review (amazon.aws)](https://github.com/ansible-collections/amazon.aws/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3Acommunity_review)
+[is:pr is:open sort:updated-desc label:community_review (community.aws)](https://github.com/ansible-collections/community.aws/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3Acommunity_review)
 
 ### Low priority - excluded from above tickets 
 
@@ -33,7 +36,8 @@ If your ticket in this list then generally, by reading the comments in the ticke
 
 All tickets with Needs revision: - 
 
-[is:pr is:open label:aws label:needs_revision sort:updated-desc ](https://github.com/ansible/ansible/pulls?utf8=%E2%9C%93&q=is%3Apr%20is%3Aopen%20label%3Aaws%20label%3Aneeds_revision%20sort%3Aupdated-desc%20)
+[is:pr is:open sort:updated-desc label:needs_revision (amazon.aws)](https://github.com/ansible-collections/amazon.aws/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3Aneeds_revision)
+[is:pr is:open sort:updated-desc label:needs_revision (community.aws)](https://github.com/ansible-collections/community.aws/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3Aneeds_revision)
 
 # Information on prioritization
 
@@ -51,5 +55,5 @@ These are our current principles for prioritisation of tickets.  Since we are al
 
 ## Further reading.
 
-* [Ansible development process](https://docs.ansible.com/ansible/2.3/community/development_process.html)
-* [Integration test PR document to keep track of adding CI permissions](https://etherpad.net/p/ansible_int_test_prs)
+* [Ansible development process](https://docs.ansible.com/ansible/latest/community/development_process.html)
+* [Ansible AWS collection Developer Guidelines](https://github.com/ansible-collections/amazon.aws/blob/main/docs/docsite/rst/dev_guidelines.rst)
