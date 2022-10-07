@@ -20,12 +20,14 @@ This wiki space for the Docs working group is used for group coordination.
 ## Leads
 
 * [Sandra McCann](https://github.com/samccann), samccann
-* [Aine Riordan](https://github.com/ariordan-redhat), ariordan-redhat
+* [Don Naro](https://github.com/oraNod), orandon
+
 ## Active Members
 
 * [Felix Fontein](https://github.com/felixfontein), felixfontein
 * [John Barker](https://github.com/gundalow), gundalow
 * [Brian Scholer](https://github.com/briantist), briantist
+* [Aine Riordan](https://github.com/ariordan-redhat), ariordan-redhat
 * [Aaron Longchamps](https://github.com/alongchamps), alongchamps
 * [greet scoot](https://github.com/corserp), corserp
 
