@@ -1,6 +1,6 @@
 Status: **PLANNED**
 
-*This is an uncommitted roadmap for 2022 Q1-Q2 (some things might get dropped or added over the period).* 
+*This is an uncommitted roadmap for 2022 Q3-Q4 and 2023 Q1 (some things might get dropped or added over the period).* 
 
 Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://join.slack.com/t/ansiblenetwork/shared_invite/enQtNTU4ODIyNzA1MDkyLWM1YWU2YzUyNjc5ZGIxZjU0YWY2OGYzMGJkMzZmYjE4MzU0YzEyNDVhMDAzYzFmYWQ4NDAwM2ZiMTUxMDYyZTY).
 
