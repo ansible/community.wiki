@@ -30,8 +30,8 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * cli_backup module
 * cli_restore module
 
-## ansible content_builder collection:
-[ansible content_builder](https://github.com/ansible-collections/ansible.content_builder)
+## ansible.content_builder collection:
+[content_builder](https://github.com/ansible-collections/ansible.content_builder)
 
-## ansible snmp collection:
-[ansible SNMP](https://github.com/ansible-collections/ansible.snmp)
+## ansible.snmp collection:
+[SNMP](https://github.com/ansible-collections/ansible.snmp)
