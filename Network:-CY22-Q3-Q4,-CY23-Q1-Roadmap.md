@@ -23,3 +23,15 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * network.interfaces
 * network.acls
 * network.aaa
+
+## ansible.netcommon collection:
+[NETCOMMON](https://github.com/ansible-collections/ansible.netcommon)
+
+* cli_backup module
+* cli_restore module
+
+## ansible content_builder collection:
+[ansible content_builder](https://github.com/ansible-collections/ansible.content_builder)
+
+## ansible snmp collection:
+[ansible SNMP](https://github.com/ansible-collections/ansible.snmp)
