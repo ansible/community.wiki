@@ -34,4 +34,4 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 [content_builder](https://github.com/ansible-community/ansible.content_builder)
 
 ## ansible.snmp collection:
-[SNMP](https://github.com/ansible-collections/ansible.snmp)
+[SNMP](https://github.com/ansible-network/ansible.snmp)
