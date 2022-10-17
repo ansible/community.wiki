@@ -16,9 +16,9 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 [EOS](https://github.com/ansible-collections/eos), [NXOS](https://github.com/ansible-collections/nxos), [IOS](https://github.com/ansible-collections/ios), [IOS-XR](https://github.com/ansible-collections/iosxr), [JUNOS](https://github.com/ansible-collections/junos), [VYOS](https://github.com/ansible-collections/vyos).
 
 ### New Network Content:
-* network.base
-* network.bgp
-* network.vpn
+* [network.base](https://github.com/ansible-network/network.base)
+* [network.bgp](https://github.com/ansible-network/network.bgp)
+* [network.vpn](https://github.com/ansible-network/network.vpn)
 * network.ospf
 * network.interfaces
 * network.acls
