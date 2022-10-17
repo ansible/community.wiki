@@ -2,7 +2,7 @@ Status: **PLANNED**
 
 *This is an uncommitted roadmap for CY22 Q3 & Q4, CY23 (some things might get dropped or added over the period).* 
 
-Feedback is welcome in `#ansible-security` on IRC Libera.chat.
+Feedback is welcome in `#security-automation` on IRC Libera.chat.
 
 ## Ansible Security Working Group:
 
