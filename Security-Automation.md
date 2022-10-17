@@ -31,6 +31,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 * [Ansible Security Workshop exercises](https://ansible.github.io/workshops/exercises/ansible_security/)
 * [Security Automation playlist in our Ansible youtube channel](https://www.youtube.com/playlist?list=PLdu06OJoEf2a16c43CTTaW5-GPP6KzC6L)
 * [Security Roadmap until Dec 2021](https://github.com/ansible/community/wiki/Security:2021-Till-Dec-Roadmap)
+* [Security: CY22 Q3 Q4, CY23 Roadmap](https://github.com/ansible/community/wiki/Security:-CY22-Q3-Q4,-CY23-Roadmap)
 
 ## Latest Security Blogs
 
