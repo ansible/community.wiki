@@ -1,4 +1,4 @@
-#Ansible-core release overview
+# Ansible-core release overview
 Our work for an upcoming release starts when a new stable branch is created for the upcoming `ansible-core` release. Since we have to touch multiple releases, this means that:
 * Most changes start in the `devel` branch and get backported to the new stable branch for the upcoming release.
 * Some changes to support the version switcher have to be backported to all maintained releases.
@@ -9,6 +9,9 @@ To make this clear in the instructions below, we’ll use the following conventi
 * stable-NEW-1 and stable-NEW-2 - reflects the two prior releases that will continue to be maintained.
 * stable-EOL - the release before stable-NEW-2 that will go EOL once stable-NEW is released.
 
+## See also
+[Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
+[Return to docs wiki](https://github.com/ansible/community/wiki/Docs)
 
 
 So for example, for ansible-core 2.14 release:
