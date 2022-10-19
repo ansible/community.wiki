@@ -14,9 +14,12 @@ So for example, for `ansible-core 2.14` release:
 * `stable-NEW-1` is `stable-2.13`, and `stable-NEW-2` is `stable-2.12`
 * `stable-EOL` is `stable-2.11`.
 
-# Checklist
-- [ ] Review changelogs in new branch (stable-z) for ansible-core
-- [ ] Review ansible-core porting guide and ensure it links to new core (stable-z) changelogs
+# Checklist steps before release occurs
+
+1. Review changelogs in `stable-NEW` in the `changelogs/changelog.rst` file. This is just a general scan to ensure it's a well-formed RST file. We do not edit changelogs as it requires finding the appropriate fragment and editing that instead of this generated file. This generated file may not appear until the first release candidate is created.
+2. Review the core porting guide (at docs/docsite/rst/porting_guide/porting_guide_NEW.rst) as follows:
+   1. Ensure it links to `stable-NEW` changelogs reviewed in the prior step.
+   2. 
 - [ ] include ansible-core in Release Status Grid and ensure maintenance/eol releases listed accurately. Include links to changelogs. Typically, the oldest maintained release goes EOL.
 
 ## See also
