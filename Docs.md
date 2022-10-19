@@ -10,7 +10,7 @@ This wiki space for the Docs working group is used for group coordination.
 * [Ansible Writing Style Guide](https://docs.ansible.com/ansible/latest/dev_guide/style_guide/index.html)
 * [Writing Tips and Tricks](https://github.com/ansible/community/wiki/Writing-Tips-and-Tricks)
 * [Understanding the Ansible docs build](https://github.com/ansible/community/wiki/Understanding-how-the-Ansible-docs-build)
-[Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
+* [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
 
 ## Meetings
 * Weekly on Tuesdays at [15:00 UTC](http://www.thetimezoneconverter.com/?t=15:00&tz=UTC)
