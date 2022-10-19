@@ -21,7 +21,7 @@ For minor releases, we:
 # Mapping core to Ansible releases
 After Ansible 4, we tracked one Ansible release per core release. The release numbers are as follows:
 
-| ansible-core | -Ansible |
+| ansible-core |  Ansible |
 |--------------|----------|
 | stable-2.11  | 4        |
 | stable-2.12  | 5        |
