@@ -37,7 +37,7 @@ Create a tracking issue at https://github.com/ansible/ansible/issues similar to 
    5. Change `stable-EOL` status to EOL. (this is effectively `stable-NEW-3`). Verify with core that the branch is going EOL.
    6. DO NOT MERGE THIS PR. Set status to WIP and merge only on release day.
    7. Backport to `stable-NEW` and merge/publish on release day.
-4. Update `core_conf.py` as follows (do not merge until release day):
+4. Update `core_conf.py` as follows (do not merge until release day). See [Understanding the Ansible conf.py files](https://github.com/ansible/community/wiki/Understanding-Ansible-conf.py-files) for background information:
 
 ## See also
 * [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
