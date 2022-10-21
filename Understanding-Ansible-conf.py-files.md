@@ -1,5 +1,10 @@
 Ansible builds three documentation sites out of a similar set of files. We make heavy use of the options within the Sphinx conf.py file.  Specifically, we have four `conf.py` files in the [sphinx_conf](https://github.com/ansible/ansible/tree/devel/docs/docsite/sphinx_conf) directory. (Note: the `2.10_conf.py` file is used in the 2.10 docs build but that release has EOL'd). The [docs/docsite/makefile](https://github.com/ansible/ansible/blob/devel/docs/docsite/Makefile) selects the correct `conf.py` file and simlinks it appropriately based on the docs build selected.
 
+## Important sections in the conf.py files
+Each release requires some changes to these conf.py files, typically in the following areas:
+* VERSION - this sets the version displayed at the top left of the documentation.
+* exclude_patterns - this is where we exclude RST files or directories that we do not want as part of a specific documentation set. For example, collection contributor documentation is not included in the ansible-core documentation.
+* 
 ## all_conf.py
 This file includes all of the rst files and is used for translation (I think??)
 
