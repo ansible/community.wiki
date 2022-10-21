@@ -4,7 +4,11 @@ Ansible builds three documentation sites out of a similar set of files. We make 
 Each release requires some changes to these conf.py files, typically in the following areas:
 * VERSION - this sets the version displayed at the top left of the documentation.
 * exclude_patterns - this is where we exclude RST files or directories that we do not want as part of a specific documentation set. For example, collection contributor documentation is not included in the ansible-core documentation.
-* 
+* html_context: `latest_version` and `available_versions` - control the version switcher in the upper left side of the docsite.
+* intersphinx_mapping - supporst the intersphinx extension and allows us to link between other docsites, just as python. We update this list withe the new ansible release shortly after the release is published.
+
+Note: the conf.py files have not been cleaned up in ages so there is some old crud there that is never used.
+
 ## all_conf.py
 This file includes all of the rst files and is used for translation (I think??)
 
