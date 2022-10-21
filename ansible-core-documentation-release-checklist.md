@@ -5,11 +5,13 @@ Our work for an upcoming release starts when a new stable branch is created for 
 * One set of changes has to happen in the newly EOL’d branch.
 
 To make this clear in the instructions below, we’ll use the following conventions:
+* `devel` - is the `core-NEW+1` release. This happens as soon as the `stable-NEW` branch is created.
 * `stable-NEW` - reflects the newly created stable branch for the upcoming release.
 * `stable-NEW-1` and `stable-NEW-2` - reflects the two prior releases that will continue to be maintained.
 * `stable-EOL` - the release before stable-NEW-2 that will go EOL once stable-NEW is released.
 
 So for example, for `ansible-core 2.14` release:
+* `devel` is core-2.15. 
 * `stable-NEW` is `stable-2.14`(the newly created branch)
 * `stable-NEW-1` is `stable-2.13`, and `stable-NEW-2` is `stable-2.12`
 * `stable-EOL` is `stable-2.11`.
