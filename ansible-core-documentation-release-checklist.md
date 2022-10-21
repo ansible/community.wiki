@@ -26,7 +26,10 @@ Create a tracking issue at https://github.com/ansible/ansible/issues similar to 
    2. Ensure it is included at the top of docs/docsite/rst/porting_guides/core_porting_guides.rst file. 
    3. Review for style/grammar. This is a light review for readability, etc.
    4. All changes are made to `devel` and backported to `stable-NEW`.
-3. Update  [release_and_maintenance.rst](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/reference_appendices/release_and_maintenance.rst) as follows:
+3. Update  `ansible-core changelogs table in [release_and_maintenance.rst](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/reference_appendices/release_and_maintenance.rst) as follows:
+   1. Change `devel` status column to `ansible-core-NEW+1` release version.
+   2. Add a row for `stable-NEW` with a status of `Maintained (security and general bug fixes)` and The proposed EOL date (check with core team on the date).
+   3. 
 
 ## See also
 * [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
