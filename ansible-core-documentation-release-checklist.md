@@ -23,6 +23,7 @@ Create a tracking issue at https://github.com/ansible/ansible/issues similar to 
    1. Ensure it links to `stable-NEW` changelogs reviewed in the prior step.
    2. Ensure it is included at the top of docs/docsite/rst/porting_guides/core_porting_guides.rst file. 
    3. Review for style/grammar. This is a light review for readability, etc.
+   4. All changes are made to `devel` and backported to `stable-NEW`.
 3. Update  [release_and_maintenance.rst](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/reference_appendices/release_and_maintenance.rst) as follows:
 
 ## See also
