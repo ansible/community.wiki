@@ -4,6 +4,8 @@ Our work for an upcoming release starts when a new stable branch is created for 
 * Some changes to support the version switcher have to be backported to all maintained releases.
 * One set of changes has to happen in the newly EOL’d branch.
 
+In general, when an `ansible-core` release happens, the prior release status changes. Core maintains 3 active releases, but with slightly different status. And the oldest maintained release usually goes EOL. (NOTE: the only except to this is ansible 2.9. Check with marketing when that goes EOL for Red Hat because we cannot fully EOL those docs until that date).
+
 To make this clear in the instructions below, we’ll use the following conventions:
 * `devel` - is the `core-NEW+1` release. This happens as soon as the `stable-NEW` branch is created.
 * `stable-NEW` - reflects the newly created stable branch for the upcoming release.
@@ -29,6 +31,7 @@ Create a tracking issue at https://github.com/ansible/ansible/issues similar to 
 3. Update  `ansible-core changelogs table in [release_and_maintenance.rst](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/reference_appendices/release_and_maintenance.rst) as follows:
    1. Change `devel` status column to `ansible-core-NEW+1` release version.
    2. Add a row for `stable-NEW` with a status of `Maintained (security and general bug fixes)` and The proposed EOL date (check with core team on the date).
+   4. Add a link for `stable-NEW` to its changelog. Follow the link pattern already set in the file.
    3. Change `stable-NEW-1` status to `Maintained (security and critical bug fixes)`
    4. Change `stable-NEW-2` status to `Maintained (security bug fixes only)`
    5. Change `stable-EOL` status to EOL. (this is effectively `stable-NEW-3`). Verify with core that the branch is going EOL.
