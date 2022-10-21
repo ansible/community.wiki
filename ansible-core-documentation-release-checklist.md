@@ -29,7 +29,9 @@ Create a tracking issue at https://github.com/ansible/ansible/issues similar to 
 3. Update  `ansible-core changelogs table in [release_and_maintenance.rst](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/reference_appendices/release_and_maintenance.rst) as follows:
    1. Change `devel` status column to `ansible-core-NEW+1` release version.
    2. Add a row for `stable-NEW` with a status of `Maintained (security and general bug fixes)` and The proposed EOL date (check with core team on the date).
-   3. 
+   3. Change `stable-NEW-1` status to `Maintained (security and critical bug fixes)`
+   4. Change `stable-NEW-2` status to `Maintained (security bug fixes only)`
+   5. Change `stable-EOL` status to EOL. (this is effectively `stable-NEW-3`). Verify with core that the branch is going EOL.
 
 ## See also
 * [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
