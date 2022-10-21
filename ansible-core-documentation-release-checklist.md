@@ -26,8 +26,8 @@ Create a tracking issue at https://github.com/ansible/ansible/issues similar to 
 3. Update  [release_and_maintenance.rst](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/reference_appendices/release_and_maintenance.rst) as follows:
 
 ## See also
-[Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
-[Return to docs wiki](https://github.com/ansible/community/wiki/Docs)
+* [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
+* [Return to docs wiki](https://github.com/ansible/community/wiki/Docs)
 
 
 
