@@ -20,7 +20,7 @@ So for example, for `ansible-core 2.14` release:
 
 # Checklist steps before release occurs
 
-Create a tracking issue at https://github.com/ansible/ansible/issues similar to the [core-2.14 checklist](https://github.com/ansible/ansible/issues/78880). The following steps go into more detail on the checklist items tracked in that issue.
+Create a tracking issue at https://github.com/ansible/ansible/issues similar to the [core-2.14 checklist](https://github.com/ansible/ansible/issues/78880). The following steps go into more detail on the checklist items tracked in that issue. Each main step below should be its own PR if changes are required. Substep changes can be made in the same PR as the main step.
 
 1. Review changelogs in `stable-NEW` in the `changelogs/changelog.rst` file. This is just a general scan to ensure it's a well-formed RST file. We do not edit changelogs as it requires finding the appropriate fragment and editing that instead of this generated file. This generated file may not appear until the first release candidate is created.
 2. Review the core porting guide (at docs/docsite/rst/porting_guide/porting_guide_`NEW`.rst) as follows:
