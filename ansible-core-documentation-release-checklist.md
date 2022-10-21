@@ -35,6 +35,8 @@ Create a tracking issue at https://github.com/ansible/ansible/issues similar to 
    3. Change `stable-NEW-1` status to `Maintained (security and critical bug fixes)`
    4. Change `stable-NEW-2` status to `Maintained (security bug fixes only)`
    5. Change `stable-EOL` status to EOL. (this is effectively `stable-NEW-3`). Verify with core that the branch is going EOL.
+   6. DO NOT MERGE THIS PR. Set status to WIP and merge only on release day.
+   7. Backport to `stable-NEW` and merge/publish on release day.
 
 ## See also
 * [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
