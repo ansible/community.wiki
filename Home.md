@@ -35,7 +35,7 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [[VMware]]
 
 ## Edge
-- [[Edge-Automation]]
+- **[[Edge-Automation]]** -- Parent/Driving Group
 - [[Industrial-Edge]]
 
 ## Networking
