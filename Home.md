@@ -34,6 +34,10 @@ Ultimately, it should provide new contributors or passing users insight in how w
 - [Virt](https://github.com/ansible-collections/libvirt)
 - [[VMware]]
 
+## Edge
+- [[Edge-Automation]]
+- [[Industrial-Edge]]
+
 ## Networking
 - **[[Network]]**  -- Parent/driving group
 - [[ACI|Network: ACI]]
