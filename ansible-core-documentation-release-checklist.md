@@ -43,7 +43,8 @@ NOTE: Unless otherwise stated, do NOT MERGE any PRs until release day.
    1. Set 'latest_version': NEW  (where NEW is the upcoming core release number)
    2. Set 'available_versions' to NEW, NEW-1, NEW-2, devel (filling in NEW as the upcoming core release number).
    3. Verify Ansible package porting guide and roadmaps are listed under ‘exclude_patterns’.
-5. In stable-EOL core_conf.py: change VERSION (capitalized) from `devel` to `NEW`. (where NEW is the upcoming core release number)
+5. In stable-EOL core_conf.py: change VERSION (capitalized) from `devel` to `NEW`. (where NEW is the upcoming core release number).
+6. Create and test any redirects in the ansible/docsite repo.
 
 # Checklist steps on release day
 
@@ -52,6 +53,9 @@ NOTE: Unless otherwise stated, do NOT MERGE any PRs until release day.
 3. Backport step 4  to `stable-NEW, `stable-NEW-1, stable-NEW-2.
 4. Backport step 5 to `stable-EOL`.
 5. Publish `devel`, `stable-NEW`, `stable-NEW-1`, stable-NEW-2` and `stable-EOL`.
+6. Merge and publish any redirects in ansible/docsite repo.
+
+# Checklist steps after release day
 
 
 ## See also
