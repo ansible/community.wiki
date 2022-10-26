@@ -29,7 +29,8 @@ NOTE: Unless otherwise stated, do NOT MERGE any PRs until release day.
    1. Ensure it links to `stable-NEW` changelogs reviewed in the prior step.
    2. Ensure it is included at the top of docs/docsite/rst/porting_guides/core_porting_guides.rst file. 
    3. Review for style/grammar. This is a light review for readability, etc.
-   4. All changes are made to `devel` and backported to `stable-NEW`. This does not need to wait for release day.
+   4. All changes are made to `devel` and backported to `stable-NEW`. 
+   5. Merge and backport to `stable-NEW`.
 3. Update  `ansible-core` changelogs table in [release_and_maintenance.rst](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/reference_appendices/release_and_maintenance.rst) as follows:
    1. Change `devel` status column to `ansible-core-NEW+1` release version.
    2. Add a row for `stable-NEW` with a status of `Maintained (security and general bug fixes)` and The proposed EOL date (check with core team on the date).
@@ -37,18 +38,20 @@ NOTE: Unless otherwise stated, do NOT MERGE any PRs until release day.
    3. Change `stable-NEW-1` status to `Maintained (security and critical bug fixes)`
    4. Change `stable-NEW-2` status to `Maintained (security bug fixes only)`
    5. Change `stable-EOL` status to EOL. (this is effectively `stable-NEW-3`). Verify with core that the branch is going EOL.
-   7. Backport to `stable-NEW` and merge/publish on release day.
 4. Update `core_conf.py` as follows. See [Understanding the Ansible conf.py files](https://github.com/ansible/community/wiki/Understanding-Ansible-conf.py-files) for background information:
  under html_context:
    1. Set 'latest_version': NEW  (where NEW is the upcoming core release number)
    2. Set 'available_versions' to NEW, NEW-1, NEW-2, devel (filling in NEW as the upcoming core release number).
    3. Verify Ansible package porting guide and roadmaps are listed under ‘exclude_patterns’.
-
-   - Backport to `stable-NEW, `stable-NEW-1, stable-NEW-2.
-
 5. In stable-EOL core_conf.py: change VERSION (capitalized) from `devel` to `NEW`. (where NEW is the upcoming core release number)
 
 # Checklist steps on release day
+
+1. Backport step 3 above to `stable-NEW`.
+2. Backport step 4  to `stable-NEW, `stable-NEW-1, stable-NEW-2.
+3. Backport step 5 to `stable-EOL`.
+4. Publish `devel`, `stable-NEW`, `stable-NEW-1`, stable-NEW-2` and `stable-EOL`.
+
 
 ## See also
 * [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
