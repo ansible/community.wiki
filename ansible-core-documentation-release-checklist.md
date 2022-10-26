@@ -57,6 +57,16 @@ NOTE: Unless otherwise stated, do NOT MERGE any PRs until release day.
 
 # Checklist steps after release day
 
+1. Update the [backport instructions](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/community/collection_development_process.rst) to target the `stable-NEW` branch See https://github.com/ansible/ansible/pull/77958.
+2. In the Swiftype engine website: 
+  1. Select *Ansible Core` engine. (Note this is a misnomer. It is actually indexing the Ansible package).
+  2. Select *Manage > Domains* from the left-hand navigation.
+  3. Select *Manage Crawl Rules* from the *Manage* dropdown on the right.
+  4. Under the excludes list, select *Add rule*.
+  5. Add`stable-EOL`  to Begins With and select *Add*.
+  6. Return toe * Manage > Domains* and select *reindex* under the *Manage* dropdown. 
+
+
 # Checklist to End-of-life the EOL docs
 
 In the `stable-EOL` branch:
