@@ -47,10 +47,11 @@ NOTE: Unless otherwise stated, do NOT MERGE any PRs until release day.
 
 # Checklist steps on release day
 
-1. Backport step 3 above to `stable-NEW`.
-2. Backport step 4  to `stable-NEW, `stable-NEW-1, stable-NEW-2.
-3. Backport step 5 to `stable-EOL`.
-4. Publish `devel`, `stable-NEW`, `stable-NEW-1`, stable-NEW-2` and `stable-EOL`.
+1. Merge step 3, 4, and 5 PRs from above.
+2. Backport step 3 above to `stable-NEW`.
+3. Backport step 4  to `stable-NEW, `stable-NEW-1, stable-NEW-2.
+4. Backport step 5 to `stable-EOL`.
+5. Publish `devel`, `stable-NEW`, `stable-NEW-1`, stable-NEW-2` and `stable-EOL`.
 
 
 ## See also
