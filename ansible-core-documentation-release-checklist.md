@@ -38,6 +38,17 @@ Create a tracking issue at https://github.com/ansible/ansible/issues similar to 
    6. DO NOT MERGE THIS PR. Set status to WIP and merge only on release day.
    7. Backport to `stable-NEW` and merge/publish on release day.
 4. Update `core_conf.py` as follows (do not merge until release day). See [Understanding the Ansible conf.py files](https://github.com/ansible/community/wiki/Understanding-Ansible-conf.py-files) for background information:
+ under html_context:
+   1. Set 'latest_version': NEW  (where NEW is the upcoming core release number)
+   2. Set 'available_versions' to NEW, NEW-1, NEW-2, devel (filling in NEW as the upcoming core release number).
+   3. Verify Ansible package porting guide and roadmaps are listed under ‘exclude_patterns’.
+
+ Do not merge until release day. Then:
+   - Backport to `stable-NEW, `stable-NEW-1, stable-NEW-2.
+
+5. In stable-EOL core_conf.py: change VERSION (capitalized) from `devel` to `NEW`. (where NEW is the upcoming core release number)
+
+
 
 ## See also
 * [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
