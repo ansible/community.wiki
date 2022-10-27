@@ -29,7 +29,7 @@ Learn more about Edge Computing challenges at [ansible.com](https://www.ansible.
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues/667).
 
-We have **weekly meetings on Tuesdays at FIXME UTC** in the [#edge:ansible.com](https://matrix.to/#/#edge:ansible.com) Matrix Channel.
+We have **weekly meetings on Tuesdays at 1800 UTC** in the [#edge:ansible.com](https://matrix.to/#/#edge:ansible.com) Matrix Channel.
 
 Meetings are managed and logged by [meetbot](https://wiki.debian.org/MeetBot), we use the [Fedora Project](https://getfedora.org/) [møte: meeting wrangler](https://meetbot.fedoraproject.org/). Meeting minutes and logs are available
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-edge) or
