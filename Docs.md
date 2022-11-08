@@ -13,7 +13,7 @@ This wiki space for the Docs working group is used for group coordination.
 * [Ansible documentation release checklists](https://github.com/ansible/community/wiki/Ansible-documentation-release-checklists)
 
 ## Meetings
-* Weekly on Tuesdays at [15:00 UTC](http://www.thetimezoneconverter.com/?t=15:00&tz=UTC)
+* Weekly on Tuesdays at [16:00 UTC](http://www.thetimezoneconverter.com/?t=16:00&tz=UTC)
   ([ical](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/docs.ics))
 * [Meeting agenda](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:docs)
 * [Current meeting notes](https://meetbot.fedoraproject.org/sresults/?group_id=ansible-docs&type=channel) ([Previous meeting notes](https://meetbot.fedoraproject.org/sresults/?group_id=ansible_documentation_working_group&type=team))
