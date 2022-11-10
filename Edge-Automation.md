@@ -12,8 +12,8 @@ Learn more about Edge Computing challenges at [ansible.com](https://www.ansible.
 |:----------------------|:-----------------------------------------------------------|-----------------------------------|
 |**Adam Miller**        |[maxamillion](https://github.com/maxamillion)               | @maxamillion:one.ems.host         |
 |**Chad Ferman**        |[chadmf](https://github.com/chadmf)                         | @chadmf:matrix.org                |
-|**Chris Santiago**     |[resoluteCoder](https://github.com/resoluteCoder)           | @vimbot8080:matrix.org            |
-|**Matthew Sandoval**   |[matoval](https://github.com/matoval)                       | @matoval:matrix.org               |
+|**Chris Santiago**     |[resoluteCoder](https://github.com/resoluteCoder)           | @resolutecoder:ansible.im            |
+|**Matthew Sandoval**   |[matoval](https://github.com/matoval)                       | @matoval:ansible.im              |
 
 
 *Add yourself to this list and join the [#edge:ansible.com](https://matrix.to/#/#edge:ansible.com) Matrix Channel! :)*
