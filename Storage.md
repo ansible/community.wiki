@@ -2,6 +2,8 @@
 
 *The Storage Working Group collaborates on Topics in the context of Ansible for Storage.*
 
+This is a vendor-agnostic community. We welcome contributions, comment, etc from any storage vendor. Just because this was started by Pure Storage does not mean it is only for Pure Storage...
+
 ## Community
 |Name                   |GitHub                                                      | Matrix
 |:----------------------|:-----------------------------------------------------------|-----------------------------------|
