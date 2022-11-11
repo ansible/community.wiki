@@ -18,6 +18,21 @@
 
 * TBA
 
+## Storage Related Collections
+
+**Pure Storage FlashArray**
+
+This collection contains the modules to manage and maintain the FlashArray block storage device from Pure Storage. Content in this collection is included downstream in Red Hat Ansible Automation Platform.
+
+Modules are maintained by Pure Storage and can be found in their [GitHub repo](https://github.com/Pure-Storage-Ansible/FlashArray-Collection).
+
+**Pure Storage FlashBlade**
+
+This collection contains the modules to manage and maintain the FlashBlade file and object storage device from Pure Storage. Content in this collection is included downstream in Red Hat Ansible Automation Platform.
+
+Modules are maintained by Pure Storage and can be found in their [GitHub repo](https://github.com/Pure-Storage-Ansible/FlashBlade-Collection).
+
+
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues/675).
 
