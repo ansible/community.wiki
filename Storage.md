@@ -19,7 +19,7 @@
 * TBA
 
 ## Meetings
-If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues/667).
+If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/issues/675).
 
 We have **meetings on every other TBA at TBA UTC** in the [#storage:ansible.com](https://matrix.to/#/#storae:ansible.com) Matrix Channel. Please check the [Community Meeting Schedule](https://github.com/ansible/community/tree/main/meetings) for time conversions and ical calendar entries.
 
