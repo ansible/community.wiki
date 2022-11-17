@@ -48,7 +48,7 @@ You can find the general Ansible roadmaps at [Ansible Roadmaps](https://github.c
 
 |  Project | Status  |
 |---|---|
-| OSBuild Composer  | [![GitHub issues](https://img.shields.io/github/issues/ansible-collections/osbuild.composer.svg)](https://github.com/ansible-collections/osbuild.composer/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/ansible-collections/osbuild.composer.svg)](https://github.com/ansible-collections/osbuild.composer/issues?q=is:open+is:pr)|
+| Infra OSBuild  | [![GitHub issues](https://img.shields.io/github/issues/ansible-collections/infra.osbuild.svg)](https://github.com/ansible-collections/infra.osbuild/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/ansible-collections/infra.osbuild.svg)](https://github.com/ansible-collections/infra.osbuild/issues?q=is:open+is:pr)|
 | Common Industrial Protocol  | [![GitHub issues](https://img.shields.io/github/issues/ansible-collections/community.cip.svg)](https://github.com/ansible-collections/community.cip/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.cip.svg)](https://github.com/ansible-collections/community.cip/issues?q=is:open+is:pr)|
 | Edge Workload Deployment  | [![GitHub issues](https://img.shields.io/github/issues/ansible-collections/edge.workload.svg)](https://github.com/ansible-collections/edge.workload/issues) [![GitHub PRs](https://img.shields.io/github/issues-pr/ansible-collections/edge.workload.svg)](https://github.com/ansible-collections/edge.workload/issues?q=is:open+is:pr)|
 
