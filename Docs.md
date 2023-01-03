@@ -5,7 +5,7 @@
 # Docs Working Group <img width="100" height="100" alt="logo by https://www.leodurham.com/" title="logo by https://www.leodurham.com/" src="https://user-images.githubusercontent.com/30267855/65052751-eb43dd00-d938-11e9-8904-a67b4eccf410.png">
 This wiki space for the Docs working group is used for group coordination. 
 
-* [Docs Project Board](https://github.com/ansible/ansible/projects/27)
+* [Docs Project Board](https://github.com/orgs/ansible/projects/94)
 * [Requests for documentation help](https://github.com/orgs/ansible-community/projects/3/views/1)
 * [Ansible Writing Style Guide](https://docs.ansible.com/ansible/latest/dev_guide/style_guide/index.html)
 * [Writing Tips and Tricks](https://github.com/ansible/community/wiki/Writing-Tips-and-Tricks)
@@ -21,7 +21,7 @@ This wiki space for the Docs working group is used for group coordination.
 ## Leads
 
 * [Sandra McCann](https://github.com/samccann), samccann
-* [Don Naro](https://github.com/oraNod), orandon
+* [Don Naro](https://github.com/oraNod), oranod
 
 ## Active Members
 
@@ -29,11 +29,9 @@ This wiki space for the Docs working group is used for group coordination.
 * [John Barker](https://github.com/gundalow), gundalow
 * [Brian Scholer](https://github.com/briantist), briantist
 * [Aine Riordan](https://github.com/ariordan-redhat), ariordan-redhat
-* [Aaron Longchamps](https://github.com/alongchamps), alongchamps
-* [greet scoot](https://github.com/corserp), corserp
 
 ## Contact
 
-* [#docs:ansible.im](https://matrix.to/#/#docs:ansible.im) on Matrix
+* [#docs:ansible.im](https://matrix.to/#/#docs:ansible.im) on Matrix or `#ansible-docs` on Libera.chat IRC.
 * For security-related concerns email security@ansible.com and see our [security disclosure](https://www.ansible.com/security) for more
     information.
