@@ -2,6 +2,8 @@
 
 # Lockdown Working Group
 
+**INACTIVE, THE INFO BELOW IS IRRELEVANT**
+
 The Lockdown Working group focuses on developing out roles that automate well known security standards. At the moment the principal focus is around hardening via STIG and CIS guidance.
 
 |  Project | Status  |
@@ -18,7 +20,7 @@ Every other Thursday at 4PM UTC on #ansible-lockdown
 
 [Agenda Items](https://github.com/ansible/community/issues?q=is:open+is:issue+label:lockdown)
 
-[Calendar iCal Link](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/lockdown.ics)
+[Calendar iCal Link](https://raw.githubusercontent.com/ansible/community/master/meetings/ical/lockdown.ics) **(REMOVED)**
 
 [Past Meeting Mintues and Logs](https://meetbot.fedoraproject.org/sresults/?group_id=ansible-lockdown&type=channel)
 
