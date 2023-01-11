@@ -3,6 +3,8 @@
 
 # Contributor Experience Working Group
 
+**INACTIVE, GO TO THE [COMMUNITY WORKING GROUP](https://github.com/ansible/community/wiki/Community) INSTEAD**
+
 ## Aim
 
 To improve the experience that existing and future Ansible contributors experience.
