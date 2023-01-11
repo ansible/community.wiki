@@ -3,7 +3,7 @@
 # Community Working Group
 The Community Working Group is a catch-all working group that focuses on keeping the other working groups running, and on various community activities not covered by other working groups.
 
-[Community WG agenda and meeting minutes](https://github.com/ansible/community/issues/645) 
+[Community WG agenda and meeting minutes](https://github.com/ansible/community/issues?q=is:open+label:meeting_agenda+label:contributor_experience) 
 
 ## Community Metrics:
 Here's a collection of interesting metrics about the Ansible community.
