@@ -4,7 +4,6 @@
 
 ## Welcome to the Testing Special Interest Group (SIG)
 
-We have weekly meetings on Thursday.
 The team consists of people from various timezones.
 
 This wiki consists of:
