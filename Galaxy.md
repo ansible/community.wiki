@@ -4,9 +4,14 @@ The Galaxy Ecosystem Working Group focuses on delivering software to enable and 
 
 This Working Group covers multiple projects related to this stated purpose.
 
-* [ansible-lint](https://github.com/ansible/ansible-lint) - Ansible linter
+
 * [Galaxy](https://github.com/ansible/galaxy) - The code behind galaxy.ansible.com, a hub to make it easier to find and share Ansible content.
-* [Mazer](https://github.com/ansible/mazer) - an experimental Ansible Galaxy content manager.
+* [GalaxyNG](https://github.com/ansible/galaxy_ng) - The code behind beta-galaxy.ansible.com, a future replacement for galaxy.ansible.com
+* [Pulp Ansible](https://github.com/pulp/pulp_ansible) - The primary dependency for galaxy_ng.
+* [Galaxy Importer](https://github.com/ansible/galaxy-importer) - The code behind galaxy.ansible.com, a hub to make it easier to find and share Ansible content.
+* [ansible-lint](https://github.com/ansible/ansible-lint) - Ansible linter
+
+Upstream documentation for galaxy_ng is hosted at https://ansible.readthedocs.io/projects/galaxy-ng/en/latest/
 
 ## Meetings
 
@@ -17,24 +22,10 @@ feature requests, follow the standard Ansible issues/PRs workflow.
 
 Apart from IRC, the Galaxy Working Group collaborates via tickets and pull requests in the appropriate project repository.
 
-### ansible-lint
-
-* [Tickets](https://github.com/ansible/ansible-lint/issues), [Pull-requests](https://github.com/ansible/ansible-lint/pulls), [Roadmap](https://github.com/ansible/ansible-lint/milestones)
-
-### Galaxy
-
-* [Tickets](https://github.com/ansible/galaxy/issues), [Pull-requests](https://github.com/ansible/galaxy/pulls), [Roadmap](https://github.com/ansible/galaxy/milestones)
-
-### Mazer
-
-* [Tickets](https://github.com/ansible/mazer/issues), [Pull-requests](https://github.com/ansible/mazer/pulls), [Roadmap](https://github.com/ansible/galaxy/milestones)
 
 ## Community
 | Name                      | GitHub (+ IRC)                                    | Role     | Affiliation     |
 |:--------------------------|:--------------------------------------------------|:---------|:----------------|
-| **Chris Houseknecht**     | [chouseknecht](https://github.com/chouseknecht)   | Lead     | Red Hat/Ansible |
-| Alexander Saprykin        | [cutwater](https://github.com/cutwater)           | ?        | Red Hat/Ansible |
-| Adrian Likins                | [alikins](https://github.com/alikins)          | ?        | Red Hat/Ansible |
 | David Newswanger          | [newswangerd](https://github.com/newswangerd)     | ?        | Red Hat/Ansible |
 | Andrew Crosby            | [awcrosby](https://github.com/awcrosby)            | ?        | Red Hat/Ansible |
 
