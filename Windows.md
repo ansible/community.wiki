@@ -15,9 +15,9 @@
 *The Windows Working Group collaborates on Windows and Windows-related technologies in Ansible.*
 
 ## News
-- We have [a Windows meeting agenda](https://github.com/ansible/community/issues/644)- subscribe to stay informed!
 - We have [[a list of ideas|Windows: community plan]] and [[a progress tracker|Windows: progress tracker]] on this Wiki.
 - From time to time we do [[sprints|Windows: sprints]] to help fight the growing issue and PR queue.
+- Regularly-scheduled IRC meetings for the Windows Working Group have been discontinued. Join project discussions at https://forum.ansible.com/ and on individual issues/PRs for the projects linked above.
 
 
 ## Community
@@ -39,9 +39,7 @@ or as a [Member (discuss issues/roadmap)](https://github.com/ansible/community/w
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/windows).
 
-We have **biweekly (every 2 weeks) meetings on Tuesdays at 20:00 UTC** in the `#ansible-windows` [IRC channel](https://docs.ansible.com/ansible/devel/community/communication.html#irc-channels).
-
-Meeting minutes and logs are available
+Archived meeting minutes and logs are available
 [by channel](https://meetbot.fedoraproject.org/sresults/?type=channel&group_id=ansible-windows) or
 [by team](https://meetbot.fedoraproject.org/sresults/?type=team&group_id=windows_working_group).
 
@@ -66,4 +64,4 @@ Meeting minutes and logs are available
 - Implement a solution for updating facts from modules in a more granular fashion.
 
 ## Roadmap
-You can find roadmaps at [Roadmaps](https://github.com/ansible/ansible/blob/devel/docs/docsite/rst/roadmap/).
+You can find roadmaps at [Roadmaps](https://github.com/ansible/ansible-documentation/blob/devel/docs/docsite/rst/roadmap/).
