@@ -13,6 +13,13 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 
 ### New Network Validated Content:
 * [network.base](https://github.com/ansible-network/network.base)
+* [network.backup](https://github.com/redhat-cop/network.backup)
+* [network.bgp](https://github.com/redhat-cop/network.bgp)
+* [network.interfaces](https://github.com/redhat-cop/network.interfaces)
+* [network.acls](https://github.com/redhat-cop/network.acls)
+* [network.telemetry](https://github.com/redhat-cop/network.telemetry)
+* [network.ospf](https://github.com/redhat-cop/network.ospf)
+* [network.vpn](https://github.com/redhat-cop/network.vpn)
 
 
 ## ansible.netcommon collection:
