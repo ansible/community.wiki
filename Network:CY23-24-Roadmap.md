@@ -21,6 +21,10 @@ Feedback welcome in `#ansible-network` on IRC Libera.chat or on [Slack](https://
 * [network.ospf](https://github.com/redhat-cop/network.ospf)
 * [network.vpn](https://github.com/redhat-cop/network.vpn)
 
+### New Resource Modules:
+* spanning_tree
+* banner_global
+
 
 ## ansible.netcommon collection:
 [NETCOMMON](https://github.com/ansible-collections/ansible.netcommon)
