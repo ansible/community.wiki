@@ -1,8 +1,17 @@
-# Welcome to the Ansible community wiki!
-This is a collaborative space which serves as the *"community memory"*. It is actively used for planning and tracking progress of working groups, as well as module communities. As such, the information stored in this wiki is temporary/fluid in nature and requires regular updates to keep fresh and relevant.
+# (Archived) Ansible Community Wiki
 
-Ultimately, it should provide new contributors or passing users insight in how we collaborate and, more importantly, how they can join and contribute more effectively.
+[![Discuss on Matrix at #community:ansible.com](https://img.shields.io/matrix/community:ansible.com.svg?server_fqdn=ansible-accounts.ems.host&label=Discuss%20on%20Matrix%20at%20%23community:ansible.com&logo=matrix)](https://matrix.to/#/#community:ansible.com)
 
+# Archiving this wiki
+
+We are phasing out this wiki in favor of more dedicated repositories under the governance of the
+Ansible community. Consider this wiki content read-only and for historical purposes only.
+
+This section lists where to go for updated content:
+
+* For presentations (formerly the `/decks` ) directory - See [ansible-community/presentations](https://github.com/ansible-community/presentations)
+* For Working group meetings (formerly the `/meetings` directory) - see the new  [meeting ICS calendar}(https://forum.ansible.com/g)
+and  [Ansible working groups](https://forum.ansible.com/g).
 # Working groups
 *Working groups are a collective of people that share an interest in a specific technology domain and are empowered to support, review and merge code in Ansible.*
 
