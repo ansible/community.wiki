@@ -1,6 +1,8 @@
 [![GitHub f5 issues](https://img.shields.io/github/issues/ansible/ansible/f5.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:f5)
 [![GitHub f5 PRs](https://img.shields.io/github/issues-pr/ansible/ansible/f5.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:f5)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Ansible modules for managing F5 products
 
 ## Community
