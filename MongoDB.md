@@ -4,6 +4,8 @@
 [![GitHub mongodb PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.mongodb.svg)](https://github.com/ansible-collections/community.mongodb/issues?q=is:open+is:pr)
 [![MongoDB pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/442.svg?label=pinboard+update)](https://github.com/ansible/community/issues/442)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # MongoDB Working Group
 *The MongoDB Working Group collaborates on MongoDB-related functionality in Ansible.*
 
