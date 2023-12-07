@@ -1,6 +1,7 @@
 [![GitHub outreach issues](https://img.shields.io/github/issues/ansible/community/outreach.svg?label=issues)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:outreach)
 
 # Outreach Working Group
+THIS PAGE IS OLD. See https://ansible.readthedocs.io/projects/meetup/en/latest/
 
 ## Meetups
 
