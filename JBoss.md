@@ -1,6 +1,8 @@
 [![GitHub jboss issues](https://img.shields.io/github/issues/ansible/ansible/jboss.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:jboss)
 [![GitHub jboss PRs](https://img.shields.io/github/issues-pr/ansible/ansible/jboss.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:jboss)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # JBoss Working Group
 
 This group's purpose is to review, coordinate, and support work on Ansible as it relates to JBoss-related technologies 
