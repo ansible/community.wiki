@@ -3,6 +3,7 @@
 [![Testing agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/248.svg?label=agenda+update)](https://github.com/ansible/community/issues/248)
 
 ## Welcome to the Testing Special Interest Group (SIG)
+THIS PAGE IS OLD and this WG is no longer active.
 
 The team consists of people from various timezones.
 
