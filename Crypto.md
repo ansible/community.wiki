@@ -6,6 +6,8 @@
 [![GitHub crypto PRs (old)](https://img.shields.io/github/issues-pr/ansible/ansible/crypto.svg?label=old+pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:crypto)
 [![Crypto pinboard](https://img.shields.io/github/issues/detail/last-update/ansible-collections/community.crypto/24.svg?label=pinboard+update)](ansible-collections/community.crypto/issues/24)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Crypto Working Group
 *The Crypto Working Group collaborates on Crypto-related technologies (incl. ACME, Let's Encrypt, OpenSSL and OpenSSH) in Ansible.*
 
