@@ -1,3 +1,5 @@
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Security Automation Working Group
 
 *The Security Automation Working Group collaborates on Topics in Information Security Automation in Ansible.*
