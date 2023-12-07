@@ -4,6 +4,8 @@
 [![GitHub community.docker PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.docker.svg?label=pull+requests)](https://github.com/ansible-collections/community.docker/issues?q=is:open+is:pr)
 [![Docker agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/408.svg?label=agenda+update)](https://github.com/ansible/community/issues/408)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Docker Working Group
 *The Docker Working Group collaborates on Docker and Docker-related technologies in Ansible.*
 
