@@ -2,6 +2,8 @@
 [![GitHub gitlab PRs](https://img.shields.io/github/issues-pr/ansible/ansible/gitlab.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:gitlab)
 [![Gitlab pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/431.svg?label=pinboard+update)](https://github.com/ansible/community/issues/431)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # GitLab Working Group
 *The GitLab Working Group collaborates on GitLab-related functionality in Ansible.*
 
