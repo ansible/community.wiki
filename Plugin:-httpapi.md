@@ -1,3 +1,6 @@
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
+
 ## Generic functionality
 - Proxy support (Needed if delegate_to is no longer working...)
 - Handle HTTP errors more gracefully (recovery)
