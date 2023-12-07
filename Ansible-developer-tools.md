@@ -1,4 +1,8 @@
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
+
 The Ansible devtools Working group is responsible for the tools and overall experience for content developers. The charter and responsibilities of the team include "Tooling, guidelines, and procedures that aid in the creation, standardization, and testing of production-grade Ansible content and plugins".
+
 
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on TBD.
