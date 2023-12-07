@@ -1,4 +1,6 @@
-## Working groups
+## (ARchived) Working groups
+Working groups are now in the [Ansible forum](https://forum.ansible.com/g)
+
 **Ansible project:**<br/>
 [[Community]], 
 [[Contributor&nbsp;Experience|Contributor Experience]],
