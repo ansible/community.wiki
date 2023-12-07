@@ -1,5 +1,9 @@
 [![Lockdown agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/388.svg?label=agenda+update)](https://github.com/ansible/community/issues/388)
 
+
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
+
 # Lockdown Working Group
 
 **INACTIVE, THE INFO BELOW IS IRRELEVANT**
