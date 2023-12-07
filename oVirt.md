@@ -2,6 +2,7 @@
 [![GitHub ovirt PRs](https://img.shields.io/github/issues-pr/ansible/ansible/ovirt.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:ovirt)
 [![ovirt pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/448.svg?label=pinboard+update)](https://github.com/ansible/community/issues/448)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
 # oVirt Working Group
 *The oVirt Working Group collaborates on oVirt and oVirt-related technologies (incl. RHEV/RHV) in Ansible.*
 
