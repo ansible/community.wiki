@@ -1,5 +1,6 @@
 # Release Engineering Working Group
 
+THIS PAGE IS OLD. See https://forum.ansible.com/g/release-managers?asc=true
 The wiki space for the RelEng working group is used for coordinating documentation related to making Ansible Releases.  
 
 ## Subprojects
