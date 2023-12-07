@@ -1,3 +1,5 @@
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Galaxy Ecosystem Working Group
 
 The Galaxy Ecosystem Working Group focuses on delivering software to enable and enhance the development, management and sharing of Ansible content.
