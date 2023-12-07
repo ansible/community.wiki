@@ -1,5 +1,7 @@
 [ [[Roles]] | [[Communication]] | [[Reviewing]] | [[Checklist]] | [[TODO]] ]
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Communication channels
 *Various channels exist to communicate within a Working Group, but not all channels are suited for every kind of communication.*
 
