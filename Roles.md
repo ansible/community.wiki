@@ -1,5 +1,7 @@
 [ [[Roles]] | [[Communication]] | [[Reviewing]] | [[Checklist]] | [[TODO]] ]
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Working Group Roles
 *While this new Ansible community thing is unfolding and we are finding better ways to collaborate, let's discuss what roles we have and what your role really means.*
 
