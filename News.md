@@ -1,6 +1,7 @@
 [![GitHub news issues](https://img.shields.io/github/issues/ansible/community/news.svg)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:news)
 
 # News Working Group
+THIS PAGE IS OLD. See https://forum.ansible.com/c/news/bullhorn/17 
 
 The Ansible News Working Group sources, curates, and promotes existing Ansible-related content, and encourages the creation of Ansible-related content across a variety of mediums. Initial curation and promotion goals are an Ansible Weekly Newsletter; future work may include "Ansible Magazine" (online site, Ansible-community created / edited); Ansible Developer Newsletter (less frequent, info that is relevant to contributors).
 
