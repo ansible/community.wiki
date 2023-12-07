@@ -2,6 +2,8 @@
 [![GitHub Molecule PRs](https://img.shields.io/github/issues-pr/ansible/molecule.svg?label=pull+requests)](https://github.com/ansible/molecule/issues?q=is:open+is:pr)
 [![Molecule agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/427.svg?label=agenda+update)](https://github.com/ansible/community/issues/427)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Molecule  Working Group
 
 ## Code Of Conduct
