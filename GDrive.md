@@ -1,4 +1,6 @@
 # GDrive Working Group
+
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
 *The GDrive Working Group collaborates on Google Drive-related technologies in Ansible.*
 
 ## News
