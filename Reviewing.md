@@ -1,5 +1,7 @@
 [ [[Roles]] | [[Communication]] | [[Reviewing]] | [[Checklist]] | [[TODO]] ]
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Reviewing issues and PRs
 *So when we ask people to review issues and PRs, what do we actually mean?*
 
