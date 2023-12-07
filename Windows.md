@@ -1,9 +1,11 @@
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 ## [ansible.windows](https://github.com/ansible-collections/ansible.windows/)
 
 [![GitHub ansible.windows issues](https://img.shields.io/github/issues/ansible-collections/ansible.windows.svg)](https://github.com/ansible-collections/ansible.windows/issues?q=is:open+is:issue)
 [![GitHub ansible.windows PRs](https://img.shields.io/github/issues-pr/ansible-collections/ansible.windows.svg)](https://github.com/ansible-collections/ansible.windows/issues?q=is:open+is:pr)
 
-THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 
 ## [community.windows](https://github.com/ansible-collections/community.windows/)
 
