@@ -2,6 +2,7 @@
 [![GitHub container PRs](https://img.shields.io/github/issues-pr/ansible/ansible-container.svg)](https://github.com/ansible/ansible-container/issues?q=is:open+is:pr)
 
 # Container Working Group
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
 
 Focused on improving Ansible's ability to build and orchestrate containers. In addition to the Ansible project, also includes
 the [Ansible Container](https://github.com/ansible/ansible-container) project, and the [OpenShift Restclient Python](https://github.com/openshift/openshift-restclient-python) project for generating Ansible K8s modules.
