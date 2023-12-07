@@ -3,6 +3,8 @@
 [![GitHub community.digitalocean issues](https://img.shields.io/github/issues/ansible-collections/community.digitalocean.svg?label=issues)](https://github.com/ansible-collections/community.digitalocean/issues)
 [![GitHub community.digitalocean PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.digitalocean.svg?label=pull+requests)](https://github.com/ansible-collections/community.digitalocean/pulls)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # DigitalOcean Working Group
 *We have not started a DigitalOcean Working Group yet.*
 
