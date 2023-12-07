@@ -2,7 +2,9 @@
 [![GitHub aix PRs](https://img.shields.io/github/issues-pr/ansible/ansible/aix.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:aix)
 [![AIX pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/421.svg?label=pinboard+update)](https://github.com/ansible/community/issues/421)
 
-# AIX Working Group
+# (Archived) AIX Working Group
+This WG is no longer active. The following is kept for historical purposes.
+
 *The AIX Working Group collaborates on AIX and AIX-related technologies (incl. PowerHA and HACMP) in Ansible.*
 
 ## News
