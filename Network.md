@@ -2,6 +2,8 @@
 [![GitHub networking PRs](https://img.shields.io/github/issues-pr/ansible/ansible/networking.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:networking)
 [![Network agenda](https://img.shields.io/github/issues/detail/last-update/ansible/community/363.svg?label=agenda+update)](https://github.com/ansible/community/issues/363)
 
+THIS PAGE IS OLD. See https://forum.ansible.com/g/network-wg/members
+
 ## Meetings
 If you want to bring up an issue, a review-request or a PR to discuss on the meeting, just put it on [the meeting agenda](https://github.com/ansible/community/labels/network).
 
