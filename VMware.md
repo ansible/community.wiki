@@ -1,3 +1,5 @@
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 ## [community.vmware](https://github.com/ansible-collections/community.vmware/)
 
 [![GitHub community.vmware issues](https://img.shields.io/github/issues/ansible-collections/community.vmware.svg)](https://github.com/ansible-collections/community.vmware/issues?q=is:open+is:issue)
