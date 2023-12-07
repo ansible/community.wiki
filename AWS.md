@@ -1,4 +1,5 @@
 # Collections
+THIS PAGE IS OLD. See https://forum.ansible.com/g/AWS/members
 
 There are two AWS collections.  AWS related modules and plugins supported by the Ansible Cloud team are in the [amazon.aws](https://github.com/ansible-collections/amazon.aws) collection.  AWS related modules and plugins supported by the Ansible community are in the [community.aws](https://github.com/ansible-collections/community.aws/) collection.
 
