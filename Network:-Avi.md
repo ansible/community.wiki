@@ -1,6 +1,8 @@
 [![GitHub avi issues](https://img.shields.io/github/issues/ansible/ansible/avi.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:avi)
 [![GitHub avi PRs](https://img.shields.io/github/issues-pr/ansible/ansible/avi.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:avi)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Ansible modules for managing Avi Vantage
 
 ## Community
