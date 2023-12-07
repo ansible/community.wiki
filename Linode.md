@@ -1,6 +1,8 @@
 [![GitHub Linode issues](https://img.shields.io/github/issues/ansible/ansible/linode.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:issue+label:linode)
 [![GitHub Linode PRs](https://img.shields.io/github/issues-pr/ansible/ansible/linode.svg)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:linode)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Linode Working Group
 
 Welcome! Welcome to our working group wiki space. Find out more about what we do at:
