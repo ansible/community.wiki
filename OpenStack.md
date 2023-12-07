@@ -2,6 +2,7 @@
 [![GitHub OpenStack PRs](https://img.shields.io/github/issues-pr/ansible/ansible/openstack.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:openstack)
 [![OpenStack pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/447.svg?label=pinboard+update)](https://github.com/ansible/community/issues/447)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
 # OpenStack Working Group
 *The OpenStack Working Group collaborates on OpenStack and OpenStack-related technologies in Ansible.
 
