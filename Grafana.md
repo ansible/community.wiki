@@ -5,6 +5,8 @@
 
 [![Grafana pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/498.svg?label=pinboard+update)](https://github.com/ansible/community/issues/498)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # Grafana Working Group
 The Grafana Working Group collaborates on Grafana in Ansible.
 
