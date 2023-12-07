@@ -2,6 +2,8 @@
 [![GitHub macos PRs](https://img.shields.io/github/issues-pr/ansible/ansible/macos.svg?label=pull+requests)](https://github.com/ansible/ansible/issues?q=is:open+is:pr+label:macos)
 [![macOS pinboard](https://img.shields.io/github/issues/detail/last-update/ansible/community/432.svg?label=pinboard+update)](https://github.com/ansible/community/issues/432)
 
+THIS PAGE IS OLD and no longer maintained. For questions, please use the [Ansible forum](https://forum.ansible.com/).
+
 # macOS Working Group
 *The macOS Working Group collaborates on macOS and macOS-related technologies in Ansible.*
 
