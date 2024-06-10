@@ -4,11 +4,11 @@
 
 # Archiving this wiki
 
-We are phasing out this wiki in favor of more dedicated repositories under the governance of the
+We have phased out this wiki in favor of more dedicated repositories under the governance of the
 Ansible community. Consider this repository content as read-only and outdated.
 
 This section lists where to go for updated content:
 
 * For presentations (formerly the `/decks` ) directory - See [ansible-community/presentations](https://github.com/ansible-community/presentations)
-* For Working group meetings (formerly the `/meetings` directory) - see the new  [meeting ICS calendar}(https://forum.ansible.com/g)
+* For Working group meetings (formerly the `/meetings` directory) - see the new  [meeting ICS calendar](https://forum.ansible.com/g)
 and  [Ansible working groups](https://forum.ansible.com/g).
