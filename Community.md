@@ -1,3 +1,5 @@
+This wiki is old and no longer maintained. See the [Steering Committee group](https://forum.ansible.com/g/SteeringCommittee) in the Ansible forum.
+
 [![GitHub community issues](https://img.shields.io/github/issues/ansible/community/cwg.svg?label=issues)](https://github.com/ansible/community/issues?q=is:open+is:issue+label:cwg)
 
 # Community Working Group
